@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-11-28T12:54:22Z",
+  "generated_at": "2026-11-28T20:53:06Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -299,14 +299,6 @@
  ],
  "stories": [
   {
-   "id": "oil-mideast",
-   "name": "น้ำมันและตะวันออกกลาง",
-   "count": 38,
-   "new_24h": 5,
-   "latest": "2026-11-28T09:34:41Z",
-   "latest_title": "ตึงเครียดช่องแคบฮอร์มุซปะทุ สหรัฐฯ เพิ่มมาตรการปิดล้อม หวั่นกระทบอุปทานพลังงานโลก"
-  },
-  {
    "id": "thai-market",
    "name": "ตลาดหุ้นไทย",
    "count": 33,
@@ -327,8 +319,8 @@
    "name": "AI และชิป",
    "count": 61,
    "new_24h": 2,
-   "latest": "2026-11-27T23:30:00Z",
-   "latest_title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?"
+   "latest": "2026-11-28T16:00:00Z",
+   "latest_title": "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance"
   },
   {
    "id": "baht",
@@ -337,6 +329,14 @@
    "new_24h": 1,
    "latest": "2026-11-28T10:55:12Z",
    "latest_title": "KBANK คาดกรอบบาทสัปดาห์หน้า 33.70-34.20 จับตาทิศทางราคาทอง-เม็ดเงินต่างชาติ"
+  },
+  {
+   "id": "oil-mideast",
+   "name": "น้ำมันและตะวันออกกลาง",
+   "count": 38,
+   "new_24h": 1,
+   "latest": "2026-11-28T09:34:41Z",
+   "latest_title": "ตึงเครียดช่องแคบฮอร์มุซปะทุ สหรัฐฯ เพิ่มมาตรการปิดล้อม หวั่นกระทบอุปทานพลังงานโลก"
   },
   {
    "id": "trade-war",
@@ -380,6 +380,48 @@
   }
  ],
  "items": [
+  {
+   "id": "aed167976779",
+   "title": "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance",
+   "link": "https://www.marketwatch.com/story/we-are-living-in-perilous-times-if-nvidias-jensen-huang-dictates-your-401-k-balance-e0942d1e?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-11-28T16:00:00Z",
+   "summary": "Why did a futurist with Huang’s prescient vision build a company where all roads lead to him?",
+   "image": "https://images.mktw.net/im-58425830",
+   "score": 3,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": [
+    "ai-chips"
+   ]
+  },
+  {
+   "id": "3b1d5c3b8f8f",
+   "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
+   "link": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-11-28T13:30:00Z",
+   "summary": "Doing nothing and maintaining an even temperament is often the work of gods.",
+   "image": "https://images.mktw.net/im-78896707",
+   "score": 3,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": [
+    "ai-chips"
+   ]
+  },
   {
    "id": "82a337625c7f",
    "title": "These tech stocks may let you play defense without giving up on AI",
@@ -950,27 +992,6 @@
    "categories": [],
    "signals": [],
    "stories": []
-  },
-  {
-   "id": "3b1d5c3b8f8f",
-   "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
-   "link": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-27T23:30:00Z",
-   "summary": "Doing nothing and maintaining an even temperament is often the work of gods.",
-   "image": "https://images.mktw.net/im-78896707",
-   "score": 3,
-   "categories": [
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": [
-    "ai-chips"
-   ]
   },
   {
    "id": "c26728ea18ee",
@@ -1980,27 +2001,6 @@
    ],
    "signals": [],
    "stories": []
-  },
-  {
-   "id": "aed167976779",
-   "title": "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance",
-   "link": "https://www.marketwatch.com/story/we-are-living-in-perilous-times-if-nvidias-jensen-huang-dictates-your-401-k-balance-e0942d1e?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-27T00:31:00Z",
-   "summary": "Why did a futurist with Huang’s prescient vision build a company where all roads lead to him?",
-   "image": "https://images.mktw.net/im-58425830",
-   "score": 3,
-   "categories": [
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": [
-    "ai-chips"
-   ]
   },
   {
    "id": "acaa3137aa67",
