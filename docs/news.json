@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-11-28T20:53:06Z",
+  "generated_at": "2026-11-29T01:59:35Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -17,7 +17,7 @@
   "feeds_ok": 5,
   "feed_errors": [],
   "total_raw": 85,
-  "total_kept": 594
+  "total_kept": 597
  },
  "signals": [
   {
@@ -307,14 +307,6 @@
    "latest_title": "โบรกฯ มองบวก Uptick Rule คัมแบ็ก! ลุ้นลดแรงกดดันหุ้นไทย แต่ไม่การันตีแรงซื้อคืน"
   },
   {
-   "id": "gold",
-   "name": "ราคาทองคำ",
-   "count": 31,
-   "new_24h": 3,
-   "latest": "2026-11-28T10:55:12Z",
-   "latest_title": "KBANK คาดกรอบบาทสัปดาห์หน้า 33.70-34.20 จับตาทิศทางราคาทอง-เม็ดเงินต่างชาติ"
-  },
-  {
    "id": "ai-chips",
    "name": "AI และชิป",
    "count": 61,
@@ -331,6 +323,14 @@
    "latest_title": "KBANK คาดกรอบบาทสัปดาห์หน้า 33.70-34.20 จับตาทิศทางราคาทอง-เม็ดเงินต่างชาติ"
   },
   {
+   "id": "gold",
+   "name": "ราคาทองคำ",
+   "count": 31,
+   "new_24h": 1,
+   "latest": "2026-11-28T10:55:12Z",
+   "latest_title": "KBANK คาดกรอบบาทสัปดาห์หน้า 33.70-34.20 จับตาทิศทางราคาทอง-เม็ดเงินต่างชาติ"
+  },
+  {
    "id": "oil-mideast",
    "name": "น้ำมันและตะวันออกกลาง",
    "count": 38,
@@ -342,7 +342,7 @@
    "id": "trade-war",
    "name": "สงครามการค้า สหรัฐ-จีน",
    "count": 26,
-   "new_24h": 1,
+   "new_24h": 0,
    "latest": "2026-11-28T01:45:00Z",
    "latest_title": "ฟอร์ดชิมลางนำเข้ารถ EV-REEV BRONCO หวังขายปีหน้า 400 คัน"
   },
@@ -350,7 +350,7 @@
    "id": "thai-economy",
    "name": "เศรษฐกิจไทย",
    "count": 24,
-   "new_24h": 1,
+   "new_24h": 0,
    "latest": "2026-11-28T01:31:24Z",
    "latest_title": "ผ่าโจทย์ใหญ่เศรษฐกิจไทยปี’70 ‘แสนสิริ’ การ์ดสูง-รีดไขมัน"
   },
@@ -358,7 +358,7 @@
    "id": "fed",
    "name": "เฟดและดอกเบี้ยสหรัฐ",
    "count": 28,
-   "new_24h": 1,
+   "new_24h": 0,
    "latest": "2026-11-28T00:43:58Z",
    "latest_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่า รับคาดการณ์เฟดขึ้นดอกเบี้ย แม้ตลาดหุ้นฟื้นหนุนสินทรัพย์เสี่ยง"
   },
@@ -380,6 +380,61 @@
   }
  ],
  "items": [
+  {
+   "id": "a47ccf732b7b",
+   "title": "เปิดมุมมอง 2 นักเศรษฐศาสตร์ เตือนรับมือความเสี่ยงเศรษฐกิจปีหน้า",
+   "link": "https://www.prachachat.net/finance/news-2103632",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-11-29T01:32:17Z",
+   "summary": "เศรษฐกิจไทยปี 2570 ถูกนิยามกันว่าฟื้นตัวแบบ K-shape ไม่ทั่วถึง ไม่เท่าเทียม โดยมีมุมมองของ 2 นักเศรษฐศาสตร์ในเวทีสัมมนาของ “สมาคมเศรษฐศาสตร์ธรรมศาสตร์” ล่าสุดได้สะท้อนปัจจัยเสี่ยงที่น่าสนใจเอาไว้ เริ่มจาก ดร.อมรเทพ จาวะลา ผู้ช่วยกรรมการผู้…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/economy.jpg",
+   "score": 4,
+   "categories": [
+    "economy"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "64b981242a64",
+   "title": "ส.อ.ท. ค้านค่าไฟ 2 ราคา TDRI ห่วงเรตอุตฯ แพงเกิน",
+   "link": "https://www.prachachat.net/economic/news-2103717",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-11-29T01:24:52Z",
+   "summary": "ส.อ.ท. ค้านสูตรค่าไฟงวด ม.ค.-เม.ย. 70 ที่กำหนด 2 อัตรา โวยผลักภาระให้ภาคธุรกิจหนุนค่าไฟครัวเรือน จี้ กพช.-กกพ. ทบทวนโครงสร้างค่าไฟ แยกภาระต้นทุนธุรกิจเดิมกับธุรกิจใหม่ ดัน Data Center รับภาระ LNG นำเข้า ด้านทีดีอาร์ไอห่วงค่าไฟ 4.73 บาทต่อห…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/3-2POK-1.jpg",
+   "score": 3,
+   "categories": [],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "93b89b403e43",
+   "title": "เจียงซีนำ AI ยกระดับอุตสาหกรรมสิ่งทอ ตรวจจับเส้นด้ายขาดแม่นยำ 99.99%",
+   "link": "https://www.prachachat.net/biz-movement/public-relations/news-2102814",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-11-29T01:00:00Z",
+   "summary": "ระบบ AI ตรวจจับเส้นด้ายขาดแบบเรียลไทม์ในโรงงานอัจฉริยะของอู๋ซีอีเหมียน ซึ่งผลิตเส้นด้ายเบอร์สูงพิเศษด้วยเทคนิคการปั่นแบบคอมแพกต์ (ภาพโดย อวี๋หยาง ผู้สื่อข่าว People’s Daily Online) มณฑลเจียงซู ทางตะวันออกของจีน กำลังผลักดันการนำเทคโนโลยีปั…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/%E0%B8%9B%E0%B8%81-prachachat-728x520px-2-1.jpg",
+   "score": 4,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
   {
    "id": "aed167976779",
    "title": "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance",
