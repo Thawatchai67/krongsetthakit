@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T01:55:44Z",
+ "generated_at": "2026-11-30T11:29:34Z",
  "horizon_days": 5,
  "min_events": 30,
  "rules": [
@@ -78,14 +78,14 @@
    "effect": "ได้ประโยชน์",
    "proxy": "วันที่บอนด์ยีลด์สหรัฐ 10 ปี ลงเกิน 0.08%",
    "status": "unclear",
-   "events": 142,
+   "events": 143,
    "since": "2017-01-05",
-   "hit_after": 47.9,
-   "edge_after": 0.06,
-   "hit_week": 46.5,
+   "hit_after": 48.3,
+   "edge_after": 0.07,
+   "hit_week": 46.9,
    "ci": [
-    41.1,
-    54.8
+    41.5,
+    55.1
    ]
   },
   {
@@ -95,14 +95,14 @@
    "effect": "ได้ประโยชน์",
    "proxy": "วันที่บอนด์ยีลด์สหรัฐ 10 ปี ลงเกิน 0.08%",
    "status": "confirmed",
-   "events": 142,
+   "events": 143,
    "since": "2017-01-05",
-   "hit_after": 65.5,
-   "edge_after": 1.07,
-   "hit_week": 65.5,
+   "hit_after": 65.7,
+   "edge_after": 1.09,
+   "hit_week": 65.7,
    "ci": [
-    58.7,
-    71.7
+    59.0,
+    71.9
    ]
   },
   {
@@ -111,15 +111,15 @@
    "sector": "ธนาคาร",
    "effect": "ถูกกดดัน",
    "proxy": "วันที่บอนด์ยีลด์สหรัฐ 10 ปี ลงเกิน 0.08%",
-   "status": "confirmed",
-   "events": 142,
+   "status": "unclear",
+   "events": 143,
    "since": "2017-01-05",
-   "hit_after": 57.0,
+   "hit_after": 56.6,
    "edge_after": 0.35,
-   "hit_week": 62.7,
+   "hit_week": 62.2,
    "ci": [
-    50.1,
-    63.7
+    49.8,
+    63.3
    ]
   },
   {
@@ -180,14 +180,14 @@
    "effect": "ได้ประโยชน์",
    "proxy": "วันที่ทองคำขึ้นเกิน 1.5%",
    "status": "confirmed",
-   "events": 167,
+   "events": 168,
    "since": "2017-03-15",
-   "hit_after": 66.5,
-   "edge_after": 1.41,
-   "hit_week": 70.7,
+   "hit_after": 66.7,
+   "edge_after": 1.42,
+   "hit_week": 70.8,
    "ci": [
-    60.2,
-    72.2
+    60.5,
+    72.3
    ]
   },
   {

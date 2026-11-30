@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T01:55:41Z",
+ "generated_at": "2026-11-30T11:29:31Z",
  "since": "2020-10-02",
  "by_year": {
   "2020": {
@@ -33,8 +33,8 @@
    "avg_edge": -0.1
   },
   "2026": {
-   "evaluated": 2787,
-   "hit_rate": 52.4,
+   "evaluated": 2806,
+   "hit_rate": 52.5,
    "avg_edge": 0.28
   }
  },
@@ -43,12 +43,12 @@
   "total": 27028,
   "news": 3268,
   "d1": {
-   "evaluated": 21142,
+   "evaluated": 21166,
    "hit_rate": 50.4,
    "avg_edge": 0.12
   },
   "d5": {
-   "evaluated": 21028,
+   "evaluated": 21047,
    "hit_rate": 50.1,
    "avg_edge": 0.08
   },
@@ -65,7 +65,7 @@
    "avg_edge": null
   },
   "AAV": {
-   "evaluated": 1078,
+   "evaluated": 1080,
    "hit_rate": 50.4,
    "avg_edge": 0.05
   },
@@ -85,12 +85,12 @@
    "avg_edge": -0.3
   },
   "BBL": {
-   "evaluated": 826,
-   "hit_rate": 47.8,
+   "evaluated": 827,
+   "hit_rate": 47.9,
    "avg_edge": 0.02
   },
   "BCP": {
-   "evaluated": 1075,
+   "evaluated": 1077,
    "hit_rate": 53.2,
    "avg_edge": 0.31
   },
@@ -105,8 +105,8 @@
    "avg_edge": 1.07
   },
   "CPN": {
-   "evaluated": 826,
-   "hit_rate": 48.3,
+   "evaluated": 827,
+   "hit_rate": 48.2,
    "avg_edge": -0.11
   },
   "CVX": {
@@ -120,7 +120,7 @@
    "avg_edge": 0.11
   },
   "DELTA": {
-   "evaluated": 1000,
+   "evaluated": 1002,
    "hit_rate": 53.2,
    "avg_edge": -0.14
   },
@@ -130,9 +130,9 @@
    "avg_edge": -0.08
   },
   "HANA": {
-   "evaluated": 171,
-   "hit_rate": 45.6,
-   "avg_edge": 0.04
+   "evaluated": 172,
+   "hit_rate": 45.9,
+   "avg_edge": 0.05
   },
   "JPM": {
    "evaluated": 823,
@@ -140,19 +140,19 @@
    "avg_edge": -0.22
   },
   "KBANK": {
-   "evaluated": 826,
-   "hit_rate": 46.7,
+   "evaluated": 827,
+   "hit_rate": 46.8,
    "avg_edge": -0.1
   },
   "KCE": {
-   "evaluated": 171,
-   "hit_rate": 45.0,
-   "avg_edge": 0.68
+   "evaluated": 172,
+   "hit_rate": 45.3,
+   "avg_edge": 0.7
   },
   "LH": {
-   "evaluated": 826,
+   "evaluated": 827,
    "hit_rate": 46.4,
-   "avg_edge": -0.12
+   "avg_edge": -0.11
   },
   "MSFT": {
    "evaluated": 823,
@@ -170,22 +170,22 @@
    "avg_edge": -0.03
   },
   "PTT": {
-   "evaluated": 1075,
-   "hit_rate": 52.7,
+   "evaluated": 1077,
+   "hit_rate": 52.6,
    "avg_edge": 0.14
   },
   "PTTEP": {
-   "evaluated": 1075,
+   "evaluated": 1077,
    "hit_rate": 54.1,
    "avg_edge": 0.42
   },
   "SCB": {
-   "evaluated": 637,
-   "hit_rate": 47.7,
+   "evaluated": 638,
+   "hit_rate": 47.8,
    "avg_edge": 0.26
   },
   "TOP": {
-   "evaluated": 1075,
+   "evaluated": 1077,
    "hit_rate": 51.4,
    "avg_edge": 0.18
   },
@@ -215,12 +215,12 @@
    "total": 5950,
    "news": 595,
    "d1": {
-    "evaluated": 5930,
+    "evaluated": 5940,
     "hit_rate": 52.9,
     "avg_edge": 0.2
    },
    "d5": {
-    "evaluated": 5895,
+    "evaluated": 5900,
     "hit_rate": 52.8,
     "avg_edge": 0.29
    },
@@ -262,7 +262,7 @@
     "avg_edge": 0.22
    },
    "d5": {
-    "evaluated": 4850,
+    "evaluated": 4855,
     "hit_rate": 52.1,
     "avg_edge": 0.17
    },
@@ -278,12 +278,12 @@
    "total": 4810,
    "news": 481,
    "d1": {
-    "evaluated": 4641,
+    "evaluated": 4647,
     "hit_rate": 48.1,
     "avg_edge": -0.03
    },
    "d5": {
-    "evaluated": 4599,
+    "evaluated": 4605,
     "hit_rate": 47.8,
     "avg_edge": -0.25
    },
@@ -320,8 +320,8 @@
    "total": 1407,
    "news": 469,
    "d1": {
-    "evaluated": 1189,
-    "hit_rate": 51.1,
+    "evaluated": 1190,
+    "hit_rate": 51.0,
     "avg_edge": 0.08
    },
    "d5": {
@@ -341,13 +341,13 @@
    "total": 1038,
    "news": 173,
    "d1": {
-    "evaluated": 1032,
-    "hit_rate": 49.3,
+    "evaluated": 1035,
+    "hit_rate": 49.4,
     "avg_edge": 0.28
    },
    "d5": {
-    "evaluated": 1026,
-    "hit_rate": 51.3,
+    "evaluated": 1029,
+    "hit_rate": 51.4,
     "avg_edge": 0.69
    },
    "d20": {
@@ -362,9 +362,9 @@
    "total": 16,
    "news": 4,
    "d1": {
-    "evaluated": 12,
-    "hit_rate": 58.3,
-    "avg_edge": 0.2
+    "evaluated": 16,
+    "hit_rate": 68.8,
+    "avg_edge": 0.78
    },
    "d5": {
     "evaluated": 8,
