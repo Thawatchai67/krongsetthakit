@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-11-29T19:11:42Z",
+  "generated_at": "2026-11-30T01:55:12Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -17,39 +17,49 @@
   "feeds_ok": 5,
   "feed_errors": [],
   "total_raw": 85,
-  "total_kept": 610
+  "total_kept": 619
  },
  "signals": [
   {
-   "id": "gold_up",
-   "name": "ทองคำขึ้น",
-   "count": 2,
+   "id": "oil_up",
+   "name": "น้ำมันขึ้น",
+   "count": 1,
    "impacts": [
     {
      "effect": "ได้ประโยชน์",
-     "sector": "ธุรกิจทอง/เหมืองทอง",
+     "sector": "พลังงาน/ปิโตรเลียม",
      "set": [
-      "AURA"
+      "PTT",
+      "PTTEP",
+      "TOP",
+      "BCP"
      ],
      "us": [
-      "NEM",
-      "GLD"
+      "XOM",
+      "CVX",
+      "COP"
      ],
-     "why": "ราคาทองสูงขึ้นหนุนรายได้และมูลค่าสินทรัพย์ (GLD เป็นกองทุน ETF ทองคำ)"
+     "why": "ราคาน้ำมันสูงขึ้นหนุนรายได้ผู้ผลิต (โรงกลั่นขึ้นกับส่วนต่างราคา ไม่ใช่ราคาน้ำมันอย่างเดียว)"
+    },
+    {
+     "effect": "ถูกกดดัน",
+     "sector": "สายการบิน/ขนส่ง",
+     "set": [
+      "AAV"
+     ],
+     "us": [
+      "DAL",
+      "UAL"
+     ],
+     "why": "ต้นทุนน้ำมันเครื่องบินสูงขึ้น"
     }
    ],
    "evidence": [
     {
-     "title": "ภาวะตลาดหุ้นลอนดอน: FTSE 100 ปิดบวก 89.51 จุด รับแรงซื้อหุ้นเหมืองแร่-ธนาคาร",
-     "link": "https://www.infoquest.co.th/2026/686788",
-     "source": "อินโฟเควสท์",
-     "published": "2026-11-28T01:26:00Z"
-    },
-    {
-     "title": "ภาวะตลาดทองคำนิวยอร์ก: ทองคำปิดพุ่ง 2.9% จากแรงซื้อเก็งกำไร",
-     "link": "https://www.infoquest.co.th/2026/686782",
-     "source": "อินโฟเควสท์",
-     "published": "2026-11-28T00:12:05Z"
+     "title": "เอกนิติ ชี้ 6 เดือน ‘ไทยช่วยไทยฯ 60 : 40’ ช่วย ปชช.ลดภาระ ลุยต่อหรือไม่รอดูเศรษฐกิจ",
+     "link": "https://www.prachachat.net/politics/news-2104103",
+     "source": "ประชาชาติธุรกิจ",
+     "published": "2026-11-30T01:00:00Z"
     }
    ]
   },
@@ -87,121 +97,25 @@
      "published": "2026-11-28T10:55:12Z"
     }
    ]
-  },
-  {
-   "id": "tariff",
-   "name": "ภาษีนำเข้า/สงครามการค้า",
-   "count": 1,
-   "impacts": [
-    {
-     "effect": "ต้องจับตา",
-     "sector": "ผู้ส่งออก/ห่วงโซ่อุปทานโลก",
-     "set": [
-      "DELTA",
-      "HANA",
-      "KCE",
-      "CPF",
-      "TU"
-     ],
-     "us": [
-      "AAPL",
-      "TSM"
-     ],
-     "why": "ภาษีและข้อจำกัดการค้ากระทบต้นทุนและความต้องการสินค้า"
-    }
-   ],
-   "evidence": [
-    {
-     "title": "ฟอร์ดชิมลางนำเข้ารถ EV-REEV BRONCO หวังขายปีหน้า 400 คัน",
-     "link": "https://www.prachachat.net/automotive/news-2103127",
-     "source": "ประชาชาติธุรกิจ",
-     "published": "2026-11-28T01:45:00Z"
-    }
-   ]
-  },
-  {
-   "id": "rate_hike",
-   "name": "ขึ้นดอกเบี้ย",
-   "count": 1,
-   "impacts": [
-    {
-     "effect": "ได้ประโยชน์",
-     "sector": "ธนาคาร",
-     "set": [
-      "KBANK",
-      "SCB",
-      "BBL"
-     ],
-     "us": [
-      "JPM",
-      "BAC"
-     ],
-     "why": "ส่วนต่างดอกเบี้ย (NIM) มักกว้างขึ้น"
-    },
-    {
-     "effect": "ถูกกดดัน",
-     "sector": "อสังหาริมทรัพย์",
-     "set": [
-      "LH",
-      "CPN"
-     ],
-     "us": [],
-     "why": "ต้นทุนการเงินสูงขึ้น"
-    },
-    {
-     "effect": "ถูกกดดัน",
-     "sector": "หุ้นเติบโต/เทคโนโลยี",
-     "set": [
-      "DELTA"
-     ],
-     "us": [
-      "NVDA",
-      "MSFT"
-     ],
-     "why": "อัตราคิดลดสูงขึ้นกดมูลค่าหุ้นเติบโต"
-    }
-   ],
-   "evidence": [
-    {
-     "title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่า รับคาดการณ์เฟดขึ้นดอกเบี้ย แม้ตลาดหุ้นฟื้นหนุนสินทรัพย์เสี่ยง",
-     "link": "https://www.infoquest.co.th/2026/686784",
-     "source": "อินโฟเควสท์",
-     "published": "2026-11-28T00:43:58Z"
-    }
-   ]
-  },
-  {
-   "id": "tech_rally",
-   "name": "หุ้นเทคโนโลยี/ชิปพุ่ง",
-   "count": 1,
-   "impacts": [
-    {
-     "effect": "ได้ประโยชน์",
-     "sector": "ชิป/อิเล็กทรอนิกส์",
-     "set": [
-      "DELTA",
-      "HANA",
-      "KCE"
-     ],
-     "us": [
-      "NVDA",
-      "TSM",
-      "AMD"
-     ],
-     "why": "ความต้องการชิปและอุปกรณ์อิเล็กทรอนิกส์ที่เกี่ยวข้องดี"
-    }
-   ],
-   "evidence": [
-    {
-     "title": "These stocks soared the most during a wild week highlighted by Huang’s return to Nvidia",
-     "link": "https://www.marketwatch.com/story/these-stocks-soared-the-most-during-a-wild-week-highlighted-by-huangs-return-to-nvidia-578b3f9a?mod=mw_rss_topstories",
-     "source": "MarketWatch",
-     "published": "2026-11-27T20:16:00Z"
-    }
-   ]
   }
  ],
  "stories": [
+  {
+   "id": "thai-market",
+   "name": "ตลาดหุ้นไทย",
+   "count": 36,
+   "new_24h": 3,
+   "latest": "2026-11-30T01:47:42Z",
+   "latest_title": "ภาวะตลาดหุ้นไทย:แนวโน้มดัชนีเช้าฟื้นตามตปท. รับแรงหนุนหุ้นเทครีบาวด์-ตลท.ใช้ Uptick สกัดชอร์ตเซล"
+  },
+  {
+   "id": "oil-mideast",
+   "name": "น้ำมันและตะวันออกกลาง",
+   "count": 41,
+   "new_24h": 3,
+   "latest": "2026-11-30T01:00:00Z",
+   "latest_title": "เอกนิติ ชี้ 6 เดือน ‘ไทยช่วยไทยฯ 60 : 40’ ช่วย ปชช.ลดภาระ ลุยต่อหรือไม่รอดูเศรษฐกิจ"
+  },
   {
    "id": "ai-chips",
    "name": "AI และชิป",
@@ -209,22 +123,6 @@
    "new_24h": 2,
    "latest": "2026-11-29T19:00:00Z",
    "latest_title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?"
-  },
-  {
-   "id": "thai-market",
-   "name": "ตลาดหุ้นไทย",
-   "count": 35,
-   "new_24h": 2,
-   "latest": "2026-11-29T07:15:28Z",
-   "latest_title": "KKP ชู JUMP+ ยกระดับ บจ. ฝ่าเศรษฐกิจโตต่ำ 1.9% ดัน ROE–EPS สร้างผลตอบแทนผู้ถือหุ้น"
-  },
-  {
-   "id": "oil-mideast",
-   "name": "น้ำมันและตะวันออกกลาง",
-   "count": 39,
-   "new_24h": 1,
-   "latest": "2026-11-29T02:12:11Z",
-   "latest_title": "รื้อสูตรราคาน้ำมัน ถอดต้นทุนทิพย์ลดภาระประชาชน"
   },
   {
    "id": "baht",
@@ -284,6 +182,188 @@
   }
  ],
  "items": [
+  {
+   "id": "b5a8b9223693",
+   "title": "ภาวะตลาดหุ้นฮ่องกง: ฮั่งเส็งเปิดบวก 113.25 จุด จับตา PMI จีน-จ้างงานสหรัฐฯ",
+   "link": "https://www.infoquest.co.th/2026/686991",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-11-30T01:53:29Z",
+   "summary": "ดัชนีฮั่งเส็งตลาดหุ้นฮ่องกงเปิดบวกในวันนี้ (30 พ.ย.) โดยปรับตัวตามทิศทางตลาดหุ้นในเอเชียที่เปิดบวกเป็นส่วนใหญ่ ขณะที่นักลงทุนจับตาการเปิดเผยตัวเลขจ้างงานนอกภาคเกษตรของสหรัฐฯ ในวันศุกร์นี้ (4 ธ.ค.) The post ภาวะตลาดหุ้นฮ่องกง: ฮั่งเส็งเปิดบ…",
+   "image": null,
+   "score": 9,
+   "categories": [
+    "stock_market",
+    "economy"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "e0ca23a1e608",
+   "title": "US Economic Calendar รายสัปดาห์ ระหว่างวันที่ 30 พฤศจิกายน-4 ธันวาคม 2569",
+   "link": "https://www.infoquest.co.th/2026/687012",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-11-30T01:50:21Z",
+   "summary": "ปฏิทินเศรษฐกิจสหรัฐฯ ในรอบสัปดาห์ (ตามเวลาประเทศไทย) วันที่ เวลา ข้อมูล วันจันทร์ที่ 30 พ.ย. 22.30 น. ดัชนีการผลิตเดือนพ.ย.จากธนาคารกลางสหรัฐฯ (เฟด) สาขาดัลลัส วันอังคารที่ 1 ธ.ค. 21.45 น. The post US Economic Calendar รายสัปดาห์ ระหว่างวั…",
+   "image": null,
+   "score": 9,
+   "categories": [
+    "economy",
+    "monetary"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "05d80a3aa8dd",
+   "title": "ภาวะตลาดหุ้นไทย:แนวโน้มดัชนีเช้าฟื้นตามตปท. รับแรงหนุนหุ้นเทครีบาวด์-ตลท.ใช้ Uptick สกัดชอร์ตเซล",
+   "link": "https://www.infoquest.co.th/2026/686995",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-11-30T01:47:42Z",
+   "summary": "นักวิเคราะห์ฯ คาดหุ้นไทยเช้านี้ฟื้นตัวต่อเนื่อง รับแรงหนุนกลุ่มเทคโนโลยีต่างประเทศรีบาวด์ และการนำเกณฑ์ Uptick กลับมาใช้ชั่วคราวถึงสิ้นปี คาดเกิด Cover Short ในหุ้นที่ถูกชอร์ตหนักก่อนหน้านี้ The post ภาวะตลาดหุ้นไทย:แนวโน้มดัชนีเช้าฟื้นตาม…",
+   "image": null,
+   "score": 6,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": [
+    "thai-market"
+   ]
+  },
+  {
+   "id": "534c12519454",
+   "title": "ภาวะตลาดหุ้นจีน: เซี่ยงไฮ้คอมโพสิตเปิดลบเล็กน้อย ก่อนจีนเผยดัชนี PMI",
+   "link": "https://www.infoquest.co.th/2026/686988",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-11-30T01:41:48Z",
+   "summary": "ดัชนีเซี่ยงไฮ้คอมโพสิตตลาดหุ้นจีนเปิดลบเล็กน้อยในวันนี้ (30 พ.ย.) ก่อนที่สำนักงานสถิติแห่งชาติจีน (NBS) จะเปิดเผยดัชนีผู้จัดการฝ่ายจัดซื้อ (PMI) ทั้งภาคการผลิตและภาคบริการประจำเดือนพ.ย.ในช่วงเช้าวันนี The post ภาวะตลาดหุ้นจีน: เซี่ยงไฮ้คอม…",
+   "image": null,
+   "score": 10,
+   "categories": [
+    "stock_market",
+    "economy"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "676849b42dba",
+   "title": "World Economic Calendar รายสัปดาห์ ประจำวันที่ 30 พฤศจิกายน 2569",
+   "link": "https://www.infoquest.co.th/2026/687001",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-11-30T01:40:08Z",
+   "summary": "ปฏิทินเศรษฐกิจรอบโลกในรอบสัปดาห์ (ตามเวลาประเทศไทย) วันจันทร์ที่ 30 พฤศจิกายน 2569 ประเทศ เวลา ข้อมูล เกาหลีใต้ 06.00 น. ยอดค้าปลีกเดือนต.ค. ญี่ปุ่น 06.50 น. ผลผลิตภาคอุตสาหกรรมขั้นต้นเดือนต.ค. The post World Economic Calendar รายสัปดาห์ ป…",
+   "image": null,
+   "score": 5,
+   "categories": [
+    "economy"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "2b247ea558cd",
+   "title": "เอกนิติ ชี้ 6 เดือน ‘ไทยช่วยไทยฯ 60 : 40’ ช่วย ปชช.ลดภาระ ลุยต่อหรือไม่รอดูเศรษฐกิจ",
+   "link": "https://www.prachachat.net/politics/news-2104103",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-11-30T01:00:00Z",
+   "summary": "รองนายกฯ เอกนิติ มอง ‘ไทยช่วยไทยพลัส 60 : 40’ ครบ 6 เดือน ช่วยลดภาระประชาชนช่วงน้ำมันแพง-ค่าครองชีพสูง ส่วนจะดำเนินการต่อโครงการหรือไม่ รอประเมินเศรษฐกิจและฐานะการคลัง นายเอกนิติ นิติทัณฑ์ประภาศ รองนายกรัฐมนตรี และรัฐมนตรีว่าการกระทรวงการ…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/IMG_2980.jpg",
+   "score": 7,
+   "categories": [
+    "economy"
+   ],
+   "signals": [
+    "oil_up"
+   ],
+   "stories": [
+    "oil-mideast"
+   ]
+  },
+  {
+   "id": "f5ed0476f337",
+   "title": "ภาวะตลาดหุ้นโตเกียว: นิกเกอิเปิดบวก 578.41 จุด ตามทิศทางวอลล์สตรีท",
+   "link": "https://www.infoquest.co.th/2026/686980",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-11-30T00:47:16Z",
+   "summary": "ดัชนีนิกเกอิตลาดหุ้นญี่ปุ่นเปิดบวกในวันนี้ (30 พ.ย.) โดยปรับตัวตามตลาดวอลล์สตรีทที่ดีดตัวขึ้นอย่างแข็งแกร่งในวันศุกร์ (27 พ.ย.) เนื่องจากนักลงทุนเข้าช้อนซื้อหุ้นกลุ่มเทคโนโลยีที่ร่วงลงก่อนหน้านี้ The post ภาวะตลาดหุ้นโตเกียว: นิกเกอิเปิดบว…",
+   "image": null,
+   "score": 6,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "a0da5a5e942b",
+   "title": "โอเปกพลัสคว้าน้ำเหลวลงมติกำหนดเป้าหมายการผลิตปี 70 เหตุสมาชิกขัดแย้งปมโควตาการผลิต",
+   "link": "https://www.infoquest.co.th/2026/686957",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-11-30T00:03:58Z",
+   "summary": "กลุ่มประเทศผู้ส่งออกน้ำมัน (โอเปก) และชาติพันธมิตร หรือโอเปกพลัส ไม่สามารถบรรลุข้อตกลงเกี่ยวกับการกำหนดเป้าหมายการผลิตสำหรับปี 2570 ในการประชุมเมื่อวันอาทิตย์ที่ผ่านมา (29 พ.ย.) หลังจากอิรักได้เรียกร้ The post โอเปกพลัสคว้าน้ำเหลวลงมติกำหน…",
+   "image": null,
+   "score": 6,
+   "categories": [
+    "oil_energy"
+   ],
+   "signals": [],
+   "stories": [
+    "oil-mideast"
+   ]
+  },
+  {
+   "id": "c94d8cc0604c",
+   "title": "ภาวะตลาดสินค้าโภคภัณฑ์ CBOT: ธัญพืชปิดบวกทั้งกระดาน ขานรับส่งออกสดใส",
+   "link": "https://www.infoquest.co.th/2026/686934",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-11-29T23:47:01Z",
+   "summary": "ภาวะตลาดสินค้าโภคภัณฑ์ CBOT ในวันศุกร์ (27 พ.ย.) สัญญาธัญพืชปิดบวกทั้งกระดาน โดยตลาดยังคงได้รับแรงหนุนจากรายงานการส่งออกที่แข็งแกร่งของสหรัฐฯ รวมทั้งแนวโน้มการส่งออกที่สดใสของยุโรป กระทรวงเกษตรสหรัฐฯ The post ภาวะตลาดสินค้าโภคภัณฑ์ CBOT: ธ…",
+   "image": null,
+   "score": 4,
+   "categories": [
+    "economy"
+   ],
+   "signals": [],
+   "stories": []
+  },
   {
    "id": "3b1d5c3b8f8f",
    "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",

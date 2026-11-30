@@ -122153,6 +122153,17 @@
   "news_link": "https://www.infoquest.co.th/2026/686770",
   "base_date": "2026-11-27"
  },
+ "oil_up|AAV|2026-11-30": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "AAV",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-11-30",
+  "news_title": "เอกนิติ ชี้ 6 เดือน ‘ไทยช่วยไทยฯ 60 : 40’ ช่วย ปชช.ลดภาระ ลุยต่อหรือไม่รอดูเศรษฐกิจ",
+  "news_link": "https://www.prachachat.net/politics/news-2104103",
+  "base_date": "2026-11-27"
+ },
  "oil_up|BCP|2020-10-06": {
   "signal": "oil_up",
   "signal_name": "น้ำมันขึ้น",
@@ -132814,6 +132825,17 @@
   "news_link": "https://www.infoquest.co.th/2026/686770",
   "base_date": "2026-11-27"
  },
+ "oil_up|BCP|2026-11-30": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "BCP",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-11-30",
+  "news_title": "เอกนิติ ชี้ 6 เดือน ‘ไทยช่วยไทยฯ 60 : 40’ ช่วย ปชช.ลดภาระ ลุยต่อหรือไม่รอดูเศรษฐกิจ",
+  "news_link": "https://www.prachachat.net/politics/news-2104103",
+  "base_date": "2026-11-27"
+ },
  "oil_up|COP|2020-10-06": {
   "signal": "oil_up",
   "signal_name": "น้ำมันขึ้น",
@@ -143471,6 +143493,17 @@
   "date": "2026-11-28",
   "news_title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex ดิ่งเกือบ 1,000 จุด ราคาน้ำมันฉุดตลาด",
   "news_link": "https://www.infoquest.co.th/2026/686770",
+  "base_date": "2026-11-27"
+ },
+ "oil_up|COP|2026-11-30": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "COP",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-11-30",
+  "news_title": "เอกนิติ ชี้ 6 เดือน ‘ไทยช่วยไทยฯ 60 : 40’ ช่วย ปชช.ลดภาระ ลุยต่อหรือไม่รอดูเศรษฐกิจ",
+  "news_link": "https://www.prachachat.net/politics/news-2104103",
   "base_date": "2026-11-27"
  },
  "oil_up|CVX|2020-10-06": {
@@ -154132,6 +154165,17 @@
   "news_link": "https://www.infoquest.co.th/2026/686770",
   "base_date": "2026-11-27"
  },
+ "oil_up|CVX|2026-11-30": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "CVX",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-11-30",
+  "news_title": "เอกนิติ ชี้ 6 เดือน ‘ไทยช่วยไทยฯ 60 : 40’ ช่วย ปชช.ลดภาระ ลุยต่อหรือไม่รอดูเศรษฐกิจ",
+  "news_link": "https://www.prachachat.net/politics/news-2104103",
+  "base_date": "2026-11-27"
+ },
  "oil_up|DAL|2020-10-06": {
   "signal": "oil_up",
   "signal_name": "น้ำมันขึ้น",
@@ -164789,6 +164833,17 @@
   "date": "2026-11-28",
   "news_title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex ดิ่งเกือบ 1,000 จุด ราคาน้ำมันฉุดตลาด",
   "news_link": "https://www.infoquest.co.th/2026/686770",
+  "base_date": "2026-11-27"
+ },
+ "oil_up|DAL|2026-11-30": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "DAL",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-11-30",
+  "news_title": "เอกนิติ ชี้ 6 เดือน ‘ไทยช่วยไทยฯ 60 : 40’ ช่วย ปชช.ลดภาระ ลุยต่อหรือไม่รอดูเศรษฐกิจ",
+  "news_link": "https://www.prachachat.net/politics/news-2104103",
   "base_date": "2026-11-27"
  },
  "oil_up|PTTEP|2020-10-06": {
@@ -175452,6 +175507,17 @@
   "news_link": "https://www.infoquest.co.th/2026/686770",
   "base_date": "2026-11-27"
  },
+ "oil_up|PTTEP|2026-11-30": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "PTTEP",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-11-30",
+  "news_title": "เอกนิติ ชี้ 6 เดือน ‘ไทยช่วยไทยฯ 60 : 40’ ช่วย ปชช.ลดภาระ ลุยต่อหรือไม่รอดูเศรษฐกิจ",
+  "news_link": "https://www.prachachat.net/politics/news-2104103",
+  "base_date": "2026-11-27"
+ },
  "oil_up|PTT|2020-10-06": {
   "signal": "oil_up",
   "signal_name": "น้ำมันขึ้น",
@@ -186111,6 +186177,17 @@
   "date": "2026-11-28",
   "news_title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex ดิ่งเกือบ 1,000 จุด ราคาน้ำมันฉุดตลาด",
   "news_link": "https://www.infoquest.co.th/2026/686770",
+  "base_date": "2026-11-27"
+ },
+ "oil_up|PTT|2026-11-30": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "PTT",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-11-30",
+  "news_title": "เอกนิติ ชี้ 6 เดือน ‘ไทยช่วยไทยฯ 60 : 40’ ช่วย ปชช.ลดภาระ ลุยต่อหรือไม่รอดูเศรษฐกิจ",
+  "news_link": "https://www.prachachat.net/politics/news-2104103",
   "base_date": "2026-11-27"
  },
  "oil_up|TOP|2020-10-06": {
@@ -196774,6 +196851,17 @@
   "news_link": "https://www.infoquest.co.th/2026/686770",
   "base_date": "2026-11-27"
  },
+ "oil_up|TOP|2026-11-30": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "TOP",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-11-30",
+  "news_title": "เอกนิติ ชี้ 6 เดือน ‘ไทยช่วยไทยฯ 60 : 40’ ช่วย ปชช.ลดภาระ ลุยต่อหรือไม่รอดูเศรษฐกิจ",
+  "news_link": "https://www.prachachat.net/politics/news-2104103",
+  "base_date": "2026-11-27"
+ },
  "oil_up|UAL|2020-10-06": {
   "signal": "oil_up",
   "signal_name": "น้ำมันขึ้น",
@@ -207433,6 +207521,17 @@
   "news_link": "https://www.infoquest.co.th/2026/686770",
   "base_date": "2026-11-27"
  },
+ "oil_up|UAL|2026-11-30": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "UAL",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-11-30",
+  "news_title": "เอกนิติ ชี้ 6 เดือน ‘ไทยช่วยไทยฯ 60 : 40’ ช่วย ปชช.ลดภาระ ลุยต่อหรือไม่รอดูเศรษฐกิจ",
+  "news_link": "https://www.prachachat.net/politics/news-2104103",
+  "base_date": "2026-11-27"
+ },
  "oil_up|XOM|2020-10-06": {
   "signal": "oil_up",
   "signal_name": "น้ำมันขึ้น",
@@ -218090,6 +218189,17 @@
   "date": "2026-11-28",
   "news_title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex ดิ่งเกือบ 1,000 จุด ราคาน้ำมันฉุดตลาด",
   "news_link": "https://www.infoquest.co.th/2026/686770",
+  "base_date": "2026-11-27"
+ },
+ "oil_up|XOM|2026-11-30": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "XOM",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-11-30",
+  "news_title": "เอกนิติ ชี้ 6 เดือน ‘ไทยช่วยไทยฯ 60 : 40’ ช่วย ปชช.ลดภาระ ลุยต่อหรือไม่รอดูเศรษฐกิจ",
+  "news_link": "https://www.prachachat.net/politics/news-2104103",
   "base_date": "2026-11-27"
  },
  "rate_cut|BAC|2020-10-21": {
