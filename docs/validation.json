@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T01:52:27Z",
+ "generated_at": "2026-12-01T07:15:07Z",
  "horizon_days": 5,
  "min_events": 30,
  "rules": [
@@ -44,14 +44,14 @@
    "effect": "ถูกกดดัน",
    "proxy": "วันที่น้ำมัน WTI ลงเกิน 2%",
    "status": "confirmed",
-   "events": 400,
+   "events": 401,
    "since": "2016-11-29",
-   "hit_after": 58.5,
+   "hit_after": 58.4,
    "edge_after": 0.51,
-   "hit_week": 66.5,
+   "hit_week": 66.6,
    "ci": [
-    54.4,
-    62.5
+    54.3,
+    62.3
    ]
   },
   {
@@ -61,14 +61,14 @@
    "effect": "ได้ประโยชน์",
    "proxy": "วันที่น้ำมัน WTI ลงเกิน 2%",
    "status": "unclear",
-   "events": 400,
+   "events": 401,
    "since": "2016-11-29",
-   "hit_after": 51.7,
-   "edge_after": 0.13,
-   "hit_week": 53.2,
+   "hit_after": 51.6,
+   "edge_after": 0.12,
+   "hit_week": 53.1,
    "ci": [
-    47.6,
-    55.8
+    47.5,
+    55.7
    ]
   },
   {
@@ -180,14 +180,14 @@
    "effect": "ได้ประโยชน์",
    "proxy": "วันที่ทองคำขึ้นเกิน 1.5%",
    "status": "confirmed",
-   "events": 168,
+   "events": 169,
    "since": "2017-03-15",
-   "hit_after": 66.7,
+   "hit_after": 66.9,
    "edge_after": 1.41,
-   "hit_week": 70.8,
+   "hit_week": 71.0,
    "ci": [
-    60.5,
-    72.3
+    60.7,
+    72.5
    ]
   },
   {
@@ -275,14 +275,14 @@
    "effect": "ได้ประโยชน์",
    "proxy": "วันที่ Nasdaq ขึ้นเกิน 2%",
    "status": "unclear",
-   "events": 142,
+   "events": 143,
    "since": "2017-10-27",
-   "hit_after": 53.5,
-   "edge_after": 0.23,
-   "hit_week": 64.8,
+   "hit_after": 53.8,
+   "edge_after": 0.26,
+   "hit_week": 65.0,
    "ci": [
-    46.6,
-    60.3
+    47.0,
+    60.6
    ]
   }
  ]

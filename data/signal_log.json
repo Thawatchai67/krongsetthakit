@@ -32864,7 +32864,9 @@
   "news_link": "https://www.infoquest.co.th/2026/685197",
   "r1": 0.0,
   "x1": 0.81,
-  "base_date": "2026-11-24"
+  "base_date": "2026-11-24",
+  "r5": -2.9,
+  "x5": -3.61
  },
  "oil_down|BCP|2020-10-02": {
   "signal": "oil_down",
@@ -41604,7 +41606,9 @@
   "news_link": "https://www.infoquest.co.th/2026/685197",
   "r1": -2.11,
   "x1": -1.3,
-  "base_date": "2026-11-24"
+  "base_date": "2026-11-24",
+  "r5": -6.1,
+  "x5": -6.81
  },
  "oil_down|COP|2020-10-02": {
   "signal": "oil_down",
@@ -76558,7 +76562,9 @@
   "news_link": "https://www.infoquest.co.th/2026/685197",
   "r1": 0.71,
   "x1": 1.52,
-  "base_date": "2026-11-24"
+  "base_date": "2026-11-24",
+  "r5": 2.14,
+  "x5": 1.43
  },
  "oil_down|PTT|2020-10-02": {
   "signal": "oil_down",
@@ -85298,7 +85304,9 @@
   "news_link": "https://www.infoquest.co.th/2026/685197",
   "r1": -0.27,
   "x1": 0.54,
-  "base_date": "2026-11-24"
+  "base_date": "2026-11-24",
+  "r5": 1.34,
+  "x5": 0.63
  },
  "oil_down|TOP|2020-10-02": {
   "signal": "oil_down",
@@ -94038,7 +94046,9 @@
   "news_link": "https://www.infoquest.co.th/2026/685197",
   "r1": -0.92,
   "x1": -0.11,
-  "base_date": "2026-11-24"
+  "base_date": "2026-11-24",
+  "r5": 6.45,
+  "x5": 5.74
  },
  "oil_down|UAL|2020-10-02": {
   "signal": "oil_down",
@@ -298085,7 +298095,9 @@
   "news_link": "https://www.prachachat.net/finance/news-2101795",
   "r1": -0.55,
   "x1": -0.15,
-  "base_date": "2026-11-24"
+  "base_date": "2026-11-24",
+  "r5": 1.39,
+  "x5": 0.68
  },
  "rate_hike|BBL|2026-11-26": {
   "signal": "rate_hike",
@@ -298122,7 +298134,9 @@
   "date": "2026-12-01",
   "news_title": "ภาวะตลาดหุ้นฮ่องกง: ฮั่งเส็งเปิดลบ 261.48 จุด จากแรงขายทำกำไร-กังวลเฟดขึ้นดอกเบี้ย",
   "news_link": "https://www.infoquest.co.th/2026/687715",
-  "base_date": "2026-11-30"
+  "base_date": "2026-11-30",
+  "r1": 0.0,
+  "x1": 0.6
  },
  "rate_hike|CPN|2020-10-05": {
   "signal": "rate_hike",
@@ -306715,7 +306729,9 @@
   "news_link": "https://www.prachachat.net/finance/news-2101795",
   "r1": 0.0,
   "x1": 0.4,
-  "base_date": "2026-11-24"
+  "base_date": "2026-11-24",
+  "r5": 0.78,
+  "x5": 0.07
  },
  "rate_hike|CPN|2026-11-26": {
   "signal": "rate_hike",
@@ -306752,7 +306768,9 @@
   "date": "2026-12-01",
   "news_title": "ภาวะตลาดหุ้นฮ่องกง: ฮั่งเส็งเปิดลบ 261.48 จุด จากแรงขายทำกำไร-กังวลเฟดขึ้นดอกเบี้ย",
   "news_link": "https://www.infoquest.co.th/2026/687715",
-  "base_date": "2026-11-30"
+  "base_date": "2026-11-30",
+  "r1": -1.89,
+  "x1": -1.29
  },
  "rate_hike|DELTA|2020-10-05": {
   "signal": "rate_hike",
@@ -315345,7 +315363,9 @@
   "news_link": "https://www.prachachat.net/finance/news-2101795",
   "r1": -1.69,
   "x1": -1.29,
-  "base_date": "2026-11-24"
+  "base_date": "2026-11-24",
+  "r5": 2.82,
+  "x5": 2.12
  },
  "rate_hike|DELTA|2026-11-26": {
   "signal": "rate_hike",
@@ -315382,7 +315402,9 @@
   "date": "2026-12-01",
   "news_title": "ภาวะตลาดหุ้นฮ่องกง: ฮั่งเส็งเปิดลบ 261.48 จุด จากแรงขายทำกำไร-กังวลเฟดขึ้นดอกเบี้ย",
   "news_link": "https://www.infoquest.co.th/2026/687715",
-  "base_date": "2026-11-30"
+  "base_date": "2026-11-30",
+  "r1": -0.55,
+  "x1": 0.05
  },
  "rate_hike|JPM|2020-10-05": {
   "signal": "rate_hike",
@@ -332603,7 +332625,9 @@
   "news_link": "https://www.prachachat.net/finance/news-2101795",
   "r1": -0.4,
   "x1": 0.01,
-  "base_date": "2026-11-24"
+  "base_date": "2026-11-24",
+  "r5": 0.8,
+  "x5": 0.09
  },
  "rate_hike|KBANK|2026-11-26": {
   "signal": "rate_hike",
@@ -332640,7 +332664,9 @@
   "date": "2026-12-01",
   "news_title": "ภาวะตลาดหุ้นฮ่องกง: ฮั่งเส็งเปิดลบ 261.48 จุด จากแรงขายทำกำไร-กังวลเฟดขึ้นดอกเบี้ย",
   "news_link": "https://www.infoquest.co.th/2026/687715",
-  "base_date": "2026-11-30"
+  "base_date": "2026-11-30",
+  "r1": -0.39,
+  "x1": 0.21
  },
  "rate_hike|LH|2020-10-05": {
   "signal": "rate_hike",
@@ -341233,7 +341259,9 @@
   "news_link": "https://www.prachachat.net/finance/news-2101795",
   "r1": -1.12,
   "x1": -0.72,
-  "base_date": "2026-11-24"
+  "base_date": "2026-11-24",
+  "r5": -1.69,
+  "x5": -2.39
  },
  "rate_hike|LH|2026-11-26": {
   "signal": "rate_hike",
@@ -341270,7 +341298,9 @@
   "date": "2026-12-01",
   "news_title": "ภาวะตลาดหุ้นฮ่องกง: ฮั่งเส็งเปิดลบ 261.48 จุด จากแรงขายทำกำไร-กังวลเฟดขึ้นดอกเบี้ย",
   "news_link": "https://www.infoquest.co.th/2026/687715",
-  "base_date": "2026-11-30"
+  "base_date": "2026-11-30",
+  "r1": -0.57,
+  "x1": 0.03
  },
  "rate_hike|MSFT|2020-10-05": {
   "signal": "rate_hike",
@@ -366006,7 +366036,9 @@
   "news_link": "https://www.prachachat.net/finance/news-2101795",
   "r1": -0.65,
   "x1": -0.24,
-  "base_date": "2026-11-24"
+  "base_date": "2026-11-24",
+  "r5": 0.65,
+  "x5": -0.06
  },
  "rate_hike|SCB|2026-11-26": {
   "signal": "rate_hike",
@@ -366043,7 +366075,9 @@
   "date": "2026-12-01",
   "news_title": "ภาวะตลาดหุ้นฮ่องกง: ฮั่งเส็งเปิดลบ 261.48 จุด จากแรงขายทำกำไร-กังวลเฟดขึ้นดอกเบี้ย",
   "news_link": "https://www.infoquest.co.th/2026/687715",
-  "base_date": "2026-11-30"
+  "base_date": "2026-11-30",
+  "r1": -0.64,
+  "x1": -0.04
  },
  "tariff|AAPL|2020-12-31": {
   "signal": "tariff",
@@ -393933,7 +393967,9 @@
   "news_link": "https://www.infoquest.co.th/2026/685536",
   "r1": -0.26,
   "x1": 1.06,
-  "base_date": "2026-11-24"
+  "base_date": "2026-11-24",
+  "r5": 1.3,
+  "x5": 0.59
  },
  "tariff|CPF|2026-11-28": {
   "signal": "tariff",
@@ -407884,7 +407920,9 @@
   "news_link": "https://www.infoquest.co.th/2026/685536",
   "r1": -3.67,
   "x1": -2.36,
-  "base_date": "2026-11-24"
+  "base_date": "2026-11-24",
+  "r5": 2.82,
+  "x5": 2.12
  },
  "tariff|DELTA|2026-11-28": {
   "signal": "tariff",
@@ -421835,7 +421873,9 @@
   "news_link": "https://www.infoquest.co.th/2026/685536",
   "r1": -4.35,
   "x1": -3.03,
-  "base_date": "2026-11-24"
+  "base_date": "2026-11-24",
+  "r5": 2.39,
+  "x5": 1.68
  },
  "tariff|HANA|2026-11-28": {
   "signal": "tariff",
@@ -435786,7 +435826,9 @@
   "news_link": "https://www.infoquest.co.th/2026/685536",
   "r1": -1.41,
   "x1": -0.09,
-  "base_date": "2026-11-24"
+  "base_date": "2026-11-24",
+  "r5": 9.86,
+  "x5": 9.15
  },
  "tariff|KCE|2026-11-28": {
   "signal": "tariff",
@@ -463689,7 +463731,9 @@
   "news_link": "https://www.infoquest.co.th/2026/685536",
   "r1": -0.76,
   "x1": 0.56,
-  "base_date": "2026-11-24"
+  "base_date": "2026-11-24",
+  "r5": 0.76,
+  "x5": 0.05
  },
  "tariff|TU|2026-11-28": {
   "signal": "tariff",

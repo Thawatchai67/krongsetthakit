@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T01:52:25Z",
+ "generated_at": "2026-12-01T07:15:05Z",
  "since": "2020-10-02",
  "by_year": {
   "2020": {
@@ -33,9 +33,9 @@
    "avg_edge": -0.1
   },
   "2026": {
-   "evaluated": 2823,
-   "hit_rate": 52.4,
-   "avg_edge": 0.26
+   "evaluated": 2834,
+   "hit_rate": 52.3,
+   "avg_edge": 0.25
   }
  },
  "backfill": 26642,
@@ -43,12 +43,12 @@
   "total": 27038,
   "news": 3269,
   "d1": {
-   "evaluated": 21185,
+   "evaluated": 21191,
    "hit_rate": 50.5,
    "avg_edge": 0.12
   },
   "d5": {
-   "evaluated": 21064,
+   "evaluated": 21075,
    "hit_rate": 50.1,
    "avg_edge": 0.07
   },
@@ -65,8 +65,8 @@
    "avg_edge": null
   },
   "AAV": {
-   "evaluated": 1080,
-   "hit_rate": 50.4,
+   "evaluated": 1081,
+   "hit_rate": 50.3,
    "avg_edge": 0.05
   },
   "AMD": {
@@ -85,14 +85,14 @@
    "avg_edge": -0.31
   },
   "BBL": {
-   "evaluated": 827,
+   "evaluated": 828,
    "hit_rate": 47.9,
-   "avg_edge": 0.02
+   "avg_edge": 0.03
   },
   "BCP": {
-   "evaluated": 1077,
+   "evaluated": 1078,
    "hit_rate": 53.2,
-   "avg_edge": 0.31
+   "avg_edge": 0.32
   },
   "COP": {
    "evaluated": 1075,
@@ -105,7 +105,7 @@
    "avg_edge": 1.07
   },
   "CPN": {
-   "evaluated": 827,
+   "evaluated": 828,
    "hit_rate": 48.2,
    "avg_edge": -0.11
   },
@@ -120,8 +120,8 @@
    "avg_edge": 0.11
   },
   "DELTA": {
-   "evaluated": 1002,
-   "hit_rate": 53.2,
+   "evaluated": 1003,
+   "hit_rate": 53.1,
    "avg_edge": -0.14
   },
   "GLD": {
@@ -140,8 +140,8 @@
    "avg_edge": -0.23
   },
   "KBANK": {
-   "evaluated": 827,
-   "hit_rate": 46.8,
+   "evaluated": 828,
+   "hit_rate": 46.9,
    "avg_edge": -0.1
   },
   "KCE": {
@@ -150,8 +150,8 @@
    "avg_edge": 0.7
   },
   "LH": {
-   "evaluated": 827,
-   "hit_rate": 46.4,
+   "evaluated": 828,
+   "hit_rate": 46.5,
    "avg_edge": -0.11
   },
   "MSFT": {
@@ -170,24 +170,24 @@
    "avg_edge": -0.07
   },
   "PTT": {
-   "evaluated": 1077,
+   "evaluated": 1078,
    "hit_rate": 52.6,
    "avg_edge": 0.14
   },
   "PTTEP": {
-   "evaluated": 1077,
+   "evaluated": 1078,
    "hit_rate": 54.1,
-   "avg_edge": 0.42
+   "avg_edge": 0.41
   },
   "SCB": {
-   "evaluated": 638,
-   "hit_rate": 47.8,
+   "evaluated": 639,
+   "hit_rate": 47.7,
    "avg_edge": 0.26
   },
   "TOP": {
-   "evaluated": 1077,
+   "evaluated": 1078,
    "hit_rate": 51.4,
-   "avg_edge": 0.18
+   "avg_edge": 0.17
   },
   "TSM": {
    "evaluated": 171,
@@ -262,7 +262,7 @@
     "avg_edge": 0.22
    },
    "d5": {
-    "evaluated": 4855,
+    "evaluated": 4860,
     "hit_rate": 52.1,
     "avg_edge": 0.17
    },
@@ -278,12 +278,12 @@
    "total": 4820,
    "news": 482,
    "d1": {
-    "evaluated": 4651,
+    "evaluated": 4657,
     "hit_rate": 48.1,
     "avg_edge": -0.03
    },
    "d5": {
-    "evaluated": 4617,
+    "evaluated": 4623,
     "hit_rate": 47.8,
     "avg_edge": -0.26
    },
