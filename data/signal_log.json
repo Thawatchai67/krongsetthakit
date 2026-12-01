@@ -15690,7 +15690,9 @@
   "date": "2026-11-28",
   "news_title": "ภาวะตลาดหุ้นลอนดอน: FTSE 100 ปิดบวก 89.51 จุด รับแรงซื้อหุ้นเหมืองแร่-ธนาคาร",
   "news_link": "https://www.infoquest.co.th/2026/686788",
-  "base_date": "2026-11-27"
+  "base_date": "2026-11-27",
+  "r1": -0.67,
+  "x1": -1.32
  },
  "gold_up|NEM|2020-12-29": {
   "signal": "gold_up",
@@ -24120,7 +24122,9 @@
   "date": "2026-11-28",
   "news_title": "ภาวะตลาดหุ้นลอนดอน: FTSE 100 ปิดบวก 89.51 จุด รับแรงซื้อหุ้นเหมืองแร่-ธนาคาร",
   "news_link": "https://www.infoquest.co.th/2026/686788",
-  "base_date": "2026-11-27"
+  "base_date": "2026-11-27",
+  "r1": -1.23,
+  "x1": -1.87
  },
  "oil_down|AAV|2020-10-02": {
   "signal": "oil_down",
@@ -143475,7 +143479,9 @@
   "news_link": "https://www.infoquest.co.th/2026/684092",
   "base_date": "2026-11-20",
   "r1": -2.89,
-  "x1": -7.62
+  "x1": -7.62,
+  "r5": 1.73,
+  "x5": -4.55
  },
  "oil_up|COP|2026-11-24": {
   "signal": "oil_up",
@@ -143525,7 +143531,9 @@
   "date": "2026-11-28",
   "news_title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex ดิ่งเกือบ 1,000 จุด ราคาน้ำมันฉุดตลาด",
   "news_link": "https://www.infoquest.co.th/2026/686770",
-  "base_date": "2026-11-27"
+  "base_date": "2026-11-27",
+  "r1": 1.23,
+  "x1": 0.58
  },
  "oil_up|COP|2026-11-30": {
   "signal": "oil_up",
@@ -143536,7 +143544,9 @@
   "date": "2026-11-30",
   "news_title": "เอกนิติ ชี้ 6 เดือน ‘ไทยช่วยไทยฯ 60 : 40’ ช่วย ปชช.ลดภาระ ลุยต่อหรือไม่รอดูเศรษฐกิจ",
   "news_link": "https://www.prachachat.net/politics/news-2104103",
-  "base_date": "2026-11-27"
+  "base_date": "2026-11-27",
+  "r1": 1.23,
+  "x1": 0.58
  },
  "oil_up|CVX|2020-10-06": {
   "signal": "oil_up",
@@ -154145,7 +154155,9 @@
   "news_link": "https://www.infoquest.co.th/2026/684092",
   "base_date": "2026-11-20",
   "r1": -1.06,
-  "x1": -5.78
+  "x1": -5.78,
+  "r5": 1.74,
+  "x5": -4.55
  },
  "oil_up|CVX|2026-11-24": {
   "signal": "oil_up",
@@ -154195,7 +154207,9 @@
   "date": "2026-11-28",
   "news_title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex ดิ่งเกือบ 1,000 จุด ราคาน้ำมันฉุดตลาด",
   "news_link": "https://www.infoquest.co.th/2026/686770",
-  "base_date": "2026-11-27"
+  "base_date": "2026-11-27",
+  "r1": -0.22,
+  "x1": -0.86
  },
  "oil_up|CVX|2026-11-30": {
   "signal": "oil_up",
@@ -154206,7 +154220,9 @@
   "date": "2026-11-30",
   "news_title": "เอกนิติ ชี้ 6 เดือน ‘ไทยช่วยไทยฯ 60 : 40’ ช่วย ปชช.ลดภาระ ลุยต่อหรือไม่รอดูเศรษฐกิจ",
   "news_link": "https://www.prachachat.net/politics/news-2104103",
-  "base_date": "2026-11-27"
+  "base_date": "2026-11-27",
+  "r1": -0.22,
+  "x1": -0.86
  },
  "oil_up|DAL|2020-10-06": {
   "signal": "oil_up",
@@ -164815,7 +164831,9 @@
   "news_link": "https://www.infoquest.co.th/2026/684092",
   "base_date": "2026-11-20",
   "r1": 5.41,
-  "x1": 0.68
+  "x1": 0.68,
+  "r5": 4.77,
+  "x5": -1.51
  },
  "oil_up|DAL|2026-11-24": {
   "signal": "oil_up",
@@ -164865,7 +164883,9 @@
   "date": "2026-11-28",
   "news_title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex ดิ่งเกือบ 1,000 จุด ราคาน้ำมันฉุดตลาด",
   "news_link": "https://www.infoquest.co.th/2026/686770",
-  "base_date": "2026-11-27"
+  "base_date": "2026-11-27",
+  "r1": -1.17,
+  "x1": -1.81
  },
  "oil_up|DAL|2026-11-30": {
   "signal": "oil_up",
@@ -164876,7 +164896,9 @@
   "date": "2026-11-30",
   "news_title": "เอกนิติ ชี้ 6 เดือน ‘ไทยช่วยไทยฯ 60 : 40’ ช่วย ปชช.ลดภาระ ลุยต่อหรือไม่รอดูเศรษฐกิจ",
   "news_link": "https://www.prachachat.net/politics/news-2104103",
-  "base_date": "2026-11-27"
+  "base_date": "2026-11-27",
+  "r1": -1.17,
+  "x1": -1.81
  },
  "oil_up|PTTEP|2020-10-06": {
   "signal": "oil_up",
@@ -207519,7 +207541,9 @@
   "news_link": "https://www.infoquest.co.th/2026/684092",
   "base_date": "2026-11-20",
   "r1": 7.6,
-  "x1": 2.87
+  "x1": 2.87,
+  "r5": 5.7,
+  "x5": -0.58
  },
  "oil_up|UAL|2026-11-24": {
   "signal": "oil_up",
@@ -207569,7 +207593,9 @@
   "date": "2026-11-28",
   "news_title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex ดิ่งเกือบ 1,000 จุด ราคาน้ำมันฉุดตลาด",
   "news_link": "https://www.infoquest.co.th/2026/686770",
-  "base_date": "2026-11-27"
+  "base_date": "2026-11-27",
+  "r1": -1.2,
+  "x1": -1.85
  },
  "oil_up|UAL|2026-11-30": {
   "signal": "oil_up",
@@ -207580,7 +207606,9 @@
   "date": "2026-11-30",
   "news_title": "เอกนิติ ชี้ 6 เดือน ‘ไทยช่วยไทยฯ 60 : 40’ ช่วย ปชช.ลดภาระ ลุยต่อหรือไม่รอดูเศรษฐกิจ",
   "news_link": "https://www.prachachat.net/politics/news-2104103",
-  "base_date": "2026-11-27"
+  "base_date": "2026-11-27",
+  "r1": -1.2,
+  "x1": -1.85
  },
  "oil_up|XOM|2020-10-06": {
   "signal": "oil_up",
@@ -218189,7 +218217,9 @@
   "news_link": "https://www.infoquest.co.th/2026/684092",
   "base_date": "2026-11-20",
   "r1": -1.93,
-  "x1": -6.66
+  "x1": -6.66,
+  "r5": 0.94,
+  "x5": -5.34
  },
  "oil_up|XOM|2026-11-24": {
   "signal": "oil_up",
@@ -218239,7 +218269,9 @@
   "date": "2026-11-28",
   "news_title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex ดิ่งเกือบ 1,000 จุด ราคาน้ำมันฉุดตลาด",
   "news_link": "https://www.infoquest.co.th/2026/686770",
-  "base_date": "2026-11-27"
+  "base_date": "2026-11-27",
+  "r1": 0.82,
+  "x1": 0.18
  },
  "oil_up|XOM|2026-11-30": {
   "signal": "oil_up",
@@ -218250,7 +218282,9 @@
   "date": "2026-11-30",
   "news_title": "เอกนิติ ชี้ 6 เดือน ‘ไทยช่วยไทยฯ 60 : 40’ ช่วย ปชช.ลดภาระ ลุยต่อหรือไม่รอดูเศรษฐกิจ",
   "news_link": "https://www.prachachat.net/politics/news-2104103",
-  "base_date": "2026-11-27"
+  "base_date": "2026-11-27",
+  "r1": 0.82,
+  "x1": 0.18
  },
  "rate_cut|BAC|2020-10-21": {
   "signal": "rate_cut",
@@ -289363,7 +289397,9 @@
   "news_link": "https://www.marketwatch.com/story/the-fed-is-too-busy-fighting-inflation-to-rescue-the-stock-market-11dda598?mod=mw_rss_topstories",
   "base_date": "2026-11-20",
   "r1": 2.34,
-  "x1": -2.39
+  "x1": -2.39,
+  "r5": 3.4,
+  "x5": -2.88
  },
  "rate_hike|BAC|2026-11-22": {
   "signal": "rate_hike",
@@ -289376,7 +289412,9 @@
   "news_link": "https://www.infoquest.co.th/2026/683660",
   "base_date": "2026-11-20",
   "r1": 2.34,
-  "x1": -2.39
+  "x1": -2.39,
+  "r5": 3.4,
+  "x5": -2.88
  },
  "rate_hike|BAC|2026-11-23": {
   "signal": "rate_hike",
@@ -289389,7 +289427,9 @@
   "news_link": "https://www.marketwatch.com/story/the-u-s-may-enter-a-recession-if-the-fed-raises-rates-hedge-fund-manager-bill-ackman-says-16738971?mod=mw_rss_topstories",
   "base_date": "2026-11-20",
   "r1": 2.34,
-  "x1": -2.39
+  "x1": -2.39,
+  "r5": 3.4,
+  "x5": -2.88
  },
  "rate_hike|BAC|2026-11-24": {
   "signal": "rate_hike",
@@ -289439,7 +289479,20 @@
   "date": "2026-11-28",
   "news_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่า รับคาดการณ์เฟดขึ้นดอกเบี้ย แม้ตลาดหุ้นฟื้นหนุนสินทรัพย์เสี่ยง",
   "news_link": "https://www.infoquest.co.th/2026/686784",
-  "base_date": "2026-11-27"
+  "base_date": "2026-11-27",
+  "r1": -0.88,
+  "x1": -1.52
+ },
+ "rate_hike|BAC|2026-12-01": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "BAC",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-01",
+  "news_title": "ภาวะตลาดหุ้นฮ่องกง: ฮั่งเส็งเปิดลบ 261.48 จุด จากแรงขายทำกำไร-กังวลเฟดขึ้นดอกเบี้ย",
+  "news_link": "https://www.infoquest.co.th/2026/687715",
+  "base_date": "2026-11-30"
  },
  "rate_hike|BBL|2020-10-05": {
   "signal": "rate_hike",
@@ -298060,6 +298113,17 @@
   "r1": 1.95,
   "x1": -0.19
  },
+ "rate_hike|BBL|2026-12-01": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "BBL",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-01",
+  "news_title": "ภาวะตลาดหุ้นฮ่องกง: ฮั่งเส็งเปิดลบ 261.48 จุด จากแรงขายทำกำไร-กังวลเฟดขึ้นดอกเบี้ย",
+  "news_link": "https://www.infoquest.co.th/2026/687715",
+  "base_date": "2026-11-30"
+ },
  "rate_hike|CPN|2020-10-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -306678,6 +306742,17 @@
   "base_date": "2026-11-27",
   "r1": 3.12,
   "x1": 0.98
+ },
+ "rate_hike|CPN|2026-12-01": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "CPN",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-01",
+  "news_title": "ภาวะตลาดหุ้นฮ่องกง: ฮั่งเส็งเปิดลบ 261.48 จุด จากแรงขายทำกำไร-กังวลเฟดขึ้นดอกเบี้ย",
+  "news_link": "https://www.infoquest.co.th/2026/687715",
+  "base_date": "2026-11-30"
  },
  "rate_hike|DELTA|2020-10-05": {
   "signal": "rate_hike",
@@ -315298,6 +315373,17 @@
   "r1": 2.23,
   "x1": 0.09
  },
+ "rate_hike|DELTA|2026-12-01": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "DELTA",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-01",
+  "news_title": "ภาวะตลาดหุ้นฮ่องกง: ฮั่งเส็งเปิดลบ 261.48 จุด จากแรงขายทำกำไร-กังวลเฟดขึ้นดอกเบี้ย",
+  "news_link": "https://www.infoquest.co.th/2026/687715",
+  "base_date": "2026-11-30"
+ },
  "rate_hike|JPM|2020-10-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -323829,7 +323915,9 @@
   "news_link": "https://www.marketwatch.com/story/the-fed-is-too-busy-fighting-inflation-to-rescue-the-stock-market-11dda598?mod=mw_rss_topstories",
   "base_date": "2026-11-20",
   "r1": 1.97,
-  "x1": -2.75
+  "x1": -2.75,
+  "r5": 3.79,
+  "x5": -2.49
  },
  "rate_hike|JPM|2026-11-22": {
   "signal": "rate_hike",
@@ -323842,7 +323930,9 @@
   "news_link": "https://www.infoquest.co.th/2026/683660",
   "base_date": "2026-11-20",
   "r1": 1.97,
-  "x1": -2.75
+  "x1": -2.75,
+  "r5": 3.79,
+  "x5": -2.49
  },
  "rate_hike|JPM|2026-11-23": {
   "signal": "rate_hike",
@@ -323855,7 +323945,9 @@
   "news_link": "https://www.marketwatch.com/story/the-u-s-may-enter-a-recession-if-the-fed-raises-rates-hedge-fund-manager-bill-ackman-says-16738971?mod=mw_rss_topstories",
   "base_date": "2026-11-20",
   "r1": 1.97,
-  "x1": -2.75
+  "x1": -2.75,
+  "r5": 3.79,
+  "x5": -2.49
  },
  "rate_hike|JPM|2026-11-24": {
   "signal": "rate_hike",
@@ -323905,7 +323997,20 @@
   "date": "2026-11-28",
   "news_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่า รับคาดการณ์เฟดขึ้นดอกเบี้ย แม้ตลาดหุ้นฟื้นหนุนสินทรัพย์เสี่ยง",
   "news_link": "https://www.infoquest.co.th/2026/686784",
-  "base_date": "2026-11-27"
+  "base_date": "2026-11-27",
+  "r1": -0.2,
+  "x1": -0.85
+ },
+ "rate_hike|JPM|2026-12-01": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "JPM",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-01",
+  "news_title": "ภาวะตลาดหุ้นฮ่องกง: ฮั่งเส็งเปิดลบ 261.48 จุด จากแรงขายทำกำไร-กังวลเฟดขึ้นดอกเบี้ย",
+  "news_link": "https://www.infoquest.co.th/2026/687715",
+  "base_date": "2026-11-30"
  },
  "rate_hike|KBANK|2020-10-05": {
   "signal": "rate_hike",
@@ -332526,6 +332631,17 @@
   "r1": 3.25,
   "x1": 1.11
  },
+ "rate_hike|KBANK|2026-12-01": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "KBANK",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-01",
+  "news_title": "ภาวะตลาดหุ้นฮ่องกง: ฮั่งเส็งเปิดลบ 261.48 จุด จากแรงขายทำกำไร-กังวลเฟดขึ้นดอกเบี้ย",
+  "news_link": "https://www.infoquest.co.th/2026/687715",
+  "base_date": "2026-11-30"
+ },
  "rate_hike|LH|2020-10-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -341145,6 +341261,17 @@
   "r1": 3.53,
   "x1": 1.39
  },
+ "rate_hike|LH|2026-12-01": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "LH",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-01",
+  "news_title": "ภาวะตลาดหุ้นฮ่องกง: ฮั่งเส็งเปิดลบ 261.48 จุด จากแรงขายทำกำไร-กังวลเฟดขึ้นดอกเบี้ย",
+  "news_link": "https://www.infoquest.co.th/2026/687715",
+  "base_date": "2026-11-30"
+ },
  "rate_hike|MSFT|2020-10-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -349676,7 +349803,9 @@
   "news_link": "https://www.marketwatch.com/story/the-fed-is-too-busy-fighting-inflation-to-rescue-the-stock-market-11dda598?mod=mw_rss_topstories",
   "base_date": "2026-11-20",
   "r1": 1.65,
-  "x1": -3.08
+  "x1": -3.08,
+  "r5": 0.55,
+  "x5": -5.73
  },
  "rate_hike|MSFT|2026-11-22": {
   "signal": "rate_hike",
@@ -349689,7 +349818,9 @@
   "news_link": "https://www.infoquest.co.th/2026/683660",
   "base_date": "2026-11-20",
   "r1": 1.65,
-  "x1": -3.08
+  "x1": -3.08,
+  "r5": 0.55,
+  "x5": -5.73
  },
  "rate_hike|MSFT|2026-11-23": {
   "signal": "rate_hike",
@@ -349702,7 +349833,9 @@
   "news_link": "https://www.marketwatch.com/story/the-u-s-may-enter-a-recession-if-the-fed-raises-rates-hedge-fund-manager-bill-ackman-says-16738971?mod=mw_rss_topstories",
   "base_date": "2026-11-20",
   "r1": 1.65,
-  "x1": -3.08
+  "x1": -3.08,
+  "r5": 0.55,
+  "x5": -5.73
  },
  "rate_hike|MSFT|2026-11-24": {
   "signal": "rate_hike",
@@ -349752,7 +349885,20 @@
   "date": "2026-11-28",
   "news_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่า รับคาดการณ์เฟดขึ้นดอกเบี้ย แม้ตลาดหุ้นฟื้นหนุนสินทรัพย์เสี่ยง",
   "news_link": "https://www.infoquest.co.th/2026/686784",
-  "base_date": "2026-11-27"
+  "base_date": "2026-11-27",
+  "r1": -1.15,
+  "x1": -1.79
+ },
+ "rate_hike|MSFT|2026-12-01": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "MSFT",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-01",
+  "news_title": "ภาวะตลาดหุ้นฮ่องกง: ฮั่งเส็งเปิดลบ 261.48 จุด จากแรงขายทำกำไร-กังวลเฟดขึ้นดอกเบี้ย",
+  "news_link": "https://www.infoquest.co.th/2026/687715",
+  "base_date": "2026-11-30"
  },
  "rate_hike|NVDA|2020-10-05": {
   "signal": "rate_hike",
@@ -358285,7 +358431,9 @@
   "news_link": "https://www.marketwatch.com/story/the-fed-is-too-busy-fighting-inflation-to-rescue-the-stock-market-11dda598?mod=mw_rss_topstories",
   "base_date": "2026-11-20",
   "r1": 31.48,
-  "x1": 26.75
+  "x1": 26.75,
+  "r5": 21.52,
+  "x5": 15.24
  },
  "rate_hike|NVDA|2026-11-22": {
   "signal": "rate_hike",
@@ -358298,7 +358446,9 @@
   "news_link": "https://www.infoquest.co.th/2026/683660",
   "base_date": "2026-11-20",
   "r1": 31.48,
-  "x1": 26.75
+  "x1": 26.75,
+  "r5": 21.52,
+  "x5": 15.24
  },
  "rate_hike|NVDA|2026-11-23": {
   "signal": "rate_hike",
@@ -358311,7 +358461,9 @@
   "news_link": "https://www.marketwatch.com/story/the-u-s-may-enter-a-recession-if-the-fed-raises-rates-hedge-fund-manager-bill-ackman-says-16738971?mod=mw_rss_topstories",
   "base_date": "2026-11-20",
   "r1": 31.48,
-  "x1": 26.75
+  "x1": 26.75,
+  "r5": 21.52,
+  "x5": 15.24
  },
  "rate_hike|NVDA|2026-11-24": {
   "signal": "rate_hike",
@@ -358361,7 +358513,20 @@
   "date": "2026-11-28",
   "news_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่า รับคาดการณ์เฟดขึ้นดอกเบี้ย แม้ตลาดหุ้นฟื้นหนุนสินทรัพย์เสี่ยง",
   "news_link": "https://www.infoquest.co.th/2026/686784",
-  "base_date": "2026-11-27"
+  "base_date": "2026-11-27",
+  "r1": 1.37,
+  "x1": 0.72
+ },
+ "rate_hike|NVDA|2026-12-01": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "NVDA",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-01",
+  "news_title": "ภาวะตลาดหุ้นฮ่องกง: ฮั่งเส็งเปิดลบ 261.48 จุด จากแรงขายทำกำไร-กังวลเฟดขึ้นดอกเบี้ย",
+  "news_link": "https://www.infoquest.co.th/2026/687715",
+  "base_date": "2026-11-30"
  },
  "rate_hike|SCB|2020-10-05": {
   "signal": "rate_hike",
@@ -365868,6 +366033,17 @@
   "base_date": "2026-11-27",
   "r1": 1.96,
   "x1": -0.18
+ },
+ "rate_hike|SCB|2026-12-01": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "SCB",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-01",
+  "news_title": "ภาวะตลาดหุ้นฮ่องกง: ฮั่งเส็งเปิดลบ 261.48 จุด จากแรงขายทำกำไร-กังวลเฟดขึ้นดอกเบี้ย",
+  "news_link": "https://www.infoquest.co.th/2026/687715",
+  "base_date": "2026-11-30"
  },
  "tariff|AAPL|2020-12-31": {
   "signal": "tariff",
@@ -379791,7 +379967,9 @@
   "news_link": "https://www.prachachat.net/columns/news-2099740",
   "base_date": "2026-11-20",
   "r1": 1.9,
-  "x1": -2.83
+  "x1": -2.83,
+  "r5": 3.34,
+  "x5": -2.95
  },
  "tariff|AAPL|2026-11-25": {
   "signal": "tariff",
@@ -379815,7 +379993,9 @@
   "date": "2026-11-28",
   "news_title": "ฟอร์ดชิมลางนำเข้ารถ EV-REEV BRONCO หวังขายปีหน้า 400 คัน",
   "news_link": "https://www.prachachat.net/automotive/news-2103127",
-  "base_date": "2026-11-27"
+  "base_date": "2026-11-27",
+  "r1": -1.27,
+  "x1": -1.91
  },
  "tariff|CPF|2020-12-31": {
   "signal": "tariff",
@@ -449543,7 +449723,9 @@
   "news_link": "https://www.prachachat.net/columns/news-2099740",
   "base_date": "2026-11-20",
   "r1": 14.08,
-  "x1": 9.36
+  "x1": 9.36,
+  "r5": 14.64,
+  "x5": 8.35
  },
  "tariff|TSM|2026-11-25": {
   "signal": "tariff",
@@ -449567,7 +449749,9 @@
   "date": "2026-11-28",
   "news_title": "ฟอร์ดชิมลางนำเข้ารถ EV-REEV BRONCO หวังขายปีหน้า 400 คัน",
   "news_link": "https://www.prachachat.net/automotive/news-2103127",
-  "base_date": "2026-11-27"
+  "base_date": "2026-11-27",
+  "r1": 3.4,
+  "x1": 2.76
  },
  "tariff|TU|2020-12-31": {
   "signal": "tariff",
@@ -466621,7 +466805,9 @@
   "date": "2026-11-28",
   "news_title": "These stocks soared the most during a wild week highlighted by Huang’s return to Nvidia",
   "news_link": "https://www.marketwatch.com/story/these-stocks-soared-the-most-during-a-wild-week-highlighted-by-huangs-return-to-nvidia-578b3f9a?mod=mw_rss_topstories",
-  "base_date": "2026-11-27"
+  "base_date": "2026-11-27",
+  "r1": 0.76,
+  "x1": 0.12
  },
  "tech_rally|DELTA|2021-02-25": {
   "signal": "tech_rally",
@@ -479045,7 +479231,9 @@
   "date": "2026-11-28",
   "news_title": "These stocks soared the most during a wild week highlighted by Huang’s return to Nvidia",
   "news_link": "https://www.marketwatch.com/story/these-stocks-soared-the-most-during-a-wild-week-highlighted-by-huangs-return-to-nvidia-578b3f9a?mod=mw_rss_topstories",
-  "base_date": "2026-11-27"
+  "base_date": "2026-11-27",
+  "r1": 1.37,
+  "x1": 0.72
  },
  "tech_rally|TSM|2021-02-25": {
   "signal": "tech_rally",
@@ -482148,6 +482336,8 @@
   "date": "2026-11-28",
   "news_title": "These stocks soared the most during a wild week highlighted by Huang’s return to Nvidia",
   "news_link": "https://www.marketwatch.com/story/these-stocks-soared-the-most-during-a-wild-week-highlighted-by-huangs-return-to-nvidia-578b3f9a?mod=mw_rss_topstories",
-  "base_date": "2026-11-27"
+  "base_date": "2026-11-27",
+  "r1": 3.4,
+  "x1": 2.76
  }
 }

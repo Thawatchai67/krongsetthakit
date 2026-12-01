@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T13:26:11Z",
+ "generated_at": "2026-12-01T01:52:25Z",
  "since": "2020-10-02",
  "by_year": {
   "2020": {
@@ -33,24 +33,24 @@
    "avg_edge": -0.1
   },
   "2026": {
-   "evaluated": 2806,
-   "hit_rate": 52.5,
-   "avg_edge": 0.28
+   "evaluated": 2823,
+   "hit_rate": 52.4,
+   "avg_edge": 0.26
   }
  },
  "backfill": 26642,
  "overall": {
-  "total": 27028,
-  "news": 3268,
+  "total": 27038,
+  "news": 3269,
   "d1": {
-   "evaluated": 21166,
-   "hit_rate": 50.4,
+   "evaluated": 21185,
+   "hit_rate": 50.5,
    "avg_edge": 0.12
   },
   "d5": {
-   "evaluated": 21047,
+   "evaluated": 21064,
    "hit_rate": 50.1,
-   "avg_edge": 0.08
+   "avg_edge": 0.07
   },
   "d20": {
    "evaluated": 20863,
@@ -80,9 +80,9 @@
    "avg_edge": -0.52
   },
   "BAC": {
-   "evaluated": 823,
-   "hit_rate": 45.4,
-   "avg_edge": -0.3
+   "evaluated": 826,
+   "hit_rate": 45.3,
+   "avg_edge": -0.31
   },
   "BBL": {
    "evaluated": 827,
@@ -95,7 +95,7 @@
    "avg_edge": 0.31
   },
   "COP": {
-   "evaluated": 1074,
+   "evaluated": 1075,
    "hit_rate": 53.7,
    "avg_edge": 0.39
   },
@@ -110,12 +110,12 @@
    "avg_edge": -0.11
   },
   "CVX": {
-   "evaluated": 1074,
+   "evaluated": 1075,
    "hit_rate": 53.5,
    "avg_edge": 0.31
   },
   "DAL": {
-   "evaluated": 1074,
+   "evaluated": 1075,
    "hit_rate": 50.5,
    "avg_edge": 0.11
   },
@@ -135,9 +135,9 @@
    "avg_edge": 0.05
   },
   "JPM": {
-   "evaluated": 823,
-   "hit_rate": 44.7,
-   "avg_edge": -0.22
+   "evaluated": 826,
+   "hit_rate": 44.6,
+   "avg_edge": -0.23
   },
   "KBANK": {
    "evaluated": 827,
@@ -155,9 +155,9 @@
    "avg_edge": -0.11
   },
   "MSFT": {
-   "evaluated": 823,
-   "hit_rate": 47.0,
-   "avg_edge": -0.29
+   "evaluated": 826,
+   "hit_rate": 47.2,
+   "avg_edge": -0.27
   },
   "NEM": {
    "evaluated": 467,
@@ -165,9 +165,9 @@
    "avg_edge": -0.49
   },
   "NVDA": {
-   "evaluated": 994,
-   "hit_rate": 49.2,
-   "avg_edge": -0.03
+   "evaluated": 997,
+   "hit_rate": 49.0,
+   "avg_edge": -0.07
   },
   "PTT": {
    "evaluated": 1077,
@@ -200,14 +200,14 @@
    "avg_edge": 1.97
   },
   "UAL": {
-   "evaluated": 1074,
+   "evaluated": 1075,
    "hit_rate": 51.9,
    "avg_edge": 0.13
   },
   "XOM": {
-   "evaluated": 1074,
+   "evaluated": 1075,
    "hit_rate": 53.4,
-   "avg_edge": 0.32
+   "avg_edge": 0.31
   }
  },
  "signals": [
@@ -215,12 +215,12 @@
    "total": 5950,
    "news": 595,
    "d1": {
-    "evaluated": 5940,
-    "hit_rate": 52.9,
+    "evaluated": 5950,
+    "hit_rate": 53.0,
     "avg_edge": 0.2
    },
    "d5": {
-    "evaluated": 5900,
+    "evaluated": 5905,
     "hit_rate": 52.8,
     "avg_edge": 0.29
    },
@@ -275,17 +275,17 @@
    "name": "น้ำมันลง"
   },
   {
-   "total": 4810,
-   "news": 481,
+   "total": 4820,
+   "news": 482,
    "d1": {
-    "evaluated": 4647,
+    "evaluated": 4651,
     "hit_rate": 48.1,
     "avg_edge": -0.03
    },
    "d5": {
-    "evaluated": 4605,
+    "evaluated": 4617,
     "hit_rate": 47.8,
-    "avg_edge": -0.25
+    "avg_edge": -0.26
    },
    "d20": {
     "evaluated": 4541,
@@ -320,8 +320,8 @@
    "total": 1407,
    "news": 469,
    "d1": {
-    "evaluated": 1190,
-    "hit_rate": 51.0,
+    "evaluated": 1192,
+    "hit_rate": 50.9,
     "avg_edge": 0.08
    },
    "d5": {
@@ -341,9 +341,9 @@
    "total": 1038,
    "news": 173,
    "d1": {
-    "evaluated": 1035,
-    "hit_rate": 49.4,
-    "avg_edge": 0.28
+    "evaluated": 1038,
+    "hit_rate": 49.5,
+    "avg_edge": 0.29
    },
    "d5": {
     "evaluated": 1029,

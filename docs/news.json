@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-11-30T11:28:58Z",
+  "generated_at": "2026-12-01T01:51:55Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -17,9 +17,60 @@
   "feeds_ok": 5,
   "feed_errors": [],
   "total_raw": 85,
-  "total_kept": 632
+  "total_kept": 647
  },
  "signals": [
+  {
+   "id": "rate_hike",
+   "name": "ขึ้นดอกเบี้ย",
+   "count": 1,
+   "impacts": [
+    {
+     "effect": "ได้ประโยชน์",
+     "sector": "ธนาคาร",
+     "set": [
+      "KBANK",
+      "SCB",
+      "BBL"
+     ],
+     "us": [
+      "JPM",
+      "BAC"
+     ],
+     "why": "ส่วนต่างดอกเบี้ย (NIM) มักกว้างขึ้น"
+    },
+    {
+     "effect": "ถูกกดดัน",
+     "sector": "อสังหาริมทรัพย์",
+     "set": [
+      "LH",
+      "CPN"
+     ],
+     "us": [],
+     "why": "ต้นทุนการเงินสูงขึ้น"
+    },
+    {
+     "effect": "ถูกกดดัน",
+     "sector": "หุ้นเติบโต/เทคโนโลยี",
+     "set": [
+      "DELTA"
+     ],
+     "us": [
+      "NVDA",
+      "MSFT"
+     ],
+     "why": "อัตราคิดลดสูงขึ้นกดมูลค่าหุ้นเติบโต"
+    }
+   ],
+   "evidence": [
+    {
+     "title": "ภาวะตลาดหุ้นฮ่องกง: ฮั่งเส็งเปิดลบ 261.48 จุด จากแรงขายทำกำไร-กังวลเฟดขึ้นดอกเบี้ย",
+     "link": "https://www.infoquest.co.th/2026/687715",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-01T01:32:52Z"
+    }
+   ]
+  },
   {
    "id": "oil_up",
    "name": "น้ำมันขึ้น",
@@ -68,10 +119,18 @@
   {
    "id": "thai-market",
    "name": "ตลาดหุ้นไทย",
-   "count": 38,
+   "count": 39,
    "new_24h": 3,
-   "latest": "2026-11-30T10:53:52Z",
-   "latest_title": "หุ้นไทยทะยาน 30 จุด! ต่างชาติ–โบรกฯ ทุ่มซื้อ 1.1 หมื่นล้าน รับวันแรก Uptick Rule"
+   "latest": "2026-11-30T12:48:12Z",
+   "latest_title": "ตลท.ไฟเขียว THREH ขึ้นกระดาน 1 ธ.ค. แทน THRE หลังจบดีลแลกหุ้น"
+  },
+  {
+   "id": "fed",
+   "name": "เฟดและดอกเบี้ยสหรัฐ",
+   "count": 30,
+   "new_24h": 2,
+   "latest": "2026-12-01T01:32:52Z",
+   "latest_title": "ภาวะตลาดหุ้นฮ่องกง: ฮั่งเส็งเปิดลบ 261.48 จุด จากแรงขายทำกำไร-กังวลเฟดขึ้นดอกเบี้ย"
   },
   {
    "id": "bot",
@@ -82,20 +141,12 @@
    "latest_title": "แบงก์ชาติชี้เศรษฐกิจเดือน ต.ค. ทรงตัว ขาดดุลบัญชีเดินสะพัดพุ่ง 7.2 พันล้านดอลลาร์"
   },
   {
-   "id": "oil-mideast",
-   "name": "น้ำมันและตะวันออกกลาง",
-   "count": 41,
-   "new_24h": 2,
-   "latest": "2026-11-30T01:00:00Z",
-   "latest_title": "เอกนิติ ชี้ 6 เดือน ‘ไทยช่วยไทยฯ 60 : 40’ ช่วย ปชช.ลดภาระ ลุยต่อหรือไม่รอดูเศรษฐกิจ"
-  },
-  {
-   "id": "fed",
-   "name": "เฟดและดอกเบี้ยสหรัฐ",
-   "count": 29,
+   "id": "thai-economy",
+   "name": "เศรษฐกิจไทย",
+   "count": 25,
    "new_24h": 1,
-   "latest": "2026-11-30T11:23:42Z",
-   "latest_title": "เฟดเข้าสู่ช่วง Blackout ก่อนประชุม FOMC สัปดาห์หน้า"
+   "latest": "2026-12-01T00:11:21Z",
+   "latest_title": "จับตา! ครม.ถกสกัดนำเข้าแร่สกปรก-แผนรับมือฝุ่น PM 2.5"
   },
   {
    "id": "baht",
@@ -106,10 +157,18 @@
    "latest_title": "ภาวะตลาดเงินบาท: ปิด 33.86 แข็งค่าจากช่วงเช้า ตาม Flow ช่วงสิ้นเดือน คาดกรอบพรุ่งนี้ 33.80-34.00"
   },
   {
+   "id": "oil-mideast",
+   "name": "น้ำมันและตะวันออกกลาง",
+   "count": 41,
+   "new_24h": 0,
+   "latest": "2026-11-30T01:00:00Z",
+   "latest_title": "เอกนิติ ชี้ 6 เดือน ‘ไทยช่วยไทยฯ 60 : 40’ ช่วย ปชช.ลดภาระ ลุยต่อหรือไม่รอดูเศรษฐกิจ"
+  },
+  {
    "id": "ai-chips",
    "name": "AI และชิป",
    "count": 62,
-   "new_24h": 1,
+   "new_24h": 0,
    "latest": "2026-11-29T19:00:00Z",
    "latest_title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?"
   },
@@ -130,14 +189,6 @@
    "latest_title": "ฟอร์ดชิมลางนำเข้ารถ EV-REEV BRONCO หวังขายปีหน้า 400 คัน"
   },
   {
-   "id": "thai-economy",
-   "name": "เศรษฐกิจไทย",
-   "count": 24,
-   "new_24h": 0,
-   "latest": "2026-11-28T01:31:24Z",
-   "latest_title": "ผ่าโจทย์ใหญ่เศรษฐกิจไทยปี’70 ‘แสนสิริ’ การ์ดสูง-รีดไขมัน"
-  },
-  {
    "id": "thai-us-china",
    "name": "ไทยกับสหรัฐ-จีน",
    "count": 4,
@@ -147,6 +198,307 @@
   }
  ],
  "items": [
+  {
+   "id": "d65ca52e9ecf",
+   "title": "ตลาดหุ้นเอเชียเปิดผสมผสาน จับตาเจนเซน หวง ให้ปากคำสภาคองเกรส",
+   "link": "https://www.infoquest.co.th/2026/687705",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-01T01:51:17Z",
+   "summary": "ตลาดหุ้นเอเชียเปิดผสมผสานในวันนี้ (1 ธ.ค.) โดยตลาดส่วนหนึ่งได้แรงหนุนจากการที่นักลงทุนยังคงมีมุมมองบวกต่อการซื้อขายหุ้นในกลุ่มปัญญาประดิษฐ์ (AI) ขณะเดียวกันนักลงทุนจับตาตัวเลขจ้างงานนอกภาคเกษตรของสหรั The post ตลาดหุ้นเอเชียเปิดผสมผสาน จับ…",
+   "image": null,
+   "score": 8,
+   "categories": [
+    "stock_market",
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "b7d5e4e3986b",
+   "title": "World Economic Calendar รายสัปดาห์ ประจำวันที่ 1 ธันวาคม 2569",
+   "link": "https://www.infoquest.co.th/2026/687727",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-01T01:38:38Z",
+   "summary": "ปฏิทินเศรษฐกิจรอบโลกในรอบสัปดาห์ (ตามเวลาประเทศไทย) วันอังคารที่ 1 ธันวาคม 2569 ประเทศ เวลา ข้อมูล ออสเตรเลีย 05.00 น. ดัชนีผู้จัดการฝ่ายจัดซื้อ (PMI) ภาคการผลิตขั้นสุดท้ายเดือนพ.ย.จาก S&P Global The post World Economic Calendar รายสัปดาห์…",
+   "image": null,
+   "score": 6,
+   "categories": [
+    "economy"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "303bfa2c7f9e",
+   "title": "ภาวะตลาดหุ้นจีน: เซี่ยงไฮ้คอมโพสิตเปิดลบ 30.29 จุด จากแรงขายทำกำไร-กังวลแนวโน้มเศรษฐกิจ",
+   "link": "https://www.infoquest.co.th/2026/687711",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-01T01:37:53Z",
+   "summary": "ดัชนีเซี่ยงไฮ้คอมโพสิตตลาดหุ้นจีนเปิดลบในวันนี้ (1 ธ.ค.) จากแรงขายทำกำไรหลังปรับตัวขึ้นต่อเนื่องจากสัปดาห์ที่แล้ว และนักลงทุนยังกังวลเกี่ยวกับแนวโน้มเศรษฐกิจจีนและแรงขายหุ้นเทคโนโลยี The post ภาวะตลาดหุ้นจีน: เซี่ยงไฮ้คอมโพสิตเปิดลบ 30.29…",
+   "image": null,
+   "score": 14,
+   "categories": [
+    "stock_market",
+    "economy",
+    "earnings"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "deeaf6a24fd1",
+   "title": "ภาวะตลาดสินค้าโภคภัณฑ์ CBOT: ธัญพืชปิดลบทั้งกระดาน รับข่าวยูเครนเล็งส่งออกทางรถไฟ-ดอลล์แข็งกดดันตลาด",
+   "link": "https://www.infoquest.co.th/2026/687718",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-01T01:37:42Z",
+   "summary": "ภาวะตลาดสินค้าโภคภัณฑ์ CBOT ในวันจันทร์ (30 พ.ย.) สัญญาธัญพืชปิดลบทั้งกระดาน โดยสัญญาข้าวสาลีอ่อนตัวลง หลังมีข่าวว่ายูเครนกำลังพิจารณาขนส่งธัญพืชทางรถไฟผ่านเบลารุสไปยังท่าเรือในแถบทะเลบอลติก The post ภาวะตลาดสินค้าโภคภัณฑ์ CBOT: ธัญพืชปิดล…",
+   "image": null,
+   "score": 7,
+   "categories": [
+    "trade_geo",
+    "economy"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "35f9ab2809e1",
+   "title": "ภาวะตลาดหุ้นฮ่องกง: ฮั่งเส็งเปิดลบ 261.48 จุด จากแรงขายทำกำไร-กังวลเฟดขึ้นดอกเบี้ย",
+   "link": "https://www.infoquest.co.th/2026/687715",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-01T01:32:52Z",
+   "summary": "ดัชนีฮั่งเส็งตลาดหุ้นฮ่องกงเปิดลบในวันนี้ (1 ธ.ค.) จากแรงขายทำกำไร หลังจากปรับตัวขึ้นต่อเนื่องในช่วงที่ผ่านมา ขณะที่นักลงทุนยังคงกังวลเกี่ยวกับแนวโน้มการปรับขึ้นอัตราดอกเบี้ยของธนาคารกลางสหรัฐฯ (เฟด) The post ภาวะตลาดหุ้นฮ่องกง: ฮั่งเส็งเป…",
+   "image": null,
+   "score": 19,
+   "categories": [
+    "monetary",
+    "stock_market",
+    "earnings"
+   ],
+   "signals": [
+    "rate_hike"
+   ],
+   "stories": [
+    "fed"
+   ]
+  },
+  {
+   "id": "1f1d13e73ff0",
+   "title": "ปฏิทินหุ้น ประจำวันที่ 1 ธ.ค. 2569",
+   "link": "https://www.infoquest.co.th/2026/687716",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-01T01:25:20Z",
+   "summary": "ปฏิทินหลักทรัพย์รวบรวมจากข่าวที่บริษัทจดทะเบียนแจ้งตลาดหลักทรัพย์ฯ จนถึงวันที่ 30 พฤศจิกายน 2569 วันที่ ชื่อหุ้น เครื่องหมาย/กิจกรรม รายละเอียด พฤศจิกายน 2569 26 พ.ย.-06 ม.ค. THG เสนอซื้อ 744,831,195 The post ปฏิทินหุ้น ประจำวันที่ 1 ธ.ค.…",
+   "image": null,
+   "score": 4,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "3d16c5e2db4c",
+   "title": "ภาวะตลาดหุ้นโตเกียว: นิกเกอิเปิดลบจากแรงขายทำกำไร",
+   "link": "https://www.infoquest.co.th/2026/687702",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-01T00:40:33Z",
+   "summary": "ดัชนีนิกเกอิตลาดหุ้นญี่ปุ่นเปิดลบในวันนี้ (1 ธ.ค.) จากแรงขายทำกำไร หลังดัชนีนิกเกอิปรับตัวขึ้นติดต่อกัน 3 วันทำการ จนทะลุระดับ 60,000 จุด อย่างไรก็ตาม การปรับตัวขึ้นของตลาดหุ้นวอลล์สตรีทเมื่อคืนนี้จาก The post ภาวะตลาดหุ้นโตเกียว: นิกเกอิเ…",
+   "image": null,
+   "score": 10,
+   "categories": [
+    "stock_market",
+    "earnings"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "4a0e921ff416",
+   "title": "จับตา! ครม.ถกสกัดนำเข้าแร่สกปรก-แผนรับมือฝุ่น PM 2.5",
+   "link": "https://www.prachachat.net/politics/news-2104659",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-01T00:11:21Z",
+   "summary": "นายกฯ นำประชุม ครม. ‘ยศชนัน’ เตรียมเสนอสกัดนำเข้าสินค้าแร่ที่ไม่ได้มาตรฐาน – ก.ทรัพย์ฯ เสนอแผนรับมือปัญหาฝุ่น PM 2.5 – สำนักงบฯ ชงยุทธศาสตร์ 6 ด้านทำงบปี 71 นายอนุทิน ชาญวีรกูล นายกรัฐมนตรี และ รมว.มหาดไทย เป็นประธานการประชุมคณะรัฐมนตรี (…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/S__68517890.jpg",
+   "score": 4,
+   "categories": [
+    "economy"
+   ],
+   "signals": [],
+   "stories": [
+    "thai-economy"
+   ]
+  },
+  {
+   "id": "ba435ed71a19",
+   "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+   "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-11-30T22:30:00Z",
+   "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
+   "image": "https://images.mktw.net/im-59772288",
+   "score": 3,
+   "categories": [
+    "bank_property"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "117d937968de",
+   "title": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.",
+   "link": "https://www.marketwatch.com/story/will-stocks-go-up-in-december-what-history-shows-for-the-dow-s-p-500-and-nasdaq-2dd8622a?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-11-30T22:29:00Z",
+   "summary": "December is typically a good month for stocks, but the S&P 500 has declined that last two Decembers — it has never fallen for the month in three straight years.",
+   "image": "https://images.mktw.net/im-451418",
+   "score": 6,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "a14ddbfeacf0",
+   "title": "These were the worst-performing stocks during a November marked by market mood swings",
+   "link": "https://www.marketwatch.com/story/these-were-the-worst-performing-stocks-during-a-november-marked-by-market-mood-swings-31df505f?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-11-30T21:56:00Z",
+   "summary": "The month also had its share of winners among the S&P 500, led by AppLovin’s 79% gain.",
+   "image": "https://images.mktw.net/im-43077979",
+   "score": 4,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "573bd511caa3",
+   "title": "Has AI cracked digital encryption? Cybersecurity stocks are soaring, but the situation isn’t so clear.",
+   "link": "https://www.marketwatch.com/story/has-ai-cracked-digital-encryption-cybersecurity-stocks-are-soaring-but-the-situation-isnt-so-clear-c38c4743?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-11-30T21:50:00Z",
+   "summary": "Rumors of a massive AI encryption breakthrough may be premature, analysts say, but there are other big drivers of Monday’s cybersecurity rally.",
+   "image": "https://images.mktw.net/im-787371",
+   "score": 7,
+   "categories": [
+    "tech_ai",
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "1b64dfa90fb6",
+   "title": "The S&P 500’s 200-day moving average used to predict bear markets. Not anymore — here’s what broke it.",
+   "link": "https://www.marketwatch.com/story/the-s-p-500s-200-day-moving-average-used-to-predict-bear-markets-not-anymore-heres-what-broke-it-6a89be34?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-11-30T21:48:00Z",
+   "summary": "There are many good reasons to worry that the bull market has come to an end. But the S&P 500 trading below its 200-day moving average is not one of them.",
+   "image": "https://images.mktw.net/im-89074943",
+   "score": 4,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "4e13772dd714",
+   "title": "เปิดประวัติ “สุชาติ ระมาศ” CEO ปตท.คนที่ 12 ลูกหม้อ 35 ปี สู่แม่ทัพพลังงานไทย",
+   "link": "https://www.prachachat.net/economic/news-2104606",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-11-30T13:47:53Z",
+   "summary": "เปิดเส้นทาง “สุชาติ ระมาศ” ผู้บริหารวัย 58 ปี จากวิศวกรเครื่องกล สู่ผู้บริหารระดับสูงกลุ่ม ปตท. สั่งสมประสบการณ์กว่า 35 ปี ครอบคลุมธุรกิจน้ำมัน การตลาด ค้าปลีก และสถานีบริการ มีบทบาทสำคัญในการขับเคลื่อน Café Amazon และธุรกิจ OR ก่อนบอร์ด ป…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/1788070.jpg",
+   "score": 5,
+   "categories": [
+    "oil_energy"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "fe6b0a66f405",
+   "title": "ตลท.ไฟเขียว THREH ขึ้นกระดาน 1 ธ.ค. แทน THRE หลังจบดีลแลกหุ้น",
+   "link": "https://www.prachachat.net/finance/news-2104594",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-11-30T12:48:12Z",
+   "summary": "ตลาดหลักทรัพย์ฯ ประกาศเพิกถอนหุ้น THRE โดยสมัครใจ มีผล 1 ธ.ค. 2569 หลังเสร็จสิ้นกระบวนการปรับโครงสร้างการถือหุ้นผ่านการแลกหุ้นในอัตรา 1 ต่อ 1 พร้อมเปิดทาง THREH เข้าจดทะเบียนแทน เตือนนักลงทุนระมัดระวังซื้อขาย เหตุหุ้นเดิมจะไม่มีตลาดรองรับ…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/11208.jpg",
+   "score": 4,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": [
+    "thai-market"
+   ]
+  },
   {
    "id": "53404f5bc94d",
    "title": "เฟดเข้าสู่ช่วง Blackout ก่อนประชุม FOMC สัปดาห์หน้า",
