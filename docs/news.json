@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-01T01:51:55Z",
+  "generated_at": "2026-12-01T19:07:56Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -17,9 +17,95 @@
   "feeds_ok": 5,
   "feed_errors": [],
   "total_raw": 85,
-  "total_kept": 647
+  "total_kept": 671
  },
  "signals": [
+  {
+   "id": "oil_up",
+   "name": "น้ำมันขึ้น",
+   "count": 3,
+   "impacts": [
+    {
+     "effect": "ได้ประโยชน์",
+     "sector": "พลังงาน/ปิโตรเลียม",
+     "set": [
+      "PTT",
+      "PTTEP",
+      "TOP",
+      "BCP"
+     ],
+     "us": [
+      "XOM",
+      "CVX",
+      "COP"
+     ],
+     "why": "ราคาน้ำมันสูงขึ้นหนุนรายได้ผู้ผลิต (โรงกลั่นขึ้นกับส่วนต่างราคา ไม่ใช่ราคาน้ำมันอย่างเดียว)"
+    },
+    {
+     "effect": "ถูกกดดัน",
+     "sector": "สายการบิน/ขนส่ง",
+     "set": [
+      "AAV"
+     ],
+     "us": [
+      "DAL",
+      "UAL"
+     ],
+     "why": "ต้นทุนน้ำมันเครื่องบินสูงขึ้น"
+    }
+   ],
+   "evidence": [
+    {
+     "title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex ร่วงกว่า 500 จุด กังวลเงินเฟ้อ หลังราคาน้ำมันพุ่ง",
+     "link": "https://www.infoquest.co.th/2026/688373",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-01T16:37:13Z"
+    },
+    {
+     "title": "ราคาน้ำมันโลกพุ่ง กังวลเหตุโจมตีเรือบรรทุกน้ำมันในช่องแคบฮอร์มุซ",
+     "link": "https://www.infoquest.co.th/2026/688364",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-01T15:49:29Z"
+    },
+    {
+     "title": "เอกนิติ ชี้ 6 เดือน ‘ไทยช่วยไทยฯ 60 : 40’ ช่วย ปชช.ลดภาระ ลุยต่อหรือไม่รอดูเศรษฐกิจ",
+     "link": "https://www.prachachat.net/politics/news-2104103",
+     "source": "ประชาชาติธุรกิจ",
+     "published": "2026-11-30T01:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "tariff",
+   "name": "ภาษีนำเข้า/สงครามการค้า",
+   "count": 1,
+   "impacts": [
+    {
+     "effect": "ต้องจับตา",
+     "sector": "ผู้ส่งออก/ห่วงโซ่อุปทานโลก",
+     "set": [
+      "DELTA",
+      "HANA",
+      "KCE",
+      "CPF",
+      "TU"
+     ],
+     "us": [
+      "AAPL",
+      "TSM"
+     ],
+     "why": "ภาษีและข้อจำกัดการค้ากระทบต้นทุนและความต้องการสินค้า"
+    }
+   ],
+   "evidence": [
+    {
+     "title": "สิงคโปร์สวนสหรัฐ ขึ้นภาษี 20% ไม่เป็นธรรม ลั่นไม่แลกกับความเป็นอยู่ประชาชน",
+     "link": "https://www.prachachat.net/world/news-2105112",
+     "source": "ประชาชาติธุรกิจ",
+     "published": "2026-12-01T10:26:26Z"
+    }
+   ]
+  },
   {
    "id": "rate_hike",
    "name": "ขึ้นดอกเบี้ย",
@@ -70,123 +156,80 @@
      "published": "2026-12-01T01:32:52Z"
     }
    ]
-  },
-  {
-   "id": "oil_up",
-   "name": "น้ำมันขึ้น",
-   "count": 1,
-   "impacts": [
-    {
-     "effect": "ได้ประโยชน์",
-     "sector": "พลังงาน/ปิโตรเลียม",
-     "set": [
-      "PTT",
-      "PTTEP",
-      "TOP",
-      "BCP"
-     ],
-     "us": [
-      "XOM",
-      "CVX",
-      "COP"
-     ],
-     "why": "ราคาน้ำมันสูงขึ้นหนุนรายได้ผู้ผลิต (โรงกลั่นขึ้นกับส่วนต่างราคา ไม่ใช่ราคาน้ำมันอย่างเดียว)"
-    },
-    {
-     "effect": "ถูกกดดัน",
-     "sector": "สายการบิน/ขนส่ง",
-     "set": [
-      "AAV"
-     ],
-     "us": [
-      "DAL",
-      "UAL"
-     ],
-     "why": "ต้นทุนน้ำมันเครื่องบินสูงขึ้น"
-    }
-   ],
-   "evidence": [
-    {
-     "title": "เอกนิติ ชี้ 6 เดือน ‘ไทยช่วยไทยฯ 60 : 40’ ช่วย ปชช.ลดภาระ ลุยต่อหรือไม่รอดูเศรษฐกิจ",
-     "link": "https://www.prachachat.net/politics/news-2104103",
-     "source": "ประชาชาติธุรกิจ",
-     "published": "2026-11-30T01:00:00Z"
-    }
-   ]
   }
  ],
  "stories": [
   {
+   "id": "oil-mideast",
+   "name": "น้ำมันและตะวันออกกลาง",
+   "count": 44,
+   "new_24h": 3,
+   "latest": "2026-12-01T16:37:13Z",
+   "latest_title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex ร่วงกว่า 500 จุด กังวลเงินเฟ้อ หลังราคาน้ำมันพุ่ง"
+  },
+  {
    "id": "thai-market",
    "name": "ตลาดหุ้นไทย",
-   "count": 39,
+   "count": 42,
    "new_24h": 3,
-   "latest": "2026-11-30T12:48:12Z",
-   "latest_title": "ตลท.ไฟเขียว THREH ขึ้นกระดาน 1 ธ.ค. แทน THRE หลังจบดีลแลกหุ้น"
+   "latest": "2026-12-01T10:36:07Z",
+   "latest_title": "ก.ล.ต. กล่าวโทษ ‘แคทรียา บีเวอร์’ ปมไม่รายงานซื้อ-ขายหุ้น BCP"
+  },
+  {
+   "id": "thai-economy",
+   "name": "เศรษฐกิจไทย",
+   "count": 27,
+   "new_24h": 3,
+   "latest": "2026-12-01T09:53:24Z",
+   "latest_title": "ตลท. เปิดเกมเชื่อมทุนโลก ปลดล็อกเศรษฐกิจไทย หนุนเป้าลงทุน 6.5 ล้านล้านบาทต่อปี"
+  },
+  {
+   "id": "ai-chips",
+   "name": "AI และชิป",
+   "count": 64,
+   "new_24h": 2,
+   "latest": "2026-12-01T16:26:46Z",
+   "latest_title": "หวง เข้าให้การ ยันไม่ทำความลับรั่วไหล-ไม่ส่งชิปให้จีน"
+  },
+  {
+   "id": "gold",
+   "name": "ราคาทองคำ",
+   "count": 33,
+   "new_24h": 2,
+   "latest": "2026-12-01T16:16:27Z",
+   "latest_title": "ราคาทองโลกร่วงต่อเนื่อง ใกล้หลุด $3,600 ดอลล์แข็ง, บอนด์ยีลด์พุ่งทุบตลาด"
+  },
+  {
+   "id": "bot",
+   "name": "แบงก์ชาติและดอกเบี้ยไทย",
+   "count": 27,
+   "new_24h": 1,
+   "latest": "2026-12-01T10:32:47Z",
+   "latest_title": "KGI สแกนนอนแบงก์รับ Roadmap ธปท. ปี’70 ชี้ BNPL กระทบจำกัด"
+  },
+  {
+   "id": "trade-war",
+   "name": "สงครามการค้า สหรัฐ-จีน",
+   "count": 27,
+   "new_24h": 1,
+   "latest": "2026-12-01T10:26:26Z",
+   "latest_title": "สิงคโปร์สวนสหรัฐ ขึ้นภาษี 20% ไม่เป็นธรรม ลั่นไม่แลกกับความเป็นอยู่ประชาชน"
   },
   {
    "id": "fed",
    "name": "เฟดและดอกเบี้ยสหรัฐ",
    "count": 30,
-   "new_24h": 2,
+   "new_24h": 1,
    "latest": "2026-12-01T01:32:52Z",
    "latest_title": "ภาวะตลาดหุ้นฮ่องกง: ฮั่งเส็งเปิดลบ 261.48 จุด จากแรงขายทำกำไร-กังวลเฟดขึ้นดอกเบี้ย"
-  },
-  {
-   "id": "bot",
-   "name": "แบงก์ชาติและดอกเบี้ยไทย",
-   "count": 26,
-   "new_24h": 2,
-   "latest": "2026-11-30T09:53:44Z",
-   "latest_title": "แบงก์ชาติชี้เศรษฐกิจเดือน ต.ค. ทรงตัว ขาดดุลบัญชีเดินสะพัดพุ่ง 7.2 พันล้านดอลลาร์"
-  },
-  {
-   "id": "thai-economy",
-   "name": "เศรษฐกิจไทย",
-   "count": 25,
-   "new_24h": 1,
-   "latest": "2026-12-01T00:11:21Z",
-   "latest_title": "จับตา! ครม.ถกสกัดนำเข้าแร่สกปรก-แผนรับมือฝุ่น PM 2.5"
   },
   {
    "id": "baht",
    "name": "ทิศทางเงินบาท",
    "count": 21,
-   "new_24h": 1,
+   "new_24h": 0,
    "latest": "2026-11-30T11:01:33Z",
    "latest_title": "ภาวะตลาดเงินบาท: ปิด 33.86 แข็งค่าจากช่วงเช้า ตาม Flow ช่วงสิ้นเดือน คาดกรอบพรุ่งนี้ 33.80-34.00"
-  },
-  {
-   "id": "oil-mideast",
-   "name": "น้ำมันและตะวันออกกลาง",
-   "count": 41,
-   "new_24h": 0,
-   "latest": "2026-11-30T01:00:00Z",
-   "latest_title": "เอกนิติ ชี้ 6 เดือน ‘ไทยช่วยไทยฯ 60 : 40’ ช่วย ปชช.ลดภาระ ลุยต่อหรือไม่รอดูเศรษฐกิจ"
-  },
-  {
-   "id": "ai-chips",
-   "name": "AI และชิป",
-   "count": 62,
-   "new_24h": 0,
-   "latest": "2026-11-29T19:00:00Z",
-   "latest_title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?"
-  },
-  {
-   "id": "gold",
-   "name": "ราคาทองคำ",
-   "count": 31,
-   "new_24h": 0,
-   "latest": "2026-11-28T10:55:12Z",
-   "latest_title": "KBANK คาดกรอบบาทสัปดาห์หน้า 33.70-34.20 จับตาทิศทางราคาทอง-เม็ดเงินต่างชาติ"
-  },
-  {
-   "id": "trade-war",
-   "name": "สงครามการค้า สหรัฐ-จีน",
-   "count": 26,
-   "new_24h": 0,
-   "latest": "2026-11-28T01:45:00Z",
-   "latest_title": "ฟอร์ดชิมลางนำเข้ารถ EV-REEV BRONCO หวังขายปีหน้า 400 คัน"
   },
   {
    "id": "thai-us-china",
@@ -198,6 +241,501 @@
   }
  ],
  "items": [
+  {
+   "id": "f11052c1e630",
+   "title": "AWS เปิดตัว Ergo โมเดล Open Weights AI ตัวแรกของบริษัท",
+   "link": "https://www.prachachat.net/tech/news-2105553",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-01T18:22:28Z",
+   "summary": "เปิดตัว Amazon Ergo โมเดล AI Open Weight ตัวแรกของ AWS ปล่อยให้ดาวน์โลหดติดตั้งในเครื่องลูกค้าได้ เปลี่ยนเกมต้นทุนค่า Token ของภาคธุรกิจ นายแมตต์ การ์แมน ประธานเจ้าหน้าที่บริหารของ บริษัท อะเมซอน เว็บ เซอร์วิสเซส หรือ AWS ผู้ให้บริการคลาวด…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/RIV26_D3_GarmanKeynote_3601a-scaled.jpg",
+   "score": 4,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "5696617bde32",
+   "title": "S&P เผยดัชนี PMI ภาคการผลิตสหรัฐขยายตัวในเดือนพ.ย.",
+   "link": "https://www.infoquest.co.th/2026/688379",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-01T18:03:58Z",
+   "summary": "เอสแอนด์พี โกลบอลเปิดเผยว่า ดัชนีผู้จัดการฝ่ายจัดซื้อ (PMI) ภาคการผลิตของสหรัฐ ปรับตัวลงสู่ระดับ 53.8 ในเดือนพ.ย. จากระดับ 54.9 ในเดือนต.ค. อย่างไรก็ดี ดัชนี PMI ยังคงปรับตัวสูงกว่าระดับ 50 The post S&P เผยดัชนี PMI ภาคการผลิตสหรัฐขยายตัวใ…",
+   "image": null,
+   "score": 8,
+   "categories": [
+    "economy",
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "c4f737371f22",
+   "title": "ISM เผยดัชนีภาคการผลิตสหรัฐสูงกว่าคาดในเดือนพ.ย.",
+   "link": "https://www.infoquest.co.th/2026/688377",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-01T17:19:41Z",
+   "summary": "สถาบันจัดการด้านอุปทานของสหรัฐ (ISM) เปิดเผยว่า ดัชนีผู้จัดการฝ่ายจัดซื้อ (PMI) ภาคการผลิตของสหรัฐปรับตัวลง สู่ระดับ 55.4 ในเดือนพ.ย. จากระดับ 55.5 ในเดือนต.ค. แต่สูงกว่าที่นักวิเคราะห์คาดการณ์ที่ระดั The post ISM เผยดัชนีภาคการผลิตสหรัฐสู…",
+   "image": null,
+   "score": 5,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "1c8fc33debff",
+   "title": "These small-cap stocks are relatively cheap and expected to soar, analysts say",
+   "link": "https://www.marketwatch.com/story/these-small-cap-stocks-are-relatively-cheap-and-expected-to-soar-analysts-say-874e4e02?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-01T16:39:00Z",
+   "summary": "These 15 stocks trade at less than half the S&P 500’s forward price-to-sales valuation, and analysts are unanimously bullish.",
+   "image": "https://images.mktw.net/im-26804650",
+   "score": 5,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "06d775b7a973",
+   "title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex ร่วงกว่า 500 จุด กังวลเงินเฟ้อ หลังราคาน้ำมันพุ่ง",
+   "link": "https://www.infoquest.co.th/2026/688373",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-01T16:37:13Z",
+   "summary": "ดัชนี Sensex ตลาดหุ้นอินเดีย ร่วงลงกว่า 500 จุด โดยถูกกดดันจากการพุ่งขึ้นของราคาน้ำมัน ทำให้นักลงทุนมีความกังวลเกี่ยวกับเงินเฟ้อ รวมทั้งผลกระทบต่อผลประกอบการของบริษัทจดทะเบียน ดัชนี S&P BSE The post ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex ร่วงกว…",
+   "image": null,
+   "score": 17,
+   "categories": [
+    "stock_market",
+    "inflation",
+    "oil_energy"
+   ],
+   "signals": [
+    "oil_up"
+   ],
+   "stories": [
+    "oil-mideast"
+   ]
+  },
+  {
+   "id": "fdc9a2d35818",
+   "title": "บอนด์ยีลด์พุ่งทะลุ 5% จับตาตัวเลขจ้างงานสหรัฐ",
+   "link": "https://www.infoquest.co.th/2026/688371",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-01T16:26:50Z",
+   "summary": "อัตราผลตอบแทนพันธบัตรรัฐบาลสหรัฐอายุ 10 ปีดีดตัวทะลุ 5% ในวันนี้ ขณะที่นักลงทุนจับตาตัวเลขจ้างงานนอกภาคเกษตร ซึ่งจะบ่งชี้ทิศทางอัตราดอกเบี้ยของธนาคารกลางสหรัฐ (เฟด) ณ เวลา 23.18 น.ตามเวลาไทย The post บอนด์ยีลด์พุ่งทะลุ 5% จับตาตัวเลขจ้างงา…",
+   "image": null,
+   "score": 4,
+   "categories": [
+    "monetary"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "90f886aaa941",
+   "title": "หวง เข้าให้การ ยันไม่ทำความลับรั่วไหล-ไม่ส่งชิปให้จีน",
+   "link": "https://www.prachachat.net/tech/news-2105549",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-01T16:26:46Z",
+   "summary": "CEO ปฏิเสธ ข้อกล่าวหาเปิดความลับ Nvidia ให้สายลับจีน แจงไม่รู้ Megaspeed ส่งชิปถึงปักกิ่ง เจนเซน หวง ประธานเจ้าหน้าที่บริหาร (ซีอีโอ) Nvidia บริษัทผู้ผลิตชิป AI รายใหญ่ของสหรัฐ เข้าให้ข้อมูลต่อคณะกรรมาธิการสภาครองเกรสสหรัฐฯ เมื่อวันที่ 1 ธ…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/IMG_2576.webp",
+   "score": 5,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": [
+    "ai-chips"
+   ]
+  },
+  {
+   "id": "1d993ade182a",
+   "title": "ราคาทองโลกร่วงต่อเนื่อง ใกล้หลุด $3,600 ดอลล์แข็ง, บอนด์ยีลด์พุ่งทุบตลาด",
+   "link": "https://www.infoquest.co.th/2026/688369",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-01T16:16:27Z",
+   "summary": "ราคาทองคำโลกปรับตัวลงอย่างต่อเนื่อง ใกล้หลุดระดับ 3,600 ดอลลาร์ โดยถูกกดดันจากการแข็งค่าของดอลลาร์ และการดีดตัวขึ้นของอัตราผลตอบแทนพันธบัตรรัฐบาลสหรัฐ นอกจากนี้ นักลงทุนกังวลเกี่ยวกับการเดินหน้าปรับขึ The post ราคาทองโลกร่วงต่อเนื่อง ใกล้ห…",
+   "image": null,
+   "score": 6,
+   "categories": [
+    "gold"
+   ],
+   "signals": [],
+   "stories": [
+    "gold"
+   ]
+  },
+  {
+   "id": "652a4103e651",
+   "title": "ราคาน้ำมันโลกพุ่ง กังวลเหตุโจมตีเรือบรรทุกน้ำมันในช่องแคบฮอร์มุซ",
+   "link": "https://www.infoquest.co.th/2026/688364",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-01T15:49:29Z",
+   "summary": "ราคาน้ำมันโลกพุ่งขึ้นในวันนี้ โดยได้ปัจจัยหนุนจากการโจมตีเรือบรรทุกน้ำมันในช่องแคบฮอร์มุซที่ยังคงเกิดขึ้นอย่างต่อเนื่อง ทำให้นักลงทุนกังวลเกี่ยวกับการส่งออกน้ำมันจากตะวันออกกลาง ณ เวลา 22.14 The post ราคาน้ำมันโลกพุ่ง กังวลเหตุโจมตีเรือบรร…",
+   "image": null,
+   "score": 12,
+   "categories": [
+    "trade_geo",
+    "oil_energy"
+   ],
+   "signals": [
+    "oil_up"
+   ],
+   "stories": [
+    "oil-mideast"
+   ]
+  },
+  {
+   "id": "14590f1acb71",
+   "title": "Nvidia is coming up on a key financial filing deadline that investors are watching closely",
+   "link": "https://www.marketwatch.com/story/nvidia-is-coming-up-on-a-key-financial-filing-deadline-that-investors-are-watching-closely-48cb3171?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-01T15:42:00Z",
+   "summary": "If Nvidia doesn’t submit its 10-Q filing by Dec. 4, it could further fuel uncertainty, experts say",
+   "image": "https://images.mktw.net/im-61305338",
+   "score": 4,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": [
+    "ai-chips"
+   ]
+  },
+  {
+   "id": "529fb4b63f79",
+   "title": "ดาวโจนส์พุ่งกว่า 100 จุด นักลงทุนซื้อหุ้น AI ขณะจับตา “เจนเซน หวง” ให้การสภาคองเกรส",
+   "link": "https://www.infoquest.co.th/2026/688357",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-01T15:03:44Z",
+   "summary": "ดัชนีดาวโจนส์พุ่งขึ้นกว่า 100 จุดในวันนี้ ขณะที่นักลงทุนกลับเข้าซื้อหุ้นกลุ่มที่เกี่ยวข้องกับปัญญาประดิษฐ์ (AI) หลังจากที่ตลาดหุ้นปรับตัวผันผวนในเดือนพ.ย. ณ เวลา 21.49 น.ตามเวลาไทย The post ดาวโจนส์พุ่งกว่า 100 จุด นักลงทุนซื้อหุ้น AI ขณะจ…",
+   "image": null,
+   "score": 10,
+   "categories": [
+    "tech_ai",
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "4d39ff80f7ca",
+   "title": "อินแกรม ไมโคร ชู ‘Solution Aggregator’ หนุนสร้างระบบนิเวศ AI ในไทย",
+   "link": "https://www.prachachat.net/tech/news-2105445",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-01T11:05:16Z",
+   "summary": "อินแกรม ไมโคร ประกาศวิสัยทัศน์ปี 2570 ชูบทบาท “Solution Aggregator” มุ่งเสริมสร้าง AI Ecosystem ในกลุ่มองค์กรไทย นายศุภกิจ ติยะวัชรพงศ์ กรรมการผู้จัดการ บริษัท อินแกรม ไมโคร (ประเทศไทย) จำกัด กล่าวว่า การที่องค์กรระดับโลกและในระดับภูมิภาคก…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/Ingram-Micro.png",
+   "score": 4,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "cc1d8c776c56",
+   "title": "ก.ล.ต. กล่าวโทษ ‘แคทรียา บีเวอร์’ ปมไม่รายงานซื้อ-ขายหุ้น BCP",
+   "link": "https://www.prachachat.net/finance/news-2105409",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-01T10:36:07Z",
+   "summary": "ก.ล.ต. กล่าวโทษ “แคทรียา บีเวอร์” ต่อ บก.ปอศ. กรณีไม่รายงานการได้มาและจำหน่ายหุ้น BCP ทั้งส่วนที่ถือครองโดยตรงและส่วนที่เป็นเจ้าของหุ้นที่แท้จริงผ่านบัญชีซื้อขายหลักทรัพย์ 11 บัญชี เมื่อสัดส่วนการถือหุ้นถึงหรือข้ามจุดทุก 5% ของสิทธิออกเสีย…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/05/Cover-photo-Logo-5.jpg",
+   "score": 4,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": [
+    "thai-market"
+   ]
+  },
+  {
+   "id": "4438e92f3890",
+   "title": "KGI สแกนนอนแบงก์รับ Roadmap ธปท. ปี’70 ชี้ BNPL กระทบจำกัด",
+   "link": "https://www.prachachat.net/finance/news-2105398",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-01T10:32:47Z",
+   "summary": "บล.เคจีไอ ประเมินผลกระทบกลุ่มนอนแบงก์ หลัง ธปท. เปิด Roadmap ปี 70 เร่งแก้หนี้ครัวเรือน เพิ่มโอกาส SMEs เข้าถึงสินเชื่อ พร้อมยกระดับการกำกับดูแล Non-Bank มองเกณฑ์คุมเข้ม BNPL กระทบหุ้นในกลุ่มจำกัด ขณะที่สินเชื่อจำนำทะเบียนยังไร้มาตรการเพิ่…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2025/07/12-1-Pay-off-debt.jpg",
+   "score": 7,
+   "categories": [
+    "monetary",
+    "bank_property"
+   ],
+   "signals": [],
+   "stories": [
+    "bot"
+   ]
+  },
+  {
+   "id": "a76636551371",
+   "title": "TTB ปิดดีลซื้อหุ้นคืน 3.5 หมื่นล้าน ครบเป้าเร็วกว่าแผน 2 ปี หนุนศักยภาพจ่ายปันผล",
+   "link": "https://www.prachachat.net/finance/news-2105401",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-01T10:29:21Z",
+   "summary": "ธนาคารทหารไทยธนชาต (TTB) แจ้งสิ้นสุดโครงการซื้อหุ้นคืนครั้งที่ 5 มูลค่า 14,000 ล้านบาท ดันยอดซื้อหุ้นคืนสะสมแตะ 15.81% ของหุ้นที่จำหน่ายได้แล้วทั้งหมด มูลค่ารวม 35,000 ล้านบาท บรรลุเป้าหมายเร็วกว่าแผน 2 ปี พร้อมประเมินอัตราส่วนเงินกองทุนรว…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/01/cover-2026-01-05T105229.137.jpg",
+   "score": 5,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "a23e9c4b7047",
+   "title": "สิงคโปร์สวนสหรัฐ ขึ้นภาษี 20% ไม่เป็นธรรม ลั่นไม่แลกกับความเป็นอยู่ประชาชน",
+   "link": "https://www.prachachat.net/world/news-2105112",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-01T10:26:26Z",
+   "summary": "ตามที่สหรัฐ เตรียมปรับขึ้นภาษีนำเข้าสินค้าจากสิงคโปร์สูงสุด 20% โดยอ้างเหตุผลเรื่องกำลังการผลิตส่วนเกิน ล่าสุดนายกรัฐมนตรีสิงคโปร์ออกมาแสดงความไม่เห็นด้วยกับมาตรการดังกล่าว โดยมองว่าเป็นการดำเนินการที่ไม่เป็นธรรมและไม่มีเหตุผลรองรับ ทั้งที…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/Screenshot-2026-12-01-142107.png",
+   "score": 4,
+   "categories": [],
+   "signals": [
+    "tariff"
+   ],
+   "stories": [
+    "trade-war"
+   ]
+  },
+  {
+   "id": "1e93f849ab1e",
+   "title": "ธอส. จัดสินเชื่อ G H BANK Credit Boost ดอกเบี้ยปีแรกเริ่ม 3.50% ดูแลผู้ประกอบการอสังหาฯ",
+   "link": "https://www.prachachat.net/finance/news-2105393",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-01T10:26:04Z",
+   "summary": "ธอส. ดูแลผู้ประกอบการอสังหาฯ จัดทำสินเชื่อ G H BANK Credit Boost ดอกเบี้ยปีแรกเริ่มต้นเพียง 3.50% ต่อปี ช่วยกระตุ้นการลงทุน ขับเคลื่อนเศรษฐกิจไทย ดร.มหัทธนะ อัมพรพิสิฏฐ์ กรรมการผู้จัดการธนาคารอาคารสงเคราะห์ (ธอส.) เปิดเผยว่า ธอส. ในฐานะสถา…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/Cover3-3.jpg",
+   "score": 11,
+   "categories": [
+    "bank_property",
+    "monetary"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "bc739d07d9d1",
+   "title": "ราคาทองวันนี้ (1 ธ.ค. 69) ปรับลง 100 บาท ทองรูปพรรณบาทละ 59,350 บาท",
+   "link": "https://www.prachachat.net/finance/news-2104671",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-01T10:25:00Z",
+   "summary": "อัพเดตล่าสุด 1 ธ.ค. 2569 เวลา 17.07 น. ราคาทองคำวันนี้ (1 ธ.ค. 69) ปรับลง 100 บาท เมื่อเทียบกับราคาปิดวานนี้ ทองรูปพรรณขายออกที่บาทละ 59,350 บาท อ้างอิงข้อมูลล่าสุดจากสมาคมค้าทองคำ ที่เผยแพร่ผ่านทางเว็บไซต์ เมื่อเวลา 17.07 น. ที่ผ่านมา ทอง…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/08/12-1gold.jpg",
+   "score": 5,
+   "categories": [
+    "gold"
+   ],
+   "signals": [],
+   "stories": [
+    "gold"
+   ]
+  },
+  {
+   "id": "77273f5ac30f",
+   "title": "ถอดวิสัยทัศน์ ‘CZ’ งาน CZ in Thailand ชี้โอกาสสินทรัพย์ดิจิทัล พลิกโจทย์การเงินไทยสู่เศรษฐกิจโลก",
+   "link": "https://www.prachachat.net/biz-movement/news-2105374",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-01T10:23:29Z",
+   "summary": "ท่ามกลางการเปลี่ยนแปลงของเทคโนโลยีทางการเงิน สินทรัพย์ดิจิทัลกำลังขยายบทบาทจากเครื่องมือเพื่อการลงทุน ไปสู่โครงสร้างพื้นฐานที่อาจเปลี่ยนแปลงระบบการชำระเงิน ตลาดทุน รวมถึงการเคลื่อนย้ายเงินทุนระหว่างประเทศ คำถามสำคัญจึงไม่ใช่เพียงประเทศไทยจ…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/1-Cover-5-scaled.jpg",
+   "score": 3,
+   "categories": [
+    "economy"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "a8799c290879",
+   "title": "ไทย–โอมาน ตั้ง TOITA ปั้นฐานผลิตส่งออกตะวันออกกลาง",
+   "link": "https://www.prachachat.net/economic/news-2105359",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-01T10:08:19Z",
+   "summary": "TOITA ปักหมุดเป็นสะพานเชื่อมธุรกิจไทย–โอมาน เปิดทางผู้ประกอบการเข้าถึงคู่ค้า นักลงทุน และเครือข่ายภาครัฐ ชี้โอมานมีศักยภาพเป็นฐานผลิตและกระจายสินค้าสู่ตลาด GCC แอฟริกาตะวันออก และอินเดีย รับโอกาสจาก Oman Vision 2040 ขณะที่การค้าสองประเทศปี…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/1AB80066C741C0631BF6B28EFA5D36064B140735-scaled.jpg",
+   "score": 7,
+   "categories": [
+    "trade_geo",
+    "economy"
+   ],
+   "signals": [],
+   "stories": [
+    "oil-mideast"
+   ]
+  },
+  {
+   "id": "a03026eb74df",
+   "title": "ก.ล.ต.คุมเข้มชอร์ตเซลล์-SBL สกัดยืมหุ้นซ้ำซ้อน ดีเดย์ 1 ม.ค. 70",
+   "link": "https://www.prachachat.net/finance/news-2105360",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-01T10:03:51Z",
+   "summary": "ก.ล.ต. ปรับเกณฑ์กำกับ Short Sell-Long Sell และธุรกรรมยืมและให้ยืมหลักทรัพย์ (SBL) เพิ่มความเข้มงวดระบบงานโบรกเกอร์ ตรวจสอบความพร้อมของหลักทรัพย์ก่อนส่งคำสั่งขาย ป้องกันการให้ยืมหุ้นเกินจำนวนที่มีอยู่จริงและการให้ยืมซ้ำซ้อน พร้อมติดตามธุรกร…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/stock-9.jpg",
+   "score": 4,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": [
+    "thai-market"
+   ]
+  },
+  {
+   "id": "f0dfb2fb0f56",
+   "title": "ตลท. เปิดเกมเชื่อมทุนโลก ปลดล็อกเศรษฐกิจไทย หนุนเป้าลงทุน 6.5 ล้านล้านบาทต่อปี",
+   "link": "https://www.prachachat.net/finance/news-2105347",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-01T09:53:24Z",
+   "summary": "ตลาดหลักทรัพย์ฯ กางยุทธศาสตร์ยกระดับตลาดทุนไทยสู่ Trusted Gateway เชื่อมเงินทุนกับธุรกิจศักยภาพ หนุนเป้าหมายเพิ่มสัดส่วนการลงทุนต่อ GDP จาก 23% เป็น 30% ภายในปี 2573 หรือกว่า 6.5 ล้านล้านบาทต่อปี เร่งเปิดทางอุตสาหกรรม New Economy เข้าระดมท…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/Cover-6.jpg",
+   "score": 5,
+   "categories": [
+    "economy"
+   ],
+   "signals": [],
+   "stories": [
+    "thai-market",
+    "thai-economy"
+   ]
+  },
+  {
+   "id": "f6d143b4d60a",
+   "title": "เอกนิติ ปักหมุดเศรษฐกิจไทย ดึงการลงทุน พาไทยไปโลก-พาโลกมาไทย มองผลระยะยาว",
+   "link": "https://www.prachachat.net/finance/news-2105341",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-01T09:48:29Z",
+   "summary": "เอกนิติ ปักหมุดเศรษฐกิจไทย ดึงการลงทุน พาไทยไปโลก-พาโลกมาไทย มองผลระยะยาว ชูยุทธศาสตร์ Made with Thailand ดัน Global Capital to Local Capacity ดร.เอกนิติ นิติทัณฑ์ประภาศ รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงการคลัง กล่าวปาฐกถาพิเศษ ‘Driv…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/Cover-5.jpg",
+   "score": 4,
+   "categories": [
+    "economy"
+   ],
+   "signals": [],
+   "stories": [
+    "thai-economy"
+   ]
+  },
+  {
+   "id": "8c5f944b3a69",
+   "title": "‘อังกฤษ’ จ่อปราบ ‘ตั๋วผี’ เก็งกำไรผิดกฎหมาย-ปรับแพลตฟอร์มขายต่อสูงสุด 10%",
+   "link": "https://www.prachachat.net/world/news-2105243",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-01T09:19:43Z",
+   "summary": "รัฐบาล ‘อังกฤษ’ เตรียมเร่งผลักดันร่างกฎหมายห้ามขายต่อบัตรคอนเสิร์ต ละครเวที และกีฬาเพื่อเก็งกำไร เข้าสู่การพิจารณาของรัฐสภาก่อนช่วงคริสต์มาสนี้ และคาดว่าจะมีผลบังคับใช้ในปีหน้า พุ่งเป้าเล่นงานแพลตฟอร์มขายตั๋วต่อชื่อดังอย่าง Viagogo, StubHu…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/pexels-ludvighedenborg-18447992-scaled.jpg",
+   "score": 4,
+   "categories": [
+    "earnings"
+   ],
+   "signals": [],
+   "stories": []
+  },
   {
    "id": "d65ca52e9ecf",
    "title": "ตลาดหุ้นเอเชียเปิดผสมผสาน จับตาเจนเซน หวง ให้ปากคำสภาคองเกรส",

@@ -50333,7 +50333,9 @@
   "news_link": "https://www.infoquest.co.th/2026/684204",
   "base_date": "2026-11-23",
   "r1": 2.23,
-  "x1": 2.69
+  "x1": 2.69,
+  "r5": 6.38,
+  "x5": 4.03
  },
  "oil_down|COP|2026-11-25": {
   "signal": "oil_down",
@@ -59071,7 +59073,9 @@
   "news_link": "https://www.infoquest.co.th/2026/684204",
   "base_date": "2026-11-23",
   "r1": 1.63,
-  "x1": 2.09
+  "x1": 2.09,
+  "r5": 3.55,
+  "x5": 1.2
  },
  "oil_down|CVX|2026-11-25": {
   "signal": "oil_down",
@@ -67809,7 +67813,9 @@
   "news_link": "https://www.infoquest.co.th/2026/684204",
   "base_date": "2026-11-23",
   "r1": -0.19,
-  "x1": 0.27
+  "x1": 0.27,
+  "r5": -1.61,
+  "x5": -3.97
  },
  "oil_down|DAL|2026-11-25": {
   "signal": "oil_down",
@@ -102773,7 +102779,9 @@
   "news_link": "https://www.infoquest.co.th/2026/684204",
   "base_date": "2026-11-23",
   "r1": -0.88,
-  "x1": -0.42
+  "x1": -0.42,
+  "r5": -1.51,
+  "x5": -3.87
  },
  "oil_down|UAL|2026-11-25": {
   "signal": "oil_down",
@@ -111511,7 +111519,9 @@
   "news_link": "https://www.infoquest.co.th/2026/684204",
   "base_date": "2026-11-23",
   "r1": 1.23,
-  "x1": 1.69
+  "x1": 1.69,
+  "r5": 3.59,
+  "x5": 1.24
  },
  "oil_down|XOM|2026-11-25": {
   "signal": "oil_down",
@@ -122204,6 +122214,19 @@
   "r1": -2.9,
   "x1": -5.04
  },
+ "oil_up|AAV|2026-12-01": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "AAV",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-01",
+  "news_title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex ร่วงกว่า 500 จุด กังวลเงินเฟ้อ หลังราคาน้ำมันพุ่ง",
+  "news_link": "https://www.infoquest.co.th/2026/688373",
+  "r1": 0.0,
+  "x1": 0.6,
+  "base_date": "2026-11-30"
+ },
  "oil_up|BCP|2020-10-06": {
   "signal": "oil_up",
   "signal_name": "น้ำมันขึ้น",
@@ -132882,6 +132905,19 @@
   "r1": 1.03,
   "x1": -1.11
  },
+ "oil_up|BCP|2026-12-01": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "BCP",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-01",
+  "news_title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex ร่วงกว่า 500 จุด กังวลเงินเฟ้อ หลังราคาน้ำมันพุ่ง",
+  "news_link": "https://www.infoquest.co.th/2026/688373",
+  "r1": 2.04,
+  "x1": 2.64,
+  "base_date": "2026-11-30"
+ },
  "oil_up|COP|2020-10-06": {
   "signal": "oil_up",
   "signal_name": "น้ำมันขึ้น",
@@ -143504,7 +143540,9 @@
   "news_link": "https://www.infoquest.co.th/2026/684914",
   "r1": 1.87,
   "x1": 2.37,
-  "base_date": "2026-11-23"
+  "base_date": "2026-11-23",
+  "r5": 6.38,
+  "x5": 4.03
  },
  "oil_up|COP|2026-11-26": {
   "signal": "oil_up",
@@ -143557,6 +143595,19 @@
   "base_date": "2026-11-27",
   "r1": 1.23,
   "x1": 0.58
+ },
+ "oil_up|COP|2026-12-01": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "COP",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-01",
+  "news_title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex ร่วงกว่า 500 จุด กังวลเงินเฟ้อ หลังราคาน้ำมันพุ่ง",
+  "news_link": "https://www.infoquest.co.th/2026/688373",
+  "r1": 1.55,
+  "x1": 0.69,
+  "base_date": "2026-11-30"
  },
  "oil_up|CVX|2020-10-06": {
   "signal": "oil_up",
@@ -154180,7 +154231,9 @@
   "news_link": "https://www.infoquest.co.th/2026/684914",
   "r1": 1.33,
   "x1": 1.83,
-  "base_date": "2026-11-23"
+  "base_date": "2026-11-23",
+  "r5": 3.55,
+  "x5": 1.2
  },
  "oil_up|CVX|2026-11-26": {
   "signal": "oil_up",
@@ -154233,6 +154286,19 @@
   "base_date": "2026-11-27",
   "r1": -0.22,
   "x1": -0.86
+ },
+ "oil_up|CVX|2026-12-01": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "CVX",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-01",
+  "news_title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex ร่วงกว่า 500 จุด กังวลเงินเฟ้อ หลังราคาน้ำมันพุ่ง",
+  "news_link": "https://www.infoquest.co.th/2026/688373",
+  "r1": 0.71,
+  "x1": -0.15,
+  "base_date": "2026-11-30"
  },
  "oil_up|DAL|2020-10-06": {
   "signal": "oil_up",
@@ -164856,7 +164922,9 @@
   "news_link": "https://www.infoquest.co.th/2026/684914",
   "r1": 0.21,
   "x1": 0.71,
-  "base_date": "2026-11-23"
+  "base_date": "2026-11-23",
+  "r5": -1.61,
+  "x5": -3.97
  },
  "oil_up|DAL|2026-11-26": {
   "signal": "oil_up",
@@ -164909,6 +164977,19 @@
   "base_date": "2026-11-27",
   "r1": -1.17,
   "x1": -1.81
+ },
+ "oil_up|DAL|2026-12-01": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "DAL",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-01",
+  "news_title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex ร่วงกว่า 500 จุด กังวลเงินเฟ้อ หลังราคาน้ำมันพุ่ง",
+  "news_link": "https://www.infoquest.co.th/2026/688373",
+  "r1": -1.01,
+  "x1": -1.87,
+  "base_date": "2026-11-30"
  },
  "oil_up|PTTEP|2020-10-06": {
   "signal": "oil_up",
@@ -175588,6 +175669,19 @@
   "r1": 1.38,
   "x1": -0.76
  },
+ "oil_up|PTTEP|2026-12-01": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "PTTEP",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-01",
+  "news_title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex ร่วงกว่า 500 จุด กังวลเงินเฟ้อ หลังราคาน้ำมันพุ่ง",
+  "news_link": "https://www.infoquest.co.th/2026/688373",
+  "r1": -2.39,
+  "x1": -1.79,
+  "base_date": "2026-11-30"
+ },
  "oil_up|PTT|2020-10-06": {
   "signal": "oil_up",
   "signal_name": "น้ำมันขึ้น",
@@ -186265,6 +186359,19 @@
   "base_date": "2026-11-27",
   "r1": 0.8,
   "x1": -1.34
+ },
+ "oil_up|PTT|2026-12-01": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "PTT",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-01",
+  "news_title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex ร่วงกว่า 500 จุด กังวลเงินเฟ้อ หลังราคาน้ำมันพุ่ง",
+  "news_link": "https://www.infoquest.co.th/2026/688373",
+  "r1": -0.26,
+  "x1": 0.34,
+  "base_date": "2026-11-30"
  },
  "oil_up|TOP|2020-10-06": {
   "signal": "oil_up",
@@ -196944,6 +197051,19 @@
   "r1": 4.48,
   "x1": 2.34
  },
+ "oil_up|TOP|2026-12-01": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "TOP",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-01",
+  "news_title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex ร่วงกว่า 500 จุด กังวลเงินเฟ้อ หลังราคาน้ำมันพุ่ง",
+  "news_link": "https://www.infoquest.co.th/2026/688373",
+  "r1": -0.86,
+  "x1": -0.26,
+  "base_date": "2026-11-30"
+ },
  "oil_up|UAL|2020-10-06": {
   "signal": "oil_up",
   "signal_name": "น้ำมันขึ้น",
@@ -207566,7 +207686,9 @@
   "news_link": "https://www.infoquest.co.th/2026/684914",
   "r1": -0.84,
   "x1": -0.34,
-  "base_date": "2026-11-23"
+  "base_date": "2026-11-23",
+  "r5": -1.51,
+  "x5": -3.87
  },
  "oil_up|UAL|2026-11-26": {
   "signal": "oil_up",
@@ -207619,6 +207741,19 @@
   "base_date": "2026-11-27",
   "r1": -1.2,
   "x1": -1.85
+ },
+ "oil_up|UAL|2026-12-01": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "UAL",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-01",
+  "news_title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex ร่วงกว่า 500 จุด กังวลเงินเฟ้อ หลังราคาน้ำมันพุ่ง",
+  "news_link": "https://www.infoquest.co.th/2026/688373",
+  "r1": 0.26,
+  "x1": -0.6,
+  "base_date": "2026-11-30"
  },
  "oil_up|XOM|2020-10-06": {
   "signal": "oil_up",
@@ -218242,7 +218377,9 @@
   "news_link": "https://www.infoquest.co.th/2026/684914",
   "r1": 0.96,
   "x1": 1.45,
-  "base_date": "2026-11-23"
+  "base_date": "2026-11-23",
+  "r5": 3.59,
+  "x5": 1.24
  },
  "oil_up|XOM|2026-11-26": {
   "signal": "oil_up",
@@ -218295,6 +218432,19 @@
   "base_date": "2026-11-27",
   "r1": 0.82,
   "x1": 0.18
+ },
+ "oil_up|XOM|2026-12-01": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "XOM",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-01",
+  "news_title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex ร่วงกว่า 500 จุด กังวลเงินเฟ้อ หลังราคาน้ำมันพุ่ง",
+  "news_link": "https://www.infoquest.co.th/2026/688373",
+  "r1": 0.64,
+  "x1": -0.21,
+  "base_date": "2026-11-30"
  },
  "rate_cut|BAC|2020-10-21": {
   "signal": "rate_cut",
@@ -289452,7 +289602,9 @@
   "news_link": "https://www.infoquest.co.th/2026/684211",
   "r1": 0.84,
   "x1": 1.3,
-  "base_date": "2026-11-23"
+  "base_date": "2026-11-23",
+  "r5": 1.5,
+  "x5": -0.86
  },
  "rate_hike|BAC|2026-11-25": {
   "signal": "rate_hike",
@@ -289502,7 +289654,9 @@
   "date": "2026-12-01",
   "news_title": "ภาวะตลาดหุ้นฮ่องกง: ฮั่งเส็งเปิดลบ 261.48 จุด จากแรงขายทำกำไร-กังวลเฟดขึ้นดอกเบี้ย",
   "news_link": "https://www.infoquest.co.th/2026/687715",
-  "base_date": "2026-11-30"
+  "base_date": "2026-11-30",
+  "r1": 0.45,
+  "x1": -0.4
  },
  "rate_hike|BBL|2020-10-05": {
   "signal": "rate_hike",
@@ -323982,7 +324136,9 @@
   "news_link": "https://www.infoquest.co.th/2026/684211",
   "r1": 0.37,
   "x1": 0.83,
-  "base_date": "2026-11-23"
+  "base_date": "2026-11-23",
+  "r5": 2.83,
+  "x5": 0.48
  },
  "rate_hike|JPM|2026-11-25": {
   "signal": "rate_hike",
@@ -324032,7 +324188,9 @@
   "date": "2026-12-01",
   "news_title": "ภาวะตลาดหุ้นฮ่องกง: ฮั่งเส็งเปิดลบ 261.48 จุด จากแรงขายทำกำไร-กังวลเฟดขึ้นดอกเบี้ย",
   "news_link": "https://www.infoquest.co.th/2026/687715",
-  "base_date": "2026-11-30"
+  "base_date": "2026-11-30",
+  "r1": 1.03,
+  "x1": 0.18
  },
  "rate_hike|KBANK|2020-10-05": {
   "signal": "rate_hike",
@@ -349878,7 +350036,9 @@
   "news_link": "https://www.infoquest.co.th/2026/684211",
   "r1": 0.41,
   "x1": 0.87,
-  "base_date": "2026-11-23"
+  "base_date": "2026-11-23",
+  "r5": -3.25,
+  "x5": -5.6
  },
  "rate_hike|MSFT|2026-11-25": {
   "signal": "rate_hike",
@@ -349928,7 +350088,9 @@
   "date": "2026-12-01",
   "news_title": "ภาวะตลาดหุ้นฮ่องกง: ฮั่งเส็งเปิดลบ 261.48 จุด จากแรงขายทำกำไร-กังวลเฟดขึ้นดอกเบี้ย",
   "news_link": "https://www.infoquest.co.th/2026/687715",
-  "base_date": "2026-11-30"
+  "base_date": "2026-11-30",
+  "r1": -2.2,
+  "x1": -3.05
  },
  "rate_hike|NVDA|2020-10-05": {
   "signal": "rate_hike",
@@ -358506,7 +358668,9 @@
   "news_link": "https://www.infoquest.co.th/2026/684211",
   "r1": -5.3,
   "x1": -4.84,
-  "base_date": "2026-11-23"
+  "base_date": "2026-11-23",
+  "r5": -5.38,
+  "x5": -7.73
  },
  "rate_hike|NVDA|2026-11-25": {
   "signal": "rate_hike",
@@ -358556,7 +358720,9 @@
   "date": "2026-12-01",
   "news_title": "ภาวะตลาดหุ้นฮ่องกง: ฮั่งเส็งเปิดลบ 261.48 จุด จากแรงขายทำกำไร-กังวลเฟดขึ้นดอกเบี้ย",
   "news_link": "https://www.infoquest.co.th/2026/687715",
-  "base_date": "2026-11-30"
+  "base_date": "2026-11-30",
+  "r1": 2.37,
+  "x1": 1.52
  },
  "rate_hike|SCB|2020-10-05": {
   "signal": "rate_hike",
@@ -380031,6 +380197,19 @@
   "r1": -1.27,
   "x1": -1.91
  },
+ "tariff|AAPL|2026-12-01": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "AAPL",
+  "market": "US",
+  "effect": "watch",
+  "date": "2026-12-01",
+  "news_title": "สิงคโปร์สวนสหรัฐ ขึ้นภาษี 20% ไม่เป็นธรรม ลั่นไม่แลกกับความเป็นอยู่ประชาชน",
+  "news_link": "https://www.prachachat.net/world/news-2105112",
+  "r1": -0.92,
+  "x1": -1.78,
+  "base_date": "2026-11-30"
+ },
  "tariff|CPF|2020-12-31": {
   "signal": "tariff",
   "signal_name": "ภาษีนำเข้า/สงครามการค้า",
@@ -393983,6 +394162,19 @@
   "base_date": "2026-11-27",
   "r1": 6.49,
   "x1": 4.35
+ },
+ "tariff|CPF|2026-12-01": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "CPF",
+  "market": "SET",
+  "effect": "watch",
+  "date": "2026-12-01",
+  "news_title": "สิงคโปร์สวนสหรัฐ ขึ้นภาษี 20% ไม่เป็นธรรม ลั่นไม่แลกกับความเป็นอยู่ประชาชน",
+  "news_link": "https://www.prachachat.net/world/news-2105112",
+  "r1": -4.63,
+  "x1": -4.03,
+  "base_date": "2026-11-30"
  },
  "tariff|DELTA|2020-12-31": {
   "signal": "tariff",
@@ -407937,6 +408129,19 @@
   "r1": 2.23,
   "x1": 0.09
  },
+ "tariff|DELTA|2026-12-01": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "DELTA",
+  "market": "SET",
+  "effect": "watch",
+  "date": "2026-12-01",
+  "news_title": "สิงคโปร์สวนสหรัฐ ขึ้นภาษี 20% ไม่เป็นธรรม ลั่นไม่แลกกับความเป็นอยู่ประชาชน",
+  "news_link": "https://www.prachachat.net/world/news-2105112",
+  "r1": -0.55,
+  "x1": 0.05,
+  "base_date": "2026-11-30"
+ },
  "tariff|HANA|2020-12-31": {
   "signal": "tariff",
   "signal_name": "ภาษีนำเข้า/สงครามการค้า",
@@ -421889,6 +422094,19 @@
   "base_date": "2026-11-27",
   "r1": 2.42,
   "x1": 0.28
+ },
+ "tariff|HANA|2026-12-01": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "HANA",
+  "market": "SET",
+  "effect": "watch",
+  "date": "2026-12-01",
+  "news_title": "สิงคโปร์สวนสหรัฐ ขึ้นภาษี 20% ไม่เป็นธรรม ลั่นไม่แลกกับความเป็นอยู่ประชาชน",
+  "news_link": "https://www.prachachat.net/world/news-2105112",
+  "r1": 1.29,
+  "x1": 1.89,
+  "base_date": "2026-11-30"
  },
  "tariff|KCE|2020-12-31": {
   "signal": "tariff",
@@ -435843,6 +436061,19 @@
   "r1": 1.8,
   "x1": -0.34
  },
+ "tariff|KCE|2026-12-01": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "KCE",
+  "market": "SET",
+  "effect": "watch",
+  "date": "2026-12-01",
+  "news_title": "สิงคโปร์สวนสหรัฐ ขึ้นภาษี 20% ไม่เป็นธรรม ลั่นไม่แลกกับความเป็นอยู่ประชาชน",
+  "news_link": "https://www.prachachat.net/world/news-2105112",
+  "r1": 3.54,
+  "x1": 4.14,
+  "base_date": "2026-11-30"
+ },
  "tariff|TSM|2020-12-31": {
   "signal": "tariff",
   "signal_name": "ภาษีนำเข้า/สงครามการค้า",
@@ -449794,6 +450025,19 @@
   "base_date": "2026-11-27",
   "r1": 3.4,
   "x1": 2.76
+ },
+ "tariff|TSM|2026-12-01": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "TSM",
+  "market": "US",
+  "effect": "watch",
+  "date": "2026-12-01",
+  "news_title": "สิงคโปร์สวนสหรัฐ ขึ้นภาษี 20% ไม่เป็นธรรม ลั่นไม่แลกกับความเป็นอยู่ประชาชน",
+  "news_link": "https://www.prachachat.net/world/news-2105112",
+  "r1": 3.71,
+  "x1": 2.86,
+  "base_date": "2026-11-30"
  },
  "tariff|TU|2020-12-31": {
   "signal": "tariff",
@@ -463748,6 +463992,19 @@
   "r1": 2.71,
   "x1": 0.57
  },
+ "tariff|TU|2026-12-01": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "TU",
+  "market": "SET",
+  "effect": "watch",
+  "date": "2026-12-01",
+  "news_title": "สิงคโปร์สวนสหรัฐ ขึ้นภาษี 20% ไม่เป็นธรรม ลั่นไม่แลกกับความเป็นอยู่ประชาชน",
+  "news_link": "https://www.prachachat.net/world/news-2105112",
+  "r1": 0.0,
+  "x1": 0.6,
+  "base_date": "2026-11-30"
+ },
  "tech_rally|AMD|2021-02-25": {
   "signal": "tech_rally",
   "signal_name": "หุ้นเทคโนโลยี/ชิปพุ่ง",
@@ -466838,7 +467095,9 @@
   "backfill": true,
   "r1": -8.86,
   "x1": -8.36,
-  "base_date": "2026-11-23"
+  "base_date": "2026-11-23",
+  "r5": 2.14,
+  "x5": -0.21
  },
  "tech_rally|AMD|2026-11-28": {
   "signal": "tech_rally",
@@ -479264,7 +479523,9 @@
   "backfill": true,
   "r1": -5.86,
   "x1": -5.36,
-  "base_date": "2026-11-23"
+  "base_date": "2026-11-23",
+  "r5": -5.38,
+  "x5": -7.73
  },
  "tech_rally|NVDA|2026-11-28": {
   "signal": "tech_rally",
@@ -482369,7 +482630,9 @@
   "backfill": true,
   "r1": -3.96,
   "x1": -3.46,
-  "base_date": "2026-11-23"
+  "base_date": "2026-11-23",
+  "r5": 4.22,
+  "x5": 1.86
  },
  "tech_rally|TSM|2026-11-28": {
   "signal": "tech_rally",
