@@ -7270,6 +7270,19 @@
   "r1": -0.38,
   "x1": -2.52
  },
+ "gold_up|AURA|2026-12-02": {
+  "signal": "gold_up",
+  "signal_name": "ทองคำขึ้น",
+  "ticker": "AURA",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-02",
+  "news_title": "ราคาทองดีดตัว แต่ดอลล์แข็ง,เก็งเฟดขึ้นดอกเบี้ย เป็นปัจจัยจำกัดช่วงบวก",
+  "news_link": "https://www.infoquest.co.th/2026/689029",
+  "r1": 0.39,
+  "x1": 0.79,
+  "base_date": "2026-12-01"
+ },
  "gold_up|GLD|2020-12-29": {
   "signal": "gold_up",
   "signal_name": "ทองคำขึ้น",
@@ -15702,6 +15715,19 @@
   "r1": -0.67,
   "x1": -1.32
  },
+ "gold_up|GLD|2026-12-02": {
+  "signal": "gold_up",
+  "signal_name": "ทองคำขึ้น",
+  "ticker": "GLD",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-02",
+  "news_title": "ราคาทองดีดตัว แต่ดอลล์แข็ง,เก็งเฟดขึ้นดอกเบี้ย เป็นปัจจัยจำกัดช่วงบวก",
+  "news_link": "https://www.infoquest.co.th/2026/689029",
+  "r1": 1.09,
+  "x1": 1.07,
+  "base_date": "2026-12-01"
+ },
  "gold_up|NEM|2020-12-29": {
   "signal": "gold_up",
   "signal_name": "ทองคำขึ้น",
@@ -24133,6 +24159,19 @@
   "base_date": "2026-11-27",
   "r1": -1.23,
   "x1": -1.87
+ },
+ "gold_up|NEM|2026-12-02": {
+  "signal": "gold_up",
+  "signal_name": "ทองคำขึ้น",
+  "ticker": "NEM",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-02",
+  "news_title": "ราคาทองดีดตัว แต่ดอลล์แข็ง,เก็งเฟดขึ้นดอกเบี้ย เป็นปัจจัยจำกัดช่วงบวก",
+  "news_link": "https://www.infoquest.co.th/2026/689029",
+  "r1": 1.94,
+  "x1": 1.92,
+  "base_date": "2026-12-01"
  },
  "oil_down|AAV|2020-10-02": {
   "signal": "oil_down",
@@ -50356,7 +50395,9 @@
   "news_link": "https://www.infoquest.co.th/2026/685197",
   "base_date": "2026-11-24",
   "r1": 0.46,
-  "x1": 3.27
+  "x1": 3.27,
+  "r5": 5.57,
+  "x5": 2.73
  },
  "oil_down|CVX|2020-10-02": {
   "signal": "oil_down",
@@ -59096,7 +59137,9 @@
   "news_link": "https://www.infoquest.co.th/2026/685197",
   "base_date": "2026-11-24",
   "r1": 0.67,
-  "x1": 3.48
+  "x1": 3.48,
+  "r5": 4.05,
+  "x5": 1.2
  },
  "oil_down|DAL|2020-10-02": {
   "signal": "oil_down",
@@ -67836,7 +67879,9 @@
   "news_link": "https://www.infoquest.co.th/2026/685197",
   "base_date": "2026-11-24",
   "r1": -4.94,
-  "x1": -2.13
+  "x1": -2.13,
+  "r5": -1.98,
+  "x5": -4.83
  },
  "oil_down|PTTEP|2020-10-02": {
   "signal": "oil_down",
@@ -102802,7 +102847,9 @@
   "news_link": "https://www.infoquest.co.th/2026/685197",
   "base_date": "2026-11-24",
   "r1": -5.61,
-  "x1": -2.8
+  "x1": -2.8,
+  "r5": -1.23,
+  "x5": -4.08
  },
  "oil_down|XOM|2020-10-02": {
   "signal": "oil_down",
@@ -111542,7 +111589,9 @@
   "news_link": "https://www.infoquest.co.th/2026/685197",
   "base_date": "2026-11-24",
   "r1": 0.47,
-  "x1": 3.28
+  "x1": 3.28,
+  "r5": 3.92,
+  "x5": 1.08
  },
  "oil_up|AAV|2020-10-06": {
   "signal": "oil_up",
@@ -122237,6 +122286,19 @@
   "x1": 0.6,
   "base_date": "2026-11-30"
  },
+ "oil_up|AAV|2026-12-02": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "AAV",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-02",
+  "news_title": "ราคาน้ำมันโลกดีดตัว กังวลเรือบรรทุกน้ำมันถูกโจมตีในช่องแคบฮอร์มุซ",
+  "news_link": "https://www.infoquest.co.th/2026/689025",
+  "r1": -7.46,
+  "x1": -7.06,
+  "base_date": "2026-12-01"
+ },
  "oil_up|BCP|2020-10-06": {
   "signal": "oil_up",
   "signal_name": "น้ำมันขึ้น",
@@ -132930,6 +132992,19 @@
   "x1": 2.64,
   "base_date": "2026-11-30"
  },
+ "oil_up|BCP|2026-12-02": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "BCP",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-02",
+  "news_title": "ราคาน้ำมันโลกดีดตัว กังวลเรือบรรทุกน้ำมันถูกโจมตีในช่องแคบฮอร์มุซ",
+  "news_link": "https://www.infoquest.co.th/2026/689025",
+  "r1": -1.25,
+  "x1": -0.85,
+  "base_date": "2026-12-01"
+ },
  "oil_up|COP|2020-10-06": {
   "signal": "oil_up",
   "signal_name": "น้ำมันขึ้น",
@@ -143620,6 +143695,19 @@
   "r1": 1.55,
   "x1": 0.69,
   "base_date": "2026-11-30"
+ },
+ "oil_up|COP|2026-12-02": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "COP",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-02",
+  "news_title": "ราคาน้ำมันโลกดีดตัว กังวลเรือบรรทุกน้ำมันถูกโจมตีในช่องแคบฮอร์มุซ",
+  "news_link": "https://www.infoquest.co.th/2026/689025",
+  "r1": 1.53,
+  "x1": 1.51,
+  "base_date": "2026-12-01"
  },
  "oil_up|CVX|2020-10-06": {
   "signal": "oil_up",
@@ -154312,6 +154400,19 @@
   "x1": -0.15,
   "base_date": "2026-11-30"
  },
+ "oil_up|CVX|2026-12-02": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "CVX",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-02",
+  "news_title": "ราคาน้ำมันโลกดีดตัว กังวลเรือบรรทุกน้ำมันถูกโจมตีในช่องแคบฮอร์มุซ",
+  "news_link": "https://www.infoquest.co.th/2026/689025",
+  "r1": 1.67,
+  "x1": 1.65,
+  "base_date": "2026-12-01"
+ },
  "oil_up|DAL|2020-10-06": {
   "signal": "oil_up",
   "signal_name": "น้ำมันขึ้น",
@@ -165002,6 +165103,19 @@
   "r1": -1.01,
   "x1": -1.87,
   "base_date": "2026-11-30"
+ },
+ "oil_up|DAL|2026-12-02": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "DAL",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-02",
+  "news_title": "ราคาน้ำมันโลกดีดตัว กังวลเรือบรรทุกน้ำมันถูกโจมตีในช่องแคบฮอร์มุซ",
+  "news_link": "https://www.infoquest.co.th/2026/689025",
+  "r1": -0.49,
+  "x1": -0.51,
+  "base_date": "2026-12-01"
  },
  "oil_up|PTTEP|2020-10-06": {
   "signal": "oil_up",
@@ -175696,6 +175810,19 @@
   "x1": -1.79,
   "base_date": "2026-11-30"
  },
+ "oil_up|PTTEP|2026-12-02": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "PTTEP",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-02",
+  "news_title": "ราคาน้ำมันโลกดีดตัว กังวลเรือบรรทุกน้ำมันถูกโจมตีในช่องแคบฮอร์มุซ",
+  "news_link": "https://www.infoquest.co.th/2026/689025",
+  "r1": 1.04,
+  "x1": 1.44,
+  "base_date": "2026-12-01"
+ },
  "oil_up|PTT|2020-10-06": {
   "signal": "oil_up",
   "signal_name": "น้ำมันขึ้น",
@@ -186388,6 +186515,19 @@
   "r1": -0.26,
   "x1": 0.34,
   "base_date": "2026-11-30"
+ },
+ "oil_up|PTT|2026-12-02": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "PTT",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-02",
+  "news_title": "ราคาน้ำมันโลกดีดตัว กังวลเรือบรรทุกน้ำมันถูกโจมตีในช่องแคบฮอร์มุซ",
+  "news_link": "https://www.infoquest.co.th/2026/689025",
+  "r1": 0.0,
+  "x1": 0.4,
+  "base_date": "2026-12-01"
  },
  "oil_up|TOP|2020-10-06": {
   "signal": "oil_up",
@@ -197082,6 +197222,19 @@
   "x1": -0.26,
   "base_date": "2026-11-30"
  },
+ "oil_up|TOP|2026-12-02": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "TOP",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-02",
+  "news_title": "ราคาน้ำมันโลกดีดตัว กังวลเรือบรรทุกน้ำมันถูกโจมตีในช่องแคบฮอร์มุซ",
+  "news_link": "https://www.infoquest.co.th/2026/689025",
+  "r1": 0.43,
+  "x1": 0.83,
+  "base_date": "2026-12-01"
+ },
  "oil_up|UAL|2020-10-06": {
   "signal": "oil_up",
   "signal_name": "น้ำมันขึ้น",
@@ -207773,6 +207926,19 @@
   "x1": -0.6,
   "base_date": "2026-11-30"
  },
+ "oil_up|UAL|2026-12-02": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "UAL",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-02",
+  "news_title": "ราคาน้ำมันโลกดีดตัว กังวลเรือบรรทุกน้ำมันถูกโจมตีในช่องแคบฮอร์มุซ",
+  "news_link": "https://www.infoquest.co.th/2026/689025",
+  "r1": -0.66,
+  "x1": -0.69,
+  "base_date": "2026-12-01"
+ },
  "oil_up|XOM|2020-10-06": {
   "signal": "oil_up",
   "signal_name": "น้ำมันขึ้น",
@@ -218463,6 +218629,19 @@
   "r1": 0.64,
   "x1": -0.21,
   "base_date": "2026-11-30"
+ },
+ "oil_up|XOM|2026-12-02": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "XOM",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-02",
+  "news_title": "ราคาน้ำมันโลกดีดตัว กังวลเรือบรรทุกน้ำมันถูกโจมตีในช่องแคบฮอร์มุซ",
+  "news_link": "https://www.infoquest.co.th/2026/689025",
+  "r1": 1.44,
+  "x1": 1.41,
+  "base_date": "2026-12-01"
  },
  "rate_cut|BAC|2020-10-21": {
   "signal": "rate_cut",
@@ -289635,7 +289814,9 @@
   "news_link": "https://www.prachachat.net/finance/news-2101795",
   "base_date": "2026-11-24",
   "r1": -2.21,
-  "x1": 0.6
+  "x1": 0.6,
+  "r5": 1.15,
+  "x5": -1.69
  },
  "rate_hike|BAC|2026-11-26": {
   "signal": "rate_hike",
@@ -289675,6 +289856,19 @@
   "base_date": "2026-11-30",
   "r1": 0.45,
   "x1": -0.4
+ },
+ "rate_hike|BAC|2026-12-02": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "BAC",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-02",
+  "news_title": "ราคาทองดีดตัว แต่ดอลล์แข็ง,เก็งเฟดขึ้นดอกเบี้ย เป็นปัจจัยจำกัดช่วงบวก",
+  "news_link": "https://www.infoquest.co.th/2026/689029",
+  "r1": 0.86,
+  "x1": 0.84,
+  "base_date": "2026-12-01"
  },
  "rate_hike|BBL|2020-10-05": {
   "signal": "rate_hike",
@@ -298312,6 +298506,19 @@
   "r1": 0.0,
   "x1": 0.6
  },
+ "rate_hike|BBL|2026-12-02": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "BBL",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-02",
+  "news_title": "ราคาทองดีดตัว แต่ดอลล์แข็ง,เก็งเฟดขึ้นดอกเบี้ย เป็นปัจจัยจำกัดช่วงบวก",
+  "news_link": "https://www.infoquest.co.th/2026/689029",
+  "r1": -1.64,
+  "x1": -1.24,
+  "base_date": "2026-12-01"
+ },
  "rate_hike|CPN|2020-10-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -306947,6 +307154,19 @@
   "base_date": "2026-11-30",
   "r1": -1.89,
   "x1": -1.29
+ },
+ "rate_hike|CPN|2026-12-02": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "CPN",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-02",
+  "news_title": "ราคาทองดีดตัว แต่ดอลล์แข็ง,เก็งเฟดขึ้นดอกเบี้ย เป็นปัจจัยจำกัดช่วงบวก",
+  "news_link": "https://www.infoquest.co.th/2026/689029",
+  "r1": 0.0,
+  "x1": 0.4,
+  "base_date": "2026-12-01"
  },
  "rate_hike|DELTA|2020-10-05": {
   "signal": "rate_hike",
@@ -315584,6 +315804,19 @@
   "r1": -0.55,
   "x1": 0.05
  },
+ "rate_hike|DELTA|2026-12-02": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "DELTA",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-02",
+  "news_title": "ราคาทองดีดตัว แต่ดอลล์แข็ง,เก็งเฟดขึ้นดอกเบี้ย เป็นปัจจัยจำกัดช่วงบวก",
+  "news_link": "https://www.infoquest.co.th/2026/689029",
+  "r1": -1.96,
+  "x1": -1.56,
+  "base_date": "2026-12-01"
+ },
  "rate_hike|JPM|2020-10-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -324175,7 +324408,9 @@
   "news_link": "https://www.prachachat.net/finance/news-2101795",
   "base_date": "2026-11-24",
   "r1": -2.02,
-  "x1": 0.8
+  "x1": 0.8,
+  "r5": 3.32,
+  "x5": 0.47
  },
  "rate_hike|JPM|2026-11-26": {
   "signal": "rate_hike",
@@ -324215,6 +324450,19 @@
   "base_date": "2026-11-30",
   "r1": 1.03,
   "x1": 0.18
+ },
+ "rate_hike|JPM|2026-12-02": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "JPM",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-02",
+  "news_title": "ราคาทองดีดตัว แต่ดอลล์แข็ง,เก็งเฟดขึ้นดอกเบี้ย เป็นปัจจัยจำกัดช่วงบวก",
+  "news_link": "https://www.infoquest.co.th/2026/689029",
+  "r1": 1.08,
+  "x1": 1.06,
+  "base_date": "2026-12-01"
  },
  "rate_hike|KBANK|2020-10-05": {
   "signal": "rate_hike",
@@ -332852,6 +333100,19 @@
   "r1": -0.39,
   "x1": 0.21
  },
+ "rate_hike|KBANK|2026-12-02": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "KBANK",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-02",
+  "news_title": "ราคาทองดีดตัว แต่ดอลล์แข็ง,เก็งเฟดขึ้นดอกเบี้ย เป็นปัจจัยจำกัดช่วงบวก",
+  "news_link": "https://www.infoquest.co.th/2026/689029",
+  "r1": -1.19,
+  "x1": -0.78,
+  "base_date": "2026-12-01"
+ },
  "rate_hike|LH|2020-10-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -341488,6 +341749,19 @@
   "r1": -0.57,
   "x1": 0.03
  },
+ "rate_hike|LH|2026-12-02": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "LH",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-02",
+  "news_title": "ราคาทองดีดตัว แต่ดอลล์แข็ง,เก็งเฟดขึ้นดอกเบี้ย เป็นปัจจัยจำกัดช่วงบวก",
+  "news_link": "https://www.infoquest.co.th/2026/689029",
+  "r1": 1.14,
+  "x1": 1.54,
+  "base_date": "2026-12-01"
+ },
  "rate_hike|MSFT|2020-10-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -350079,7 +350353,9 @@
   "news_link": "https://www.prachachat.net/finance/news-2101795",
   "base_date": "2026-11-24",
   "r1": -3.37,
-  "x1": -0.56
+  "x1": -0.56,
+  "r5": -4.77,
+  "x5": -7.61
  },
  "rate_hike|MSFT|2026-11-26": {
   "signal": "rate_hike",
@@ -350119,6 +350395,19 @@
   "base_date": "2026-11-30",
   "r1": -2.2,
   "x1": -3.05
+ },
+ "rate_hike|MSFT|2026-12-02": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "MSFT",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-02",
+  "news_title": "ราคาทองดีดตัว แต่ดอลล์แข็ง,เก็งเฟดขึ้นดอกเบี้ย เป็นปัจจัยจำกัดช่วงบวก",
+  "news_link": "https://www.infoquest.co.th/2026/689029",
+  "r1": -0.63,
+  "x1": -0.65,
+  "base_date": "2026-12-01"
  },
  "rate_hike|NVDA|2020-10-05": {
   "signal": "rate_hike",
@@ -358711,7 +359000,9 @@
   "news_link": "https://www.prachachat.net/finance/news-2101795",
   "base_date": "2026-11-24",
   "r1": -8.48,
-  "x1": -5.67
+  "x1": -5.67,
+  "r5": -2.75,
+  "x5": -5.6
  },
  "rate_hike|NVDA|2026-11-26": {
   "signal": "rate_hike",
@@ -358751,6 +359042,19 @@
   "base_date": "2026-11-30",
   "r1": 2.37,
   "x1": 1.52
+ },
+ "rate_hike|NVDA|2026-12-02": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "NVDA",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-02",
+  "news_title": "ราคาทองดีดตัว แต่ดอลล์แข็ง,เก็งเฟดขึ้นดอกเบี้ย เป็นปัจจัยจำกัดช่วงบวก",
+  "news_link": "https://www.infoquest.co.th/2026/689029",
+  "r1": -3.56,
+  "x1": -3.58,
+  "base_date": "2026-12-01"
  },
  "rate_hike|SCB|2020-10-05": {
   "signal": "rate_hike",
@@ -366274,6 +366578,19 @@
   "base_date": "2026-11-30",
   "r1": -0.64,
   "x1": -0.04
+ },
+ "rate_hike|SCB|2026-12-02": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "SCB",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-02",
+  "news_title": "ราคาทองดีดตัว แต่ดอลล์แข็ง,เก็งเฟดขึ้นดอกเบี้ย เป็นปัจจัยจำกัดช่วงบวก",
+  "news_link": "https://www.infoquest.co.th/2026/689029",
+  "r1": -0.96,
+  "x1": -0.56,
+  "base_date": "2026-12-01"
  },
  "tariff|AAPL|2020-12-31": {
   "signal": "tariff",
@@ -380212,7 +380529,9 @@
   "news_link": "https://www.infoquest.co.th/2026/685536",
   "r1": -2.27,
   "x1": 0.37,
-  "base_date": "2026-11-24"
+  "base_date": "2026-11-24",
+  "r5": -0.81,
+  "x5": -3.66
  },
  "tariff|AAPL|2026-11-28": {
   "signal": "tariff",
@@ -380239,6 +380558,19 @@
   "r1": -0.92,
   "x1": -1.78,
   "base_date": "2026-11-30"
+ },
+ "tariff|AAPL|2026-12-02": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "AAPL",
+  "market": "US",
+  "effect": "watch",
+  "date": "2026-12-02",
+  "news_title": "“ทรัมป์” ร่ายยาว ชูอานิสงส์มาตรการภาษีศุลกากร หนุนการผลิต, จ้างงานในสหรัฐ",
+  "news_link": "https://www.infoquest.co.th/2026/689009",
+  "r1": 0.0,
+  "x1": -0.02,
+  "base_date": "2026-12-01"
  },
  "tariff|CPF|2020-12-31": {
   "signal": "tariff",
@@ -394206,6 +394538,19 @@
   "x1": -4.03,
   "base_date": "2026-11-30"
  },
+ "tariff|CPF|2026-12-02": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "CPF",
+  "market": "SET",
+  "effect": "watch",
+  "date": "2026-12-02",
+  "news_title": "“ทรัมป์” ร่ายยาว ชูอานิสงส์มาตรการภาษีศุลกากร หนุนการผลิต, จ้างงานในสหรัฐ",
+  "news_link": "https://www.infoquest.co.th/2026/689009",
+  "r1": -0.77,
+  "x1": -0.36,
+  "base_date": "2026-12-01"
+ },
  "tariff|DELTA|2020-12-31": {
   "signal": "tariff",
   "signal_name": "ภาษีนำเข้า/สงครามการค้า",
@@ -408171,6 +408516,19 @@
   "r1": -0.55,
   "x1": 0.05,
   "base_date": "2026-11-30"
+ },
+ "tariff|DELTA|2026-12-02": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "DELTA",
+  "market": "SET",
+  "effect": "watch",
+  "date": "2026-12-02",
+  "news_title": "“ทรัมป์” ร่ายยาว ชูอานิสงส์มาตรการภาษีศุลกากร หนุนการผลิต, จ้างงานในสหรัฐ",
+  "news_link": "https://www.infoquest.co.th/2026/689009",
+  "r1": -1.96,
+  "x1": -1.56,
+  "base_date": "2026-12-01"
  },
  "tariff|HANA|2020-12-31": {
   "signal": "tariff",
@@ -422138,6 +422496,19 @@
   "x1": 1.89,
   "base_date": "2026-11-30"
  },
+ "tariff|HANA|2026-12-02": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "HANA",
+  "market": "SET",
+  "effect": "watch",
+  "date": "2026-12-02",
+  "news_title": "“ทรัมป์” ร่ายยาว ชูอานิสงส์มาตรการภาษีศุลกากร หนุนการผลิต, จ้างงานในสหรัฐ",
+  "news_link": "https://www.infoquest.co.th/2026/689009",
+  "r1": -0.64,
+  "x1": -0.24,
+  "base_date": "2026-12-01"
+ },
  "tariff|KCE|2020-12-31": {
   "signal": "tariff",
   "signal_name": "ภาษีนำเข้า/สงครามการค้า",
@@ -436104,6 +436475,19 @@
   "x1": 4.14,
   "base_date": "2026-11-30"
  },
+ "tariff|KCE|2026-12-02": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "KCE",
+  "market": "SET",
+  "effect": "watch",
+  "date": "2026-12-02",
+  "news_title": "“ทรัมป์” ร่ายยาว ชูอานิสงส์มาตรการภาษีศุลกากร หนุนการผลิต, จ้างงานในสหรัฐ",
+  "news_link": "https://www.infoquest.co.th/2026/689009",
+  "r1": -2.6,
+  "x1": -2.2,
+  "base_date": "2026-12-01"
+ },
  "tariff|TSM|2020-12-31": {
   "signal": "tariff",
   "signal_name": "ภาษีนำเข้า/สงครามการค้า",
@@ -450041,7 +450425,9 @@
   "news_link": "https://www.infoquest.co.th/2026/685536",
   "r1": -6.75,
   "x1": -4.1,
-  "base_date": "2026-11-24"
+  "base_date": "2026-11-24",
+  "r5": 5.95,
+  "x5": 3.1
  },
  "tariff|TSM|2026-11-28": {
   "signal": "tariff",
@@ -450068,6 +450454,19 @@
   "r1": 3.71,
   "x1": 2.86,
   "base_date": "2026-11-30"
+ },
+ "tariff|TSM|2026-12-02": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "TSM",
+  "market": "US",
+  "effect": "watch",
+  "date": "2026-12-02",
+  "news_title": "“ทรัมป์” ร่ายยาว ชูอานิสงส์มาตรการภาษีศุลกากร หนุนการผลิต, จ้างงานในสหรัฐ",
+  "news_link": "https://www.infoquest.co.th/2026/689009",
+  "r1": -2.21,
+  "x1": -2.23,
+  "base_date": "2026-12-01"
  },
  "tariff|TU|2020-12-31": {
   "signal": "tariff",
@@ -464034,6 +464433,19 @@
   "r1": 0.0,
   "x1": 0.6,
   "base_date": "2026-11-30"
+ },
+ "tariff|TU|2026-12-02": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "TU",
+  "market": "SET",
+  "effect": "watch",
+  "date": "2026-12-02",
+  "news_title": "“ทรัมป์” ร่ายยาว ชูอานิสงส์มาตรการภาษีศุลกากร หนุนการผลิต, จ้างงานในสหรัฐ",
+  "news_link": "https://www.infoquest.co.th/2026/689009",
+  "r1": 0.37,
+  "x1": 0.78,
+  "base_date": "2026-12-01"
  },
  "tech_rally|AMD|2021-02-25": {
   "signal": "tech_rally",

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-01T19:07:56Z",
+  "generated_at": "2026-12-02T16:05:12Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -17,7 +17,7 @@
   "feeds_ok": 5,
   "feed_errors": [],
   "total_raw": 85,
-  "total_kept": 671
+  "total_kept": 685
  },
  "signals": [
   {
@@ -56,6 +56,12 @@
    ],
    "evidence": [
     {
+     "title": "ราคาน้ำมันโลกดีดตัว กังวลเรือบรรทุกน้ำมันถูกโจมตีในช่องแคบฮอร์มุซ",
+     "link": "https://www.infoquest.co.th/2026/689025",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-02T14:42:51Z"
+    },
+    {
      "title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex ร่วงกว่า 500 จุด กังวลเงินเฟ้อ หลังราคาน้ำมันพุ่ง",
      "link": "https://www.infoquest.co.th/2026/688373",
      "source": "อินโฟเควสท์",
@@ -66,50 +72,13 @@
      "link": "https://www.infoquest.co.th/2026/688364",
      "source": "อินโฟเควสท์",
      "published": "2026-12-01T15:49:29Z"
-    },
-    {
-     "title": "เอกนิติ ชี้ 6 เดือน ‘ไทยช่วยไทยฯ 60 : 40’ ช่วย ปชช.ลดภาระ ลุยต่อหรือไม่รอดูเศรษฐกิจ",
-     "link": "https://www.prachachat.net/politics/news-2104103",
-     "source": "ประชาชาติธุรกิจ",
-     "published": "2026-11-30T01:00:00Z"
-    }
-   ]
-  },
-  {
-   "id": "tariff",
-   "name": "ภาษีนำเข้า/สงครามการค้า",
-   "count": 1,
-   "impacts": [
-    {
-     "effect": "ต้องจับตา",
-     "sector": "ผู้ส่งออก/ห่วงโซ่อุปทานโลก",
-     "set": [
-      "DELTA",
-      "HANA",
-      "KCE",
-      "CPF",
-      "TU"
-     ],
-     "us": [
-      "AAPL",
-      "TSM"
-     ],
-     "why": "ภาษีและข้อจำกัดการค้ากระทบต้นทุนและความต้องการสินค้า"
-    }
-   ],
-   "evidence": [
-    {
-     "title": "สิงคโปร์สวนสหรัฐ ขึ้นภาษี 20% ไม่เป็นธรรม ลั่นไม่แลกกับความเป็นอยู่ประชาชน",
-     "link": "https://www.prachachat.net/world/news-2105112",
-     "source": "ประชาชาติธุรกิจ",
-     "published": "2026-12-01T10:26:26Z"
     }
    ]
   },
   {
    "id": "rate_hike",
    "name": "ขึ้นดอกเบี้ย",
-   "count": 1,
+   "count": 2,
    "impacts": [
     {
      "effect": "ได้ประโยชน์",
@@ -150,86 +119,156 @@
    ],
    "evidence": [
     {
+     "title": "ราคาทองดีดตัว แต่ดอลล์แข็ง,เก็งเฟดขึ้นดอกเบี้ย เป็นปัจจัยจำกัดช่วงบวก",
+     "link": "https://www.infoquest.co.th/2026/689029",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-02T15:37:54Z"
+    },
+    {
      "title": "ภาวะตลาดหุ้นฮ่องกง: ฮั่งเส็งเปิดลบ 261.48 จุด จากแรงขายทำกำไร-กังวลเฟดขึ้นดอกเบี้ย",
      "link": "https://www.infoquest.co.th/2026/687715",
      "source": "อินโฟเควสท์",
      "published": "2026-12-01T01:32:52Z"
     }
    ]
+  },
+  {
+   "id": "tariff",
+   "name": "ภาษีนำเข้า/สงครามการค้า",
+   "count": 2,
+   "impacts": [
+    {
+     "effect": "ต้องจับตา",
+     "sector": "ผู้ส่งออก/ห่วงโซ่อุปทานโลก",
+     "set": [
+      "DELTA",
+      "HANA",
+      "KCE",
+      "CPF",
+      "TU"
+     ],
+     "us": [
+      "AAPL",
+      "TSM"
+     ],
+     "why": "ภาษีและข้อจำกัดการค้ากระทบต้นทุนและความต้องการสินค้า"
+    }
+   ],
+   "evidence": [
+    {
+     "title": "“ทรัมป์” ร่ายยาว ชูอานิสงส์มาตรการภาษีศุลกากร หนุนการผลิต, จ้างงานในสหรัฐ",
+     "link": "https://www.infoquest.co.th/2026/689009",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-02T11:36:54Z"
+    },
+    {
+     "title": "สิงคโปร์สวนสหรัฐ ขึ้นภาษี 20% ไม่เป็นธรรม ลั่นไม่แลกกับความเป็นอยู่ประชาชน",
+     "link": "https://www.prachachat.net/world/news-2105112",
+     "source": "ประชาชาติธุรกิจ",
+     "published": "2026-12-01T10:26:26Z"
+    }
+   ]
+  },
+  {
+   "id": "gold_up",
+   "name": "ทองคำขึ้น",
+   "count": 1,
+   "impacts": [
+    {
+     "effect": "ได้ประโยชน์",
+     "sector": "ธุรกิจทอง/เหมืองทอง",
+     "set": [
+      "AURA"
+     ],
+     "us": [
+      "NEM",
+      "GLD"
+     ],
+     "why": "ราคาทองสูงขึ้นหนุนรายได้และมูลค่าสินทรัพย์ (GLD เป็นกองทุน ETF ทองคำ)"
+    }
+   ],
+   "evidence": [
+    {
+     "title": "ราคาทองดีดตัว แต่ดอลล์แข็ง,เก็งเฟดขึ้นดอกเบี้ย เป็นปัจจัยจำกัดช่วงบวก",
+     "link": "https://www.infoquest.co.th/2026/689029",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-02T15:37:54Z"
+    }
+   ]
   }
  ],
  "stories": [
   {
+   "id": "gold",
+   "name": "ราคาทองคำ",
+   "count": 35,
+   "new_24h": 3,
+   "latest": "2026-12-02T15:37:54Z",
+   "latest_title": "ราคาทองดีดตัว แต่ดอลล์แข็ง,เก็งเฟดขึ้นดอกเบี้ย เป็นปัจจัยจำกัดช่วงบวก"
+  },
+  {
+   "id": "ai-chips",
+   "name": "AI และชิป",
+   "count": 65,
+   "new_24h": 2,
+   "latest": "2026-12-02T15:55:00Z",
+   "latest_title": "Republican and Democratic lawmakers are frustrated with Jensen Huang’s evasiveness. Now they’re grilling Nvidia’s top lawyer."
+  },
+  {
    "id": "oil-mideast",
    "name": "น้ำมันและตะวันออกกลาง",
-   "count": 44,
-   "new_24h": 3,
-   "latest": "2026-12-01T16:37:13Z",
-   "latest_title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex ร่วงกว่า 500 จุด กังวลเงินเฟ้อ หลังราคาน้ำมันพุ่ง"
+   "count": 45,
+   "new_24h": 2,
+   "latest": "2026-12-02T14:42:51Z",
+   "latest_title": "ราคาน้ำมันโลกดีดตัว กังวลเรือบรรทุกน้ำมันถูกโจมตีในช่องแคบฮอร์มุซ"
+  },
+  {
+   "id": "fed",
+   "name": "เฟดและดอกเบี้ยสหรัฐ",
+   "count": 31,
+   "new_24h": 1,
+   "latest": "2026-12-02T15:37:54Z",
+   "latest_title": "ราคาทองดีดตัว แต่ดอลล์แข็ง,เก็งเฟดขึ้นดอกเบี้ย เป็นปัจจัยจำกัดช่วงบวก"
+  },
+  {
+   "id": "trade-war",
+   "name": "สงครามการค้า สหรัฐ-จีน",
+   "count": 28,
+   "new_24h": 1,
+   "latest": "2026-12-02T11:36:54Z",
+   "latest_title": "“ทรัมป์” ร่ายยาว ชูอานิสงส์มาตรการภาษีศุลกากร หนุนการผลิต, จ้างงานในสหรัฐ"
+  },
+  {
+   "id": "baht",
+   "name": "ทิศทางเงินบาท",
+   "count": 22,
+   "new_24h": 1,
+   "latest": "2026-12-02T09:59:11Z",
+   "latest_title": "SCB FM มองเงินบาทปลายปี 33.50-34.00 บาท จับตาดอลลาร์แข็ง–บอนด์ยีลด์สหรัฐ"
   },
   {
    "id": "thai-market",
    "name": "ตลาดหุ้นไทย",
    "count": 42,
-   "new_24h": 3,
+   "new_24h": 0,
    "latest": "2026-12-01T10:36:07Z",
    "latest_title": "ก.ล.ต. กล่าวโทษ ‘แคทรียา บีเวอร์’ ปมไม่รายงานซื้อ-ขายหุ้น BCP"
-  },
-  {
-   "id": "thai-economy",
-   "name": "เศรษฐกิจไทย",
-   "count": 27,
-   "new_24h": 3,
-   "latest": "2026-12-01T09:53:24Z",
-   "latest_title": "ตลท. เปิดเกมเชื่อมทุนโลก ปลดล็อกเศรษฐกิจไทย หนุนเป้าลงทุน 6.5 ล้านล้านบาทต่อปี"
-  },
-  {
-   "id": "ai-chips",
-   "name": "AI และชิป",
-   "count": 64,
-   "new_24h": 2,
-   "latest": "2026-12-01T16:26:46Z",
-   "latest_title": "หวง เข้าให้การ ยันไม่ทำความลับรั่วไหล-ไม่ส่งชิปให้จีน"
-  },
-  {
-   "id": "gold",
-   "name": "ราคาทองคำ",
-   "count": 33,
-   "new_24h": 2,
-   "latest": "2026-12-01T16:16:27Z",
-   "latest_title": "ราคาทองโลกร่วงต่อเนื่อง ใกล้หลุด $3,600 ดอลล์แข็ง, บอนด์ยีลด์พุ่งทุบตลาด"
   },
   {
    "id": "bot",
    "name": "แบงก์ชาติและดอกเบี้ยไทย",
    "count": 27,
-   "new_24h": 1,
+   "new_24h": 0,
    "latest": "2026-12-01T10:32:47Z",
    "latest_title": "KGI สแกนนอนแบงก์รับ Roadmap ธปท. ปี’70 ชี้ BNPL กระทบจำกัด"
   },
   {
-   "id": "trade-war",
-   "name": "สงครามการค้า สหรัฐ-จีน",
+   "id": "thai-economy",
+   "name": "เศรษฐกิจไทย",
    "count": 27,
-   "new_24h": 1,
-   "latest": "2026-12-01T10:26:26Z",
-   "latest_title": "สิงคโปร์สวนสหรัฐ ขึ้นภาษี 20% ไม่เป็นธรรม ลั่นไม่แลกกับความเป็นอยู่ประชาชน"
-  },
-  {
-   "id": "fed",
-   "name": "เฟดและดอกเบี้ยสหรัฐ",
-   "count": 30,
-   "new_24h": 1,
-   "latest": "2026-12-01T01:32:52Z",
-   "latest_title": "ภาวะตลาดหุ้นฮ่องกง: ฮั่งเส็งเปิดลบ 261.48 จุด จากแรงขายทำกำไร-กังวลเฟดขึ้นดอกเบี้ย"
-  },
-  {
-   "id": "baht",
-   "name": "ทิศทางเงินบาท",
-   "count": 21,
    "new_24h": 0,
-   "latest": "2026-11-30T11:01:33Z",
-   "latest_title": "ภาวะตลาดเงินบาท: ปิด 33.86 แข็งค่าจากช่วงเช้า ตาม Flow ช่วงสิ้นเดือน คาดกรอบพรุ่งนี้ 33.80-34.00"
+   "latest": "2026-12-01T09:53:24Z",
+   "latest_title": "ตลท. เปิดเกมเชื่อมทุนโลก ปลดล็อกเศรษฐกิจไทย หนุนเป้าลงทุน 6.5 ล้านล้านบาทต่อปี"
   },
   {
    "id": "thai-us-china",
@@ -241,6 +280,297 @@
   }
  ],
  "items": [
+  {
+   "id": "0c15fa727bca",
+   "title": "High mortgage rates are hurting sales of engagement rings, major jeweler says",
+   "link": "https://www.marketwatch.com/story/high-mortgage-rates-are-hurting-sales-of-engagement-rings-major-jeweler-says-fa2a93ee?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-02T16:00:00Z",
+   "summary": "“Buying a home is a key event for many couples as they consider engagement,” Signet’s CEO says.",
+   "image": "https://images.mktw.net/im-17291206",
+   "score": 3,
+   "categories": [
+    "bank_property"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "58ff50f87945",
+   "title": "Republican and Democratic lawmakers are frustrated with Jensen Huang’s evasiveness. Now they’re grilling Nvidia’s top lawyer.",
+   "link": "https://www.marketwatch.com/story/republican-and-democratic-lawmakers-are-frustrated-with-jensen-huangs-evasiveness-now-theyre-grilling-nvidias-top-lawyer-aadf9a46?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-02T15:55:00Z",
+   "summary": "In his testimony, the Nvidia CEO often said, “I don’t know, I do not recall,” according to one House committee chair.",
+   "image": "https://images.mktw.net/im-48916181",
+   "score": 4,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": [
+    "ai-chips"
+   ]
+  },
+  {
+   "id": "5d1cc2a8a6e7",
+   "title": "ราคาทองดีดตัว แต่ดอลล์แข็ง,เก็งเฟดขึ้นดอกเบี้ย เป็นปัจจัยจำกัดช่วงบวก",
+   "link": "https://www.infoquest.co.th/2026/689029",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-02T15:37:54Z",
+   "summary": "ราคาทองดีดตัวขึ้นในวันนี้ หลังจากร่วงลง 1% ในช่วงแรก โดยการแข็งค่าของดอลลาร์ และการคาดการณ์ที่ว่าธนาคารกลางสหรัฐ (เฟด) จะปรับขึ้นอัตราดอกเบี้ยในสัปดาห์หน้า เป็นปัจจัยจำกัดการปรับตัวขึ้นของราคาทอง The post ราคาทองดีดตัว แต่ดอลล์แข็ง,เก็งเฟด…",
+   "image": null,
+   "score": 15,
+   "categories": [
+    "monetary",
+    "gold"
+   ],
+   "signals": [
+    "rate_hike",
+    "gold_up"
+   ],
+   "stories": [
+    "fed",
+    "gold"
+   ]
+  },
+  {
+   "id": "612a3f8b88c4",
+   "title": "ดาวโจนส์ทะยานกว่า 300 จุด สวนทาง Nasdaq ร่วง นักลงทุนโยกเงินหนีหุ้น AI",
+   "link": "https://www.infoquest.co.th/2026/689027",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-02T15:03:09Z",
+   "summary": "ดัชนีดาวโจนส์พุ่งขึ้นกว่า 300 จุดในวันนี้ สวนทางดัชนี Nasdaq ที่ปรับตัวลง โดยได้รับผลกระทบจากแรงขายหุ้นกลุ่มเทคโนโลยี นำโดยหุ้น Anthropic ณ เวลา 21.48 น.ตามเวลาไทย ดัชนีเฉลี่ยอุตสาหกรรมดาวโจนส์ The post ดาวโจนส์ทะยานกว่า 300 จุด สวนทาง Nas…",
+   "image": null,
+   "score": 9,
+   "categories": [
+    "stock_market",
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "4ab484a5a2b1",
+   "title": "ราคาน้ำมันโลกดีดตัว กังวลเรือบรรทุกน้ำมันถูกโจมตีในช่องแคบฮอร์มุซ",
+   "link": "https://www.infoquest.co.th/2026/689025",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-02T14:42:51Z",
+   "summary": "ราคาน้ำมันโลกดีดตัวขึ้นในวันนี้ ขณะที่การโจมตีเรือบรรทุกน้ำมันในช่องแคบฮอร์มุซยังคงเกิดขึ้นอย่างต่อเนื่อง ทำให้นักลงทุนกังวลเกี่ยวกับการส่งออกน้ำมันจากตะวันออกกลาง ณ เวลา 21.20 น.ตามเวลาไทย The post ราคาน้ำมันโลกดีดตัว กังวลเรือบรรทุกน้ำมั…",
+   "image": null,
+   "score": 12,
+   "categories": [
+    "trade_geo",
+    "oil_energy"
+   ],
+   "signals": [
+    "oil_up"
+   ],
+   "stories": [
+    "oil-mideast"
+   ]
+  },
+  {
+   "id": "cc83b67a2239",
+   "title": "ดาวโจนส์ฟิวเจอร์บวก สวนทาง Nasdaq ร่วง นักลงทุนโยกเงินออกจากหุ้น AI",
+   "link": "https://www.infoquest.co.th/2026/689023",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-02T14:14:04Z",
+   "summary": "ดัชนีดาวโจนส์ฟิวเจอร์ทะยานขึ้นกว่า 300 จุดในวันนี้ สวนทางดัชนี Nasdaq ฟิวเจอร์ที่ปรับตัวลง ขณะที่นักลงทุนพากันโยกย้ายเงินลงทุนออกจากหุ้นกลุ่มที่เกี่ยวข้องกับปัญญาประดิษฐ์ (AI) หลังจากพุ่งขึ้นวานนี้ ณ The post ดาวโจนส์ฟิวเจอร์บวก สวนทาง Nas…",
+   "image": null,
+   "score": 11,
+   "categories": [
+    "stock_market",
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "59ee6a0ad45f",
+   "title": "ซัมซุง ผนึกพันธมิตรชิงเค้กสะดวกซัก โฟกัส SME – รายย่อย",
+   "link": "https://www.prachachat.net/business/news-2106033",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-02T13:51:44Z",
+   "summary": "ซัมซุง เปิดยุทธ์ศาสตร์ใหม่รุกตลาดร้านสะดวกซักผ่านเครือข่ายพันธมิตร ผนึกลอนดรี้บาร์ไทย – เอสเอส ลอนดรี้ ชิงผู้ประกอบการ SME ก่อนต่อยอดชิงโรงแรมและร้านอาหาร นายสารัช อักษราลิขิตสันติ ผู้อำนวยการกลุ่มธุรกิจเครื่องใช้ไฟฟ้าภายในบ้าน บริษัท ไทยซ…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/B2B-Laundry001-.jpg",
+   "score": 4,
+   "categories": [
+    "bank_property"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "ced03d5ae524",
+   "title": "ADP เผยการจ้างงานภาคเอกชนสหรัฐสูงกว่าคาดในเดือนพ.ย.",
+   "link": "https://www.infoquest.co.th/2026/689021",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-02T13:44:00Z",
+   "summary": "ออโตเมติก ดาต้า โพรเซสซิ่ง อิงค์ (ADP) เปิดเผยว่า การจ้างงานของภาคเอกชนสหรัฐเพิ่มขึ้น 76,000 ตำแหน่งในเดือนพ.ย. สูงกว่าที่นักวิเคราะห์คาดการณ์ที่ระดับ 66,000 ตำแหน่ง หลังจากเพิ่มขึ้น 67,000 The post ADP เผยการจ้างงานภาคเอกชนสหรัฐสูงกว่าคาด…",
+   "image": null,
+   "score": 4,
+   "categories": [
+    "economy"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "05b31c022589",
+   "title": "‘The casino has gotten very attractive to people’: Warren Buffett has died at a pivotal moment for the stock market",
+   "link": "https://www.marketwatch.com/story/why-warren-buffetts-death-is-a-pivotal-moment-for-a-stock-market-caught-between-gambling-and-artificial-intelligence-44b597af?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-02T13:40:00Z",
+   "summary": "Major investors pay tribute to the late Warren Buffett, who has died just as markets are grappling with uncertainty around one of the biggest investment themes in decades.",
+   "image": "https://images.mktw.net/im-69312383",
+   "score": 3,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "55de90068a1a",
+   "title": "ออมสิน ผนึกแบงก์รัฐ–Ari AMC ปลดล็อกหนี้เสีย เดินหน้าช่วยรายย่อย",
+   "link": "https://www.prachachat.net/finance/news-2106028",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-02T13:04:04Z",
+   "summary": "ออมสิน ผนึกแบงก์รัฐ–Ari AMC ขานรับนโยบายคลัง เดินหน้าบริหารหนี้รายย่อย ปลดล็อกหนี้เสีย เปิดทางประชาชนตั้งหลักทางการเงิน นายทรงพล ชีวะปัญญาโรจน์ ผู้อำนวยการธนาคารออมสิน ร่วมพิธีลงนามบันทึกข้อตกลงความร่วมมือ (MOU) ระหว่างสมาคมสถาบันการเงินขอ…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/S__76464434.jpg",
+   "score": 5,
+   "categories": [
+    "bank_property"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "5e88ce42f44e",
+   "title": "ราคาทองวันนี้ (2 ธ.ค. 69) ปิดตลาด ลดลง 100 บาท รูปพรรณขายออก 59,250 บาท",
+   "link": "https://www.prachachat.net/finance/news-2105584",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-02T12:12:15Z",
+   "summary": "ราคาทองวันนี้ (2 ธ.ค. 69) ปิดตลาดร่วง 100 บาท ทองรูปพรรณขายออก 59,250 บาท ราคาทองคำในประเทศวันนี้ (2 ธ.ค. 2569) ปิดตลาดร่วงลง 100 บาท เมื่อเทียบกับราคาปิดวานนี้ (หลังเปิดตลาดเช้านี้ร่วงแรง 850 บาท ก่อนผันผวนตลอดทั้งวันรวม 31 ครั้ง และทยอยฟ…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/03/gold-1.jpg",
+   "score": 5,
+   "categories": [
+    "gold"
+   ],
+   "signals": [],
+   "stories": [
+    "gold"
+   ]
+  },
+  {
+   "id": "4d7027808be8",
+   "title": "“ทรัมป์” ร่ายยาว ชูอานิสงส์มาตรการภาษีศุลกากร หนุนการผลิต, จ้างงานในสหรัฐ",
+   "link": "https://www.infoquest.co.th/2026/689009",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-02T11:36:54Z",
+   "summary": "ประธานาธิบดีโดนัลด์ ทรัมป์ ผู้นำสหรัฐ โพสต์ข้อความบน Truth Social ในวันนี้ ระบุว่า มาตรการภาษีศุลกากรช่วยให้มีเงินทุนไหลเข้าสู่สหรัฐมากเป็นประวัติการณ์ และช่วยหนุนการจ้างงานและภาคการผลิตในสหรัฐ The post “ทรัมป์” ร่ายยาว ชูอานิสงส์มาตรการภา…",
+   "image": null,
+   "score": 9,
+   "categories": [
+    "trade_geo"
+   ],
+   "signals": [
+    "tariff"
+   ],
+   "stories": [
+    "trade-war"
+   ]
+  },
+  {
+   "id": "ae3cae5d9394",
+   "title": "SCB FM มองเงินบาทปลายปี 33.50-34.00 บาท จับตาดอลลาร์แข็ง–บอนด์ยีลด์สหรัฐ",
+   "link": "https://www.prachachat.net/finance/news-2105946",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-02T09:59:11Z",
+   "summary": "SCB FM มองเงินบาทช่วงปลายปี 69 มีโอกาสทรงตัวหรือแข็งค่าเล็กน้อย อยู่ในกรอบ 33.50-34.00 บาทต่อดอลลาร์สหรัฐ จากปัจจัยฤดูกาล ดุลบริการฟื้นจากท่องเที่ยว ตลาดรับรู้ทิศทางดอกเบี้ย Fed ไปแล้ว ส่วนครึ่งแรกปี 2570 มีแนวโน้มกลับมาอ่อนค่าในช่วงครึ่งแ…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2024/09/cover-2024-09-23T113013.533.jpg",
+   "score": 7,
+   "categories": [
+    "fx",
+    "monetary"
+   ],
+   "signals": [],
+   "stories": [
+    "baht"
+   ]
+  },
+  {
+   "id": "3f7ecde914d6",
+   "title": "‘ยศชนัน’ ชู Nature Positive เป็นเครื่องยนต์เศรษฐกิจใหม่ ผ่านงานวิจัย-นวัตกรรม",
+   "link": "https://www.prachachat.net/sd/news-2105866",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-02T08:21:15Z",
+   "summary": "TBCSD จัดงาน Sustainable Business Forum 2026 “ยศชนัน” ชี้ไทยต้องเป็นผู้ให้แก่โลก ผ่านวิทยาศาสตร์และนวัตกรรม ดัน Nature Positive Industry เป็นเครื่องยนต์เศรษฐกิจใหม่ องค์กรธุรกิจเพื่อการพัฒนาอย่างยั่งยืน (Thailand Business Council for Sust…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%81%E0%B8%AD%E0%B8%9A%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A7-2.jpg",
+   "score": 4,
+   "categories": [
+    "economy"
+   ],
+   "signals": [],
+   "stories": []
+  },
   {
    "id": "f11052c1e630",
    "title": "AWS เปิดตัว Ergo โมเดล Open Weights AI ตัวแรกของบริษัท",
