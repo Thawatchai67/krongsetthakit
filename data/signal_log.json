@@ -152,7 +152,9 @@
   "news_link": "https://www.prachachat.net/finance/news-2102589",
   "r1": 0.0,
   "x1": 0.82,
-  "base_date": "2026-11-25"
+  "base_date": "2026-11-25",
+  "r5": -8.82,
+  "x5": -10.36
  },
  "baht_weak|AAV|2026-11-28": {
   "signal": "baht_weak",
@@ -208,7 +210,9 @@
   "news_link": "https://www.prachachat.net/finance/news-2102589",
   "r1": -0.78,
   "x1": 0.04,
-  "base_date": "2026-11-25"
+  "base_date": "2026-11-25",
+  "r5": 1.3,
+  "x5": -0.24
  },
  "baht_weak|CPF|2026-11-28": {
   "signal": "baht_weak",
@@ -264,7 +268,9 @@
   "news_link": "https://www.prachachat.net/finance/news-2102589",
   "r1": 0.88,
   "x1": 1.7,
-  "base_date": "2026-11-25"
+  "base_date": "2026-11-25",
+  "r5": 3.52,
+  "x5": 1.98
  },
  "baht_weak|DELTA|2026-11-28": {
   "signal": "baht_weak",
@@ -320,7 +326,9 @@
   "news_link": "https://www.prachachat.net/finance/news-2102589",
   "r1": -1.53,
   "x1": -0.61,
-  "base_date": "2026-11-25"
+  "base_date": "2026-11-25",
+  "r5": 2.68,
+  "x5": 1.14
  },
  "baht_weak|TU|2026-11-28": {
   "signal": "baht_weak",
@@ -122173,7 +122181,9 @@
   "news_link": "https://www.prachachat.net/finance/news-2102846",
   "r1": -1.47,
   "x1": -0.55,
-  "base_date": "2026-11-25"
+  "base_date": "2026-11-25",
+  "r5": -8.82,
+  "x5": -10.36
  },
  "oil_up|AAV|2026-11-27": {
   "signal": "oil_up",
@@ -132864,7 +132874,9 @@
   "news_link": "https://www.prachachat.net/finance/news-2102846",
   "r1": -5.1,
   "x1": -4.17,
-  "base_date": "2026-11-25"
+  "base_date": "2026-11-25",
+  "r5": -3.64,
+  "x5": -5.18
  },
  "oil_up|BCP|2026-11-27": {
   "signal": "oil_up",
@@ -175628,7 +175640,9 @@
   "news_link": "https://www.prachachat.net/finance/news-2102846",
   "r1": 1.07,
   "x1": 1.99,
-  "base_date": "2026-11-25"
+  "base_date": "2026-11-25",
+  "r5": 3.57,
+  "x5": 2.03
  },
  "oil_up|PTTEP|2026-11-27": {
   "signal": "oil_up",
@@ -186319,7 +186333,9 @@
   "news_link": "https://www.prachachat.net/finance/news-2102846",
   "r1": 0.0,
   "x1": 0.92,
-  "base_date": "2026-11-25"
+  "base_date": "2026-11-25",
+  "r5": 3.24,
+  "x5": 1.7
  },
  "oil_up|PTT|2026-11-27": {
   "signal": "oil_up",
@@ -197010,7 +197026,9 @@
   "news_link": "https://www.prachachat.net/finance/news-2102846",
   "r1": 1.4,
   "x1": 2.32,
-  "base_date": "2026-11-25"
+  "base_date": "2026-11-25",
+  "r5": 9.81,
+  "x5": 8.27
  },
  "oil_up|TOP|2026-11-27": {
   "signal": "oil_up",
@@ -298264,7 +298282,9 @@
   "news_link": "https://www.infoquest.co.th/2026/685577",
   "r1": -0.28,
   "x1": 0.64,
-  "base_date": "2026-11-25"
+  "base_date": "2026-11-25",
+  "r5": 0.84,
+  "x5": -0.7
  },
  "rate_hike|BBL|2026-11-28": {
   "signal": "rate_hike",
@@ -306898,7 +306918,9 @@
   "news_link": "https://www.infoquest.co.th/2026/685577",
   "r1": -0.78,
   "x1": 0.14,
-  "base_date": "2026-11-25"
+  "base_date": "2026-11-25",
+  "r5": 1.57,
+  "x5": 0.03
  },
  "rate_hike|CPN|2026-11-28": {
   "signal": "rate_hike",
@@ -315532,7 +315554,9 @@
   "news_link": "https://www.infoquest.co.th/2026/685577",
   "r1": -0.88,
   "x1": 0.04,
-  "base_date": "2026-11-25"
+  "base_date": "2026-11-25",
+  "r5": 3.52,
+  "x5": 1.98
  },
  "rate_hike|DELTA|2026-11-28": {
   "signal": "rate_hike",
@@ -332798,7 +332822,9 @@
   "news_link": "https://www.infoquest.co.th/2026/685577",
   "r1": -1.62,
   "x1": -0.7,
-  "base_date": "2026-11-25"
+  "base_date": "2026-11-25",
+  "r5": 0.81,
+  "x5": -0.73
  },
  "rate_hike|KBANK|2026-11-28": {
   "signal": "rate_hike",
@@ -341432,7 +341458,9 @@
   "news_link": "https://www.infoquest.co.th/2026/685577",
   "r1": -3.41,
   "x1": -2.49,
-  "base_date": "2026-11-25"
+  "base_date": "2026-11-25",
+  "r5": 0.57,
+  "x5": -0.97
  },
  "rate_hike|LH|2026-11-28": {
   "signal": "rate_hike",
@@ -366217,7 +366245,9 @@
   "news_link": "https://www.infoquest.co.th/2026/685577",
   "r1": -0.33,
   "x1": 0.59,
-  "base_date": "2026-11-25"
+  "base_date": "2026-11-25",
+  "r5": 0.99,
+  "x5": -0.55
  },
  "rate_hike|SCB|2026-11-28": {
   "signal": "rate_hike",
