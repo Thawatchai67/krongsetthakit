@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T16:05:39Z",
+ "generated_at": "2026-12-03T12:34:31Z",
  "since": "2020-10-02",
  "by_year": {
   "2020": {
@@ -33,9 +33,9 @@
    "avg_edge": -0.1
   },
   "2026": {
-   "evaluated": 2875,
+   "evaluated": 2885,
    "hit_rate": 52.2,
-   "avg_edge": 0.26
+   "avg_edge": 0.25
   }
  },
  "backfill": 26642,
@@ -48,7 +48,7 @@
    "avg_edge": 0.12
   },
   "d5": {
-   "evaluated": 21116,
+   "evaluated": 21126,
    "hit_rate": 50.1,
    "avg_edge": 0.07
   },
@@ -65,7 +65,7 @@
    "avg_edge": null
   },
   "AAV": {
-   "evaluated": 1083,
+   "evaluated": 1085,
    "hit_rate": 50.4,
    "avg_edge": 0.07
   },
@@ -75,9 +75,9 @@
    "avg_edge": 0.85
   },
   "AURA": {
-   "evaluated": 252,
-   "hit_rate": 44.0,
-   "avg_edge": -0.52
+   "evaluated": 253,
+   "hit_rate": 43.9,
+   "avg_edge": -0.54
   },
   "BAC": {
    "evaluated": 828,
@@ -90,8 +90,8 @@
    "avg_edge": 0.02
   },
   "BCP": {
-   "evaluated": 1079,
-   "hit_rate": 53.2,
+   "evaluated": 1080,
+   "hit_rate": 53.1,
    "avg_edge": 0.31
   },
   "COP": {
@@ -100,9 +100,9 @@
    "avg_edge": 0.38
   },
   "CPF": {
-   "evaluated": 4,
-   "hit_rate": 75.0,
-   "avg_edge": 0.74
+   "evaluated": 5,
+   "hit_rate": 80.0,
+   "avg_edge": 0.92
   },
   "CPN": {
    "evaluated": 829,
@@ -120,9 +120,9 @@
    "avg_edge": 0.11
   },
   "DELTA": {
-   "evaluated": 1005,
+   "evaluated": 1006,
    "hit_rate": 53.1,
-   "avg_edge": -0.14
+   "avg_edge": -0.15
   },
   "GLD": {
    "evaluated": 467,
@@ -170,14 +170,14 @@
    "avg_edge": -0.07
   },
   "PTT": {
-   "evaluated": 1079,
+   "evaluated": 1080,
    "hit_rate": 52.6,
    "avg_edge": 0.14
   },
   "PTTEP": {
-   "evaluated": 1079,
+   "evaluated": 1080,
    "hit_rate": 54.1,
-   "avg_edge": 0.42
+   "avg_edge": 0.41
   },
   "SCB": {
    "evaluated": 640,
@@ -185,8 +185,8 @@
    "avg_edge": 0.26
   },
   "TOP": {
-   "evaluated": 1079,
-   "hit_rate": 51.4,
+   "evaluated": 1080,
+   "hit_rate": 51.5,
    "avg_edge": 0.18
   },
   "TSM": {
@@ -195,9 +195,9 @@
    "avg_edge": 0.48
   },
   "TU": {
-   "evaluated": 4,
-   "hit_rate": 100.0,
-   "avg_edge": 1.76
+   "evaluated": 5,
+   "hit_rate": 80.0,
+   "avg_edge": 0.75
   },
   "UAL": {
    "evaluated": 1078,
@@ -220,9 +220,9 @@
     "avg_edge": 0.21
    },
    "d5": {
-    "evaluated": 5915,
+    "evaluated": 5920,
     "hit_rate": 52.9,
-    "avg_edge": 0.29
+    "avg_edge": 0.3
    },
    "d20": {
     "evaluated": 5870,
@@ -325,9 +325,9 @@
     "avg_edge": 0.08
    },
    "d5": {
-    "evaluated": 1186,
+    "evaluated": 1187,
     "hit_rate": 45.4,
-    "avg_edge": -0.33
+    "avg_edge": -0.34
    },
    "d20": {
     "evaluated": 1186,
@@ -388,9 +388,9 @@
     "avg_edge": 0.69
    },
    "d5": {
-    "evaluated": 4,
-    "hit_rate": 75.0,
-    "avg_edge": 1.2
+    "evaluated": 8,
+    "hit_rate": 50.0,
+    "avg_edge": -2.17
    },
    "d20": {
     "evaluated": 0,
