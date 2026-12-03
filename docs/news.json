@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-02T16:05:12Z",
+  "generated_at": "2026-12-03T18:08:12Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -17,68 +17,13 @@
   "feeds_ok": 5,
   "feed_errors": [],
   "total_raw": 85,
-  "total_kept": 685
+  "total_kept": 707
  },
  "signals": [
   {
-   "id": "oil_up",
-   "name": "น้ำมันขึ้น",
-   "count": 3,
-   "impacts": [
-    {
-     "effect": "ได้ประโยชน์",
-     "sector": "พลังงาน/ปิโตรเลียม",
-     "set": [
-      "PTT",
-      "PTTEP",
-      "TOP",
-      "BCP"
-     ],
-     "us": [
-      "XOM",
-      "CVX",
-      "COP"
-     ],
-     "why": "ราคาน้ำมันสูงขึ้นหนุนรายได้ผู้ผลิต (โรงกลั่นขึ้นกับส่วนต่างราคา ไม่ใช่ราคาน้ำมันอย่างเดียว)"
-    },
-    {
-     "effect": "ถูกกดดัน",
-     "sector": "สายการบิน/ขนส่ง",
-     "set": [
-      "AAV"
-     ],
-     "us": [
-      "DAL",
-      "UAL"
-     ],
-     "why": "ต้นทุนน้ำมันเครื่องบินสูงขึ้น"
-    }
-   ],
-   "evidence": [
-    {
-     "title": "ราคาน้ำมันโลกดีดตัว กังวลเรือบรรทุกน้ำมันถูกโจมตีในช่องแคบฮอร์มุซ",
-     "link": "https://www.infoquest.co.th/2026/689025",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-02T14:42:51Z"
-    },
-    {
-     "title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex ร่วงกว่า 500 จุด กังวลเงินเฟ้อ หลังราคาน้ำมันพุ่ง",
-     "link": "https://www.infoquest.co.th/2026/688373",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-01T16:37:13Z"
-    },
-    {
-     "title": "ราคาน้ำมันโลกพุ่ง กังวลเหตุโจมตีเรือบรรทุกน้ำมันในช่องแคบฮอร์มุซ",
-     "link": "https://www.infoquest.co.th/2026/688364",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-01T15:49:29Z"
-    }
-   ]
-  },
-  {
    "id": "rate_hike",
    "name": "ขึ้นดอกเบี้ย",
-   "count": 2,
+   "count": 3,
    "impacts": [
     {
      "effect": "ได้ประโยชน์",
@@ -119,23 +64,105 @@
    ],
    "evidence": [
     {
+     "title": "Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027",
+     "link": "https://www.marketwatch.com/story/why-schwabs-liz-ann-sonders-says-the-pace-of-fed-rate-hikes-could-shape-stock-returns-in-2027-b9fcad6f?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published": "2026-12-03T17:36:00Z"
+    },
+    {
+     "title": "ดอลลาร์พุ่งนิวไฮ 21 เดือน ขานรับตัวเลขเศรษฐกิจแกร่ง, เก็งเฟดขึ้นดอกเบี้ย",
+     "link": "https://www.infoquest.co.th/2026/689695",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-03T17:07:11Z"
+    },
+    {
      "title": "ราคาทองดีดตัว แต่ดอลล์แข็ง,เก็งเฟดขึ้นดอกเบี้ย เป็นปัจจัยจำกัดช่วงบวก",
      "link": "https://www.infoquest.co.th/2026/689029",
      "source": "อินโฟเควสท์",
      "published": "2026-12-02T15:37:54Z"
+    }
+   ]
+  },
+  {
+   "id": "gold_up",
+   "name": "ทองคำขึ้น",
+   "count": 2,
+   "impacts": [
+    {
+     "effect": "ได้ประโยชน์",
+     "sector": "ธุรกิจทอง/เหมืองทอง",
+     "set": [
+      "AURA"
+     ],
+     "us": [
+      "NEM",
+      "GLD"
+     ],
+     "why": "ราคาทองสูงขึ้นหนุนรายได้และมูลค่าสินทรัพย์ (GLD เป็นกองทุน ETF ทองคำ)"
+    }
+   ],
+   "evidence": [
+    {
+     "title": "ทองโลกพุ่งกว่า 100 ดอลล์ ทะลุ $3,700 นักลงทุนแห่ขายบิตคอยน์ หันซื้อทองในฐานะสินทรัพย์ปลอดภัย",
+     "link": "https://www.infoquest.co.th/2026/689688",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-03T16:00:15Z"
     },
     {
-     "title": "ภาวะตลาดหุ้นฮ่องกง: ฮั่งเส็งเปิดลบ 261.48 จุด จากแรงขายทำกำไร-กังวลเฟดขึ้นดอกเบี้ย",
-     "link": "https://www.infoquest.co.th/2026/687715",
+     "title": "ราคาทองดีดตัว แต่ดอลล์แข็ง,เก็งเฟดขึ้นดอกเบี้ย เป็นปัจจัยจำกัดช่วงบวก",
+     "link": "https://www.infoquest.co.th/2026/689029",
      "source": "อินโฟเควสท์",
-     "published": "2026-12-01T01:32:52Z"
+     "published": "2026-12-02T15:37:54Z"
+    }
+   ]
+  },
+  {
+   "id": "oil_up",
+   "name": "น้ำมันขึ้น",
+   "count": 1,
+   "impacts": [
+    {
+     "effect": "ได้ประโยชน์",
+     "sector": "พลังงาน/ปิโตรเลียม",
+     "set": [
+      "PTT",
+      "PTTEP",
+      "TOP",
+      "BCP"
+     ],
+     "us": [
+      "XOM",
+      "CVX",
+      "COP"
+     ],
+     "why": "ราคาน้ำมันสูงขึ้นหนุนรายได้ผู้ผลิต (โรงกลั่นขึ้นกับส่วนต่างราคา ไม่ใช่ราคาน้ำมันอย่างเดียว)"
+    },
+    {
+     "effect": "ถูกกดดัน",
+     "sector": "สายการบิน/ขนส่ง",
+     "set": [
+      "AAV"
+     ],
+     "us": [
+      "DAL",
+      "UAL"
+     ],
+     "why": "ต้นทุนน้ำมันเครื่องบินสูงขึ้น"
+    }
+   ],
+   "evidence": [
+    {
+     "title": "ราคาน้ำมันโลกดีดตัว กังวลเรือบรรทุกน้ำมันถูกโจมตีในช่องแคบฮอร์มุซ",
+     "link": "https://www.infoquest.co.th/2026/689025",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-02T14:42:51Z"
     }
    ]
   },
   {
    "id": "tariff",
    "name": "ภาษีนำเข้า/สงครามการค้า",
-   "count": 2,
+   "count": 1,
    "impacts": [
     {
      "effect": "ต้องจับตา",
@@ -160,81 +187,72 @@
      "link": "https://www.infoquest.co.th/2026/689009",
      "source": "อินโฟเควสท์",
      "published": "2026-12-02T11:36:54Z"
-    },
-    {
-     "title": "สิงคโปร์สวนสหรัฐ ขึ้นภาษี 20% ไม่เป็นธรรม ลั่นไม่แลกกับความเป็นอยู่ประชาชน",
-     "link": "https://www.prachachat.net/world/news-2105112",
-     "source": "ประชาชาติธุรกิจ",
-     "published": "2026-12-01T10:26:26Z"
-    }
-   ]
-  },
-  {
-   "id": "gold_up",
-   "name": "ทองคำขึ้น",
-   "count": 1,
-   "impacts": [
-    {
-     "effect": "ได้ประโยชน์",
-     "sector": "ธุรกิจทอง/เหมืองทอง",
-     "set": [
-      "AURA"
-     ],
-     "us": [
-      "NEM",
-      "GLD"
-     ],
-     "why": "ราคาทองสูงขึ้นหนุนรายได้และมูลค่าสินทรัพย์ (GLD เป็นกองทุน ETF ทองคำ)"
-    }
-   ],
-   "evidence": [
-    {
-     "title": "ราคาทองดีดตัว แต่ดอลล์แข็ง,เก็งเฟดขึ้นดอกเบี้ย เป็นปัจจัยจำกัดช่วงบวก",
-     "link": "https://www.infoquest.co.th/2026/689029",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-02T15:37:54Z"
     }
    ]
   }
  ],
  "stories": [
   {
+   "id": "fed",
+   "name": "เฟดและดอกเบี้ยสหรัฐ",
+   "count": 33,
+   "new_24h": 2,
+   "latest": "2026-12-03T17:07:11Z",
+   "latest_title": "ดอลลาร์พุ่งนิวไฮ 21 เดือน ขานรับตัวเลขเศรษฐกิจแกร่ง, เก็งเฟดขึ้นดอกเบี้ย"
+  },
+  {
    "id": "gold",
    "name": "ราคาทองคำ",
-   "count": 35,
-   "new_24h": 3,
-   "latest": "2026-12-02T15:37:54Z",
-   "latest_title": "ราคาทองดีดตัว แต่ดอลล์แข็ง,เก็งเฟดขึ้นดอกเบี้ย เป็นปัจจัยจำกัดช่วงบวก"
+   "count": 37,
+   "new_24h": 2,
+   "latest": "2026-12-03T16:00:15Z",
+   "latest_title": "ทองโลกพุ่งกว่า 100 ดอลล์ ทะลุ $3,700 นักลงทุนแห่ขายบิตคอยน์ หันซื้อทองในฐานะสินทรัพย์ปลอดภัย"
+  },
+  {
+   "id": "thai-market",
+   "name": "ตลาดหุ้นไทย",
+   "count": 44,
+   "new_24h": 2,
+   "latest": "2026-12-03T12:48:53Z",
+   "latest_title": "หุ้นไทยปี 70 ไปต่อ FETCO ลุ้นอัพไซด์ 5-10% ชูหุ้นแบงก์เด่น"
+  },
+  {
+   "id": "bot",
+   "name": "แบงก์ชาติและดอกเบี้ยไทย",
+   "count": 28,
+   "new_24h": 1,
+   "latest": "2026-12-03T17:21:31Z",
+   "latest_title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex ร่วงกว่า 200 จุด ซื้อขายระมัดระวังก่อนการประชุมแบงก์ชาติ"
+  },
+  {
+   "id": "thai-economy",
+   "name": "เศรษฐกิจไทย",
+   "count": 28,
+   "new_24h": 1,
+   "latest": "2026-12-03T10:53:16Z",
+   "latest_title": "เอกนิติ ยันคงกรอบเงินเฟ้อปี’70 ที่ 1-3% ชง ครม. ภายใน ธ.ค.นี้"
   },
   {
    "id": "ai-chips",
    "name": "AI และชิป",
-   "count": 65,
-   "new_24h": 2,
-   "latest": "2026-12-02T15:55:00Z",
-   "latest_title": "Republican and Democratic lawmakers are frustrated with Jensen Huang’s evasiveness. Now they’re grilling Nvidia’s top lawyer."
+   "count": 66,
+   "new_24h": 1,
+   "latest": "2026-12-03T10:18:29Z",
+   "latest_title": "นิคมอารยะโกยทุนต่างชาติแสนล้าน เสริมแกร่งห่วงโซ่ AI-เซมิคอนดักเตอร์ สู่เป้า Regional AI Hub"
   },
   {
    "id": "oil-mideast",
    "name": "น้ำมันและตะวันออกกลาง",
    "count": 45,
-   "new_24h": 2,
+   "new_24h": 0,
    "latest": "2026-12-02T14:42:51Z",
    "latest_title": "ราคาน้ำมันโลกดีดตัว กังวลเรือบรรทุกน้ำมันถูกโจมตีในช่องแคบฮอร์มุซ"
-  },
-  {
-   "id": "fed",
-   "name": "เฟดและดอกเบี้ยสหรัฐ",
-   "count": 31,
-   "new_24h": 1,
-   "latest": "2026-12-02T15:37:54Z",
-   "latest_title": "ราคาทองดีดตัว แต่ดอลล์แข็ง,เก็งเฟดขึ้นดอกเบี้ย เป็นปัจจัยจำกัดช่วงบวก"
   },
   {
    "id": "trade-war",
    "name": "สงครามการค้า สหรัฐ-จีน",
    "count": 28,
-   "new_24h": 1,
+   "new_24h": 0,
    "latest": "2026-12-02T11:36:54Z",
    "latest_title": "“ทรัมป์” ร่ายยาว ชูอานิสงส์มาตรการภาษีศุลกากร หนุนการผลิต, จ้างงานในสหรัฐ"
   },
@@ -242,33 +260,9 @@
    "id": "baht",
    "name": "ทิศทางเงินบาท",
    "count": 22,
-   "new_24h": 1,
+   "new_24h": 0,
    "latest": "2026-12-02T09:59:11Z",
    "latest_title": "SCB FM มองเงินบาทปลายปี 33.50-34.00 บาท จับตาดอลลาร์แข็ง–บอนด์ยีลด์สหรัฐ"
-  },
-  {
-   "id": "thai-market",
-   "name": "ตลาดหุ้นไทย",
-   "count": 42,
-   "new_24h": 0,
-   "latest": "2026-12-01T10:36:07Z",
-   "latest_title": "ก.ล.ต. กล่าวโทษ ‘แคทรียา บีเวอร์’ ปมไม่รายงานซื้อ-ขายหุ้น BCP"
-  },
-  {
-   "id": "bot",
-   "name": "แบงก์ชาติและดอกเบี้ยไทย",
-   "count": 27,
-   "new_24h": 0,
-   "latest": "2026-12-01T10:32:47Z",
-   "latest_title": "KGI สแกนนอนแบงก์รับ Roadmap ธปท. ปี’70 ชี้ BNPL กระทบจำกัด"
-  },
-  {
-   "id": "thai-economy",
-   "name": "เศรษฐกิจไทย",
-   "count": 27,
-   "new_24h": 0,
-   "latest": "2026-12-01T09:53:24Z",
-   "latest_title": "ตลท. เปิดเกมเชื่อมทุนโลก ปลดล็อกเศรษฐกิจไทย หนุนเป้าลงทุน 6.5 ล้านล้านบาทต่อปี"
   },
   {
    "id": "thai-us-china",
@@ -280,6 +274,450 @@
   }
  ],
  "items": [
+  {
+   "id": "0ac5e3b8b6e6",
+   "title": "Don’t know how to respond to recent stock market swings? Here’s what most investors do.",
+   "link": "https://www.marketwatch.com/story/this-is-the-most-common-move-investors-make-when-the-stock-markets-swing-86bcba00?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-03T17:55:00Z",
+   "summary": "Investors have kept a close eye on their portfolios this year, with 24% monitoring their investments daily — double last year’s rate, a Fidelity survey finds.",
+   "image": "https://images.mktw.net/im-61209147",
+   "score": 3,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "2403c01ad2cf",
+   "title": "Claude AI เขย่าคริปโตฯ อีก ผวาเจาะ Bitcoin ได้ ตลาดร่วงกว่า 13%",
+   "link": "https://www.prachachat.net/tech/news-2106674",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-03T17:52:48Z",
+   "summary": "Anthropic เผยงานวิจัย Claude AI พบช่องโหว่การเข้ารหัสหลังควอนตัม เกิดความกลัวลามตลาดคริปโตฯ ทุบราคา Bitcoin ร่วงแตะ 50,000 เหรียญสหรัฐ ผู้สื่อข่าวรายงานว่า ตลาดคริปโตเคอร์เรนซี เคลื่อนไหวอย่างผันผัน โดยเฉพาะ Bitcoin ที่ร่วงแรงกว่า -13.8% จ…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/08/Bitcoin-2.jpg",
+   "score": 4,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "9fb384676523",
+   "title": "The internet has an encryption problem. These cybersecurity stocks could be the biggest winners.",
+   "link": "https://www.marketwatch.com/story/the-internet-has-an-encryption-problem-these-cybersecurity-stocks-could-be-the-biggest-winners-73731ea5?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-03T17:52:00Z",
+   "summary": "An urgent warning from the NSA and tech giants could trigger a massive cybersecurity spending boom",
+   "image": "https://images.mktw.net/im-14504368",
+   "score": 3,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "05c3946f4571",
+   "title": "Stocks are bouncing — but bonds are still stressed out about the AI trade",
+   "link": "https://www.marketwatch.com/story/stocks-are-shrugging-off-novembers-ai-scare-but-bonds-are-still-stressed-out-6cd81fb3?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-03T17:48:00Z",
+   "summary": "“Credit needs to stay calm,” says one strategist. “Otherwise, the Fed becomes the Grinch as it relates to markets.”",
+   "image": "https://images.mktw.net/im-09500203",
+   "score": 7,
+   "categories": [
+    "tech_ai",
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "c123ebfe6de5",
+   "title": "Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027",
+   "link": "https://www.marketwatch.com/story/why-schwabs-liz-ann-sonders-says-the-pace-of-fed-rate-hikes-could-shape-stock-returns-in-2027-b9fcad6f?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-03T17:36:00Z",
+   "summary": "Schwab’s chief investment strategist explains why the economy is vulnerable if AI spending slows, why the S&P 500 hides much deeper losses in the average stock and how to rebalance.",
+   "image": "https://images.mktw.net/im-84567712",
+   "score": 9,
+   "categories": [
+    "monetary"
+   ],
+   "signals": [
+    "rate_hike"
+   ],
+   "stories": []
+  },
+  {
+   "id": "e3bae9c070b6",
+   "title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex ร่วงกว่า 200 จุด ซื้อขายระมัดระวังก่อนการประชุมแบงก์ชาติ",
+   "link": "https://www.infoquest.co.th/2026/689697",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-03T17:21:31Z",
+   "summary": "ดัชนี Sensex ตลาดหุ้นอินเดีย ร่วงลงกว่า 200 จุด ขณะที่นักลงทุนซื้อขายอย่างระมัดระวัง ก่อนการประชุมธนาคารกลางอินเดียในวันศุกร์ ซึ่งนักวิเคราะห์คาดการณ์ว่าจะมีการปรับขึ้นอัตราดอกเบี้ย 0.25% สู่ระดับ The post ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex…",
+   "image": null,
+   "score": 9,
+   "categories": [
+    "stock_market",
+    "monetary"
+   ],
+   "signals": [],
+   "stories": [
+    "bot"
+   ]
+  },
+  {
+   "id": "be759b7a0c48",
+   "title": "ดอลลาร์พุ่งนิวไฮ 21 เดือน ขานรับตัวเลขเศรษฐกิจแกร่ง, เก็งเฟดขึ้นดอกเบี้ย",
+   "link": "https://www.infoquest.co.th/2026/689695",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-03T17:07:11Z",
+   "summary": "ดอลลาร์พุ่งขึ้นแตะระดับสูงสุดในรอบ 21 เดือน โดยได้แรงหนุนจากการเปิดเผยตัวเลขเศรษฐกิจที่แข็งแกร่ง และการคาดการณ์ที่ว่าธนาคารกลางสหรัฐ (เฟด) จะดำเนินนโยบายการเงินที่เข้มงวดมากขึ้น ณ เวลา 23.49 The post ดอลลาร์พุ่งนิวไฮ 21 เดือน ขานรับตัวเลขเ…",
+   "image": null,
+   "score": 13,
+   "categories": [
+    "monetary",
+    "economy"
+   ],
+   "signals": [
+    "rate_hike"
+   ],
+   "stories": [
+    "fed"
+   ]
+  },
+  {
+   "id": "06f615dab36a",
+   "title": "The economy is growing rapidly as the year comes to an end, but high inflation is an Achilles heel",
+   "link": "https://www.marketwatch.com/story/the-economy-is-growing-rapidly-as-the-year-comes-to-an-end-but-high-inflation-is-an-achilles-heel-61a173bc?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-03T16:54:00Z",
+   "summary": "The largest part of the U.S. economy grew in November at the fastest pace in nine months due to a flush of new orders, but the high cost of supplies and scattered shortages acted as a brake on growth and hiring.",
+   "image": "https://images.mktw.net/im-57609641",
+   "score": 7,
+   "categories": [
+    "economy",
+    "inflation"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "9475fcc43a1d",
+   "title": "บอนด์ยีลด์ยืนเหนือ 5% จับตาตัวเลขจ้างงาน,ประชุมเฟด",
+   "link": "https://www.infoquest.co.th/2026/689693",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-03T16:44:53Z",
+   "summary": "อัตราผลตอบแทนพันธบัตรรัฐบาลสหรัฐอายุ 10 ปียังคงปรับตัวขึ้นเหนือระดับ 5% ในวันนี้ ขณะที่นักลงทุนจับตาตัวเลขจ้างงานนอกภาคเกษตร ซึ่งจะบ่งชี้ทิศทางอัตราดอกเบี้ยของธนาคารกลางสหรัฐ (เฟด) ณ เวลา 23.34 The post บอนด์ยีลด์ยืนเหนือ 5% จับตาตัวเลขจ้า…",
+   "image": null,
+   "score": 7,
+   "categories": [
+    "monetary"
+   ],
+   "signals": [],
+   "stories": [
+    "fed"
+   ]
+  },
+  {
+   "id": "4fde2f72652e",
+   "title": "ทองโลกพุ่งกว่า 100 ดอลล์ ทะลุ $3,700 นักลงทุนแห่ขายบิตคอยน์ หันซื้อทองในฐานะสินทรัพย์ปลอดภัย",
+   "link": "https://www.infoquest.co.th/2026/689688",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-03T16:00:15Z",
+   "summary": "ราคาทองพุ่งขึ้นกว่า 100 ดอลลาร์ ทะลุ 3,700 ดอลลาร์ในวันนี้ ขณะที่นักลงทุนพากันเทขายบิตคอยน์ และหุ้นกลุ่มเทคโนโลยี โดยหันมาซื้อทองในฐานะสินทรัพย์ปลอดภัย ท่ามกลางความกังวลเกี่ยวกับภัยคุกคามทางไซเบอร์ ณ The post ทองโลกพุ่งกว่า 100 ดอลล์ ทะลุ…",
+   "image": null,
+   "score": 4,
+   "categories": [],
+   "signals": [
+    "gold_up"
+   ],
+   "stories": [
+    "gold"
+   ]
+  },
+  {
+   "id": "939079322ef4",
+   "title": "ดาวโจนส์ดิ่งกว่า 300 จุด สอดคล้อง S&P 500/Nasdaq ร่วง นักลงทุนแห่ขายหุ้นเทคฯ ผวาภัยคุกคามไซเบอร์",
+   "link": "https://www.infoquest.co.th/2026/689686",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-03T15:40:06Z",
+   "summary": "ดัชนีดาวโจนส์ดิ่งลงกว่า 300 จุดในวันนี้ สอดคล้องดัชนี S&P 500 และ Nasdaq ที่ปรับตัวลงเช่นกัน ขณะที่นักลงทุนพากันเทขายหุ้นกลุ่มเทคโนโลยี ท่ามกลางความกังวลเกี่ยวกับภัยคุกคามทางไซเบอร์ที่อาจส่งผลกระท The post ดาวโจนส์ดิ่งกว่า 300 จุด สอดคล้อง…",
+   "image": null,
+   "score": 6,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "8255db00f36e",
+   "title": "ดัชนี VIX พุ่งแตะ 20 จุด นักลงทุนแพนิก แห่ขายหุ้นเทคฯ ผวาภัยคุกคามทางไซเบอร์",
+   "link": "https://www.infoquest.co.th/2026/689684",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-03T15:20:38Z",
+   "summary": "ดัชนี CBOE Volatility Index (VIX) ซึ่งเป็นมาตรวัดความวิตกของนักลงทุนในตลาดหุ้นสหรัฐ พุ่งขึ้นแตะระดับ 20 จุดในวันนี้ ขณะที่นักลงทุนพากันเทขายหุ้นกลุ่มเทคโนโลยี ท่ามกลางความกังวลเกี่ยวกับภัยคุกคามทางไซเ The post ดัชนี VIX พุ่งแตะ 20 จุด นักล…",
+   "image": null,
+   "score": 6,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "8618c8af6c08",
+   "title": "หุ้นคริปโทฯร่วงระนาว สอดคล้องบิตคอยน์ดิ่งหนัก กังวลภัยไซเบอร์",
+   "link": "https://www.infoquest.co.th/2026/689682",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-03T14:43:03Z",
+   "summary": "หุ้นที่เกี่ยวข้องกับตลาดคริปโทเคอร์เรนซีต่างดิ่งลงในการซื้อขายที่ตลาดหุ้นวอลล์สตรีทวันนี้ หลังบิตคอยน์ทรุดตัวลงอย่างหนัก ท่ามกลางความกังวลเกี่ยวกับภัยคุกคามทางไซเบอร์ ทั้งนี้ ราคาหุ้น Coinbase และ The post หุ้นคริปโทฯร่วงระนาว สอดคล้องบิตค…",
+   "image": null,
+   "score": 5,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "e3edeedab5e6",
+   "title": "หุ้นไทยปี 70 ไปต่อ FETCO ลุ้นอัพไซด์ 5-10% ชูหุ้นแบงก์เด่น",
+   "link": "https://www.prachachat.net/finance/news-2106621",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-03T12:48:53Z",
+   "summary": "FETCO คาด SET สิ้นปี 69 แตะ 1,500-1,550 จุด ปี 70 ยังมีโอกาสปรับขึ้น 5-10% แม้กำไร บจ.โตชะลอ แต่ Valuation ต่ำช่วยจำกัดความเสี่ยงขาลง จับตาเม็ดเงินลงทุนจริงหนุนตลาด พร้อมเผยหุ้นแบงก์ครองใจนักลงทุนทุกกลุ่ม นายไพบูลย์ นลินทรางกูร ประธานกรรมก…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/03/stock-market-3.jpg",
+   "score": 7,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": [
+    "thai-market"
+   ]
+  },
+  {
+   "id": "471a6872aa74",
+   "title": "ก.ล.ต. วางหมากตลาดทุน ปี’70-72 เร่งปฏิรูป IPO เปิดประตูธุรกิจ New Economy",
+   "link": "https://www.prachachat.net/finance/news-2106590",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-03T11:07:06Z",
+   "summary": "ก.ล.ต. เปิดแผนยุทธศาสตร์ปี 2570-2572 ภายใต้แนวคิด “G-R-O-W-TH” ขับเคลื่อน 27 โครงการสำคัญ ผ่าน 5 เป้าหมายหลัก เร่งปฏิรูป IPO เปิดทางธุรกิจเศรษฐกิจใหม่เข้าถึงแหล่งทุน ผลักดัน TISA สร้างเงินออมระยะยาว ต่อยอดนวัตกรรมสินทรัพย์ดิจิทัล พร้อมนำ A…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2024/11/Cover-photo-Logo-15.jpg",
+   "score": 4,
+   "categories": [
+    "economy"
+   ],
+   "signals": [],
+   "stories": [
+    "thai-market"
+   ]
+  },
+  {
+   "id": "fc3f51d3ab87",
+   "title": "เอกนิติ ยันคงกรอบเงินเฟ้อปี’70 ที่ 1-3% ชง ครม. ภายใน ธ.ค.นี้",
+   "link": "https://www.prachachat.net/finance/news-2106579",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-03T10:53:16Z",
+   "summary": "เอกนิติ ยันคงกรอบเงินเฟ้อปี’70 ที่ 1-3% เท่าเดิม ชง ครม. ภายใน ธ.ค.นี้ ยืนแผน MTFF เพดานขาดดุลงบประมาณที่ 3% รายละเอียดอยู่ระหว่างดำเนินการ ดร.เอกนิติ นิติทัณฑ์ประภาศ รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงการคลัง ในฐานะประธานการประชุมคณะก…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/S__42459185.jpg",
+   "score": 4,
+   "categories": [
+    "inflation"
+   ],
+   "signals": [],
+   "stories": [
+    "thai-economy"
+   ]
+  },
+  {
+   "id": "301494494fce",
+   "title": "ราคาทองวันนี้ (3 ธ.ค. 69) ปิดตลาดพุ่งแรง 1,100 บาท รูปพรรณขายออก 60,350 บาท",
+   "link": "https://www.prachachat.net/finance/news-2106359",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-03T10:51:31Z",
+   "summary": "ราคาทองวันนี้ (3 ธ.ค. 69) ปิดตลาดพุ่งแรง 1,100 บาท ทองรูปพรรณขายออก 60,350 บาท ราคาทองคำในประเทศวันนี้ (3 ธ.ค. 2569) ปิดตลาดปรับเพิ่มขึ้น 1,100 บาท เมื่อเทียบกับราคาปิดวานนี้ โดยช่วงเช้าที่ผ่านมา เปิดตลาดพุ่งแรง 550 บาท ก่อนผันผวนตลอดทั้งว…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/03/gold-1.jpg",
+   "score": 5,
+   "categories": [
+    "gold"
+   ],
+   "signals": [],
+   "stories": [
+    "gold"
+   ]
+  },
+  {
+   "id": "d1724f439d62",
+   "title": "กสิกรไทยคาด สินเชื่อแบงก์ไทยปี’70 โตชะลอ 1.8% ห่วงรายย่อยเปราะบาง ไมโครเอสเอ็มอี NPL สูง 14.89%",
+   "link": "https://www.prachachat.net/finance/news-2106573",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-03T10:40:44Z",
+   "summary": "ศูนย์วิจัยกสิกรไทย คาดสินเชื่อระบบแบงก์ไทยปี 2570 ขยายตัว 1.8% ชะลอจาก 3.5% ในปีนี้ แรงหนุนธุรกิจรายใหญ่ ส่วนสินเชื่อเอสเอ็มอีหดตัว 4% ห่วงหนี้เสียในธุรกิจขนาดเล็ก รายเล็กพุ่ง 13.60% – ไมโครเอสเอ็มอีหนักสุด 14.89% ส่วนไมโครเอสเอ็มอีค้าส่ง-…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/549900.jpg",
+   "score": 6,
+   "categories": [
+    "bank_property"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "c0a56de6defd",
+   "title": "นิคมอารยะโกยทุนต่างชาติแสนล้าน เสริมแกร่งห่วงโซ่ AI-เซมิคอนดักเตอร์ สู่เป้า Regional AI Hub",
+   "link": "https://www.prachachat.net/real-estate/news-2106555",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-03T10:18:29Z",
+   "summary": "ทุนเทคโนโลยี-บริษัทชั้นนำแสนล้านเคลื่อนฐานสู่ “อารยะ ดิ อีสเทิร์น เกตเวย์” เสริมระบบนิเวศการผลิตครบห่วงโซ่ ทยอยก่อสร้าง เริ่มเปิดดำเนินการ ปี 2571 ยอดขายที่ดินทะลุ 700 ไร่ คาดพัฒนาศักยภาพคนไทย สร้างงาน-อาชีพเกือบหมื่นตำแหน่ง นางสาวกมลกาญจ…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/ARAYA-The-Eastern-Gateway-3.jpg",
+   "score": 4,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": [
+    "ai-chips"
+   ]
+  },
+  {
+   "id": "2de20c9c3b7c",
+   "title": "จับสัญญาณ 3 เทรนด์ธุรกิจปี 2027 เปิดโจทย์ใหม่ SME ปรับกลยุทธ์รับโอกาสโตระยะยาว",
+   "link": "https://www.prachachat.net/biz-movement/public-relations/news-2106542",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-03T09:54:37Z",
+   "summary": "การแข่งขันทางธุรกิจในปี 2027 อาจไม่ได้ตัดสินกันที่ว่าใครตามเทรนด์ได้เร็วกว่า แต่อยู่ที่ว่าใครเข้าใจความเปลี่ยนแปลงของตลาดได้ลึกกว่า และสามารถแปลงความเข้าใจนั้นเป็นโอกาสทางธุรกิจได้ก่อน finbiz by ttb ชวนผู้ประกอบการ SME ถอดรหัส 3 แรงขับเคลื…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/278278-scaled.jpg",
+   "score": 4,
+   "categories": [
+    "bank_property"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "1ac3c44713ca",
+   "title": "บีวายดี และ เรเว่ ออโตโมทีฟ ลั่นเล็งผลิตกระบะในไทย เผยขนไฮไลต์เต็มยกทัพรถยนต์พลังงานใหม่เต็มเวที Motor Expo 2026",
+   "link": "https://www.prachachat.net/automotive/test-car/news-2106514",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-03T09:43:43Z",
+   "summary": "บีวายดี-เรเว่ฯ เปิดตัวไฮไลต์ BYD SEALION 8, BYD Ti7 และ New DENZA D9 Premier ครั้งแรกใน Motor Expo 2026 พร้อมขนทัพรถพลังงานใหม่มากถึง 39 คัน จัดแสดง พร้อมข้อเสนอสุดพิเศษส่งท้ายปีจุใจ นายเบนสัน เคอ ผู้จัดการทั่วไป บริษัท บีวายดี ออโต้ (ประเ…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/S__9887752_0.jpg",
+   "score": 4,
+   "categories": [
+    "oil_energy"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "58c4fde54397",
+   "title": "กำลังซื้อแผ่ว สินเชื่อตึง บ้านอีอีซีทรงตัว อสังหาฯอัดส่วนลดกระตุ้นยอดขาย",
+   "link": "https://www.prachachat.net/real-estate/news-2106506",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-03T09:22:32Z",
+   "summary": "REIC เผยดัชนีราคาบ้านจัดสรรอีอีซี ไตรมาส 3/69 ขยับแค่ 0.2% กำลังซื้ออ่อน-สินเชื่อตึง ผู้ประกอบการหันอัดของแถมและส่วนลดเงินสดกระตุ้นยอดขาย คาด Q4 ที่ดิน-ก่อสร้าง-ค่าแรงดันราคาบ้านขยับ ศูนย์ข้อมูลอสังหาริมทรัพย์ (REIC) ธนาคารอาคารสงเคราะห์ (…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/10/HOME-scaled.jpg",
+   "score": 7,
+   "categories": [
+    "bank_property"
+   ],
+   "signals": [],
+   "stories": []
+  },
   {
    "id": "0c15fa727bca",
    "title": "High mortgage rates are hurting sales of engagement rings, major jeweler says",
