@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T12:51:24Z",
+ "generated_at": "2026-12-04T19:00:02Z",
  "horizon_days": 5,
  "min_events": 30,
  "rules": [
@@ -44,14 +44,14 @@
    "effect": "ถูกกดดัน",
    "proxy": "วันที่น้ำมัน WTI ลงเกิน 2%",
    "status": "confirmed",
-   "events": 401,
+   "events": 402,
    "since": "2016-11-29",
-   "hit_after": 58.4,
+   "hit_after": 58.2,
    "edge_after": 0.51,
-   "hit_week": 66.6,
+   "hit_week": 66.7,
    "ci": [
-    54.3,
-    62.3
+    54.1,
+    62.2
    ]
   },
   {
@@ -61,14 +61,14 @@
    "effect": "ได้ประโยชน์",
    "proxy": "วันที่น้ำมัน WTI ลงเกิน 2%",
    "status": "unclear",
-   "events": 401,
+   "events": 402,
    "since": "2016-11-29",
-   "hit_after": 51.6,
+   "hit_after": 51.5,
    "edge_after": 0.12,
-   "hit_week": 53.1,
+   "hit_week": 53.2,
    "ci": [
-    47.5,
-    55.7
+    47.4,
+    55.6
    ]
   },
   {
@@ -129,14 +129,14 @@
    "effect": "ได้ประโยชน์",
    "proxy": "วันที่บอนด์ยีลด์สหรัฐ 10 ปี ขึ้นเกิน 0.08%",
    "status": "unclear",
-   "events": 166,
+   "events": 167,
    "since": "2017-03-01",
-   "hit_after": 52.4,
-   "edge_after": 0.02,
-   "hit_week": 57.8,
+   "hit_after": 52.1,
+   "edge_after": 0.0,
+   "hit_week": 57.5,
    "ci": [
-    46.0,
-    58.7
+    45.8,
+    58.4
    ]
   },
   {
@@ -163,14 +163,14 @@
    "effect": "ถูกกดดัน",
    "proxy": "วันที่บอนด์ยีลด์สหรัฐ 10 ปี ขึ้นเกิน 0.08%",
    "status": "contrary",
-   "events": 166,
+   "events": 167,
    "since": "2017-03-01",
-   "hit_after": 39.2,
-   "edge_after": -0.73,
-   "hit_week": 39.8,
+   "hit_after": 39.5,
+   "edge_after": -0.67,
+   "hit_week": 40.1,
    "ci": [
-    33.1,
-    45.5
+    33.5,
+    45.9
    ]
   },
   {
@@ -180,14 +180,14 @@
    "effect": "ได้ประโยชน์",
    "proxy": "วันที่ทองคำขึ้นเกิน 1.5%",
    "status": "confirmed",
-   "events": 170,
+   "events": 171,
    "since": "2017-03-15",
-   "hit_after": 67.1,
-   "edge_after": 1.41,
-   "hit_week": 70.6,
+   "hit_after": 67.3,
+   "edge_after": 1.43,
+   "hit_week": 70.8,
    "ci": [
-    60.9,
-    72.7
+    61.1,
+    72.8
    ]
   },
   {
@@ -275,14 +275,14 @@
    "effect": "ได้ประโยชน์",
    "proxy": "วันที่ Nasdaq ขึ้นเกิน 2%",
    "status": "unclear",
-   "events": 143,
+   "events": 144,
    "since": "2017-10-27",
-   "hit_after": 53.8,
+   "hit_after": 54.2,
    "edge_after": 0.23,
-   "hit_week": 65.0,
+   "hit_week": 65.3,
    "ci": [
-    47.0,
-    60.6
+    47.3,
+    60.9
    ]
   }
  ]

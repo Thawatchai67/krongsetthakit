@@ -15748,7 +15748,9 @@
   "news_link": "https://www.infoquest.co.th/2026/686788",
   "base_date": "2026-11-27",
   "r1": -0.67,
-  "x1": -1.32
+  "x1": -1.32,
+  "r5": 3.21,
+  "x5": 3.21
  },
  "gold_up|GLD|2026-12-02": {
   "signal": "gold_up",
@@ -24208,7 +24210,9 @@
   "news_link": "https://www.infoquest.co.th/2026/686788",
   "base_date": "2026-11-27",
   "r1": -1.23,
-  "x1": -1.87
+  "x1": -1.87,
+  "r5": 6.83,
+  "x5": 6.83
  },
  "gold_up|NEM|2026-12-02": {
   "signal": "gold_up",
@@ -143747,7 +143751,9 @@
   "news_link": "https://www.infoquest.co.th/2026/686770",
   "base_date": "2026-11-27",
   "r1": 1.23,
-  "x1": 0.58
+  "x1": 0.58,
+  "r5": 0.34,
+  "x5": 0.34
  },
  "oil_up|COP|2026-11-30": {
   "signal": "oil_up",
@@ -143760,7 +143766,9 @@
   "news_link": "https://www.prachachat.net/politics/news-2104103",
   "base_date": "2026-11-27",
   "r1": 1.23,
-  "x1": 0.58
+  "x1": 0.58,
+  "r5": 0.34,
+  "x5": 0.34
  },
  "oil_up|COP|2026-12-01": {
   "signal": "oil_up",
@@ -154455,7 +154463,9 @@
   "news_link": "https://www.infoquest.co.th/2026/686770",
   "base_date": "2026-11-27",
   "r1": -0.22,
-  "x1": -0.86
+  "x1": -0.86,
+  "r5": -0.26,
+  "x5": -0.26
  },
  "oil_up|CVX|2026-11-30": {
   "signal": "oil_up",
@@ -154468,7 +154478,9 @@
   "news_link": "https://www.prachachat.net/politics/news-2104103",
   "base_date": "2026-11-27",
   "r1": -0.22,
-  "x1": -0.86
+  "x1": -0.86,
+  "r5": -0.26,
+  "x5": -0.26
  },
  "oil_up|CVX|2026-12-01": {
   "signal": "oil_up",
@@ -165163,7 +165175,9 @@
   "news_link": "https://www.infoquest.co.th/2026/686770",
   "base_date": "2026-11-27",
   "r1": -1.17,
-  "x1": -1.81
+  "x1": -1.81,
+  "r5": -1.58,
+  "x5": -1.58
  },
  "oil_up|DAL|2026-11-30": {
   "signal": "oil_up",
@@ -165176,7 +165190,9 @@
   "news_link": "https://www.prachachat.net/politics/news-2104103",
   "base_date": "2026-11-27",
   "r1": -1.17,
-  "x1": -1.81
+  "x1": -1.81,
+  "r5": -1.58,
+  "x5": -1.58
  },
  "oil_up|DAL|2026-12-01": {
   "signal": "oil_up",
@@ -208007,7 +208023,9 @@
   "news_link": "https://www.infoquest.co.th/2026/686770",
   "base_date": "2026-11-27",
   "r1": -1.2,
-  "x1": -1.85
+  "x1": -1.85,
+  "r5": -0.02,
+  "x5": -0.02
  },
  "oil_up|UAL|2026-11-30": {
   "signal": "oil_up",
@@ -208020,7 +208038,9 @@
   "news_link": "https://www.prachachat.net/politics/news-2104103",
   "base_date": "2026-11-27",
   "r1": -1.2,
-  "x1": -1.85
+  "x1": -1.85,
+  "r5": -0.02,
+  "x5": -0.02
  },
  "oil_up|UAL|2026-12-01": {
   "signal": "oil_up",
@@ -218715,7 +218735,9 @@
   "news_link": "https://www.infoquest.co.th/2026/686770",
   "base_date": "2026-11-27",
   "r1": 0.82,
-  "x1": 0.18
+  "x1": 0.18,
+  "r5": 1.01,
+  "x5": 1.01
  },
  "oil_up|XOM|2026-11-30": {
   "signal": "oil_up",
@@ -218728,7 +218750,9 @@
   "news_link": "https://www.prachachat.net/politics/news-2104103",
   "base_date": "2026-11-27",
   "r1": 0.82,
-  "x1": 0.18
+  "x1": 0.18,
+  "r5": 1.01,
+  "x5": 1.01
  },
  "oil_up|XOM|2026-12-01": {
   "signal": "oil_up",
@@ -289957,7 +289981,9 @@
   "news_link": "https://www.infoquest.co.th/2026/686784",
   "base_date": "2026-11-27",
   "r1": -0.88,
-  "x1": -1.52
+  "x1": -1.52,
+  "r5": -5.1,
+  "x5": -5.1
  },
  "rate_hike|BAC|2026-12-01": {
   "signal": "rate_hike",
@@ -289994,7 +290020,9 @@
   "date": "2026-12-04",
   "news_title": "Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027",
   "news_link": "https://www.marketwatch.com/story/why-schwabs-liz-ann-sonders-says-the-pace-of-fed-rate-hikes-could-shape-stock-returns-in-2027-b9fcad6f?mod=mw_rss_topstories",
-  "base_date": "2026-12-03"
+  "base_date": "2026-12-03",
+  "r1": -1.95,
+  "x1": -0.48
  },
  "rate_hike|BBL|2020-10-05": {
   "signal": "rate_hike",
@@ -324609,7 +324637,9 @@
   "news_link": "https://www.infoquest.co.th/2026/686784",
   "base_date": "2026-11-27",
   "r1": -0.2,
-  "x1": -0.85
+  "x1": -0.85,
+  "r5": -1.39,
+  "x5": -1.39
  },
  "rate_hike|JPM|2026-12-01": {
   "signal": "rate_hike",
@@ -324646,7 +324676,9 @@
   "date": "2026-12-04",
   "news_title": "Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027",
   "news_link": "https://www.marketwatch.com/story/why-schwabs-liz-ann-sonders-says-the-pace-of-fed-rate-hikes-could-shape-stock-returns-in-2027-b9fcad6f?mod=mw_rss_topstories",
-  "base_date": "2026-12-03"
+  "base_date": "2026-12-03",
+  "r1": -0.76,
+  "x1": 0.7
  },
  "rate_hike|KBANK|2020-10-05": {
   "signal": "rate_hike",
@@ -350597,7 +350629,9 @@
   "news_link": "https://www.infoquest.co.th/2026/686784",
   "base_date": "2026-11-27",
   "r1": -1.15,
-  "x1": -1.79
+  "x1": -1.79,
+  "r5": -9.07,
+  "x5": -9.06
  },
  "rate_hike|MSFT|2026-12-01": {
   "signal": "rate_hike",
@@ -350634,7 +350668,9 @@
   "date": "2026-12-04",
   "news_title": "Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027",
   "news_link": "https://www.marketwatch.com/story/why-schwabs-liz-ann-sonders-says-the-pace-of-fed-rate-hikes-could-shape-stock-returns-in-2027-b9fcad6f?mod=mw_rss_topstories",
-  "base_date": "2026-12-03"
+  "base_date": "2026-12-03",
+  "r1": -4.05,
+  "x1": -2.59
  },
  "rate_hike|NVDA|2020-10-05": {
   "signal": "rate_hike",
@@ -359257,7 +359293,9 @@
   "news_link": "https://www.infoquest.co.th/2026/686784",
   "base_date": "2026-11-27",
   "r1": 1.37,
-  "x1": 0.72
+  "x1": 0.72,
+  "r5": -7.62,
+  "x5": -7.61
  },
  "rate_hike|NVDA|2026-12-01": {
   "signal": "rate_hike",
@@ -359294,7 +359332,9 @@
   "date": "2026-12-04",
   "news_title": "Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027",
   "news_link": "https://www.marketwatch.com/story/why-schwabs-liz-ann-sonders-says-the-pace-of-fed-rate-hikes-could-shape-stock-returns-in-2027-b9fcad6f?mod=mw_rss_topstories",
-  "base_date": "2026-12-03"
+  "base_date": "2026-12-03",
+  "r1": -7.66,
+  "x1": -6.2
  },
  "rate_hike|SCB|2020-10-05": {
   "signal": "rate_hike",
@@ -380799,7 +380839,9 @@
   "news_link": "https://www.prachachat.net/automotive/news-2103127",
   "base_date": "2026-11-27",
   "r1": -1.27,
-  "x1": -1.91
+  "x1": -1.91,
+  "r5": -3.49,
+  "x5": -3.49
  },
  "tariff|AAPL|2026-12-01": {
   "signal": "tariff",
@@ -450703,7 +450745,9 @@
   "news_link": "https://www.prachachat.net/automotive/news-2103127",
   "base_date": "2026-11-27",
   "r1": 3.4,
-  "x1": 2.76
+  "x1": 2.76,
+  "r5": 1.92,
+  "x5": 1.92
  },
  "tariff|TSM|2026-12-01": {
   "signal": "tariff",
@@ -467817,7 +467861,9 @@
   "news_link": "https://www.marketwatch.com/story/these-stocks-soared-the-most-during-a-wild-week-highlighted-by-huangs-return-to-nvidia-578b3f9a?mod=mw_rss_topstories",
   "base_date": "2026-11-27",
   "r1": 0.76,
-  "x1": 0.12
+  "x1": 0.12,
+  "r5": 6.2,
+  "x5": 6.2
  },
  "tech_rally|DELTA|2021-02-25": {
   "signal": "tech_rally",
@@ -480251,7 +480297,9 @@
   "news_link": "https://www.marketwatch.com/story/these-stocks-soared-the-most-during-a-wild-week-highlighted-by-huangs-return-to-nvidia-578b3f9a?mod=mw_rss_topstories",
   "base_date": "2026-11-27",
   "r1": 1.37,
-  "x1": 0.72
+  "x1": 0.72,
+  "r5": -7.62,
+  "x5": -7.61
  },
  "tech_rally|TSM|2021-02-25": {
   "signal": "tech_rally",
@@ -483358,6 +483406,8 @@
   "news_link": "https://www.marketwatch.com/story/these-stocks-soared-the-most-during-a-wild-week-highlighted-by-huangs-return-to-nvidia-578b3f9a?mod=mw_rss_topstories",
   "base_date": "2026-11-27",
   "r1": 3.4,
-  "x1": 2.76
+  "x1": 2.76,
+  "r5": 1.92,
+  "x5": 1.92
  }
 }

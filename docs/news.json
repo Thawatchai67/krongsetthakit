@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-04T09:55:48Z",
+  "generated_at": "2026-12-04T18:59:29Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -17,13 +17,13 @@
   "feeds_ok": 5,
   "feed_errors": [],
   "total_raw": 85,
-  "total_kept": 726
+  "total_kept": 739
  },
  "signals": [
   {
    "id": "rate_hike",
    "name": "ขึ้นดอกเบี้ย",
-   "count": 4,
+   "count": 5,
    "impacts": [
     {
      "effect": "ได้ประโยชน์",
@@ -64,29 +64,29 @@
    ],
    "evidence": [
     {
+     "title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex พุ่งกว่า 400 จุด แม้แบงก์ชาติขึ้นดอกเบี้ยสูงกว่าคาด",
+     "link": "https://www.infoquest.co.th/2026/690343",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-04T16:36:17Z"
+    },
+    {
+     "title": "นักวิเคราะห์ฟันธง! เฟดขึ้นดอกเบี้ยสัปดาห์หน้า แม้ตัวเลขจ้างงานซบ",
+     "link": "https://www.infoquest.co.th/2026/690332",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-04T14:36:23Z"
+    },
+    {
      "title": "ธนาคารกลางอินเดียขึ้นดอกเบี้ยเกินคาด 0.50 % ยาแรงสกัดเงินเฟ้อพุ่งทะลุกรอบ",
      "link": "https://www.prachachat.net/world/news-2106928",
      "source": "ประชาชาติธุรกิจ",
      "published": "2026-12-04T06:58:33Z"
-    },
-    {
-     "title": "Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027",
-     "link": "https://www.marketwatch.com/story/why-schwabs-liz-ann-sonders-says-the-pace-of-fed-rate-hikes-could-shape-stock-returns-in-2027-b9fcad6f?mod=mw_rss_topstories",
-     "source": "MarketWatch",
-     "published": "2026-12-03T17:36:00Z"
-    },
-    {
-     "title": "ดอลลาร์พุ่งนิวไฮ 21 เดือน ขานรับตัวเลขเศรษฐกิจแกร่ง, เก็งเฟดขึ้นดอกเบี้ย",
-     "link": "https://www.infoquest.co.th/2026/689695",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-03T17:07:11Z"
     }
    ]
   },
   {
    "id": "gold_up",
    "name": "ทองคำขึ้น",
-   "count": 2,
+   "count": 1,
    "impacts": [
     {
      "effect": "ได้ประโยชน์",
@@ -107,122 +107,42 @@
      "link": "https://www.infoquest.co.th/2026/689688",
      "source": "อินโฟเควสท์",
      "published": "2026-12-03T16:00:15Z"
-    },
-    {
-     "title": "ราคาทองดีดตัว แต่ดอลล์แข็ง,เก็งเฟดขึ้นดอกเบี้ย เป็นปัจจัยจำกัดช่วงบวก",
-     "link": "https://www.infoquest.co.th/2026/689029",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-02T15:37:54Z"
-    }
-   ]
-  },
-  {
-   "id": "oil_up",
-   "name": "น้ำมันขึ้น",
-   "count": 1,
-   "impacts": [
-    {
-     "effect": "ได้ประโยชน์",
-     "sector": "พลังงาน/ปิโตรเลียม",
-     "set": [
-      "PTT",
-      "PTTEP",
-      "TOP",
-      "BCP"
-     ],
-     "us": [
-      "XOM",
-      "CVX",
-      "COP"
-     ],
-     "why": "ราคาน้ำมันสูงขึ้นหนุนรายได้ผู้ผลิต (โรงกลั่นขึ้นกับส่วนต่างราคา ไม่ใช่ราคาน้ำมันอย่างเดียว)"
-    },
-    {
-     "effect": "ถูกกดดัน",
-     "sector": "สายการบิน/ขนส่ง",
-     "set": [
-      "AAV"
-     ],
-     "us": [
-      "DAL",
-      "UAL"
-     ],
-     "why": "ต้นทุนน้ำมันเครื่องบินสูงขึ้น"
-    }
-   ],
-   "evidence": [
-    {
-     "title": "ราคาน้ำมันโลกดีดตัว กังวลเรือบรรทุกน้ำมันถูกโจมตีในช่องแคบฮอร์มุซ",
-     "link": "https://www.infoquest.co.th/2026/689025",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-02T14:42:51Z"
-    }
-   ]
-  },
-  {
-   "id": "tariff",
-   "name": "ภาษีนำเข้า/สงครามการค้า",
-   "count": 1,
-   "impacts": [
-    {
-     "effect": "ต้องจับตา",
-     "sector": "ผู้ส่งออก/ห่วงโซ่อุปทานโลก",
-     "set": [
-      "DELTA",
-      "HANA",
-      "KCE",
-      "CPF",
-      "TU"
-     ],
-     "us": [
-      "AAPL",
-      "TSM"
-     ],
-     "why": "ภาษีและข้อจำกัดการค้ากระทบต้นทุนและความต้องการสินค้า"
-    }
-   ],
-   "evidence": [
-    {
-     "title": "“ทรัมป์” ร่ายยาว ชูอานิสงส์มาตรการภาษีศุลกากร หนุนการผลิต, จ้างงานในสหรัฐ",
-     "link": "https://www.infoquest.co.th/2026/689009",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-02T11:36:54Z"
     }
    ]
   }
  ],
  "stories": [
   {
-   "id": "gold",
-   "name": "ราคาทองคำ",
-   "count": 38,
-   "new_24h": 3,
-   "latest": "2026-12-04T08:56:18Z",
-   "latest_title": "ราคาทองวันนี้ (4 ธ.ค. 69) ลดลง 800 บาท ทองรูปพรรณขายออก 59,550 บาท"
+   "id": "fed",
+   "name": "เฟดและดอกเบี้ยสหรัฐ",
+   "count": 35,
+   "new_24h": 2,
+   "latest": "2026-12-04T18:33:00Z",
+   "latest_title": "Treasury yields are falling Friday, but don’t blame the ugly jobs report"
   },
   {
    "id": "ai-chips",
    "name": "AI และชิป",
    "count": 68,
-   "new_24h": 3,
+   "new_24h": 2,
    "latest": "2026-12-04T08:11:00Z",
    "latest_title": "Nvidia’s stock is ‘attractive,’ and SK Hynix isn’t headed for the collapse markets are pricing in, says early AI investor"
   },
   {
-   "id": "fed",
-   "name": "เฟดและดอกเบี้ยสหรัฐ",
-   "count": 33,
-   "new_24h": 2,
-   "latest": "2026-12-03T17:07:11Z",
-   "latest_title": "ดอลลาร์พุ่งนิวไฮ 21 เดือน ขานรับตัวเลขเศรษฐกิจแกร่ง, เก็งเฟดขึ้นดอกเบี้ย"
+   "id": "bot",
+   "name": "แบงก์ชาติและดอกเบี้ยไทย",
+   "count": 29,
+   "new_24h": 1,
+   "latest": "2026-12-04T16:36:17Z",
+   "latest_title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex พุ่งกว่า 400 จุด แม้แบงก์ชาติขึ้นดอกเบี้ยสูงกว่าคาด"
   },
   {
    "id": "thai-market",
    "name": "ตลาดหุ้นไทย",
-   "count": 44,
-   "new_24h": 2,
-   "latest": "2026-12-03T12:48:53Z",
-   "latest_title": "หุ้นไทยปี 70 ไปต่อ FETCO ลุ้นอัพไซด์ 5-10% ชูหุ้นแบงก์เด่น"
+   "count": 45,
+   "new_24h": 1,
+   "latest": "2026-12-04T11:06:51Z",
+   "latest_title": "หุ้นไทย พ.ย. 69 ร่วง 3.2% ต่างชาติขาย 9 พันล้าน แต่เทรดคึกคักพุ่ง 96%"
   },
   {
    "id": "oil-mideast",
@@ -233,18 +153,18 @@
    "latest_title": "หมอโจ้ เผยตะวันออกกลาง อเมริกา วางใจไทยบิวตี้ ตลาดความงามโต 1-3%"
   },
   {
-   "id": "bot",
-   "name": "แบงก์ชาติและดอกเบี้ยไทย",
-   "count": 28,
-   "new_24h": 1,
-   "latest": "2026-12-03T17:21:31Z",
-   "latest_title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex ร่วงกว่า 200 จุด ซื้อขายระมัดระวังก่อนการประชุมแบงก์ชาติ"
+   "id": "gold",
+   "name": "ราคาทองคำ",
+   "count": 37,
+   "new_24h": 0,
+   "latest": "2026-12-03T16:00:15Z",
+   "latest_title": "ทองโลกพุ่งกว่า 100 ดอลล์ ทะลุ $3,700 นักลงทุนแห่ขายบิตคอยน์ หันซื้อทองในฐานะสินทรัพย์ปลอดภัย"
   },
   {
    "id": "thai-economy",
    "name": "เศรษฐกิจไทย",
    "count": 28,
-   "new_24h": 1,
+   "new_24h": 0,
    "latest": "2026-12-03T10:53:16Z",
    "latest_title": "เอกนิติ ยันคงกรอบเงินเฟ้อปี’70 ที่ 1-3% ชง ครม. ภายใน ธ.ค.นี้"
   },
@@ -275,6 +195,288 @@
  ],
  "items": [
   {
+   "id": "f080e9c75843",
+   "title": "Why has the stock market’s most famous predictor failed?",
+   "link": "https://www.marketwatch.com/story/why-has-the-stock-markets-most-famous-predictor-failed-3c45cd0e?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-04T18:35:00Z",
+   "summary": "The market might not be as overvalued as we thought, but it’s not all good news",
+   "image": "https://images.mktw.net/im-56272566",
+   "score": 3,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "b10d790294ac",
+   "title": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
+   "link": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-04T18:33:00Z",
+   "summary": "The recent selloff in the stock market “does some of the Fed’s tightening for it,” one portfolio manager said. “A soft payroll number does not.”",
+   "image": "https://images.mktw.net/im-03171916",
+   "score": 9,
+   "categories": [
+    "economy",
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": [
+    "fed"
+   ]
+  },
+  {
+   "id": "e80a93423e47",
+   "title": "Kazakh billionaire and chess chief hit with SEC fraud charges. His company’s Nasdaq-listed stock is plunging.",
+   "link": "https://www.marketwatch.com/story/kazakh-billionaire-and-chess-chief-hit-with-sec-fraud-charges-his-companys-nasdaq-listed-stock-is-plunging-2b8c2589?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-04T18:19:00Z",
+   "summary": "Freedom Holding Corp.’s stock was falling by 30% and losing more than $3 billion in market cap as SEC alleges fraud against the company and its CEO.",
+   "image": "https://images.mktw.net/im-65749121",
+   "score": 3,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "903f17d5b347",
+   "title": "This hedge-fund manager says these two stocks could be the real AI play",
+   "link": "https://www.marketwatch.com/story/this-hedge-fund-manager-says-these-two-stocks-could-be-the-real-ai-play-54a57746?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-04T17:49:00Z",
+   "summary": "AI will decimate jobs. But these two stocks could capitalize on a field that will grow thanks to the AI trade.",
+   "image": "https://images.mktw.net/im-58282125",
+   "score": 8,
+   "categories": [
+    "tech_ai",
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "84acc6b6d765",
+   "title": "“ทรัมป์” เรียกร้องคองเกรสยุติไต่สวน “เจนเซน หวง” ชี้ไม่พบความผิดทางอาญา",
+   "link": "https://www.infoquest.co.th/2026/690345",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-04T17:38:17Z",
+   "summary": "ประธานาธิบดีโดนัลด์ ทรัมป์ ผุ้นำสหรัฐ กล่าวในวันนี้ว่า การเข้าให้การของนายเจนเซน หวง ประธานเจ้าหน้าที่บริหารของบริษัท Nvidia ต่อคณะกรรมาธิการการธนาคารประจำวุฒิสภา แสดงให้เห็นว่า ไม่มีอะไรที่เป็นความผิ The post “ทรัมป์” เรียกร้องคองเกรสยุติ…",
+   "image": null,
+   "score": 6,
+   "categories": [
+    "trade_geo"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "ee26e397d748",
+   "title": "S&P 500 changes are coming. These companies are top picks to join the index.",
+   "link": "https://www.marketwatch.com/story/s-p-500-changes-are-coming-these-companies-are-top-picks-to-join-the-index-249c9678?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-04T17:01:00Z",
+   "summary": "Cheniere Energy, Astera Labs and Atlassian are among the large eligible contenders.",
+   "image": "https://images.mktw.net/im-54949922",
+   "score": 3,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "e79d051815cf",
+   "title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex พุ่งกว่า 400 จุด แม้แบงก์ชาติขึ้นดอกเบี้ยสูงกว่าคาด",
+   "link": "https://www.infoquest.co.th/2026/690343",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-04T16:36:17Z",
+   "summary": "ดัชนี Sensex ตลาดหุ้นอินเดีย พุ่งขึ้นกว่า 400 จุดในวันนี้ แม้ธนาคารกลางอินเดียประกาศปรับขึ้นอัตราดอกเบี้ย 0.50% สู่ระดับ 6.00% ในวันนี้ สูงกว่าที่ตลาดคาดว่าจะปรับขึ้นเพียง 0.25% ดัชนี S&P BSE The post ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex พุ่ง…",
+   "image": null,
+   "score": 14,
+   "categories": [
+    "stock_market",
+    "monetary"
+   ],
+   "signals": [
+    "rate_hike"
+   ],
+   "stories": [
+    "bot"
+   ]
+  },
+  {
+   "id": "f3b029ad3aa0",
+   "title": "ดอลลาร์อ่อนค่า สอดคล้องบอนด์ยีลด์อ่อนตัว หลังเผยจ้างงานซบ",
+   "link": "https://www.infoquest.co.th/2026/690339",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-04T15:42:04Z",
+   "summary": "ดอลลาร์อ่อนค่าในวันนี้ สอดคล้องกับการปรับตัวลงของอัตราผลตอบแทนพันธบัตรรัฐบาลสหรัฐ หลังสหรัฐเปิดเผยตัวเลขการจ้างงานนอกภาคเกษตรลดลงในเดือนพ.ย. สวนทางนักวิเคราะห์ที่คาดว่าเพิ่มขึ้น ณ เวลา 22.19 The post ดอลลาร์อ่อนค่า สอดคล้องบอนด์ยีลด์อ่อนตั…",
+   "image": null,
+   "score": 6,
+   "categories": [
+    "fx"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "4ad03da1d3c6",
+   "title": "ดาวโจนส์/S&P 500/Nasdaq กอดคอร่วง กังวลงบ OpenAI",
+   "link": "https://www.infoquest.co.th/2026/690337",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-04T15:13:24Z",
+   "summary": "ดัชนีดาวโจนส์, ดัชนี S&P 500 และ Nasdaq ต่างปรับตัวลงในวันนี้ ท่ามกลางความวิตกเกี่ยวกับผลประกอบการของ OpenAI ซึ่งเป็นผู้พัฒนา ChatGPT ณ เวลา 21.50 น.ตามเวลาไทย ดัชนีเฉลี่ยอุตสาหกรรมดาวโจนส์ The post ดาวโจนส์/S&P 500/Nasdaq กอดคอร่วง กังวลง…",
+   "image": null,
+   "score": 7,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "5c92d1bd2310",
+   "title": "นักวิเคราะห์ฟันธง! เฟดขึ้นดอกเบี้ยสัปดาห์หน้า แม้ตัวเลขจ้างงานซบ",
+   "link": "https://www.infoquest.co.th/2026/690332",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-04T14:36:23Z",
+   "summary": "นักวิเคราะห์คาดการณ์ว่า ธนาคารกลางสหรัฐ (เฟด) จะยังคงปรับขึ้นอัตราดอกเบี้ยในการประชุมสัปดาห์หน้า แม้มีการเปิดเผยตัวเลขการจ้างงานที่ซบเซาในวันนี้ นางลินด์เซย์ รอสเนอร์ หัวหน้าฝ่ายการลงทุนตราสารหนี้ของโ The post นักวิเคราะห์ฟันธง! เฟดขึ้นดอก…",
+   "image": null,
+   "score": 10,
+   "categories": [
+    "monetary"
+   ],
+   "signals": [
+    "rate_hike"
+   ],
+   "stories": [
+    "fed"
+   ]
+  },
+  {
+   "id": "4f74f45c7869",
+   "title": "GULF คว้ารางวัลกลุ่ม Future Navigator จาก Future Trends ชูศักยภาพลงทุนพลังงาน-ดิจิทัลรองรับอนาคต",
+   "link": "https://www.prachachat.net/biz-movement/news-2107073",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-04T12:00:00Z",
+   "summary": "ตอกย้ำวิสัยทัศน์การลงทุนโครงสร้างพื้นฐาน รองรับเศรษฐกิจแห่งอนาคต บริษัท กัลฟ์ ดีเวลลอปเมนท์ จำกัด (มหาชน) หรือ GULF ได้รับการยกย่องเป็นหนึ่งใน The Future 50 Corporate 2026 กลุ่ม Future Navigator จาก Future Trends ในฐานะองค์กรที่มีความโดดเด…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/01-Photo_The-Future-50-Corporate-2026-GULF_0_0-1-1.jpg",
+   "score": 4,
+   "categories": [
+    "oil_energy"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "66bb8f48f9bb",
+   "title": "เปิด 3 โปรเจ็กต์เปลี่ยนผ่านพลังงานพลัส ‘รถเก่าแลกใหม่ ส่วนลด 8 หมื่น-ช่วยซื้อมอไซค์ EV’",
+   "link": "https://www.prachachat.net/politics/news-2107212",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-04T11:50:59Z",
+   "summary": "‘นายกฯ’ เปิด 3 โครงการเปลี่ยนผ่านพลังงาน “รถเก่าแลกใหม่ช่วยไทยพลัส-มอเตอร์ไซค์ช่วยไทยพลัส-เปลี่ยนอะไหล่ช่วยไทยพลัส” หวังลดค่าครองชีพ ปชช. สร้างรายได้เกษตรกร มุ่งสู่ Net Zero ปี 2050 หนุน ปชช.ใช้ E20 -B20 ปลุกฝัน “บนหลังคามีไฟฟ … อ่านข่าวต้…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/479283-1.jpg",
+   "score": 4,
+   "categories": [
+    "oil_energy"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "7ebc076fc883",
+   "title": "หุ้นไทย พ.ย. 69 ร่วง 3.2% ต่างชาติขาย 9 พันล้าน แต่เทรดคึกคักพุ่ง 96%",
+   "link": "https://www.prachachat.net/finance/news-2107198",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-04T11:06:51Z",
+   "summary": "ตลท. เปิดภาพตลาดหุ้นไทยเดือน พ.ย. 2569 ดัชนีลดลง 3.2% รับแรงกดดันหุ้นเทคโนโลยีและ AI ทั่วโลก ต่างชาติขายสุทธิ 9,053 ล้านบาท ขณะที่มูลค่าซื้อขายเฉลี่ยต่อวันพุ่ง 96.4% มองพื้นฐานเศรษฐกิจไทยยังแข็งแกร่ง รับแรงหนุน GDP ไตรมาส 3 โต 2.9% กำไร บจ…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2023/11/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B9%83%E0%B8%99%E0%B8%A2%E0%B9%88%E0%B8%AD%E0%B8%AB%E0%B8%99%E0%B9%89%E0%B8%B2%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%84%E0%B8%B8%E0%B8%93-13.jpg",
+   "score": 10,
+   "categories": [
+    "stock_market",
+    "economy"
+   ],
+   "signals": [],
+   "stories": [
+    "thai-market"
+   ]
+  },
+  {
+   "id": "8d3e7f8b5322",
+   "title": "ศูนย์วิจัยกรุงไทย ชี้แรงกดดันต้นทุนการผลิตสูง แต่เงินเฟ้อชะลอ คาดปี’70 เหลือ 1.3%",
+   "link": "https://www.prachachat.net/finance/news-2107168",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-04T10:42:46Z",
+   "summary": "ศูนย์วิจัยกรุงไทย (Krungthai COMPASS) ชี้แรงกดดันต้นทุนการผลิตสูง แต่ส่งผ่านไปยังราคาสินค้าได้จำกัด เดือน พ.ย.สินค้าขึ้นราคาไม่เกิน 5% จากผู้บริโภคกำลังซื้ออ่อน ผู้ประกอบการไม่กล้าขึ้นราคาเต็มที่ คาดเงินเฟ้อปี 2569 อยู่ที่ 2.2% ก่อนลดเหลือ…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2023/07/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B9%83%E0%B8%99%E0%B8%A2%E0%B9%88%E0%B8%AD%E0%B8%AB%E0%B8%99%E0%B9%89%E0%B8%B2%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%84%E0%B8%B8%E0%B8%93-86.jpg",
+   "score": 4,
+   "categories": [
+    "inflation"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
    "id": "7f35f735d39d",
    "title": "Google จับมือ ม.บูรพา-ITE พัฒนาทักษะคน EEC ปูทางสู่อาชีพดิจิทัล-เกษตร AI",
    "link": "https://www.prachachat.net/biz-movement/news-2107101",
@@ -303,7 +505,7 @@
    "lang": "th",
    "central_bank": false,
    "published": "2026-12-04T09:22:48Z",
-   "summary": "นพ.ดิสพงศ์ เผยตลาดความงามไทยโต 1-3% ไม่ใช่แค่คนไทยเอเชียให้ความว้วางใจ แต่ตะวันออกกลาง อเมริกา เชื่อถือไทยบิวตี้เพิ่มขึ้น เทรนด์ความงามปีหน้าคนเน้นปรับโครงสร้างผิวให้เหมาะกับไลฟ์สไตล์ คำนึงถึงความคุ้มค่าเป็นหลัก นพ.ดิสพงศ์ ปณิฐาภรณ์ หรือหม…",
+   "summary": "นพ.ดิสพงศ์ เผยตลาดความงามไทยโต 1-3% ไม่ใช่แค่คนไทยเอเชียให้ความไว้วางใจ แต่ตะวันออกกลาง อเมริกา เชื่อถือไทยบิวตี้เพิ่มขึ้น เทรนด์ความงามปีหน้าคนเน้นปรับโครงสร้างผิวให้เหมาะกับไลฟ์สไตล์ คำนึงถึงความคุ้มค่าเป็นหลัก นพ.ดิสพงศ์ ปณิฐาภรณ์ หรือห…",
    "image": "https://www.prachachat.net/wp-content/uploads/2026/12/Untitled-Design-2026-12-04T162022.538.jpg",
    "score": 4,
    "categories": [
@@ -394,7 +596,7 @@
   },
   {
    "id": "7ee5bb09154d",
-   "title": "สรรพสามิต ตั้งเป้าปีงบ’70 จัดเก็บรายได้ 6.11 แสนล้าน เดินหน้าปรับการจัดเก็บภาษีน้ำมัน-รถยนต์",
+   "title": "สรรพสามิต ตั้งเป้าปีงบฯ’70 จัดเก็บรายได้ 6.11 แสนล้าน เดินหน้าปรับการจัดเก็บภาษีน้ำมัน-รถยนต์",
    "link": "https://www.prachachat.net/finance/news-2107042",
    "source": "ประชาชาติธุรกิจ",
    "feed": "prachachat",
@@ -402,7 +604,7 @@
    "lang": "th",
    "central_bank": false,
    "published": "2026-12-04T09:09:08Z",
-   "summary": "กรมสรรพสามิต ตั้งเป้าปีงบ’70 จัดเก็บรายได้ 6.11 แสนล้าน ยกระดับปราบปรามเชิงรุก-ปรับการจัดเก็บภาษีน้ำมัน-ภาษีรถยนต์ เดินหน้าแผน BALANCE ขานรับ MOF Transformation สร้างสมดุลเศรษฐกิจ สังคม และสิ่งแวดล้อมอย่างยั่งยืน ดร.พรชัย ฐีระเวช อธิบดีกรม…",
+   "summary": "กรมสรรพสามิต ตั้งเป้าปีงบฯ’70 จัดเก็บรายได้ 6.11 แสนล้าน ยกระดับปราบปรามเชิงรุก-ปรับการจัดเก็บภาษีน้ำมัน-ภาษีรถยนต์ เดินหน้าแผน BALANCE ขานรับ MOF Transformation สร้างสมดุลเศรษฐกิจ สังคม และสิ่งแวดล้อมอย่างยั่งยืน ดร.พรชัย ฐีระเวช อธิบดีกร…",
    "image": "https://www.prachachat.net/wp-content/uploads/2026/12/S__42516580.jpg",
    "score": 5,
    "categories": [
@@ -429,27 +631,6 @@
    ],
    "signals": [],
    "stories": []
-  },
-  {
-   "id": "435e8440751e",
-   "title": "ราคาทองวันนี้ (4 ธ.ค. 69) ลดลง 800 บาท ทองรูปพรรณขายออก 59,550 บาท",
-   "link": "https://www.prachachat.net/finance/news-2106730",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-12-04T08:56:18Z",
-   "summary": "ราคาทองวันนี้ (4 ธ.ค. 69) ล่าสุด ร่วง 800 บาท ทองรูปพรรณขายออก 59,550 บาท ราคาทองคำในประเทศวันนี้ (4 ธ.ค. 2569) ล่าสุดร่วงลง 800 บาท เมื่อเทียบกับราคาปิดวานนี้ (หลังเปิดตลาดเช้านี้พุ่งขึ้น 300 บาท ดันทองรูปพรรณขายออกแตะ 60,650 บาท ก่อนผันผ…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2025/10/Gold-24-10.jpg",
-   "score": 5,
-   "categories": [
-    "gold"
-   ],
-   "signals": [],
-   "stories": [
-    "gold"
-   ]
   },
   {
    "id": "1ee98b2a5a8b",
