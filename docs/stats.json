@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T09:56:23Z",
+ "generated_at": "2026-12-04T12:51:22Z",
  "since": "2020-10-02",
  "by_year": {
   "2020": {
@@ -102,7 +102,7 @@
   "CPF": {
    "evaluated": 6,
    "hit_rate": 83.3,
-   "avg_edge": 0.9
+   "avg_edge": 0.86
   },
   "CPN": {
    "evaluated": 830,
@@ -348,7 +348,7 @@
    "d5": {
     "evaluated": 1035,
     "hit_rate": 51.4,
-    "avg_edge": 0.69
+    "avg_edge": 0.68
    },
    "d20": {
     "evaluated": 1026,
@@ -369,7 +369,7 @@
    "d5": {
     "evaluated": 16,
     "hit_rate": 81.2,
-    "avg_edge": 3.12
+    "avg_edge": 3.08
    },
    "d20": {
     "evaluated": 0,
