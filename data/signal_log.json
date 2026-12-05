@@ -290024,6 +290024,17 @@
   "r1": -1.95,
   "x1": -0.48
  },
+ "rate_hike|BAC|2026-12-05": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "BAC",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-05",
+  "news_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์อ่อนค่า หลังข้อมูลจ้างงานสหรัฐฯ ต่ำคาด ลดคาดการณ์เฟดขึ้นดอกเบี้ยปีหน้า",
+  "news_link": "https://www.infoquest.co.th/2026/690358",
+  "base_date": "2026-12-04"
+ },
  "rate_hike|BBL|2020-10-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -298687,6 +298698,17 @@
   "base_date": "2026-12-03",
   "r1": -0.55,
   "x1": 0.15
+ },
+ "rate_hike|BBL|2026-12-05": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "BBL",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-05",
+  "news_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์อ่อนค่า หลังข้อมูลจ้างงานสหรัฐฯ ต่ำคาด ลดคาดการณ์เฟดขึ้นดอกเบี้ยปีหน้า",
+  "news_link": "https://www.infoquest.co.th/2026/690358",
+  "base_date": "2026-12-04"
  },
  "rate_hike|CPN|2020-10-05": {
   "signal": "rate_hike",
@@ -307352,6 +307374,17 @@
   "r1": -0.77,
   "x1": -0.07
  },
+ "rate_hike|CPN|2026-12-05": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "CPN",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-05",
+  "news_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์อ่อนค่า หลังข้อมูลจ้างงานสหรัฐฯ ต่ำคาด ลดคาดการณ์เฟดขึ้นดอกเบี้ยปีหน้า",
+  "news_link": "https://www.infoquest.co.th/2026/690358",
+  "base_date": "2026-12-04"
+ },
  "rate_hike|DELTA|2020-10-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -316015,6 +316048,17 @@
   "base_date": "2026-12-03",
   "r1": -4.19,
   "x1": -3.49
+ },
+ "rate_hike|DELTA|2026-12-05": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "DELTA",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-05",
+  "news_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์อ่อนค่า หลังข้อมูลจ้างงานสหรัฐฯ ต่ำคาด ลดคาดการณ์เฟดขึ้นดอกเบี้ยปีหน้า",
+  "news_link": "https://www.infoquest.co.th/2026/690358",
+  "base_date": "2026-12-04"
  },
  "rate_hike|JPM|2020-10-05": {
   "signal": "rate_hike",
@@ -324680,6 +324724,17 @@
   "r1": -0.76,
   "x1": 0.7
  },
+ "rate_hike|JPM|2026-12-05": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "JPM",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-05",
+  "news_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์อ่อนค่า หลังข้อมูลจ้างงานสหรัฐฯ ต่ำคาด ลดคาดการณ์เฟดขึ้นดอกเบี้ยปีหน้า",
+  "news_link": "https://www.infoquest.co.th/2026/690358",
+  "base_date": "2026-12-04"
+ },
  "rate_hike|KBANK|2020-10-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -333343,6 +333398,17 @@
   "base_date": "2026-12-03",
   "r1": 0.0,
   "x1": 0.7
+ },
+ "rate_hike|KBANK|2026-12-05": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "KBANK",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-05",
+  "news_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์อ่อนค่า หลังข้อมูลจ้างงานสหรัฐฯ ต่ำคาด ลดคาดการณ์เฟดขึ้นดอกเบี้ยปีหน้า",
+  "news_link": "https://www.infoquest.co.th/2026/690358",
+  "base_date": "2026-12-04"
  },
  "rate_hike|LH|2020-10-05": {
   "signal": "rate_hike",
@@ -342008,6 +342074,17 @@
   "r1": 1.67,
   "x1": 2.37
  },
+ "rate_hike|LH|2026-12-05": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "LH",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-05",
+  "news_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์อ่อนค่า หลังข้อมูลจ้างงานสหรัฐฯ ต่ำคาด ลดคาดการณ์เฟดขึ้นดอกเบี้ยปีหน้า",
+  "news_link": "https://www.infoquest.co.th/2026/690358",
+  "base_date": "2026-12-04"
+ },
  "rate_hike|MSFT|2020-10-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -350671,6 +350748,17 @@
   "base_date": "2026-12-03",
   "r1": -4.05,
   "x1": -2.59
+ },
+ "rate_hike|MSFT|2026-12-05": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "MSFT",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-05",
+  "news_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์อ่อนค่า หลังข้อมูลจ้างงานสหรัฐฯ ต่ำคาด ลดคาดการณ์เฟดขึ้นดอกเบี้ยปีหน้า",
+  "news_link": "https://www.infoquest.co.th/2026/690358",
+  "base_date": "2026-12-04"
  },
  "rate_hike|NVDA|2020-10-05": {
   "signal": "rate_hike",
@@ -359336,6 +359424,17 @@
   "r1": -7.66,
   "x1": -6.2
  },
+ "rate_hike|NVDA|2026-12-05": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "NVDA",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-05",
+  "news_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์อ่อนค่า หลังข้อมูลจ้างงานสหรัฐฯ ต่ำคาด ลดคาดการณ์เฟดขึ้นดอกเบี้ยปีหน้า",
+  "news_link": "https://www.infoquest.co.th/2026/690358",
+  "base_date": "2026-12-04"
+ },
  "rate_hike|SCB|2020-10-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -366886,6 +366985,17 @@
   "base_date": "2026-12-03",
   "r1": -0.32,
   "x1": 0.38
+ },
+ "rate_hike|SCB|2026-12-05": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "SCB",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-05",
+  "news_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์อ่อนค่า หลังข้อมูลจ้างงานสหรัฐฯ ต่ำคาด ลดคาดการณ์เฟดขึ้นดอกเบี้ยปีหน้า",
+  "news_link": "https://www.infoquest.co.th/2026/690358",
+  "base_date": "2026-12-04"
  },
  "tariff|AAPL|2020-12-31": {
   "signal": "tariff",

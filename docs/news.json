@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-04T18:59:29Z",
+  "generated_at": "2026-12-05T01:45:17Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -17,13 +17,13 @@
   "feeds_ok": 5,
   "feed_errors": [],
   "total_raw": 85,
-  "total_kept": 739
+  "total_kept": 752
  },
  "signals": [
   {
    "id": "rate_hike",
    "name": "ขึ้นดอกเบี้ย",
-   "count": 5,
+   "count": 7,
    "impacts": [
     {
      "effect": "ได้ประโยชน์",
@@ -64,22 +64,22 @@
    ],
    "evidence": [
     {
+     "title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์อ่อนค่า หลังข้อมูลจ้างงานสหรัฐฯ ต่ำคาด ลดคาดการณ์เฟดขึ้นดอกเบี้ยปีหน้า",
+     "link": "https://www.infoquest.co.th/2026/690358",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-05T00:33:05Z"
+    },
+    {
+     "title": "ภาวะตลาดทองคำนิวยอร์ก: ทองปิดเพิ่ม $12.40 รับจ้างงานสหรัฐฯ อ่อนแอ ลดคาดการณ์เฟดขึ้นดอกเบี้ยปีหน้า",
+     "link": "https://www.infoquest.co.th/2026/690356",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-05T00:08:52Z"
+    },
+    {
      "title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex พุ่งกว่า 400 จุด แม้แบงก์ชาติขึ้นดอกเบี้ยสูงกว่าคาด",
      "link": "https://www.infoquest.co.th/2026/690343",
      "source": "อินโฟเควสท์",
      "published": "2026-12-04T16:36:17Z"
-    },
-    {
-     "title": "นักวิเคราะห์ฟันธง! เฟดขึ้นดอกเบี้ยสัปดาห์หน้า แม้ตัวเลขจ้างงานซบ",
-     "link": "https://www.infoquest.co.th/2026/690332",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-04T14:36:23Z"
-    },
-    {
-     "title": "ธนาคารกลางอินเดียขึ้นดอกเบี้ยเกินคาด 0.50 % ยาแรงสกัดเงินเฟ้อพุ่งทะลุกรอบ",
-     "link": "https://www.prachachat.net/world/news-2106928",
-     "source": "ประชาชาติธุรกิจ",
-     "published": "2026-12-04T06:58:33Z"
     }
    ]
   },
@@ -115,18 +115,34 @@
   {
    "id": "fed",
    "name": "เฟดและดอกเบี้ยสหรัฐ",
-   "count": 35,
-   "new_24h": 2,
-   "latest": "2026-12-04T18:33:00Z",
-   "latest_title": "Treasury yields are falling Friday, but don’t blame the ugly jobs report"
+   "count": 37,
+   "new_24h": 4,
+   "latest": "2026-12-05T00:33:05Z",
+   "latest_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์อ่อนค่า หลังข้อมูลจ้างงานสหรัฐฯ ต่ำคาด ลดคาดการณ์เฟดขึ้นดอกเบี้ยปีหน้า"
   },
   {
    "id": "ai-chips",
    "name": "AI และชิป",
-   "count": 68,
-   "new_24h": 2,
-   "latest": "2026-12-04T08:11:00Z",
-   "latest_title": "Nvidia’s stock is ‘attractive,’ and SK Hynix isn’t headed for the collapse markets are pricing in, says early AI investor"
+   "count": 71,
+   "new_24h": 4,
+   "latest": "2026-12-05T00:33:00Z",
+   "latest_title": "ปรับผังเมืองรับ ‘ดาต้าเซ็นเตอร์’ ใช้ไฟเกิน 20 เมกะวัตต์เข้านิคมฯ"
+  },
+  {
+   "id": "oil-mideast",
+   "name": "น้ำมันและตะวันออกกลาง",
+   "count": 48,
+   "new_24h": 3,
+   "latest": "2026-12-05T01:18:27Z",
+   "latest_title": "F-16 สหรัฐฯ ตกใกล้ช่องแคบฮอร์มุซ นักบินได้รับการช่วยเหลือจากเรือไร้คนขับ"
+  },
+  {
+   "id": "gold",
+   "name": "ราคาทองคำ",
+   "count": 38,
+   "new_24h": 1,
+   "latest": "2026-12-05T00:08:52Z",
+   "latest_title": "ภาวะตลาดทองคำนิวยอร์ก: ทองปิดเพิ่ม $12.40 รับจ้างงานสหรัฐฯ อ่อนแอ ลดคาดการณ์เฟดขึ้นดอกเบี้ยปีหน้า"
   },
   {
    "id": "bot",
@@ -143,22 +159,6 @@
    "new_24h": 1,
    "latest": "2026-12-04T11:06:51Z",
    "latest_title": "หุ้นไทย พ.ย. 69 ร่วง 3.2% ต่างชาติขาย 9 พันล้าน แต่เทรดคึกคักพุ่ง 96%"
-  },
-  {
-   "id": "oil-mideast",
-   "name": "น้ำมันและตะวันออกกลาง",
-   "count": 46,
-   "new_24h": 1,
-   "latest": "2026-12-04T09:22:48Z",
-   "latest_title": "หมอโจ้ เผยตะวันออกกลาง อเมริกา วางใจไทยบิวตี้ ตลาดความงามโต 1-3%"
-  },
-  {
-   "id": "gold",
-   "name": "ราคาทองคำ",
-   "count": 37,
-   "new_24h": 0,
-   "latest": "2026-12-03T16:00:15Z",
-   "latest_title": "ทองโลกพุ่งกว่า 100 ดอลล์ ทะลุ $3,700 นักลงทุนแห่ขายบิตคอยน์ หันซื้อทองในฐานะสินทรัพย์ปลอดภัย"
   },
   {
    "id": "thai-economy",
@@ -194,6 +194,276 @@
   }
  ],
  "items": [
+  {
+   "id": "6644502a7e5f",
+   "title": "ทรัมป์คาดปูตินไม่ร่วมประชุม G20 ที่ฟลอริดา รัสเซียส่งลาฟรอฟนำคณะผู้แทน",
+   "link": "https://www.infoquest.co.th/2026/690366",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-05T01:36:12Z",
+   "summary": "ประธานาธิบดีโดนัลด์ ทรัมป์ ผู้นำสหรัฐฯ คาดการณ์ว่า ประธานาธิบดีวลาดิเมียร์ ปูติน ของรัสเซีย จะไม่เข้าร่วมการประชุมสุดยอดกลุ่ม G20 ซึ่งจะจัดขึ้นที่รัฐฟลอริดาในวันที่ 14-15 ธ.ค.นี้ ขณะที่รัสเซียประกาศส่ The post ทรัมป์คาดปูตินไม่ร่วมประชุม G…",
+   "image": null,
+   "score": 4,
+   "categories": [
+    "trade_geo"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "11cf32a73d72",
+   "title": "‘ชุดไทย’ พลัง Soft Power ปลุกท่องเที่ยว-สร้างเศรษฐกิจ",
+   "link": "https://www.prachachat.net/no1/news-2107262",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-05T01:35:00Z",
+   "summary": "ทันทีที่ “ชุดไทย” ได้รับการประกาศขึ้นทะเบียนเป็นมรดกวัฒนธรรมที่จับต้องไม่ได้ของมนุษยชาติจาก UNESCO เมื่อ 2 ธันวาคม 2569 มหาวิทยาลัยหอการค้าไทยประเมินว่าในช่วง 3-4 เดือนข้างหน้า กระแสชุดไทยมีโอกาสสร้างเงินหมุนเวียนเพิ่ม 10,000-20,000 ล้านบา…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/1-3POK.jpg",
+   "score": 4,
+   "categories": [
+    "economy"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "c8d9dd41b29a",
+   "title": "F-16 สหรัฐฯ ตกใกล้ช่องแคบฮอร์มุซ นักบินได้รับการช่วยเหลือจากเรือไร้คนขับ",
+   "link": "https://www.infoquest.co.th/2026/690364",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-05T01:18:27Z",
+   "summary": "เครื่องบินขับไล่ F-16 ของสหรัฐฯ ตกใกล้ช่องแคบฮอร์มุซเมื่อวันศุกร์ (4 ธ.ค.) โดยนักบินได้รับความช่วยเหลือจากเรือไร้คนขับของสหรัฐฯ ซึ่งผลิตโดย Saronic บริษัทเทคโนโลยีด้านกลาโหมของสหรัฐฯ The post F-16 สหรัฐฯ ตกใกล้ช่องแคบฮอร์มุซ นักบินได้รับกา…",
+   "image": null,
+   "score": 4,
+   "categories": [
+    "trade_geo"
+   ],
+   "signals": [],
+   "stories": [
+    "oil-mideast"
+   ]
+  },
+  {
+   "id": "45b4ef086cb6",
+   "title": "ภาวะตลาดหุ้นลอนดอน: FTSE 100 ปิดบวก 0.5% หุ้นเฮลท์แคร์-สินค้าอุปโภคบริโภคหนุนตลาด",
+   "link": "https://www.infoquest.co.th/2026/690362",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-05T01:02:37Z",
+   "summary": "ตลาดหุ้นลอนดอนปิดบวกในวันศุกร์ (4 ธ.ค.) ทำสถิติสูงสุดเป็นประวัติการณ์ โดยทะลุระดับ 11,000 จุดเป็นครั้งแรกระหว่างการซื้อขาย หลังหุ้นกลุ่มเฮลท์แคร์และสินค้าอุปโภคบริโภคที่จำเป็นปรับตัวขึ้น The post ภาวะตลาดหุ้นลอนดอน: FTSE 100 ปิดบวก 0.5% หุ…",
+   "image": null,
+   "score": 6,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "a1e73ab4a65e",
+   "title": "ภาวะตลาดหุ้นยุโรป: หุ้นยุโรปปิดทรงตัว แต่บวกต่อเป็นสัปดาห์ที่ 2 นลท.โยกเงินหนีแรงเทขายหุ้น AI ในสหรัฐฯ",
+   "link": "https://www.infoquest.co.th/2026/690360",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-05T00:54:22Z",
+   "summary": "ตลาดหุ้นยุโรปปิดทรงตัวในวันศุกร์ (4 ธ.ค.) แต่บวกขึ้นเป็นสัปดาห์ที่ 2 ติดต่อกัน เนื่องจากนักลงทุนหันมาลงทุนในตลาดยุโรปเพื่อหลีกเลี่ยงแรงเทขายหุ้นที่เกี่ยวข้องกับปัญญาประดิษฐ์ (AI) ในสหรัฐฯ ดัชนี STOXX The post ภาวะตลาดหุ้นยุโรป: หุ้นยุโรปปิ…",
+   "image": null,
+   "score": 11,
+   "categories": [
+    "stock_market",
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "91482e9eee64",
+   "title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์อ่อนค่า หลังข้อมูลจ้างงานสหรัฐฯ ต่ำคาด ลดคาดการณ์เฟดขึ้นดอกเบี้ยปีหน้า",
+   "link": "https://www.infoquest.co.th/2026/690358",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-05T00:33:05Z",
+   "summary": "สกุลเงินดอลลาร์สหรัฐอ่อนค่าเมื่อเทียบกับสกุลเงินหลัก ๆ ในการซื้อขายที่ตลาดปริวรรตเงินตรานิวยอร์กในวันศุกร์ (4 ธ.ค.) หลังรายงานการจ้างงานของสหรัฐฯ ออกมาอ่อนแอกว่าคาดอย่างมาก ส่งผลให้การคาดการณ์เกี่ยวกั The post ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์…",
+   "image": null,
+   "score": 10,
+   "categories": [
+    "monetary",
+    "fx"
+   ],
+   "signals": [
+    "rate_hike"
+   ],
+   "stories": [
+    "fed"
+   ]
+  },
+  {
+   "id": "c0e779fcc8cb",
+   "title": "ปรับผังเมืองรับ ‘ดาต้าเซ็นเตอร์’ ใช้ไฟเกิน 20 เมกะวัตต์เข้านิคมฯ",
+   "link": "https://www.prachachat.net/no1/news-2107255",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-05T00:33:00Z",
+   "summary": "รัฐบาลวางเกณฑ์สร้าง “ดาต้าเซ็นเตอร์” ทั่วประเทศ กำหนดโซนที่ตั้งตามกำลังการใช้ไฟฟ้า “กทม.” เขย่าผังเมืองใหม่ เผยใช้ไฟฟ้าไม่เกิน 20 เมกะวัตต์ตั้งในเมืองได้ ส่วนโครงการขนาดใหญ่ให้อยู่โซน “สีม่วง-นิคม” ย่านลาดกระบัง มีนบุรี คุมเข้มพื้นที่บางส่…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/1-2-2.jpg",
+   "score": 4,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": [
+    "ai-chips"
+   ]
+  },
+  {
+   "id": "5cc241267596",
+   "title": "ภาวะตลาดทองคำนิวยอร์ก: ทองปิดเพิ่ม $12.40 รับจ้างงานสหรัฐฯ อ่อนแอ ลดคาดการณ์เฟดขึ้นดอกเบี้ยปีหน้า",
+   "link": "https://www.infoquest.co.th/2026/690356",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-05T00:08:52Z",
+   "summary": "สัญญาทองคำตลาดนิวยอร์กปิดเพิ่มขึ้นในวันศุกร์ (4 ธ.ค.) โดยแตะระดับสูงสุดในรอบกว่า 2 สัปดาห์ และปรับตัวขึ้นเป็นสัปดาห์ที่ 2 ติดต่อกัน หลังข้อมูลการจ้างงานสหรัฐฯ ออกมาต่ำกว่าคาด ทำให้นักลงทุนลดการคาดการณ The post ภาวะตลาดทองคำนิวยอร์ก: ทองปิด…",
+   "image": null,
+   "score": 11,
+   "categories": [
+    "monetary",
+    "gold"
+   ],
+   "signals": [
+    "rate_hike"
+   ],
+   "stories": [
+    "fed",
+    "gold"
+   ]
+  },
+  {
+   "id": "06df6c7669d9",
+   "title": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
+   "link": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-04T23:55:00Z",
+   "summary": "Nasdaq, NYSE Arca will add an overnight session that expands trading to 23 hours.",
+   "image": "https://images.mktw.net/im-88911176",
+   "score": 4,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "7003eecb6b97",
+   "title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดลบ $1.21 หลังจ้างงานสหรัฐฯ อ่อนแอ-สต๊อกน้ำมันเพิ่ม",
+   "link": "https://www.infoquest.co.th/2026/690354",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-04T23:51:07Z",
+   "summary": "สัญญาน้ำมันดิบเวสต์เท็กซัส (WTI) ตลาดนิวยอร์กปิดลดลงในวันศุกร์ (4 ธ.ค.) หลังสหรัฐฯ เปิดเผยข้อมูลการจ้างงานที่น่าผิดหวัง ประกอบกับปริมาณน้ำมันดิบและน้ำมันเชื้อเพลิงสำรองในสหรัฐฯ ซึ่งเป็นประเทศผู้ผลิตน้ The post ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิ…",
+   "image": null,
+   "score": 7,
+   "categories": [
+    "oil_energy"
+   ],
+   "signals": [],
+   "stories": [
+    "oil-mideast"
+   ]
+  },
+  {
+   "id": "8ed245600aa0",
+   "title": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
+   "link": "https://www.marketwatch.com/story/the-s-p-500-is-shaking-up-its-ranks-adding-these-stocks-from-the-energy-and-healthcare-sectors-70dc83f4?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-04T23:38:00Z",
+   "summary": "Cheniere Energy and Roivant Sciences will join the S&P 500 on Dec. 21.",
+   "image": "https://images.mktw.net/im-54949922",
+   "score": 5,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "c427adb8b3a1",
+   "title": "ภาวะตลาดหุ้นนิวยอร์ก: ดาวโจนส์ปิดลบ 396.08 จุด หุ้น Nvidia-หุ้น AI ร่วงฉุดตลาด",
+   "link": "https://www.infoquest.co.th/2026/690351",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-04T23:30:20Z",
+   "summary": "ดัชนีดาวโจนส์ตลาดหุ้นนิวยอร์กปิดลดลงในวันศุกร์ (4 ธ.ค.) โดยถูกกดดันจากหุ้นอินวิเดีย (Nvidia) ที่ร่วงลง หลังมีรายงานว่าบริษัทอาจเลื่อนการยื่นรายงานผลประกอบการรายไตรมาส ขณะที่ข้อมูลการจ้างงานเดือนพ.ย.ขอ The post ภาวะตลาดหุ้นนิวยอร์ก: ดาวโจนส…",
+   "image": null,
+   "score": 13,
+   "categories": [
+    "stock_market",
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": [
+    "ai-chips"
+   ]
+  },
+  {
+   "id": "aa46c13313ab",
+   "title": "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols",
+   "link": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-04T23:08:00Z",
+   "summary": "The company says senior leaders “failed to set an appropriate tone.”",
+   "image": "https://images.mktw.net/im-02343593",
+   "score": 3,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": [
+    "ai-chips"
+   ]
+  },
   {
    "id": "f080e9c75843",
    "title": "Why has the stock market’s most famous predictor failed?",
