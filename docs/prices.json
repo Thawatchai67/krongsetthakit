@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T01:47:55Z",
+ "generated_at": "2026-12-05T10:37:08Z",
  "source": "Yahoo Finance",
  "errors": [],
  "prices": {
@@ -45,7 +45,7 @@
   },
   "CVX": {
    "price": 212.31,
-   "change_pct": -1.56,
+   "change_pct": -0.01,
    "currency": "USD",
    "asof": "2026-12-04T21:01:36Z",
    "market": "US",
@@ -294,16 +294,16 @@
    "name": "ดอลลาร์/บาท"
   },
   {
-   "price": 3820.1,
-   "change_pct": 1.3,
+   "price": 3783.3,
+   "change_pct": 0.33,
    "currency": "USD",
    "asof": "2026-12-04T21:59:58Z",
    "key": "GOLD",
    "name": "ทองคำ"
   },
   {
-   "price": 83.07,
-   "change_pct": -1.53,
+   "price": 83.15,
+   "change_pct": -1.43,
    "currency": "USD",
    "asof": "2026-12-04T21:59:58Z",
    "key": "OIL",

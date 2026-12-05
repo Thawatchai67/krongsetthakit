@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-05T01:45:17Z",
+  "generated_at": "2026-12-05T10:36:39Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -17,7 +17,7 @@
   "feeds_ok": 5,
   "feed_errors": [],
   "total_raw": 85,
-  "total_kept": 752
+  "total_kept": 769
  },
  "signals": [
   {
@@ -113,36 +113,44 @@
  ],
  "stories": [
   {
+   "id": "oil-mideast",
+   "name": "น้ำมันและตะวันออกกลาง",
+   "count": 51,
+   "new_24h": 5,
+   "latest": "2026-12-05T10:06:47Z",
+   "latest_title": "Saudi Aramco หั่นราคาน้ำมันดิบขายเอเชีย ต่ำสุดในรอบกว่า 2 ทศวรรษ"
+  },
+  {
    "id": "fed",
    "name": "เฟดและดอกเบี้ยสหรัฐ",
-   "count": 37,
-   "new_24h": 4,
-   "latest": "2026-12-05T00:33:05Z",
-   "latest_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์อ่อนค่า หลังข้อมูลจ้างงานสหรัฐฯ ต่ำคาด ลดคาดการณ์เฟดขึ้นดอกเบี้ยปีหน้า"
+   "count": 38,
+   "new_24h": 5,
+   "latest": "2026-12-05T04:41:53Z",
+   "latest_title": "บล.กสิกรฯ คาดดัชนีหุ้นไทยสัปดาห์หน้า 1,415-1,500 จับตาประชุมเฟด-ปัญหาตอ.กลาง-Fund Flow"
   },
   {
    "id": "ai-chips",
    "name": "AI และชิป",
-   "count": 71,
-   "new_24h": 4,
-   "latest": "2026-12-05T00:33:00Z",
-   "latest_title": "ปรับผังเมืองรับ ‘ดาต้าเซ็นเตอร์’ ใช้ไฟเกิน 20 เมกะวัตต์เข้านิคมฯ"
+   "count": 73,
+   "new_24h": 5,
+   "latest": "2026-12-05T03:07:00Z",
+   "latest_title": "Why Nvidia’s CEO says he cut off contact with Alice Huang — and other takeaways from his House testimony"
   },
   {
-   "id": "oil-mideast",
-   "name": "น้ำมันและตะวันออกกลาง",
-   "count": 48,
-   "new_24h": 3,
-   "latest": "2026-12-05T01:18:27Z",
-   "latest_title": "F-16 สหรัฐฯ ตกใกล้ช่องแคบฮอร์มุซ นักบินได้รับการช่วยเหลือจากเรือไร้คนขับ"
+   "id": "thai-market",
+   "name": "ตลาดหุ้นไทย",
+   "count": 46,
+   "new_24h": 2,
+   "latest": "2026-12-05T04:41:53Z",
+   "latest_title": "บล.กสิกรฯ คาดดัชนีหุ้นไทยสัปดาห์หน้า 1,415-1,500 จับตาประชุมเฟด-ปัญหาตอ.กลาง-Fund Flow"
   },
   {
    "id": "gold",
    "name": "ราคาทองคำ",
-   "count": 38,
-   "new_24h": 1,
-   "latest": "2026-12-05T00:08:52Z",
-   "latest_title": "ภาวะตลาดทองคำนิวยอร์ก: ทองปิดเพิ่ม $12.40 รับจ้างงานสหรัฐฯ อ่อนแอ ลดคาดการณ์เฟดขึ้นดอกเบี้ยปีหน้า"
+   "count": 39,
+   "new_24h": 2,
+   "latest": "2026-12-05T02:30:44Z",
+   "latest_title": "ราคาทองวันนี้ (5 ธ.ค. 69) พุ่งขึ้น 2,100 บาท ทองรูปพรรณบาทละ 61,750 บาท"
   },
   {
    "id": "bot",
@@ -151,14 +159,6 @@
    "new_24h": 1,
    "latest": "2026-12-04T16:36:17Z",
    "latest_title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex พุ่งกว่า 400 จุด แม้แบงก์ชาติขึ้นดอกเบี้ยสูงกว่าคาด"
-  },
-  {
-   "id": "thai-market",
-   "name": "ตลาดหุ้นไทย",
-   "count": 45,
-   "new_24h": 1,
-   "latest": "2026-12-04T11:06:51Z",
-   "latest_title": "หุ้นไทย พ.ย. 69 ร่วง 3.2% ต่างชาติขาย 9 พันล้าน แต่เทรดคึกคักพุ่ง 96%"
   },
   {
    "id": "thai-economy",
@@ -194,6 +194,365 @@
   }
  ],
  "items": [
+  {
+   "id": "a083ff4481c7",
+   "title": "Saudi Aramco หั่นราคาน้ำมันดิบขายเอเชีย ต่ำสุดในรอบกว่า 2 ทศวรรษ",
+   "link": "https://www.infoquest.co.th/2026/690415",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-05T10:06:47Z",
+   "summary": "ซาอุดี อารัมโก (Saudi Aramco) ปรับลดราคาขายน้ำมันดิบ Arab Light สำหรับลูกค้าในเอเชียที่ส่งมอบเดือนม.ค. ลงสู่ระดับต่ำสุดนับตั้งแต่ปี 2546 หลังเผชิญอุปสรรคในการขนส่งทางเรือจากผลกระทบของสงครามกับอิหร่าน The post Saudi Aramco หั่นราคาน้ำมันดิบ…",
+   "image": null,
+   "score": 4,
+   "categories": [
+    "oil_energy"
+   ],
+   "signals": [],
+   "stories": [
+    "oil-mideast"
+   ]
+  },
+  {
+   "id": "5772430e3e52",
+   "title": "ทรัมป์ไม่หวั่นรีพับลิกันพ่ายเลือกตั้งกลางเทอม ยืนกรานทำสงครามอิหร่านถูกต้อง จ่อโจมตีรอบใหม่",
+   "link": "https://www.infoquest.co.th/2026/690412",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-05T09:25:38Z",
+   "summary": "ประธานาธิบดีโดนัลด์ ทรัมป์ ผู้นำสหรัฐฯ ยืนยันว่า การตัดสินใจเปิดฉากสงครามกับอิหร่านเป็นสิ่งที่ถูกต้อง แม้ความขัดแย้งดังกล่าวอาจส่งผลให้พรรครีพับลิกันพ่ายแพ้ในการเลือกตั้งกลางเทอม โดยมองว่าความเสียหายท The post ทรัมป์ไม่หวั่นรีพับลิกันพ่ายเ…",
+   "image": null,
+   "score": 4,
+   "categories": [
+    "trade_geo"
+   ],
+   "signals": [],
+   "stories": [
+    "oil-mideast"
+   ]
+  },
+  {
+   "id": "6d1a82b3cf99",
+   "title": "ทรัมป์แต่งตั้ง ไมค์ วอลซ์ เป็นโฆษกทำเนียบขาวคนที่ 3 ในรัฐบาลสมัย 2 หลังพรรคพ่ายเลือกตั้งกลางเทอม",
+   "link": "https://www.infoquest.co.th/2026/690404",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-05T08:11:41Z",
+   "summary": "ประธานาธิบดีโดนัลด์ ทรัมป์ แต่งตั้งไมค์ วอลซ์ เอกอัครราชทูตสหรัฐฯ ประจำสหประชาชาติ (UN) ให้ดำรงตำแหน่งโฆษกทำเนียบขาวคนใหม่ นับเป็นการเปลี่ยนแปลงบุคลากรในตำแหน่งสำคัญของรัฐบาล ท่ามกลางสถานการณ์ที่พรรคข The post ทรัมป์แต่งตั้ง ไมค์ วอลซ์ เป็…",
+   "image": null,
+   "score": 4,
+   "categories": [
+    "trade_geo"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "8f77cb29065e",
+   "title": "กรมธนารักษ์เลื่อนใช้ราคาประเมินใหม่ 1 ปี ลดภาระประชาชน-อสังหาฯ ขอลดภาษีที่ดินฯเพิ่ม",
+   "link": "https://www.prachachat.net/real-estate/news-2107454",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-05T06:22:20Z",
+   "summary": "กรมธนารักษ์ เลื่อนใช้ราคาประเมินที่ดินใหม่อีก 1 ปี เริ่มใช้ 1 ม.ค.2571 บรรเทาภาระประชาชน “อสังหาฯ” ชี้ช่วยประคับประคองตลาด หลังต้องเจอค่าใช้จ่ายเพิ่ม 3 เด้ง อ้อนรัฐลดภาษีที่ดินและสิ่งปลูกสร้าง ผู้สื่อข่าวรายงานว่า กรมธนารักษ์ได้ทำหนังสือถ…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/33627FDE-B90F-40D3-967F-A29B9FA7F179-scaled.jpg",
+   "score": 4,
+   "categories": [
+    "bank_property"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "078fdcd25d05",
+   "title": "Google – Mozilla เร่งปรับระบบเข้ารหัส P-256 รับมือภัยคุกคามจาก AI",
+   "link": "https://www.infoquest.co.th/2026/690394",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-05T05:43:42Z",
+   "summary": "กูเกิล (Google) และมอซิลลา (Mozilla) เตรียมปรับเปลี่ยนมาตรฐานการเข้ารหัสข้อมูล P-256 ที่ใช้อย่างแพร่หลายบนอินเทอร์เน็ต หลังสำนักงานความมั่นคงแห่งชาติสหรัฐฯ (NSA) เตือนถึงภัยคุกคามรูปแบบใหม่ที่เกี่ยวข้ The post Google – Mozilla เร่งปรับระบบ…",
+   "image": null,
+   "score": 3,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "ea2cf2e066f2",
+   "title": "บล.กสิกรฯ คาดดัชนีหุ้นไทยสัปดาห์หน้า 1,415-1,500 จับตาประชุมเฟด-ปัญหาตอ.กลาง-Fund Flow",
+   "link": "https://www.infoquest.co.th/2026/690387",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-05T04:41:53Z",
+   "summary": "บริษัทหลักทรัพย์กสิกรไทย จำกัด ประเมินว่า สัปดาห์ถัดไป (7-11 ธ.ค. 69) ดัชนีหุ้นไทยจะมีแนวรับที่ 1,450 และ 1,415 จุด ขณะที่แนวต้านอยู่ที่ 1,480 และ 1,500 จุด ตามลำดับ โดยศูนย์วิจัยกสิกรไทย The post บล.กสิกรฯ คาดดัชนีหุ้นไทยสัปดาห์หน้า 1,415…",
+   "image": null,
+   "score": 12,
+   "categories": [
+    "stock_market",
+    "monetary",
+    "trade_geo"
+   ],
+   "signals": [],
+   "stories": [
+    "fed",
+    "oil-mideast",
+    "thai-market"
+   ]
+  },
+  {
+   "id": "f536c5a84b4a",
+   "title": "เปิดแผนรับมือผลไม้ปี’70 พาณิชย์งัด 24 แผนงาน ดันส่งออกโต 5%",
+   "link": "https://www.prachachat.net/economic/news-2107427",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-05T04:00:00Z",
+   "summary": "กรมการค้าภายในกางแผนบริหารจัดการผลไม้ปี 2570 ผ่าน 6 มาตรการ 24 แผนงาน ตั้งเป้าบริหารผลผลิต 750,000 ตัน แบ่งเป็นกระจายตลาดในประเทศ 700,000 ตัน แปรรูป 50,000 ตัน พร้อมดันส่งออกโต 5% เตรียมสินเชื่อเสริมสภาพคล่องวงเงิน 3,340 ล้านบาท ชดเชยดอกเบ…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/Thai-Official-at-Tropical-Fruit-Export-Hub.png",
+   "score": 6,
+   "categories": [
+    "economy"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "da8a3e886175",
+   "title": "นายกฯ ชู ‘ชุดไทย’ ต่อยอดเศรษฐกิจ มั่นใจถึงเวลาขยายตลาดทั่วโลก",
+   "link": "https://www.prachachat.net/politics/news-2107433",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-05T03:28:42Z",
+   "summary": "อนุทิน ชูชุดไทยต่อยอดเศรษฐกิจหลังขึ้นทะเบียนมรดกโลก ดันผ้าพื้นเมือง แฟชั่นร่วมสมัย เพิ่มรายได้ช่างทอและชุมชน พร้อมหนุนดีไซเนอร์คนรุ่นใหม่สร้างมูลค่า มั่นใจถึงเวลาพาผ้าไทยโกอินเตอร์ ขยายตลาดทั่วโลก นายอนุทิน ชาญวีรกูล นายกรัฐมนตรีและรัฐมนตร…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/20261201102411_5149.jpg",
+   "score": 4,
+   "categories": [
+    "economy"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "55e0cefcebbc",
+   "title": "ผู้ผลิต-ค้าปลีกพร้อมตรึงราคาสินค้า พาณิชย์เตรียมมหกรรมลดราคาครั้งใหญ่รับปีใหม่",
+   "link": "https://www.prachachat.net/economic/news-2107423",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-05T03:14:06Z",
+   "summary": "กรมการค้าภายในถกผู้ผลิตและผู้ประกอบการ 49 ราย ห้างค้าส่งค้าปลีก 12 ราย พร้อมใจตรึงราคาสินค้าอุปโภคบริโภค เน้นรักษายอดขายและกำลังซื้อประชาชน เปิดผลประเมินค่าไฟอุตสาหกรรม 4.73 บาทต่อหน่วย งวด ม.ค.-เม.ย. 2570 กระทบต้นทุนการผลิต 0.001-2% ปูนซี…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/S__7651491.jpg",
+   "score": 5,
+   "categories": [
+    "economy"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "6a420ff0101d",
+   "title": "Why Nvidia’s CEO says he cut off contact with Alice Huang — and other takeaways from his House testimony",
+   "link": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-05T03:07:00Z",
+   "summary": "Transcript of closed-door hearing released moments after Nvidia acknowledged delay of a key filing.",
+   "image": "https://images.mktw.net/im-97498503",
+   "score": 4,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": [
+    "ai-chips"
+   ]
+  },
+  {
+   "id": "180043d234e4",
+   "title": "เปิดเกมการค้าไทย-ฉงชิ่ง เจาะตลาดลำไย 4 แสนตัน เชื่อมลงทุนอุตสาหกรรมแห่งอนาคต",
+   "link": "https://www.prachachat.net/economic/news-2107407",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-05T03:01:35Z",
+   "summary": "พาณิชย์เดินหน้าขยายตลาดจีนตะวันตกผ่านนครฉงชิ่ง ชูแนวคิด Co-Creation ยกระดับความสัมพันธ์ไทย-จีน จากคู่ค้าสู่หุ้นส่วนเชิงยุทธศาสตร์ ใช้ประโยชน์ ACFTA 3.0 เชื่อมการลงทุน AI พลังงานสะอาด เกษตรอัจฉริยะ และต่อยอดแบตเตอรี่ EV ควบคู่กับการสร้างแบร…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/S__380583956.jpg",
+   "score": 6,
+   "categories": [
+    "trade_geo"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "6cc7cfb61f4a",
+   "title": "สนค.ผ่าราคาข้าวไทย 5 กลุ่ม ชูหอมมะลิแกร่งสุด แนะปรับกลยุทธ์รับ New Rice Economy",
+   "link": "https://www.prachachat.net/economic/news-2107401",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-05T02:58:26Z",
+   "summary": "สนค.วิเคราะห์โครงสร้างราคาส่งออกข้าวไทย พบข้าวหอมมะลิรักษาระดับราคาได้แข็งแกร่งที่สุด ดัชนีราคาส่งออกเดือนตุลาคม 2569 อยู่ที่ 158.2 เพิ่มขึ้น 11.6% ขณะที่ข้าวเหนียวผันผวนสูง ข้าวขาว-ข้าวนึ่งเผชิญการแข่งขันด้านราคา ส่วนปลายข้าวราคายังอ่อนแอ…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/S__122617859.jpg",
+   "score": 5,
+   "categories": [
+    "economy"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "5c9b541afd1a",
+   "title": "TDRI เปิดความเสี่ยงดาต้าเซ็นเตอร์ 7.5 แสนล้าน สหรัฐคุมชิป AI ไทยติดเกมมหาอำนาจ",
+   "link": "https://www.prachachat.net/economic/news-2107394",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-05T02:49:22Z",
+   "summary": "TDRI ผ่าผลกระทบสหรัฐออกกฎคุมส่งออกชิป AI ขั้นสูง เปิดความเสี่ยงลงทุน Data Center ในไทย 42 โครงการ มูลค่า 7.5 แสนล้านบาท พบทุนจีนอย่างน้อย 9.5 หมื่นล้านบาท อยู่ในกลุ่มเสี่ยงสูง ขณะที่ทุนไทยแบกต้นทุนเพิ่ม หวั่นตลาด Cloud กระจุกตัวในมือทุนสหร…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/Semiconductor-Innovation-in-the-Cleanroom.png",
+   "score": 7,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": [
+    "ai-chips"
+   ]
+  },
+  {
+   "id": "fe939bf6d2b4",
+   "title": "เกษตรฯ สั่งตรวจสินค้าเกษตรนำเข้า 100% คุมเข้มชายแดนเมียนมา สกัดโลหะหนัก-สินค้าลักลอบ",
+   "link": "https://www.prachachat.net/economic/news-2107390",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-05T02:40:38Z",
+   "summary": "กระทรวงเกษตรฯ ยกระดับมาตรการตรวจสินค้าเกษตรนำเข้าจากเมียนมาและประเทศต้นทางที่เสี่ยงปนเปื้อนโลหะหนัก สั่งด่านตรวจพืช-ปศุสัตว์-ประมง ตรวจเข้ม 100% หากไม่ผ่านมาตรฐานห้ามนำเข้า พร้อมผนึกศุลกากร-ตำรวจปราบสินค้าลักลอบ ขณะที่ผลตรวจดิน น้ำ และผลผล…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/1507501_0.jpg",
+   "score": 4,
+   "categories": [
+    "economy"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "bfde542af819",
+   "title": "กรมส่งเสริมสหกรณ์เตรียม 5,110 ล้าน ปล่อยกู้ปี’70 ดอกเบี้ยต่ำสุด 0% หนุนธุรกิจ-แก้หนี้เกษตรกร",
+   "link": "https://www.prachachat.net/economic/news-2107383",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-05T02:35:41Z",
+   "summary": "กรมส่งเสริมสหกรณ์วางกรอบวงเงินกองทุนพัฒนาสหกรณ์ (กพส.) ปี 2570 จำนวน 5,110 ล้านบาท แบ่งสินเชื่อโครงการปกติ 60% โครงการพิเศษ 40% มุ่งเสริมศักยภาพธุรกิจสหกรณ์ แก้หนี้สมาชิก ส่งเสริมอาชีพ และยกระดับศูนย์กระจายสินค้าสหกรณ์ 127 แห่งทั่วประเทศ ด…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/S__42287543.jpg",
+   "score": 4,
+   "categories": [
+    "monetary"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "dafe26cfed8d",
+   "title": "ราคาทองวันนี้ (5 ธ.ค. 69) พุ่งขึ้น 2,100 บาท ทองรูปพรรณบาทละ 61,750 บาท",
+   "link": "https://www.prachachat.net/finance/news-2107377",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-05T02:30:44Z",
+   "summary": "ราคาทองวันนี้ (5 ธันวาคม 2569) ปรับเพิ่ม 2,100 บาท เมื่อเปรียบเทียบกับราคาปิดวานนี้ โดยราคาทองรูปพรรณขยับมาอยู่ที่บาทละ 61,750 บาท ตามข้อมูลล่าสุด จากเว็บไซต์ของสมาคมค้าทองคำ เมื่อเวลา 09.10 น.ที่ผ่านมา ทองคำแท่ง 96.5% ในประเทศ รับซื้ออยู่…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/Gold-jewelry-price.jpg",
+   "score": 5,
+   "categories": [
+    "gold"
+   ],
+   "signals": [],
+   "stories": [
+    "gold"
+   ]
+  },
+  {
+   "id": "9756129a91d8",
+   "title": "หอการค้าขอ 5 ของขวัญปีใหม่รัฐบาล สานต่อนโยบาย-ลดค่าครองชีพ ดันเศรษฐกิจ Second Take-off",
+   "link": "https://www.prachachat.net/economic/news-2107378",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-05T02:29:42Z",
+   "summary": "หอการค้าไทยเปิด 5 ของขวัญปีใหม่ 2570 ขอรัฐบาลสร้างความเชื่อมั่น สานต่อนโยบาย Reinvent Thailand ดูแลค่าไฟ-น้ำมัน-กำลังซื้อ ย้ำใช้กลไกตลาด ไม่แทรกแซงจนกระทบความสามารถในการแข่งขัน เร่งใช้ประโยชน์จากดีลการค้า-การลงทุน ดึง SMEs เข้าสู่ซัพพลายเช…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/e4c22a48-b22d-4087-9059-e8bf946015ac.jpg",
+   "score": 9,
+   "categories": [
+    "trade_geo",
+    "economy"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "06df6c7669d9",
+   "title": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
+   "link": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-05T02:02:00Z",
+   "summary": "Nasdaq, NYSE Arca will add an overnight session that expands trading to 23 hours.",
+   "image": "https://images.mktw.net/im-88911176",
+   "score": 4,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
   {
    "id": "6644502a7e5f",
    "title": "ทรัมป์คาดปูตินไม่ร่วมประชุม G20 ที่ฟลอริดา รัสเซียส่งลาฟรอฟนำคณะผู้แทน",
@@ -361,25 +720,6 @@
     "fed",
     "gold"
    ]
-  },
-  {
-   "id": "06df6c7669d9",
-   "title": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
-   "link": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-12-04T23:55:00Z",
-   "summary": "Nasdaq, NYSE Arca will add an overnight session that expands trading to 23 hours.",
-   "image": "https://images.mktw.net/im-88911176",
-   "score": 4,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
   },
   {
    "id": "7003eecb6b97",
