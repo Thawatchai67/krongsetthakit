@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T12:51:32Z",
+ "generated_at": "2026-12-05T19:14:14Z",
  "source": "Yahoo Finance",
  "errors": [],
  "prices": {
@@ -239,7 +239,7 @@
    "price": 451.14,
    "change_pct": -8.01,
    "currency": "USD",
-   "asof": "2026-12-04T21:00:00Z",
+   "asof": "2026-12-04T21:00:01Z",
    "market": "US",
    "symbol": "AMD"
   },

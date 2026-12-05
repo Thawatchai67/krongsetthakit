@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-05T10:36:39Z",
+  "generated_at": "2026-12-05T19:13:43Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -17,13 +17,13 @@
   "feeds_ok": 5,
   "feed_errors": [],
   "total_raw": 85,
-  "total_kept": 769
+  "total_kept": 772
  },
  "signals": [
   {
    "id": "rate_hike",
    "name": "ขึ้นดอกเบี้ย",
-   "count": 7,
+   "count": 5,
    "impacts": [
     {
      "effect": "ได้ประโยชน์",
@@ -82,33 +82,6 @@
      "published": "2026-12-04T16:36:17Z"
     }
    ]
-  },
-  {
-   "id": "gold_up",
-   "name": "ทองคำขึ้น",
-   "count": 1,
-   "impacts": [
-    {
-     "effect": "ได้ประโยชน์",
-     "sector": "ธุรกิจทอง/เหมืองทอง",
-     "set": [
-      "AURA"
-     ],
-     "us": [
-      "NEM",
-      "GLD"
-     ],
-     "why": "ราคาทองสูงขึ้นหนุนรายได้และมูลค่าสินทรัพย์ (GLD เป็นกองทุน ETF ทองคำ)"
-    }
-   ],
-   "evidence": [
-    {
-     "title": "ทองโลกพุ่งกว่า 100 ดอลล์ ทะลุ $3,700 นักลงทุนแห่ขายบิตคอยน์ หันซื้อทองในฐานะสินทรัพย์ปลอดภัย",
-     "link": "https://www.infoquest.co.th/2026/689688",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-03T16:00:15Z"
-    }
-   ]
   }
  ],
  "stories": [
@@ -121,14 +94,6 @@
    "latest_title": "Saudi Aramco หั่นราคาน้ำมันดิบขายเอเชีย ต่ำสุดในรอบกว่า 2 ทศวรรษ"
   },
   {
-   "id": "fed",
-   "name": "เฟดและดอกเบี้ยสหรัฐ",
-   "count": 38,
-   "new_24h": 5,
-   "latest": "2026-12-05T04:41:53Z",
-   "latest_title": "บล.กสิกรฯ คาดดัชนีหุ้นไทยสัปดาห์หน้า 1,415-1,500 จับตาประชุมเฟด-ปัญหาตอ.กลาง-Fund Flow"
-  },
-  {
    "id": "ai-chips",
    "name": "AI และชิป",
    "count": 73,
@@ -137,10 +102,10 @@
    "latest_title": "Why Nvidia’s CEO says he cut off contact with Alice Huang — and other takeaways from his House testimony"
   },
   {
-   "id": "thai-market",
-   "name": "ตลาดหุ้นไทย",
-   "count": 46,
-   "new_24h": 2,
+   "id": "fed",
+   "name": "เฟดและดอกเบี้ยสหรัฐ",
+   "count": 38,
+   "new_24h": 3,
    "latest": "2026-12-05T04:41:53Z",
    "latest_title": "บล.กสิกรฯ คาดดัชนีหุ้นไทยสัปดาห์หน้า 1,415-1,500 จับตาประชุมเฟด-ปัญหาตอ.กลาง-Fund Flow"
   },
@@ -153,10 +118,18 @@
    "latest_title": "ราคาทองวันนี้ (5 ธ.ค. 69) พุ่งขึ้น 2,100 บาท ทองรูปพรรณบาทละ 61,750 บาท"
   },
   {
+   "id": "thai-market",
+   "name": "ตลาดหุ้นไทย",
+   "count": 46,
+   "new_24h": 1,
+   "latest": "2026-12-05T04:41:53Z",
+   "latest_title": "บล.กสิกรฯ คาดดัชนีหุ้นไทยสัปดาห์หน้า 1,415-1,500 จับตาประชุมเฟด-ปัญหาตอ.กลาง-Fund Flow"
+  },
+  {
    "id": "bot",
    "name": "แบงก์ชาติและดอกเบี้ยไทย",
    "count": 29,
-   "new_24h": 1,
+   "new_24h": 0,
    "latest": "2026-12-04T16:36:17Z",
    "latest_title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex พุ่งกว่า 400 จุด แม้แบงก์ชาติขึ้นดอกเบี้ยสูงกว่าคาด"
   },
@@ -194,6 +167,83 @@
   }
  ],
  "items": [
+  {
+   "id": "ba435ed71a19",
+   "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+   "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-05T19:00:00Z",
+   "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
+   "image": "https://images.mktw.net/im-59772288",
+   "score": 3,
+   "categories": [
+    "bank_property"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "43423587c6be",
+   "title": "ITD ขายหุ้นโรงปูนภูมิใจไทย ให้ “โกลเด้น อินดัสเทรียล โลจิสติกส์ ”รับเงิน 1.1 พันล้าน",
+   "link": "https://www.prachachat.net/real-estate/news-2107631",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-05T14:03:44Z",
+   "summary": "อิตาเลียนไทย แจ้งมติที่ประชุมไฟเขียวขายหุ้น TPCC จำนวน 6.37 ล้านหุ้น มูลค่า 1,114.88 ล้านบาท ให้โกลเด้น อินดัสเทรียล โลจิสติกส์ฯ พร้อมให้สิทธิซื้อหุ้นส่วนที่เหลืออีก 51% ภายใน 1 ปี นับจากธุรกรรมแรกเสร็จสมบูรณ์ บริษัท อิตาเลียนไทย ดีเวล๊อปเ…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2024/01/%E0%B8%9B%E0%B8%81%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%82%E0%B8%A5%E0%B9%82%E0%B8%81%E0%B9%89-8.jpg",
+   "score": 4,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "26d1f1b1cef8",
+   "title": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.",
+   "link": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-05T13:31:00Z",
+   "summary": "From TSMC to two under-the-radar Japanese robotics companies, here is how one money manager is playing the physical AI buildout.",
+   "image": "https://images.mktw.net/im-72859017",
+   "score": 7,
+   "categories": [
+    "tech_ai",
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "4c81871497e1",
+   "title": "รวมวลีเด็ด สว.อเมริกันเค้นสอบ ‘เจนเซน หวง’ เจ้าสำนวนเซ็กส์ราคาแพงเทียบ ‘เฮเลนแห่งทรอย’",
+   "link": "https://www.prachachat.net/world/news-2107516",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-05T11:06:39Z",
+   "summary": "เจนเซน หวง (Jensen Huang) ซีอีโอบริษัทเอ็นวิเดีย (Nvidia) สาบานก่อนให้การต่อหน้าคณะกรรมาธิการการธนาคารแห่งวุฒิสภาสหรัฐที่อาคารรัฐสภาในกรุงวอชิงตัน ดี.ซี. เมื่อวันที่ 3 ธันวาคมที่ผ่านมา การปรากฏตัวครั้งนี้มีขึ้นเพื่อตอบข้อซักคำถามเกี่ยวกับบ…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/AP26337550027511-1.jpg",
+   "score": 3,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
   {
    "id": "a083ff4481c7",
    "title": "Saudi Aramco หั่นราคาน้ำมันดิบขายเอเชีย ต่ำสุดในรอบกว่า 2 ทศวรรษ",
@@ -2837,25 +2887,6 @@
    "stories": [
     "thai-economy"
    ]
-  },
-  {
-   "id": "ba435ed71a19",
-   "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
-   "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-30T22:30:00Z",
-   "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
-   "image": "https://images.mktw.net/im-59772288",
-   "score": 3,
-   "categories": [
-    "bank_property"
-   ],
-   "signals": [],
-   "stories": []
   },
   {
    "id": "117d937968de",
