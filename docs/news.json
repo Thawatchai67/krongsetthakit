@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-06T01:39:31Z",
+  "generated_at": "2026-12-06T10:16:22Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -17,7 +17,7 @@
   "feeds_ok": 5,
   "feed_errors": [],
   "total_raw": 85,
-  "total_kept": 772
+  "total_kept": 780
  },
  "signals": [
   {
@@ -64,6 +64,12 @@
    ],
    "evidence": [
     {
+     "title": "วงในเผย BOJ จ่อขึ้นดอกเบี้ยสู่ระดับ 1.5% ในการประชุม 17-18 ธ.ค.นี้ หวั่นน้ำมันพุ่ง-เยนอ่อนดันเงินเฟ้อ",
+     "link": "https://www.infoquest.co.th/2026/690467",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-06T07:19:27Z"
+    },
+    {
      "title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์อ่อนค่า หลังข้อมูลจ้างงานสหรัฐฯ ต่ำคาด ลดคาดการณ์เฟดขึ้นดอกเบี้ยปีหน้า",
      "link": "https://www.infoquest.co.th/2026/690358",
      "source": "อินโฟเควสท์",
@@ -74,38 +80,91 @@
      "link": "https://www.infoquest.co.th/2026/690356",
      "source": "อินโฟเควสท์",
      "published": "2026-12-05T00:08:52Z"
+    }
+   ]
+  },
+  {
+   "id": "oil_up",
+   "name": "น้ำมันขึ้น",
+   "count": 1,
+   "impacts": [
+    {
+     "effect": "ได้ประโยชน์",
+     "sector": "พลังงาน/ปิโตรเลียม",
+     "set": [
+      "PTT",
+      "PTTEP",
+      "TOP",
+      "BCP"
+     ],
+     "us": [
+      "XOM",
+      "CVX",
+      "COP"
+     ],
+     "why": "ราคาน้ำมันสูงขึ้นหนุนรายได้ผู้ผลิต (โรงกลั่นขึ้นกับส่วนต่างราคา ไม่ใช่ราคาน้ำมันอย่างเดียว)"
     },
     {
-     "title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex พุ่งกว่า 400 จุด แม้แบงก์ชาติขึ้นดอกเบี้ยสูงกว่าคาด",
-     "link": "https://www.infoquest.co.th/2026/690343",
+     "effect": "ถูกกดดัน",
+     "sector": "สายการบิน/ขนส่ง",
+     "set": [
+      "AAV"
+     ],
+     "us": [
+      "DAL",
+      "UAL"
+     ],
+     "why": "ต้นทุนน้ำมันเครื่องบินสูงขึ้น"
+    }
+   ],
+   "evidence": [
+    {
+     "title": "วงในเผย BOJ จ่อขึ้นดอกเบี้ยสู่ระดับ 1.5% ในการประชุม 17-18 ธ.ค.นี้ หวั่นน้ำมันพุ่ง-เยนอ่อนดันเงินเฟ้อ",
+     "link": "https://www.infoquest.co.th/2026/690467",
      "source": "อินโฟเควสท์",
-     "published": "2026-12-04T16:36:17Z"
+     "published": "2026-12-06T07:19:27Z"
     }
    ]
   }
  ],
  "stories": [
   {
-   "id": "oil-mideast",
-   "name": "น้ำมันและตะวันออกกลาง",
-   "count": 51,
-   "new_24h": 3,
-   "latest": "2026-12-05T10:06:47Z",
-   "latest_title": "Saudi Aramco หั่นราคาน้ำมันดิบขายเอเชีย ต่ำสุดในรอบกว่า 2 ทศวรรษ"
+   "id": "trade-war",
+   "name": "สงครามการค้า สหรัฐ-จีน",
+   "count": 29,
+   "new_24h": 1,
+   "latest": "2026-12-06T09:00:44Z",
+   "latest_title": "ฟันธงเจรจาภาษี ‘ทรัมป์’ ไม่ต่ำกว่า18%แล้ว"
   },
   {
-   "id": "ai-chips",
-   "name": "AI และชิป",
-   "count": 73,
-   "new_24h": 2,
-   "latest": "2026-12-05T03:07:00Z",
-   "latest_title": "Why Nvidia’s CEO says he cut off contact with Alice Huang — and other takeaways from his House testimony"
+   "id": "oil-mideast",
+   "name": "น้ำมันและตะวันออกกลาง",
+   "count": 52,
+   "new_24h": 1,
+   "latest": "2026-12-06T07:19:27Z",
+   "latest_title": "วงในเผย BOJ จ่อขึ้นดอกเบี้ยสู่ระดับ 1.5% ในการประชุม 17-18 ธ.ค.นี้ หวั่นน้ำมันพุ่ง-เยนอ่อนดันเงินเฟ้อ"
+  },
+  {
+   "id": "thai-economy",
+   "name": "เศรษฐกิจไทย",
+   "count": 29,
+   "new_24h": 1,
+   "latest": "2026-12-06T06:53:02Z",
+   "latest_title": "ส่อง 5 ศูนย์วิจัยแบงก์ วิเคราะห์ปมเศรษฐกิจไทยปี’70"
+  },
+  {
+   "id": "gold",
+   "name": "ราคาทองคำ",
+   "count": 40,
+   "new_24h": 1,
+   "latest": "2026-12-06T02:44:54Z",
+   "latest_title": "ราคาทองวันนี้ (6 ธ.ค. 69) คงที่ ทองรูปพรรณบาทละ 61,750 บาท"
   },
   {
    "id": "fed",
    "name": "เฟดและดอกเบี้ยสหรัฐ",
    "count": 38,
-   "new_24h": 1,
+   "new_24h": 0,
    "latest": "2026-12-05T04:41:53Z",
    "latest_title": "บล.กสิกรฯ คาดดัชนีหุ้นไทยสัปดาห์หน้า 1,415-1,500 จับตาประชุมเฟด-ปัญหาตอ.กลาง-Fund Flow"
   },
@@ -113,17 +172,17 @@
    "id": "thai-market",
    "name": "ตลาดหุ้นไทย",
    "count": 46,
-   "new_24h": 1,
+   "new_24h": 0,
    "latest": "2026-12-05T04:41:53Z",
    "latest_title": "บล.กสิกรฯ คาดดัชนีหุ้นไทยสัปดาห์หน้า 1,415-1,500 จับตาประชุมเฟด-ปัญหาตอ.กลาง-Fund Flow"
   },
   {
-   "id": "gold",
-   "name": "ราคาทองคำ",
-   "count": 39,
-   "new_24h": 1,
-   "latest": "2026-12-05T02:30:44Z",
-   "latest_title": "ราคาทองวันนี้ (5 ธ.ค. 69) พุ่งขึ้น 2,100 บาท ทองรูปพรรณบาทละ 61,750 บาท"
+   "id": "ai-chips",
+   "name": "AI และชิป",
+   "count": 73,
+   "new_24h": 0,
+   "latest": "2026-12-05T03:07:00Z",
+   "latest_title": "Why Nvidia’s CEO says he cut off contact with Alice Huang — and other takeaways from his House testimony"
   },
   {
    "id": "bot",
@@ -132,22 +191,6 @@
    "new_24h": 0,
    "latest": "2026-12-04T16:36:17Z",
    "latest_title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex พุ่งกว่า 400 จุด แม้แบงก์ชาติขึ้นดอกเบี้ยสูงกว่าคาด"
-  },
-  {
-   "id": "thai-economy",
-   "name": "เศรษฐกิจไทย",
-   "count": 28,
-   "new_24h": 0,
-   "latest": "2026-12-03T10:53:16Z",
-   "latest_title": "เอกนิติ ยันคงกรอบเงินเฟ้อปี’70 ที่ 1-3% ชง ครม. ภายใน ธ.ค.นี้"
-  },
-  {
-   "id": "trade-war",
-   "name": "สงครามการค้า สหรัฐ-จีน",
-   "count": 28,
-   "new_24h": 0,
-   "latest": "2026-12-02T11:36:54Z",
-   "latest_title": "“ทรัมป์” ร่ายยาว ชูอานิสงส์มาตรการภาษีศุลกากร หนุนการผลิต, จ้างงานในสหรัฐ"
   },
   {
    "id": "baht",
@@ -167,6 +210,173 @@
   }
  ],
  "items": [
+  {
+   "id": "d6c18c77bca2",
+   "title": "ทริสฯปรับขึ้น Outlook ของ BCP เป็น Positive คงอันดับเครดิต A+ สะท้อนผลประกอบการแข็งแกร่งคาดเร่งลดภาระหนี้ได้เร็ว",
+   "link": "https://www.infoquest.co.th/2026/690481",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-06T10:05:56Z",
+   "summary": "บริษัท ทริสเรทติ้ง จำกัด ปรับแนวโน้มอันดับเครดิต (Outlook) ของบริษัท บางจาก คอร์ปอเรชั่น จำกัด (มหาชน) ขึ้นจาก Stable เป็น Positive โดยมีอันดับเครดิตองค์กรและอันดับเครดิตหุ้นกู้ไม่ด้อยสิทธิ The post ทริสฯปรับขึ้น Outlook ของ BCP เป็น Posit…",
+   "image": null,
+   "score": 4,
+   "categories": [
+    "earnings"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "6fa1cbabdc32",
+   "title": "SC จ่อขายหุ้นกู้ 2 ชุดดอกเบี้ย 3.10%-3.45% คาดเปิดขายสถาบัน-รายใหญ่ 18-20 ม.ค.70",
+   "link": "https://www.infoquest.co.th/2026/690462",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-06T09:13:24Z",
+   "summary": "บมจ.เอสซี แอสเสท คอร์ปอเรชั่น [SC]เตรียมออกและเสนอขายหุ้นกู้ให้แก่ผู้ลงทุนสถาบัน และ/หรือ ผู้ลงทุนรายใหญ่ ผ่านสถาบันการเงินชั้นนำ 7 แห่ง โดยหุ้นกู้ดังกล่าวได้รับการจัดอันดับความน่าเชื่อถือที่ระดับ The post SC จ่อขายหุ้นกู้ 2 ชุดดอกเบี้ย 3.…",
+   "image": null,
+   "score": 8,
+   "categories": [
+    "monetary",
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "ae51443be08e",
+   "title": "ฟันธงเจรจาภาษี ‘ทรัมป์’ ไม่ต่ำกว่า18%แล้ว",
+   "link": "https://www.prachachat.net/finance/news-2107114",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-06T09:00:44Z",
+   "summary": "“แบงก์ออฟอเมริกา” ประเมินเศรษฐกิจไทยปี 2570 โต 2.6-2.7% แรงหนุนสำคัญจากการลงทุนรับคลื่นการย้ายฐานการลงทุน AI-Data Center จับตาปัจจัยเสี่ยง “คุมชิป-ภาษีทรัมป์-น้ำมัน” เชื่อภาษี 18% ไม่เปลี่ยนแปลง แนะรัฐบาลเร่งปลดล็อกวีซ่า-ใบอนุญาตทำงานต่างช…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/12-2bank.jpg",
+   "score": 8,
+   "categories": [
+    "trade_geo",
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": [
+    "trade-war"
+   ]
+  },
+  {
+   "id": "9fed45a168aa",
+   "title": "วงในเผย BOJ จ่อขึ้นดอกเบี้ยสู่ระดับ 1.5% ในการประชุม 17-18 ธ.ค.นี้ หวั่นน้ำมันพุ่ง-เยนอ่อนดันเงินเฟ้อ",
+   "link": "https://www.infoquest.co.th/2026/690467",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-06T07:19:27Z",
+   "summary": "ธนาคารกลางญี่ปุ่น (BOJ) เตรียมขยับขึ้นอัตราดอกเบี้ยนโยบายจาก 1.25% เป็น 1.5% ในการประชุมวันที่ 17-18 ธ.ค.นี้ ตามรายงานของสำนักข่าวเกียวโดที่อ้างอิงแหล่งข่าวในวันนี้ (6 ธ.ค.) โดยหากเกิดขึ้นจริง The post วงในเผย BOJ จ่อขึ้นดอกเบี้ยสู่ระดับ 1…",
+   "image": null,
+   "score": 16,
+   "categories": [
+    "monetary",
+    "inflation",
+    "oil_energy"
+   ],
+   "signals": [
+    "oil_up",
+    "rate_hike"
+   ],
+   "stories": [
+    "oil-mideast"
+   ]
+  },
+  {
+   "id": "62165661570f",
+   "title": "ส่อง 5 ศูนย์วิจัยแบงก์ วิเคราะห์ปมเศรษฐกิจไทยปี’70",
+   "link": "https://www.prachachat.net/finance/news-2107280",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-06T06:53:02Z",
+   "summary": "หลังจากสภาพัฒนาการเศรษฐกิจและสังคมแห่งชาติ (สศช.) ประกาศประมาณการอัตราขยายตัวทางด้านเศรษฐกิจ (จีดีพี) ไทยใหม่ ซึ่งมีการปรับตัวเลขดัชนีผลผลิตอุตสาหกรรม (MPI) ให้สอดคล้องกับภาพการลงทุนในปัจจุบันแล้ว โดยคาดว่าปี 2569 เศรษฐกิจจะขยายตัวที่ 2.5%…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/11-1POK.jpg",
+   "score": 6,
+   "categories": [
+    "economy"
+   ],
+   "signals": [],
+   "stories": [
+    "thai-economy"
+   ]
+  },
+  {
+   "id": "e1c0291d9d4f",
+   "title": "‘โก โฮลเซลล์’ พลิกตำราค้าส่ง ผุดโมเดลใหม่ประกบชุมชนชิง SMEs",
+   "link": "https://www.prachachat.net/business/news-2106744",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-06T02:49:00Z",
+   "summary": "“โก โฮลเซลล์” ส่งโมเดลใหม่ Neighborhood Convenience Wholesaleค้าส่งสะดวก สดใหม่ ใกล้ชุมชน ชิงโพซิชั่น “สต๊อกใกล้ร้าน” ย้ำ 4 จุดเด่น ผังร้าน-ไลน์อัพสินค้าบริการโซนของสดตอบโจทย์ผู้ประกอบการรายย่อย พร้อม GO KITCHEN ร้านอาหารสไตล์ Casual Eater…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/P130712-2.jpg",
+   "score": 3,
+   "categories": [
+    "bank_property"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "94442e8572ee",
+   "title": "‘YouTube’ จ่อตัดรายได้ ‘เพลง AI 100%’ ตรวจจับปลอมเสียง ปกป้องอุตสาหกรรมดนตรี",
+   "link": "https://www.prachachat.net/tech/news-2107644",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-06T02:48:31Z",
+   "summary": "YouTube เตรียมประกาศมาตรการครั้งสำคัญ ตัดสิทธิ์การสร้างรายได้ของ “เพลงที่สร้างจาก AI ทั้งหมด” ออกจากส่วนแบ่งค่าลิขสิทธิ์ระบบสมาชิก YouTube Premium และ YouTube Music ที่มีฐานผู้จ่ายเงินกว่า 150 ล้านราย สกัดกระแสเพลงขยะที่เข้ามาแย่งส่วนแบ่ง…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/YouTube-AI-Music-scaled.jpg",
+   "score": 4,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "e11c0418ab8f",
+   "title": "ราคาทองวันนี้ (6 ธ.ค. 69) คงที่ ทองรูปพรรณบาทละ 61,750 บาท",
+   "link": "https://www.prachachat.net/finance/news-2107652",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-06T02:44:54Z",
+   "summary": "อัพเดตล่าสุด 6 ธ.ค. 2569 เวลา 09.13 น. ราคาทองวันนี้ (7 พ.ย. 2569) คงที่ เมื่อเทียบกับราคาปิดวานนี้ ทองรูปพรรณขายออกที่บาทละ 61,750 บาท อ้างอิงข้อมูลล่าสุดจากสมาคมค้าทองคำ ที่เผยแพร่ผ่านทางเว็บไซต์ เมื่อเวลา 09.13 น. ที่ผ่านมา ทองคำแท่งมีร…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/08/gold-1.jpg",
+   "score": 5,
+   "categories": [
+    "gold"
+   ],
+   "signals": [],
+   "stories": [
+    "gold"
+   ]
+  },
   {
    "id": "ba435ed71a19",
    "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",

@@ -122372,6 +122372,17 @@
   "x1": -7.06,
   "base_date": "2026-12-01"
  },
+ "oil_up|AAV|2026-12-06": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "AAV",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-06",
+  "news_title": "วงในเผย BOJ จ่อขึ้นดอกเบี้ยสู่ระดับ 1.5% ในการประชุม 17-18 ธ.ค.นี้ หวั่นน้ำมันพุ่ง-เยนอ่อนดันเงินเฟ้อ",
+  "news_link": "https://www.infoquest.co.th/2026/690467",
+  "base_date": "2026-12-04"
+ },
  "oil_up|BCP|2020-10-06": {
   "signal": "oil_up",
   "signal_name": "น้ำมันขึ้น",
@@ -133083,6 +133094,17 @@
   "r1": -1.25,
   "x1": -0.85,
   "base_date": "2026-12-01"
+ },
+ "oil_up|BCP|2026-12-06": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "BCP",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-06",
+  "news_title": "วงในเผย BOJ จ่อขึ้นดอกเบี้ยสู่ระดับ 1.5% ในการประชุม 17-18 ธ.ค.นี้ หวั่นน้ำมันพุ่ง-เยนอ่อนดันเงินเฟ้อ",
+  "news_link": "https://www.infoquest.co.th/2026/690467",
+  "base_date": "2026-12-04"
  },
  "oil_up|COP|2020-10-06": {
   "signal": "oil_up",
@@ -143796,6 +143818,17 @@
   "x1": 1.51,
   "base_date": "2026-12-01"
  },
+ "oil_up|COP|2026-12-06": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "COP",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-06",
+  "news_title": "วงในเผย BOJ จ่อขึ้นดอกเบี้ยสู่ระดับ 1.5% ในการประชุม 17-18 ธ.ค.นี้ หวั่นน้ำมันพุ่ง-เยนอ่อนดันเงินเฟ้อ",
+  "news_link": "https://www.infoquest.co.th/2026/690467",
+  "base_date": "2026-12-04"
+ },
  "oil_up|CVX|2020-10-06": {
   "signal": "oil_up",
   "signal_name": "น้ำมันขึ้น",
@@ -154507,6 +154540,17 @@
   "r1": 1.67,
   "x1": 1.65,
   "base_date": "2026-12-01"
+ },
+ "oil_up|CVX|2026-12-06": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "CVX",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-06",
+  "news_title": "วงในเผย BOJ จ่อขึ้นดอกเบี้ยสู่ระดับ 1.5% ในการประชุม 17-18 ธ.ค.นี้ หวั่นน้ำมันพุ่ง-เยนอ่อนดันเงินเฟ้อ",
+  "news_link": "https://www.infoquest.co.th/2026/690467",
+  "base_date": "2026-12-04"
  },
  "oil_up|DAL|2020-10-06": {
   "signal": "oil_up",
@@ -165220,6 +165264,17 @@
   "x1": -0.51,
   "base_date": "2026-12-01"
  },
+ "oil_up|DAL|2026-12-06": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "DAL",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-06",
+  "news_title": "วงในเผย BOJ จ่อขึ้นดอกเบี้ยสู่ระดับ 1.5% ในการประชุม 17-18 ธ.ค.นี้ หวั่นน้ำมันพุ่ง-เยนอ่อนดันเงินเฟ้อ",
+  "news_link": "https://www.infoquest.co.th/2026/690467",
+  "base_date": "2026-12-04"
+ },
  "oil_up|PTTEP|2020-10-06": {
   "signal": "oil_up",
   "signal_name": "น้ำมันขึ้น",
@@ -175931,6 +175986,17 @@
   "r1": 1.04,
   "x1": 1.44,
   "base_date": "2026-12-01"
+ },
+ "oil_up|PTTEP|2026-12-06": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "PTTEP",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-06",
+  "news_title": "วงในเผย BOJ จ่อขึ้นดอกเบี้ยสู่ระดับ 1.5% ในการประชุม 17-18 ธ.ค.นี้ หวั่นน้ำมันพุ่ง-เยนอ่อนดันเงินเฟ้อ",
+  "news_link": "https://www.infoquest.co.th/2026/690467",
+  "base_date": "2026-12-04"
  },
  "oil_up|PTT|2020-10-06": {
   "signal": "oil_up",
@@ -186644,6 +186710,17 @@
   "x1": 0.4,
   "base_date": "2026-12-01"
  },
+ "oil_up|PTT|2026-12-06": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "PTT",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-06",
+  "news_title": "วงในเผย BOJ จ่อขึ้นดอกเบี้ยสู่ระดับ 1.5% ในการประชุม 17-18 ธ.ค.นี้ หวั่นน้ำมันพุ่ง-เยนอ่อนดันเงินเฟ้อ",
+  "news_link": "https://www.infoquest.co.th/2026/690467",
+  "base_date": "2026-12-04"
+ },
  "oil_up|TOP|2020-10-06": {
   "signal": "oil_up",
   "signal_name": "น้ำมันขึ้น",
@@ -197355,6 +197432,17 @@
   "r1": 0.43,
   "x1": 0.83,
   "base_date": "2026-12-01"
+ },
+ "oil_up|TOP|2026-12-06": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "TOP",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-06",
+  "news_title": "วงในเผย BOJ จ่อขึ้นดอกเบี้ยสู่ระดับ 1.5% ในการประชุม 17-18 ธ.ค.นี้ หวั่นน้ำมันพุ่ง-เยนอ่อนดันเงินเฟ้อ",
+  "news_link": "https://www.infoquest.co.th/2026/690467",
+  "base_date": "2026-12-04"
  },
  "oil_up|UAL|2020-10-06": {
   "signal": "oil_up",
@@ -208068,6 +208156,17 @@
   "x1": -0.69,
   "base_date": "2026-12-01"
  },
+ "oil_up|UAL|2026-12-06": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "UAL",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-06",
+  "news_title": "วงในเผย BOJ จ่อขึ้นดอกเบี้ยสู่ระดับ 1.5% ในการประชุม 17-18 ธ.ค.นี้ หวั่นน้ำมันพุ่ง-เยนอ่อนดันเงินเฟ้อ",
+  "news_link": "https://www.infoquest.co.th/2026/690467",
+  "base_date": "2026-12-04"
+ },
  "oil_up|XOM|2020-10-06": {
   "signal": "oil_up",
   "signal_name": "น้ำมันขึ้น",
@@ -218779,6 +218878,17 @@
   "r1": 1.44,
   "x1": 1.41,
   "base_date": "2026-12-01"
+ },
+ "oil_up|XOM|2026-12-06": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "XOM",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-06",
+  "news_title": "วงในเผย BOJ จ่อขึ้นดอกเบี้ยสู่ระดับ 1.5% ในการประชุม 17-18 ธ.ค.นี้ หวั่นน้ำมันพุ่ง-เยนอ่อนดันเงินเฟ้อ",
+  "news_link": "https://www.infoquest.co.th/2026/690467",
+  "base_date": "2026-12-04"
  },
  "rate_cut|BAC|2020-10-21": {
   "signal": "rate_cut",
@@ -290035,6 +290145,17 @@
   "news_link": "https://www.infoquest.co.th/2026/690358",
   "base_date": "2026-12-04"
  },
+ "rate_hike|BAC|2026-12-06": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "BAC",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-06",
+  "news_title": "วงในเผย BOJ จ่อขึ้นดอกเบี้ยสู่ระดับ 1.5% ในการประชุม 17-18 ธ.ค.นี้ หวั่นน้ำมันพุ่ง-เยนอ่อนดันเงินเฟ้อ",
+  "news_link": "https://www.infoquest.co.th/2026/690467",
+  "base_date": "2026-12-04"
+ },
  "rate_hike|BBL|2020-10-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -298708,6 +298829,17 @@
   "date": "2026-12-05",
   "news_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์อ่อนค่า หลังข้อมูลจ้างงานสหรัฐฯ ต่ำคาด ลดคาดการณ์เฟดขึ้นดอกเบี้ยปีหน้า",
   "news_link": "https://www.infoquest.co.th/2026/690358",
+  "base_date": "2026-12-04"
+ },
+ "rate_hike|BBL|2026-12-06": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "BBL",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-06",
+  "news_title": "วงในเผย BOJ จ่อขึ้นดอกเบี้ยสู่ระดับ 1.5% ในการประชุม 17-18 ธ.ค.นี้ หวั่นน้ำมันพุ่ง-เยนอ่อนดันเงินเฟ้อ",
+  "news_link": "https://www.infoquest.co.th/2026/690467",
   "base_date": "2026-12-04"
  },
  "rate_hike|CPN|2020-10-05": {
@@ -307385,6 +307517,17 @@
   "news_link": "https://www.infoquest.co.th/2026/690358",
   "base_date": "2026-12-04"
  },
+ "rate_hike|CPN|2026-12-06": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "CPN",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-06",
+  "news_title": "วงในเผย BOJ จ่อขึ้นดอกเบี้ยสู่ระดับ 1.5% ในการประชุม 17-18 ธ.ค.นี้ หวั่นน้ำมันพุ่ง-เยนอ่อนดันเงินเฟ้อ",
+  "news_link": "https://www.infoquest.co.th/2026/690467",
+  "base_date": "2026-12-04"
+ },
  "rate_hike|DELTA|2020-10-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -316058,6 +316201,17 @@
   "date": "2026-12-05",
   "news_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์อ่อนค่า หลังข้อมูลจ้างงานสหรัฐฯ ต่ำคาด ลดคาดการณ์เฟดขึ้นดอกเบี้ยปีหน้า",
   "news_link": "https://www.infoquest.co.th/2026/690358",
+  "base_date": "2026-12-04"
+ },
+ "rate_hike|DELTA|2026-12-06": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "DELTA",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-06",
+  "news_title": "วงในเผย BOJ จ่อขึ้นดอกเบี้ยสู่ระดับ 1.5% ในการประชุม 17-18 ธ.ค.นี้ หวั่นน้ำมันพุ่ง-เยนอ่อนดันเงินเฟ้อ",
+  "news_link": "https://www.infoquest.co.th/2026/690467",
   "base_date": "2026-12-04"
  },
  "rate_hike|JPM|2020-10-05": {
@@ -324735,6 +324889,17 @@
   "news_link": "https://www.infoquest.co.th/2026/690358",
   "base_date": "2026-12-04"
  },
+ "rate_hike|JPM|2026-12-06": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "JPM",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-06",
+  "news_title": "วงในเผย BOJ จ่อขึ้นดอกเบี้ยสู่ระดับ 1.5% ในการประชุม 17-18 ธ.ค.นี้ หวั่นน้ำมันพุ่ง-เยนอ่อนดันเงินเฟ้อ",
+  "news_link": "https://www.infoquest.co.th/2026/690467",
+  "base_date": "2026-12-04"
+ },
  "rate_hike|KBANK|2020-10-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -333408,6 +333573,17 @@
   "date": "2026-12-05",
   "news_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์อ่อนค่า หลังข้อมูลจ้างงานสหรัฐฯ ต่ำคาด ลดคาดการณ์เฟดขึ้นดอกเบี้ยปีหน้า",
   "news_link": "https://www.infoquest.co.th/2026/690358",
+  "base_date": "2026-12-04"
+ },
+ "rate_hike|KBANK|2026-12-06": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "KBANK",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-06",
+  "news_title": "วงในเผย BOJ จ่อขึ้นดอกเบี้ยสู่ระดับ 1.5% ในการประชุม 17-18 ธ.ค.นี้ หวั่นน้ำมันพุ่ง-เยนอ่อนดันเงินเฟ้อ",
+  "news_link": "https://www.infoquest.co.th/2026/690467",
   "base_date": "2026-12-04"
  },
  "rate_hike|LH|2020-10-05": {
@@ -342085,6 +342261,17 @@
   "news_link": "https://www.infoquest.co.th/2026/690358",
   "base_date": "2026-12-04"
  },
+ "rate_hike|LH|2026-12-06": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "LH",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-06",
+  "news_title": "วงในเผย BOJ จ่อขึ้นดอกเบี้ยสู่ระดับ 1.5% ในการประชุม 17-18 ธ.ค.นี้ หวั่นน้ำมันพุ่ง-เยนอ่อนดันเงินเฟ้อ",
+  "news_link": "https://www.infoquest.co.th/2026/690467",
+  "base_date": "2026-12-04"
+ },
  "rate_hike|MSFT|2020-10-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -350758,6 +350945,17 @@
   "date": "2026-12-05",
   "news_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์อ่อนค่า หลังข้อมูลจ้างงานสหรัฐฯ ต่ำคาด ลดคาดการณ์เฟดขึ้นดอกเบี้ยปีหน้า",
   "news_link": "https://www.infoquest.co.th/2026/690358",
+  "base_date": "2026-12-04"
+ },
+ "rate_hike|MSFT|2026-12-06": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "MSFT",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-06",
+  "news_title": "วงในเผย BOJ จ่อขึ้นดอกเบี้ยสู่ระดับ 1.5% ในการประชุม 17-18 ธ.ค.นี้ หวั่นน้ำมันพุ่ง-เยนอ่อนดันเงินเฟ้อ",
+  "news_link": "https://www.infoquest.co.th/2026/690467",
   "base_date": "2026-12-04"
  },
  "rate_hike|NVDA|2020-10-05": {
@@ -359435,6 +359633,17 @@
   "news_link": "https://www.infoquest.co.th/2026/690358",
   "base_date": "2026-12-04"
  },
+ "rate_hike|NVDA|2026-12-06": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "NVDA",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-06",
+  "news_title": "วงในเผย BOJ จ่อขึ้นดอกเบี้ยสู่ระดับ 1.5% ในการประชุม 17-18 ธ.ค.นี้ หวั่นน้ำมันพุ่ง-เยนอ่อนดันเงินเฟ้อ",
+  "news_link": "https://www.infoquest.co.th/2026/690467",
+  "base_date": "2026-12-04"
+ },
  "rate_hike|SCB|2020-10-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -366995,6 +367204,17 @@
   "date": "2026-12-05",
   "news_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์อ่อนค่า หลังข้อมูลจ้างงานสหรัฐฯ ต่ำคาด ลดคาดการณ์เฟดขึ้นดอกเบี้ยปีหน้า",
   "news_link": "https://www.infoquest.co.th/2026/690358",
+  "base_date": "2026-12-04"
+ },
+ "rate_hike|SCB|2026-12-06": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "SCB",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-06",
+  "news_title": "วงในเผย BOJ จ่อขึ้นดอกเบี้ยสู่ระดับ 1.5% ในการประชุม 17-18 ธ.ค.นี้ หวั่นน้ำมันพุ่ง-เยนอ่อนดันเงินเฟ้อ",
+  "news_link": "https://www.infoquest.co.th/2026/690467",
   "base_date": "2026-12-04"
  },
  "tariff|AAPL|2020-12-31": {
