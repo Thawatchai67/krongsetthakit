@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-06T10:16:22Z",
+  "generated_at": "2026-12-06T19:14:47Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -17,13 +17,13 @@
   "feeds_ok": 5,
   "feed_errors": [],
   "total_raw": 85,
-  "total_kept": 780
+  "total_kept": 781
  },
  "signals": [
   {
    "id": "rate_hike",
    "name": "ขึ้นดอกเบี้ย",
-   "count": 5,
+   "count": 3,
    "impacts": [
     {
      "effect": "ได้ประโยชน์",
@@ -210,6 +210,46 @@
   }
  ],
  "items": [
+  {
+   "id": "f659490afb82",
+   "title": "Don’t sleep on the stock market today. Trading will go on for 23 hours.",
+   "link": "https://www.marketwatch.com/story/dont-sleep-on-the-stock-market-today-trading-will-go-on-for-23-hours-635fd7a9?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-06T17:32:00Z",
+   "summary": "MarketWatch looks behind the curtain for a peek at what overnight trading already looks like for individual investors.",
+   "image": "https://images.mktw.net/im-66599494",
+   "score": 3,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "c1a6376c8955",
+   "title": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
+   "link": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-06T14:00:00Z",
+   "summary": "AI’s giant role in markets and the economy mean it has big implications on the job market, inflation and interest rates.",
+   "image": "https://images.mktw.net/im-95620674",
+   "score": 14,
+   "categories": [
+    "monetary",
+    "tech_ai",
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
   {
    "id": "d6c18c77bca2",
    "title": "ทริสฯปรับขึ้น Outlook ของ BCP เป็น Positive คงอันดับเครดิต A+ สะท้อนผลประกอบการแข็งแกร่งคาดเร่งลดภาระหนี้ได้เร็ว",
@@ -16096,25 +16136,6 @@
    "score": 6,
    "categories": [
     "monetary"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "7017250d8c59",
-   "title": "Letter from the ECB President to Mr Eero Heinäluoma and Mr Jonás Fernández, MEPs, on AI-related financing",
-   "link": "https://www.ecb.europa.eu//pub/pdf/other/ecb.mepletter261106_Heinaluoma_Fernandez~6e406be51f.en.pdf",
-   "source": "ECB",
-   "feed": "ecb",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": true,
-   "published": "2026-11-06T15:00:00Z",
-   "summary": "",
-   "image": null,
-   "score": 4,
-   "categories": [
-    "tech_ai"
    ],
    "signals": [],
    "stories": []
