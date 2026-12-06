@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-05T19:13:43Z",
+  "generated_at": "2026-12-06T01:39:31Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -89,7 +89,7 @@
    "id": "oil-mideast",
    "name": "น้ำมันและตะวันออกกลาง",
    "count": 51,
-   "new_24h": 5,
+   "new_24h": 3,
    "latest": "2026-12-05T10:06:47Z",
    "latest_title": "Saudi Aramco หั่นราคาน้ำมันดิบขายเอเชีย ต่ำสุดในรอบกว่า 2 ทศวรรษ"
   },
@@ -97,7 +97,7 @@
    "id": "ai-chips",
    "name": "AI และชิป",
    "count": 73,
-   "new_24h": 5,
+   "new_24h": 2,
    "latest": "2026-12-05T03:07:00Z",
    "latest_title": "Why Nvidia’s CEO says he cut off contact with Alice Huang — and other takeaways from his House testimony"
   },
@@ -105,17 +105,9 @@
    "id": "fed",
    "name": "เฟดและดอกเบี้ยสหรัฐ",
    "count": 38,
-   "new_24h": 3,
+   "new_24h": 1,
    "latest": "2026-12-05T04:41:53Z",
    "latest_title": "บล.กสิกรฯ คาดดัชนีหุ้นไทยสัปดาห์หน้า 1,415-1,500 จับตาประชุมเฟด-ปัญหาตอ.กลาง-Fund Flow"
-  },
-  {
-   "id": "gold",
-   "name": "ราคาทองคำ",
-   "count": 39,
-   "new_24h": 2,
-   "latest": "2026-12-05T02:30:44Z",
-   "latest_title": "ราคาทองวันนี้ (5 ธ.ค. 69) พุ่งขึ้น 2,100 บาท ทองรูปพรรณบาทละ 61,750 บาท"
   },
   {
    "id": "thai-market",
@@ -124,6 +116,14 @@
    "new_24h": 1,
    "latest": "2026-12-05T04:41:53Z",
    "latest_title": "บล.กสิกรฯ คาดดัชนีหุ้นไทยสัปดาห์หน้า 1,415-1,500 จับตาประชุมเฟด-ปัญหาตอ.กลาง-Fund Flow"
+  },
+  {
+   "id": "gold",
+   "name": "ราคาทองคำ",
+   "count": 39,
+   "new_24h": 1,
+   "latest": "2026-12-05T02:30:44Z",
+   "latest_title": "ราคาทองวันนี้ (5 ธ.ค. 69) พุ่งขึ้น 2,100 บาท ทองรูปพรรณบาทละ 61,750 บาท"
   },
   {
    "id": "bot",
