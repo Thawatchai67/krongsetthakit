@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-07T01:50:54Z",
+  "generated_at": "2026-12-07T11:26:37Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -17,7 +17,7 @@
   "feeds_ok": 5,
   "feed_errors": [],
   "total_raw": 85,
-  "total_kept": 783
+  "total_kept": 797
  },
  "signals": [
   {
@@ -117,10 +117,34 @@
  ],
  "stories": [
   {
+   "id": "gold",
+   "name": "ราคาทองคำ",
+   "count": 42,
+   "new_24h": 2,
+   "latest": "2026-12-07T10:28:37Z",
+   "latest_title": "ราคาทองวันนี้ (7 ธ.ค. 69) ปรับลง 350 บาท ทองรูปพรรณบาทละ 61,400 บาท"
+  },
+  {
+   "id": "ai-chips",
+   "name": "AI และชิป",
+   "count": 75,
+   "new_24h": 2,
+   "latest": "2026-12-07T06:13:18Z",
+   "latest_title": "เตรียมความพร้อม Data Center รับมือการมาถึง Quantum Computing"
+  },
+  {
+   "id": "fed",
+   "name": "เฟดและดอกเบี้ยสหรัฐ",
+   "count": 39,
+   "new_24h": 1,
+   "latest": "2026-12-07T10:41:07Z",
+   "latest_title": "ทองสปอตทรงตัว-ทองฟิวเจอร์เพิ่มขึ้น รับข้อมูลจ้างงานสหรัฐฯ อ่อนแอ ตลาดจับตาทิศทางดอกเบี้ยเฟด"
+  },
+  {
    "id": "oil-mideast",
    "name": "น้ำมันและตะวันออกกลาง",
    "count": 53,
-   "new_24h": 2,
+   "new_24h": 1,
    "latest": "2026-12-07T01:15:27Z",
    "latest_title": "กองทัพสหรัฐฯ เผยเครื่องบินรบยิง F-16 ฝ่ายเดียวกันตกใกล้ช่องแคบฮอร์มุซ เหตุระบุเป้าหมายผิดพลาด"
   },
@@ -128,7 +152,7 @@
    "id": "trade-war",
    "name": "สงครามการค้า สหรัฐ-จีน",
    "count": 29,
-   "new_24h": 1,
+   "new_24h": 0,
    "latest": "2026-12-06T09:00:44Z",
    "latest_title": "ฟันธงเจรจาภาษี ‘ทรัมป์’ ไม่ต่ำกว่า18%แล้ว"
   },
@@ -136,25 +160,9 @@
    "id": "thai-economy",
    "name": "เศรษฐกิจไทย",
    "count": 29,
-   "new_24h": 1,
+   "new_24h": 0,
    "latest": "2026-12-06T06:53:02Z",
    "latest_title": "ส่อง 5 ศูนย์วิจัยแบงก์ วิเคราะห์ปมเศรษฐกิจไทยปี’70"
-  },
-  {
-   "id": "gold",
-   "name": "ราคาทองคำ",
-   "count": 40,
-   "new_24h": 1,
-   "latest": "2026-12-06T02:44:54Z",
-   "latest_title": "ราคาทองวันนี้ (6 ธ.ค. 69) คงที่ ทองรูปพรรณบาทละ 61,750 บาท"
-  },
-  {
-   "id": "fed",
-   "name": "เฟดและดอกเบี้ยสหรัฐ",
-   "count": 38,
-   "new_24h": 0,
-   "latest": "2026-12-05T04:41:53Z",
-   "latest_title": "บล.กสิกรฯ คาดดัชนีหุ้นไทยสัปดาห์หน้า 1,415-1,500 จับตาประชุมเฟด-ปัญหาตอ.กลาง-Fund Flow"
   },
   {
    "id": "thai-market",
@@ -163,14 +171,6 @@
    "new_24h": 0,
    "latest": "2026-12-05T04:41:53Z",
    "latest_title": "บล.กสิกรฯ คาดดัชนีหุ้นไทยสัปดาห์หน้า 1,415-1,500 จับตาประชุมเฟด-ปัญหาตอ.กลาง-Fund Flow"
-  },
-  {
-   "id": "ai-chips",
-   "name": "AI และชิป",
-   "count": 73,
-   "new_24h": 0,
-   "latest": "2026-12-05T03:07:00Z",
-   "latest_title": "Why Nvidia’s CEO says he cut off contact with Alice Huang — and other takeaways from his House testimony"
   },
   {
    "id": "bot",
@@ -198,6 +198,285 @@
   }
  ],
  "items": [
+  {
+   "id": "428408e79ebd",
+   "title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex ปิดบวกกว่า 600 จุด รับแรงซื้อหุ้น IT",
+   "link": "https://www.infoquest.co.th/2026/690569",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-07T11:11:27Z",
+   "summary": "ดัชนี Sensex ตลาดหุ้นอินเดียปิดปรับตัวขึ้นในวันนี้ (7 ธ.ค.) โดยได้แรงหนุนจากการพุ่งขึ้นของหุ้นกลุ่มเทคโนโลยีสารสนเทศ (IT) สวนทางกับตลาดหุ้นอื่น ๆ ในเอเชียที่ปรับตัวลงจากความกังวลเกี่ยวกับปัญญาประดิษฐ์ The post ภาวะตลาดหุ้นอินเดีย: ดัชนี Se…",
+   "image": null,
+   "score": 7,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "7971b9ef005a",
+   "title": "ทองสปอตทรงตัว-ทองฟิวเจอร์เพิ่มขึ้น รับข้อมูลจ้างงานสหรัฐฯ อ่อนแอ ตลาดจับตาทิศทางดอกเบี้ยเฟด",
+   "link": "https://www.infoquest.co.th/2026/690567",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-07T10:41:07Z",
+   "summary": "ราคาทองคำเคลื่อนไหวทรงตัวในวันนี้ (7 ธ.ค.) หลังจากพุ่งขึ้นแตะระดับสูงสุดในรอบกว่า 2 สัปดาห์ในช่วงก่อนหน้า โดยได้รับแรงหนุนจากข้อมูลการจ้างงานของสหรัฐฯ ที่อ่อนแอ ขณะที่นักลงทุนจับตาการประชุมนโยบายการเง The post ทองสปอตทรงตัว-ทองฟิวเจอร์เพิ่…",
+   "image": null,
+   "score": 7,
+   "categories": [
+    "monetary",
+    "gold"
+   ],
+   "signals": [],
+   "stories": [
+    "fed"
+   ]
+  },
+  {
+   "id": "d950a1db65c5",
+   "title": "Goldman Sachs says the next big AI winners won’t be tech stocks. Look at these sectors instead.",
+   "link": "https://www.marketwatch.com/story/goldman-sachs-says-the-next-big-ai-winners-wont-be-tech-stocks-look-at-these-sectors-instead-1160b4d6?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-07T10:38:00Z",
+   "summary": "Goldman Sachs thinks $1 trillion dollar buyback years will become the new norm for the S&P 500 and investors will increasingly focus on those corporates with the robust cash flow to conduct them",
+   "image": "https://images.mktw.net/im-48053992",
+   "score": 7,
+   "categories": [
+    "stock_market",
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "a23f8e6265c0",
+   "title": "‘คนไทย’ ติด Top 3 นักใช้ AI ของอาเซียน เฉลี่ย 15 ล้านโทเค็นต่อคน",
+   "link": "https://www.prachachat.net/tech/news-2107905",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-07T10:29:40Z",
+   "summary": "เป็นธรรมเนียมของทุกปีที่ “กูเกิล” (Google) จะเปิดตัวรายงาน “e-Conomy SEA” ที่ทำร่วมกับเทมาเส็ก (Temasek) และ Bain & Company เพื่อสะท้อนพลวัตของเศรษฐกิจดิจิทัลในภูมิภาคเอเชียตะวันออกเฉียงใต้ รายงานฉบับล่าสุด e-Conomy SEA 2026 ระบุถึงอินไซต์…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/Thai-AI.png",
+   "score": 4,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "8127d3cd8a75",
+   "title": "ราคาทองวันนี้ (7 ธ.ค. 69) ปรับลง 350 บาท ทองรูปพรรณบาทละ 61,400 บาท",
+   "link": "https://www.prachachat.net/finance/news-2107743",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-07T10:28:37Z",
+   "summary": "อัพเดตล่าสุด 7 ธ.ค. 2569 เวลา 17.19 น. ราคาทองคำวันนี้ (7 ธ.ค. 69) ปรับลง 350 บาท เมื่อเทียบกับราคาปิดวานนี้ ทองรูปพรรณขายออกที่บาทละ 61,400 บาท อ้างอิงข้อมูลล่าสุดจากสมาคมค้าทองคำ ที่เผยแพร่ผ่านทางเว็บไซต์ เมื่อเวลา 17.19 น. ที่ผ่านมา ทอง…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/03/gold-3.jpg",
+   "score": 5,
+   "categories": [
+    "gold"
+   ],
+   "signals": [],
+   "stories": [
+    "gold"
+   ]
+  },
+  {
+   "id": "68cd5decb384",
+   "title": "ปลัดดีอี แจงปม TH-AI Passport ยันจัดซื้อจัดจ้างตามกม. ปัดถูกล้วงลูก",
+   "link": "https://www.infoquest.co.th/2026/690561",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-07T10:17:22Z",
+   "summary": "นายพชร อนันตศิลป์ ปลัดกระทรวงดิจิทัลเพื่อเศรษฐกิจและสังคม (ดีอี) ชี้แจงกรณี นพ.วรงค์ เดชกิจวิกรม หัวหน้าพรรคไทยภักดี อภิปรายไม่ไว้วางใจนายไชยชนก ชิดชอบ รมว.ดีอี โดยตั้งข้อสังเกตเกี่ยวกับความโปร่งใสในก The post ปลัดดีอี แจงปม TH-AI Passport…",
+   "image": null,
+   "score": 5,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "ed768adac0f3",
+   "title": "Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip",
+   "link": "https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-07T10:06:00Z",
+   "summary": "Micron’s relatively high exposure to conventional dynamic random-access memory has worked in its favor. But soon it could become a disadvantage, according to an analyst.",
+   "image": "https://images.mktw.net/im-67167912",
+   "score": 3,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "ee9ed942fe64",
+   "title": "When the unthinkable happens : perceptions of monetary policy in tail events",
+   "link": "https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3315~dc55853ebf.en.pdf",
+   "source": "ECB",
+   "feed": "ecb",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": true,
+   "published": "2026-12-07T10:00:00Z",
+   "summary": "We study how public perceptions of monetary policy evolve when the economy experiences rare and severe supply shocks. When agents learn in real time about the distribution of the shocks and the monetary policy reaction function, they tend…",
+   "image": null,
+   "score": 6,
+   "categories": [
+    "monetary"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "450aab1d9550",
+   "title": "ไต้หวันร่วมมือสหรัฐฯ สอบปมลักลอบส่งต่อเซิร์ฟเวอร์ AI ไปจีนผ่านประเทศที่สาม",
+   "link": "https://www.infoquest.co.th/2026/690532",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-07T08:46:43Z",
+   "summary": "กระทรวงเศรษฐกิจไต้หวันเปิดเผยเมื่อวันอาทิตย์ (6 ธ.ค.) ว่า กำลังประสานความร่วมมือกับทางการสหรัฐฯ เพื่อตรวจสอบกรณีต้องสงสัยว่ามีการลักลอบส่งต่อเซิร์ฟเวอร์ปัญญาประดิษฐ์ (AI) ไปยังจีนผ่านประเทศที่สาม The post ไต้หวันร่วมมือสหรัฐฯ สอบปมลักลอบส่…",
+   "image": null,
+   "score": 6,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "083e59141397",
+   "title": "หยวนต้าเปิดโผ 9 หุ้น รับแรงหนุน TISA ชี้ผลกระทบ SET ไม่หนักอย่างที่กังวล",
+   "link": "https://www.prachachat.net/finance/news-2107857",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-07T06:57:30Z",
+   "summary": "บล.หยวนต้า มอง TISA กระทบตลาดหุ้นไทยจำกัด แม้ปรับโครงสร้างวงเงินลดหย่อนภาษี แต่จุดเด่นอยู่ที่การเปิดทางให้นักลงทุนเลือกหุ้นได้เอง หนุนเงินออมระยะยาวไหลเข้าสู่ตลาดทุน พร้อมเปิดโผ 9 หุ้นรับ Sentiment เชิงบวก บริษัทหลักทรัพย์ หยวนต้า (ประเทศไ…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/stock-market-1.jpg",
+   "score": 6,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "b042343b9d1c",
+   "title": "เตรียมความพร้อม Data Center รับมือการมาถึง Quantum Computing",
+   "link": "https://www.prachachat.net/columns/news-2106641",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-07T06:13:18Z",
+   "summary": "ในช่วง 2-3 ปีที่ผ่านมาการใช้งาน AI ที่เติบโตอย่างก้าวกระโดด ได้ผลักดันให้การลงทุนด้าน AI Infrastructure และ Data Center ทั่วโลกขยายตัวอย่างรวดเร็ว เห็นได้จากผู้ให้บริการเทคโนโลยีรายใหญ่ต่างเร่งสร้าง Data Center ในระดับ Hyperscale ในหลายภูม…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/10-2.jpg",
+   "score": 5,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": [
+    "ai-chips"
+   ]
+  },
+  {
+   "id": "3ecf8ff49529",
+   "title": "SCC ชี้ข้อเสนอซื้อกิจการ ‘ภูมิใจไทยซีเมนต์’ ล่ม ผู้ถือหุ้น ITD อนุมัติขายให้รายอื่นแล้ว",
+   "link": "https://www.prachachat.net/finance/news-2107775",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-07T03:19:15Z",
+   "summary": "SCC เผยข้อเสนอซื้อหุ้นทั้งหมดใน “ภูมิใจไทยซีเมนต์” ล่ม หลังที่ประชุมผู้ถือหุ้น ITD มีมติอนุมัติขายให้รายอื่นแล้ว ขณะที่ ITD แจ้งตลาดหลักทรัพย์ฯ ที่ประชุมผู้ถือหุ้นมีมติขายหุ้นให้ “โกลเด้น อินดัสเทรียล โฮลดิ้ง (ประเทศไทย)” 49% … อ่านข่าวต้น…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2024/05/Cover-photo-43.jpg",
+   "score": 4,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "033a2da299bf",
+   "title": "ชิงดาต้าเซ็นเตอร์เกรด A บีโอไอเร่งเครื่องก่อนเสียท่ามาเลย์",
+   "link": "https://www.prachachat.net/economic/news-2106943",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-07T03:15:00Z",
+   "summary": "แม้ว่าบรรยากาศการลงทุนในประเทศที่ดูจะคึกคักมาตั้งแต่ช่วงต้นปี จากปัจจัยความผันผวนของโลกมีผลให้เหล่านักลงทุนเล็งเป้าหมายมาที่ไทยมากขึ้น ด้วยเป็นพื้นที่ปลอดภัยและเป็นกลางระหว่าง 2 ขั้วอำนาจของโลก อุตสาหกรรมเป้าหมายอย่าง AI และ Data Center ก็…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/3-1POK-1.jpg",
+   "score": 5,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": [
+    "ai-chips"
+   ]
+  },
+  {
+   "id": "c9937355877e",
+   "title": "ประชุม Fed ครั้งสุดท้ายของปีนี้ชี้ชะตาราคาทองคำ",
+   "link": "https://www.prachachat.net/finance/news-2107118",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-07T03:01:00Z",
+   "summary": "ทองคำในเดือนพฤศจิกายนยังคงปรับตัวลงต่อเนื่องเป็นเดือนที่ 3 ทองโลกและทองไทยให้ผลตอบแทนติดลบ 6.1% และ 5.7% ตามลำดับ เดือนพฤศจิกายนเป็นเดือนที่ทองโลกทำจุดต่ำสุดของปีนี้ที่ 3,427 ดอลลาร์ ลดลง 20% เมื่อเทียบกับสิ้นปี 2025 ทองไทยทำจุดต่ำสุดของปี…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/12-3-gold.jpg",
+   "score": 8,
+   "categories": [
+    "gold",
+    "monetary"
+   ],
+   "signals": [],
+   "stories": [
+    "gold"
+   ]
+  },
   {
    "id": "c7572a4560e3",
    "title": "กองทัพสหรัฐฯ เผยเครื่องบินรบยิง F-16 ฝ่ายเดียวกันตกใกล้ช่องแคบฮอร์มุซ เหตุระบุเป้าหมายผิดพลาด",

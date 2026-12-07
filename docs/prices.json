@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T01:51:26Z",
+ "generated_at": "2026-12-07T11:27:06Z",
  "source": "Yahoo Finance",
  "errors": [],
  "prices": {
@@ -286,26 +286,26 @@
    "name": "Nasdaq"
   },
   {
-   "price": 33.99,
-   "change_pct": 0.52,
+   "price": 33.81,
+   "change_pct": -0.01,
    "currency": "THB",
-   "asof": "2026-12-07T01:51:22Z",
+   "asof": "2026-12-07T11:26:57Z",
    "key": "USDTHB",
    "name": "ดอลลาร์/บาท"
   },
   {
-   "price": 3784.1,
-   "change_pct": 0.02,
+   "price": 3796.0,
+   "change_pct": 0.34,
    "currency": "USD",
-   "asof": "2026-12-07T01:41:21Z",
+   "asof": "2026-12-07T11:17:01Z",
    "key": "GOLD",
    "name": "ทองคำ"
   },
   {
-   "price": 84.03,
-   "change_pct": 1.06,
+   "price": 83.6,
+   "change_pct": 0.54,
    "currency": "USD",
-   "asof": "2026-12-07T01:41:23Z",
+   "asof": "2026-12-07T11:16:57Z",
    "key": "OIL",
    "name": "น้ำมัน WTI"
   },
@@ -318,10 +318,10 @@
    "name": "บอนด์สหรัฐ 10 ปี"
   },
   {
-   "price": 21.67,
-   "change_pct": 17.39,
+   "price": 22.1,
+   "change_pct": 1.98,
    "currency": "USD",
-   "asof": "2026-12-04T21:15:01Z",
+   "asof": "2026-12-07T11:12:01Z",
    "key": "VIX",
    "name": "VIX ดัชนีความกลัว"
   }
