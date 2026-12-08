@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T01:53:32Z",
+ "generated_at": "2026-12-08T07:03:29Z",
  "horizon_days": 5,
  "min_events": 30,
  "rules": [
@@ -64,7 +64,7 @@
    "events": 402,
    "since": "2016-11-29",
    "hit_after": 51.5,
-   "edge_after": 0.12,
+   "edge_after": 0.11,
    "hit_week": 53.0,
    "ci": [
     47.4,
@@ -132,7 +132,7 @@
    "events": 167,
    "since": "2017-03-01",
    "hit_after": 52.1,
-   "edge_after": 0.0,
+   "edge_after": 0.02,
    "hit_week": 57.5,
    "ci": [
     45.8,
@@ -146,14 +146,14 @@
    "effect": "ถูกกดดัน",
    "proxy": "วันที่บอนด์ยีลด์สหรัฐ 10 ปี ขึ้นเกิน 0.08%",
    "status": "unclear",
-   "events": 166,
+   "events": 167,
    "since": "2017-03-01",
-   "hit_after": 55.4,
-   "edge_after": 0.27,
-   "hit_week": 53.0,
+   "hit_after": 55.1,
+   "edge_after": 0.25,
+   "hit_week": 52.7,
    "ci": [
-    49.0,
-    61.6
+    48.7,
+    61.3
    ]
   },
   {
@@ -166,7 +166,7 @@
    "events": 167,
    "since": "2017-03-01",
    "hit_after": 39.5,
-   "edge_after": -0.67,
+   "edge_after": -0.68,
    "hit_week": 40.1,
    "ci": [
     33.5,
@@ -183,7 +183,7 @@
    "events": 171,
    "since": "2017-03-15",
    "hit_after": 67.3,
-   "edge_after": 1.43,
+   "edge_after": 1.42,
    "hit_week": 70.8,
    "ci": [
     61.1,
@@ -278,8 +278,8 @@
    "events": 144,
    "since": "2017-10-27",
    "hit_after": 53.5,
-   "edge_after": 0.23,
-   "hit_week": 65.3,
+   "edge_after": 0.22,
+   "hit_week": 64.6,
    "ci": [
     46.6,
     60.2
