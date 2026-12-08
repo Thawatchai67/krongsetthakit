@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T13:08:01Z",
+ "generated_at": "2026-12-08T23:30:58Z",
  "since": "2020-10-02",
  "by_year": {
   "2020": {
@@ -33,9 +33,9 @@
    "avg_edge": -0.1
   },
   "2026": {
-   "evaluated": 2964,
-   "hit_rate": 52.4,
-   "avg_edge": 0.29
+   "evaluated": 2975,
+   "hit_rate": 52.5,
+   "avg_edge": 0.3
   }
  },
  "backfill": 26642,
@@ -43,13 +43,13 @@
   "total": 27148,
   "news": 3280,
   "d1": {
-   "evaluated": 21282,
+   "evaluated": 21291,
    "hit_rate": 50.5,
    "avg_edge": 0.12
   },
   "d5": {
-   "evaluated": 21205,
-   "hit_rate": 50.1,
+   "evaluated": 21216,
+   "hit_rate": 50.2,
    "avg_edge": 0.08
   },
   "d20": {
@@ -80,7 +80,7 @@
    "avg_edge": -0.55
   },
   "BAC": {
-   "evaluated": 831,
+   "evaluated": 832,
    "hit_rate": 45.0,
    "avg_edge": -0.32
   },
@@ -95,8 +95,8 @@
    "avg_edge": 0.32
   },
   "COP": {
-   "evaluated": 1083,
-   "hit_rate": 53.6,
+   "evaluated": 1084,
+   "hit_rate": 53.5,
    "avg_edge": 0.38
   },
   "CPF": {
@@ -110,14 +110,14 @@
    "avg_edge": -0.11
   },
   "CVX": {
-   "evaluated": 1083,
+   "evaluated": 1084,
    "hit_rate": 53.3,
    "avg_edge": 0.3
   },
   "DAL": {
-   "evaluated": 1083,
+   "evaluated": 1084,
    "hit_rate": 50.7,
-   "avg_edge": 0.11
+   "avg_edge": 0.12
   },
   "DELTA": {
    "evaluated": 1010,
@@ -125,9 +125,9 @@
    "avg_edge": -0.15
   },
   "GLD": {
-   "evaluated": 469,
-   "hit_rate": 47.3,
-   "avg_edge": -0.07
+   "evaluated": 470,
+   "hit_rate": 47.4,
+   "avg_edge": -0.05
   },
   "HANA": {
    "evaluated": 173,
@@ -135,7 +135,7 @@
    "avg_edge": 0.04
   },
   "JPM": {
-   "evaluated": 831,
+   "evaluated": 832,
    "hit_rate": 44.5,
    "avg_edge": -0.23
   },
@@ -155,19 +155,19 @@
    "avg_edge": -0.12
   },
   "MSFT": {
-   "evaluated": 831,
+   "evaluated": 832,
    "hit_rate": 47.5,
    "avg_edge": -0.23
   },
   "NEM": {
-   "evaluated": 469,
-   "hit_rate": 44.8,
-   "avg_edge": -0.46
+   "evaluated": 470,
+   "hit_rate": 44.9,
+   "avg_edge": -0.44
   },
   "NVDA": {
-   "evaluated": 1004,
-   "hit_rate": 49.2,
-   "avg_edge": -0.05
+   "evaluated": 1005,
+   "hit_rate": 49.3,
+   "avg_edge": -0.04
   },
   "PTT": {
    "evaluated": 1083,
@@ -200,14 +200,14 @@
    "avg_edge": 1.92
   },
   "UAL": {
-   "evaluated": 1083,
+   "evaluated": 1084,
    "hit_rate": 51.9,
    "avg_edge": 0.13
   },
   "XOM": {
-   "evaluated": 1083,
+   "evaluated": 1084,
    "hit_rate": 53.4,
-   "avg_edge": 0.31
+   "avg_edge": 0.32
   }
  },
  "signals": [
@@ -215,13 +215,13 @@
    "total": 5990,
    "news": 599,
    "d1": {
-    "evaluated": 5985,
+    "evaluated": 5990,
     "hit_rate": 53.1,
     "avg_edge": 0.21
    },
    "d5": {
-    "evaluated": 5960,
-    "hit_rate": 52.9,
+    "evaluated": 5965,
+    "hit_rate": 53.0,
     "avg_edge": 0.31
    },
    "d20": {
@@ -278,12 +278,12 @@
    "total": 4870,
    "news": 487,
    "d1": {
-    "evaluated": 4707,
-    "hit_rate": 48.3,
-    "avg_edge": -0.02
+    "evaluated": 4711,
+    "hit_rate": 48.2,
+    "avg_edge": -0.03
    },
    "d5": {
-    "evaluated": 4661,
+    "evaluated": 4665,
     "hit_rate": 47.8,
     "avg_edge": -0.25
    },
@@ -325,9 +325,9 @@
     "avg_edge": 0.08
    },
    "d5": {
-    "evaluated": 1192,
+    "evaluated": 1194,
     "hit_rate": 45.6,
-    "avg_edge": -0.32
+    "avg_edge": -0.31
    },
    "d20": {
     "evaluated": 1186,

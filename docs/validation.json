@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T13:08:03Z",
+ "generated_at": "2026-12-08T23:31:01Z",
  "horizon_days": 5,
  "min_events": 30,
  "rules": [
@@ -10,14 +10,14 @@
    "effect": "ได้ประโยชน์",
    "proxy": "วันที่น้ำมัน WTI ขึ้นเกิน 2%",
    "status": "confirmed",
-   "events": 435,
+   "events": 436,
    "since": "2016-11-28",
-   "hit_after": 58.6,
+   "hit_after": 58.7,
    "edge_after": 0.56,
-   "hit_week": 65.7,
+   "hit_week": 65.8,
    "ci": [
-    54.7,
-    62.4
+    54.8,
+    62.5
    ]
   },
   {
@@ -27,14 +27,14 @@
    "effect": "ถูกกดดัน",
    "proxy": "วันที่น้ำมัน WTI ขึ้นเกิน 2%",
    "status": "unclear",
-   "events": 435,
+   "events": 436,
    "since": "2016-11-28",
-   "hit_after": 51.7,
-   "edge_after": -0.22,
-   "hit_week": 52.6,
+   "hit_after": 51.8,
+   "edge_after": -0.21,
+   "hit_week": 52.8,
    "ci": [
-    47.8,
-    55.6
+    47.9,
+    55.7
    ]
   },
   {
@@ -129,14 +129,14 @@
    "effect": "ได้ประโยชน์",
    "proxy": "วันที่บอนด์ยีลด์สหรัฐ 10 ปี ขึ้นเกิน 0.08%",
    "status": "unclear",
-   "events": 167,
+   "events": 168,
    "since": "2017-03-01",
-   "hit_after": 52.1,
-   "edge_after": 0.02,
-   "hit_week": 57.5,
+   "hit_after": 51.8,
+   "edge_after": 0.0,
+   "hit_week": 57.1,
    "ci": [
-    45.8,
-    58.4
+    45.5,
+    58.0
    ]
   },
   {
@@ -163,14 +163,14 @@
    "effect": "ถูกกดดัน",
    "proxy": "วันที่บอนด์ยีลด์สหรัฐ 10 ปี ขึ้นเกิน 0.08%",
    "status": "contrary",
-   "events": 167,
+   "events": 168,
    "since": "2017-03-01",
-   "hit_after": 39.5,
-   "edge_after": -0.69,
-   "hit_week": 40.1,
+   "hit_after": 39.9,
+   "edge_after": -0.65,
+   "hit_week": 40.5,
    "ci": [
-    33.5,
-    45.9
+    33.9,
+    46.2
    ]
   },
   {
