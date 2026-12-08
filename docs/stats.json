@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T07:03:28Z",
+ "generated_at": "2026-12-08T13:08:01Z",
  "since": "2020-10-02",
  "by_year": {
   "2020": {
@@ -40,10 +40,10 @@
  },
  "backfill": 26642,
  "overall": {
-  "total": 27128,
-  "news": 3278,
+  "total": 27148,
+  "news": 3280,
   "d1": {
-   "evaluated": 21271,
+   "evaluated": 21282,
    "hit_rate": 50.5,
    "avg_edge": 0.12
   },
@@ -212,10 +212,10 @@
  },
  "signals": [
   {
-   "total": 5980,
-   "news": 598,
+   "total": 5990,
+   "news": 599,
    "d1": {
-    "evaluated": 5980,
+    "evaluated": 5985,
     "hit_rate": 53.1,
     "avg_edge": 0.21
    },
@@ -275,12 +275,12 @@
    "name": "น้ำมันลง"
   },
   {
-   "total": 4860,
-   "news": 486,
+   "total": 4870,
+   "news": 487,
    "d1": {
-    "evaluated": 4701,
-    "hit_rate": 48.2,
-    "avg_edge": -0.03
+    "evaluated": 4707,
+    "hit_rate": 48.3,
+    "avg_edge": -0.02
    },
    "d5": {
     "evaluated": 4661,
