@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-07T11:26:37Z",
+  "generated_at": "2026-12-08T01:52:59Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -17,7 +17,7 @@
   "feeds_ok": 5,
   "feed_errors": [],
   "total_raw": 85,
-  "total_kept": 797
+  "total_kept": 800
  },
  "signals": [
   {
@@ -117,6 +117,14 @@
  ],
  "stories": [
   {
+   "id": "fed",
+   "name": "เฟดและดอกเบี้ยสหรัฐ",
+   "count": 40,
+   "new_24h": 3,
+   "latest": "2026-12-08T01:50:10Z",
+   "latest_title": "ตลาดหุ้นเอเชียเปิดลบส่วนใหญ่ จับตาประชุมเฟด-คองเกรสซักฟอก “เจนเซน หวง”"
+  },
+  {
    "id": "gold",
    "name": "ราคาทองคำ",
    "count": 42,
@@ -133,18 +141,10 @@
    "latest_title": "เตรียมความพร้อม Data Center รับมือการมาถึง Quantum Computing"
   },
   {
-   "id": "fed",
-   "name": "เฟดและดอกเบี้ยสหรัฐ",
-   "count": 39,
-   "new_24h": 1,
-   "latest": "2026-12-07T10:41:07Z",
-   "latest_title": "ทองสปอตทรงตัว-ทองฟิวเจอร์เพิ่มขึ้น รับข้อมูลจ้างงานสหรัฐฯ อ่อนแอ ตลาดจับตาทิศทางดอกเบี้ยเฟด"
-  },
-  {
    "id": "oil-mideast",
    "name": "น้ำมันและตะวันออกกลาง",
    "count": 53,
-   "new_24h": 1,
+   "new_24h": 0,
    "latest": "2026-12-07T01:15:27Z",
    "latest_title": "กองทัพสหรัฐฯ เผยเครื่องบินรบยิง F-16 ฝ่ายเดียวกันตกใกล้ช่องแคบฮอร์มุซ เหตุระบุเป้าหมายผิดพลาด"
   },
@@ -198,6 +198,207 @@
   }
  ],
  "items": [
+  {
+   "id": "f162fbe2434d",
+   "title": "ตลาดหุ้นเอเชียเปิดลบส่วนใหญ่ จับตาประชุมเฟด-คองเกรสซักฟอก “เจนเซน หวง”",
+   "link": "https://www.infoquest.co.th/2026/690641",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-08T01:50:10Z",
+   "summary": "ตลาดหุ้นเอเชียเปิดลบเป็นส่วนใหญ่ในวันนี้ (8 ธ.ค.) โดยปรับตัวตามทิศทางตลาดวอลล์สตรีทที่ร่วงลงในวันจันทร์ (7 ธ.ค.) เนื่องจากนักลงทุนเทขายหุ้นกลุ่มเทคโนโลยีและกลุ่มปัญญาประดิษฐ์ (AI) ซึ่งรวมถึงหุ้น The post ตลาดหุ้นเอเชียเปิดลบส่วนใหญ่ จับตาป…",
+   "image": null,
+   "score": 11,
+   "categories": [
+    "stock_market",
+    "monetary",
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": [
+    "fed"
+   ]
+  },
+  {
+   "id": "f2119144b2b1",
+   "title": "ภาวะตลาดหุ้นจีน: เซี่ยงไฮ้คอมโพสิตเปิดแทบไม่ขยับ จับตาข้อมูลการค้าจีน",
+   "link": "https://www.infoquest.co.th/2026/690643",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-08T01:41:24Z",
+   "summary": "ดัชนีเซี่ยงไฮ้คอมโพสิตตลาดหุ้นจีนเปิดแทบไม่ขยับในวันนี้ (8 ธ.ค.) ก่อนที่ทางการจีนจะเปิดเผยข้อมูลการค้าในช่วงเช้านี้ ดัชนีเซี่ยงไฮ้คอมโพสิต [SSE.X] เปิดที่ระดับ 3,600.10 จุด ลดลง 0.52 จุด หรือ -0.01% The post ภาวะตลาดหุ้นจีน: เซี่ยงไฮ้คอมโพ…",
+   "image": null,
+   "score": 10,
+   "categories": [
+    "stock_market",
+    "trade_geo"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "1d2aae3c7b80",
+   "title": "ภาวะตลาดหุ้นฮ่องกง: ฮั่งเส็งเปิดบวก 46.54 จุด จับตาข้อมูลการค้าจีน-ประชุมเฟด",
+   "link": "https://www.infoquest.co.th/2026/690645",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-08T01:38:47Z",
+   "summary": "ดัชนีฮั่งเส็งตลาดหุ้นฮ่องกงเปิดบวกเล็กน้อยในวันนี้ (8 ธ.ค.) โดยปรับตัวขึ้นต่อเนื่องจากเมื่อวาน (7 ธ.ค.) เนื่องจากแรงซื้อหุ้นกลุ่มเทคโนโลยีเป็นปัจจัยหนุนตลาด ขณะที่นักลงทุนจับตาข้อมูลการค้าของจีนในวันน The post ภาวะตลาดหุ้นฮ่องกง: ฮั่งเส็งเ…",
+   "image": null,
+   "score": 13,
+   "categories": [
+    "stock_market",
+    "trade_geo",
+    "monetary"
+   ],
+   "signals": [],
+   "stories": [
+    "fed"
+   ]
+  },
+  {
+   "id": "04b40a206a48",
+   "title": "ภาวะตลาดหุ้นโตเกียว: นิกเกอิเปิดลบ 0.9% ตามทิศทางตลาดหุ้นสหรัฐฯ",
+   "link": "https://www.infoquest.co.th/2026/690649",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-08T00:37:37Z",
+   "summary": "ดัชนีนิกเกอิตลาดหุ้นญี่ปุ่นเปิดลบในวันนี้ (8 ธ.ค.) ตามทิศทางตลาดหุ้นวอลล์สตรีทที่ร่วงลงเมื่อคืนที่ผ่านมา ท่ามกลางความไม่แน่นอนเกี่ยวกับความสามารถในการทำกำไรของธุรกิจที่เกี่ยวข้องกับปัญญาประดิษฐ์ (AI) The post ภาวะตลาดหุ้นโตเกียว: นิกเกอิเป…",
+   "image": null,
+   "score": 9,
+   "categories": [
+    "stock_market",
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "fb4f67c97712",
+   "title": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
+   "link": "https://www.marketwatch.com/story/how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-launch-overnight-hours-d10ad8aa?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-08T00:27:00Z",
+   "summary": "It’s been a tough start to December for investors. U.S. stocks fell again on Monday.",
+   "image": "https://images.mktw.net/im-25628055",
+   "score": 4,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "5aa86128b09e",
+   "title": "ปชน. ซัดทีมเศรษฐกิจเอื้อบ้านใหญ่ จงใจให้ยารักษาผิดวิธี มอง ‘เอกนิติ-ศุภจี’ เป็นเศรษฐบริกร",
+   "link": "https://www.prachachat.net/politics/news-2107967",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-07T22:36:43Z",
+   "summary": "‘วีระยุทธ’ ซัด ‘อนุทิน-เอกนิติ-ศุภจี’ บริหารเศรษฐกิจเอื้อบ้านใหญ่ให้สะสมทรัพย์ ชี้กู้ 4 แสนล้านแก้ไม่ตรงจุด จงใจให้ยารักษาโรคเศรษฐกิจไทยผิดวิธีเพื่อหวังผลการเมือง เหน็บบทบาททีมเศรษฐกิจเปรียบเสมือน “เศรษฐบริกร” ที่ช่วยรักษาทุนอ … อ่านข่าวต้…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/607234784007028941.jpg",
+   "score": 4,
+   "categories": [
+    "economy"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "86f2dee48d32",
+   "title": "Bitcoin’s doomsday clock is ticking again. Is the AI encryption scare just a blip, or something worse?",
+   "link": "https://www.marketwatch.com/story/bitcoins-doomsday-clock-is-ticking-again-is-the-ai-encryption-scare-just-a-blip-or-something-worse-588195dd?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-07T21:51:00Z",
+   "summary": "The crypto industry is no stranger to doomsday predictions. Every regulatory crackdown and spectacular implosion of some of its biggest players has set off another round of bitcoin obituaries. Yet each time, it bounced back.",
+   "image": "https://images.mktw.net/im-49815650",
+   "score": 3,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "4b5e7ed3f78c",
+   "title": "Micron is ‘the canary in the AI coal mine,’ raising the stakes for next week’s earnings",
+   "link": "https://www.marketwatch.com/story/micron-is-the-canary-in-the-ai-coal-mine-raising-the-stakes-for-next-weeks-earnings-3c619dd3?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-07T21:30:00Z",
+   "summary": "Micron’s stock is falling Monday as the AI trade comes under pressure and investors assess some cautious analyst commentary.",
+   "image": "https://images.mktw.net/im-35358971",
+   "score": 7,
+   "categories": [
+    "tech_ai",
+    "earnings"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "f801a112397f",
+   "title": "Two reasons why CoreWeave and other neocloud stocks fell on Monday",
+   "link": "https://www.marketwatch.com/story/two-reasons-coreweave-and-other-neocloud-stocks-are-falling-on-monday-09b6f642?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-07T21:24:00Z",
+   "summary": "CoreWeave is moving to raise money through a stock offering, and a new report casts a more skeptical light on neocloud revenue prospects.",
+   "image": "https://images.mktw.net/im-31372691",
+   "score": 4,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "3ccf3b7cabba",
+   "title": "จับตา DELTA เปิดตลาด 8 ธ.ค. หลังหุ้นแม่ไต้หวันร่วงหนักชนฟลอร์ 10%",
+   "link": "https://www.prachachat.net/finance/news-2107947",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-07T12:30:32Z",
+   "summary": "บล.อินโนเวสท์ เอกซ์ จับตาหุ้น DELTA เปิดตลาด 8 ธ.ค. หลังหุ้นแม่ในไต้หวันร่วงติดฟลอร์ 10% ท่ามกลางแรงเทขายหุ้นเทคโนโลยีและความกังวลการเติบโตของธุรกิจ AI หวั่นแรงขายลามสู่ DELTA ไทย ฉุดดัชนี SET รับแรงกดดันตาม บริษัทหลักทรัพย์ (บล.) อินโนเวส…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/DELTA.jpg",
+   "score": 6,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
   {
    "id": "428408e79ebd",
    "title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex ปิดบวกกว่า 600 จุด รับแรงซื้อหุ้น IT",
@@ -16311,139 +16512,6 @@
    "categories": [
     "oil_energy",
     "earnings"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "b8182560b025",
-   "title": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
-   "source": "Federal Reserve",
-   "feed": "fed",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": true,
-   "published": "2026-11-12T17:45:00Z",
-   "summary": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
-   "image": null,
-   "score": 5,
-   "categories": [
-    "monetary"
-   ],
-   "signals": [],
-   "stories": [
-    "fed"
-   ]
-  },
-  {
-   "id": "0e5f49dc9383",
-   "title": "The macroeconomic effects of defence spending: what impact beyond GDP?",
-   "link": "https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3310~6ef5699d9a.en.pdf",
-   "source": "ECB",
-   "feed": "ecb",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": true,
-   "published": "2026-11-12T10:00:00Z",
-   "summary": "This paper estimates the macroeconomic effects of defence spending for a panel of up to 27 EU member states over 1999–2025 using Panel Local Projections. We look beyond the output multiplier that dominates the literature to trace the price…",
-   "image": null,
-   "score": 4,
-   "categories": [
-    "economy"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "28cf56ccdf53",
-   "title": "Narratives and risks: a quantitative toolkit to evaluate scenarios applied to the Middle East conflict",
-   "link": "https://www.ecb.europa.eu//press/economic-bulletin/focus/2026/html/ecb.ebbox202607_01~63d20abac5.en.html",
-   "source": "ECB",
-   "feed": "ecb",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": true,
-   "published": "2026-11-12T09:00:00Z",
-   "summary": "This box introduces a new quantitative methodology to evaluate alternative scenarios around the Eurosystem/ECB staff baseline projections, with a focus on their empirical plausibility. In a first step, the methodology constructs joint pred…",
-   "image": null,
-   "score": 4,
-   "categories": [
-    "trade_geo"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "dfb203af5af2",
-   "title": "Economic Bulletin Issue 7, 2026",
-   "link": "https://www.ecb.europa.eu//press/economic-bulletin/html/eb202607.en.html",
-   "source": "ECB",
-   "feed": "ecb",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": true,
-   "published": "2026-11-12T09:00:00Z",
-   "summary": "",
-   "image": null,
-   "score": 4,
-   "categories": [
-    "economy"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "b601eae92472",
-   "title": "Artificial intelligence and European firms: the cost of market-based financing",
-   "link": "https://www.ecb.europa.eu//press/economic-bulletin/focus/2026/html/ecb.ebbox202607_06~a36e367caf.en.html",
-   "source": "ECB",
-   "feed": "ecb",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": true,
-   "published": "2026-11-12T09:00:00Z",
-   "summary": "This box examines how exposure to artificial intelligence (AI) is reflected in the market-based financing conditions of European firms. Using a novel firm-level measure of AI exposure derived from the earnings call transcripts of STOXX Eur…",
-   "image": null,
-   "score": 3,
-   "categories": [],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "fa6258529f20",
-   "title": "The role of refining costs and margins in HICP energy inflation",
-   "link": "https://www.ecb.europa.eu//press/economic-bulletin/focus/2026/html/ecb.ebbox202607_05~d82730508f.en.html",
-   "source": "ECB",
-   "feed": "ecb",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": true,
-   "published": "2026-11-11T09:00:00Z",
-   "summary": "Energy market developments continue to be shaped by the conflict in the Middle East. Global refinery runs have fallen significantly compared to previous years, driven by reduced refinery activity in the Middle East, Russia and Asia. The co…",
-   "image": null,
-   "score": 5,
-   "categories": [
-    "inflation"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "943750bf1f18",
-   "title": "Bank competitiveness and its role for monetary policy",
-   "link": "https://www.ecb.europa.eu//press/economic-bulletin/focus/2026/html/ecb.ebbox202607_07~5cefb128e2.en.html",
-   "source": "ECB",
-   "feed": "ecb",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": true,
-   "published": "2026-11-10T13:00:00Z",
-   "summary": "Banks are at the heart of the EU economy, making them a key channel for monetary policy transmission. However, institutional factors continue to lead to fragmentation in the sector, constraining scale, efficiency and competitiveness. As sh…",
-   "image": null,
-   "score": 6,
-   "categories": [
-    "monetary"
    ],
    "signals": [],
    "stories": []
