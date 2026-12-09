@@ -381585,6 +381585,17 @@
   "r5": 0.81,
   "x5": 2.8
  },
+ "tariff|AAPL|2026-12-09": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "AAPL",
+  "market": "US",
+  "effect": "watch",
+  "date": "2026-12-09",
+  "news_title": "EV จีนสร้างพันธมิตรแก้ภาษีนำเข้า ผนึกกำลังใช้ฐานการผลิตร่วมกัน",
+  "news_link": "https://www.prachachat.net/no1/news-2108622",
+  "base_date": "2026-12-08"
+ },
  "tariff|CPF|2020-12-31": {
   "signal": "tariff",
   "signal_name": "ภาษีนำเข้า/สงครามการค้า",
@@ -395567,6 +395578,17 @@
   "r1": -0.77,
   "x1": -0.36,
   "base_date": "2026-12-01"
+ },
+ "tariff|CPF|2026-12-09": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "CPF",
+  "market": "SET",
+  "effect": "watch",
+  "date": "2026-12-09",
+  "news_title": "EV จีนสร้างพันธมิตรแก้ภาษีนำเข้า ผนึกกำลังใช้ฐานการผลิตร่วมกัน",
+  "news_link": "https://www.prachachat.net/no1/news-2108622",
+  "base_date": "2026-12-08"
  },
  "tariff|DELTA|2020-12-31": {
   "signal": "tariff",
@@ -409551,6 +409573,17 @@
   "x1": -1.56,
   "base_date": "2026-12-01"
  },
+ "tariff|DELTA|2026-12-09": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "DELTA",
+  "market": "SET",
+  "effect": "watch",
+  "date": "2026-12-09",
+  "news_title": "EV จีนสร้างพันธมิตรแก้ภาษีนำเข้า ผนึกกำลังใช้ฐานการผลิตร่วมกัน",
+  "news_link": "https://www.prachachat.net/no1/news-2108622",
+  "base_date": "2026-12-08"
+ },
  "tariff|HANA|2020-12-31": {
   "signal": "tariff",
   "signal_name": "ภาษีนำเข้า/สงครามการค้า",
@@ -423534,6 +423567,17 @@
   "x1": -0.24,
   "base_date": "2026-12-01"
  },
+ "tariff|HANA|2026-12-09": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "HANA",
+  "market": "SET",
+  "effect": "watch",
+  "date": "2026-12-09",
+  "news_title": "EV จีนสร้างพันธมิตรแก้ภาษีนำเข้า ผนึกกำลังใช้ฐานการผลิตร่วมกัน",
+  "news_link": "https://www.prachachat.net/no1/news-2108622",
+  "base_date": "2026-12-08"
+ },
  "tariff|KCE|2020-12-31": {
   "signal": "tariff",
   "signal_name": "ภาษีนำเข้า/สงครามการค้า",
@@ -437516,6 +437560,17 @@
   "r1": -2.6,
   "x1": -2.2,
   "base_date": "2026-12-01"
+ },
+ "tariff|KCE|2026-12-09": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "KCE",
+  "market": "SET",
+  "effect": "watch",
+  "date": "2026-12-09",
+  "news_title": "EV จีนสร้างพันธมิตรแก้ภาษีนำเข้า ผนึกกำลังใช้ฐานการผลิตร่วมกัน",
+  "news_link": "https://www.prachachat.net/no1/news-2108622",
+  "base_date": "2026-12-08"
  },
  "tariff|TSM|2020-12-31": {
   "signal": "tariff",
@@ -451503,6 +451558,17 @@
   "r5": -10.75,
   "x5": -8.77
  },
+ "tariff|TSM|2026-12-09": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "TSM",
+  "market": "US",
+  "effect": "watch",
+  "date": "2026-12-09",
+  "news_title": "EV จีนสร้างพันธมิตรแก้ภาษีนำเข้า ผนึกกำลังใช้ฐานการผลิตร่วมกัน",
+  "news_link": "https://www.prachachat.net/no1/news-2108622",
+  "base_date": "2026-12-08"
+ },
  "tariff|TU|2020-12-31": {
   "signal": "tariff",
   "signal_name": "ภาษีนำเข้า/สงครามการค้า",
@@ -465485,6 +465551,17 @@
   "r1": 0.37,
   "x1": 0.78,
   "base_date": "2026-12-01"
+ },
+ "tariff|TU|2026-12-09": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "TU",
+  "market": "SET",
+  "effect": "watch",
+  "date": "2026-12-09",
+  "news_title": "EV จีนสร้างพันธมิตรแก้ภาษีนำเข้า ผนึกกำลังใช้ฐานการผลิตร่วมกัน",
+  "news_link": "https://www.prachachat.net/no1/news-2108622",
+  "base_date": "2026-12-08"
  },
  "tech_rally|AMD|2021-02-25": {
   "signal": "tech_rally",
