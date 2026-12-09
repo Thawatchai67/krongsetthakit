@@ -15780,7 +15780,9 @@
   "news_link": "https://www.infoquest.co.th/2026/689688",
   "r1": 2.46,
   "x1": 2.3,
-  "base_date": "2026-12-02"
+  "base_date": "2026-12-02",
+  "r5": 3.36,
+  "x5": 5.28
  },
  "gold_up|NEM|2020-12-29": {
   "signal": "gold_up",
@@ -24244,7 +24246,9 @@
   "news_link": "https://www.infoquest.co.th/2026/689688",
   "r1": 3.2,
   "x1": 3.03,
-  "base_date": "2026-12-02"
+  "base_date": "2026-12-02",
+  "r5": 3.79,
+  "x5": 5.71
  },
  "oil_down|AAV|2020-10-02": {
   "signal": "oil_down",
@@ -381618,7 +381622,9 @@
   "date": "2026-12-09",
   "news_title": "EV จีนสร้างพันธมิตรแก้ภาษีนำเข้า ผนึกกำลังใช้ฐานการผลิตร่วมกัน",
   "news_link": "https://www.prachachat.net/no1/news-2108622",
-  "base_date": "2026-12-08"
+  "base_date": "2026-12-08",
+  "r1": -0.5,
+  "x1": -0.53
  },
  "tariff|CPF|2020-12-31": {
   "signal": "tariff",
@@ -451607,7 +451613,9 @@
   "date": "2026-12-09",
   "news_title": "EV จีนสร้างพันธมิตรแก้ภาษีนำเข้า ผนึกกำลังใช้ฐานการผลิตร่วมกัน",
   "news_link": "https://www.prachachat.net/no1/news-2108622",
-  "base_date": "2026-12-08"
+  "base_date": "2026-12-08",
+  "r1": 0.79,
+  "x1": 0.76
  },
  "tariff|TU|2020-12-31": {
   "signal": "tariff",

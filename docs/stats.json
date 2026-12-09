@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T12:41:10Z",
+ "generated_at": "2026-12-09T16:27:06Z",
  "since": "2020-10-02",
  "by_year": {
   "2020": {
@@ -33,7 +33,7 @@
    "avg_edge": -0.1
   },
   "2026": {
-   "evaluated": 2987,
+   "evaluated": 2989,
    "hit_rate": 52.5,
    "avg_edge": 0.31
   }
@@ -48,7 +48,7 @@
    "avg_edge": 0.12
   },
   "d5": {
-   "evaluated": 21228,
+   "evaluated": 21230,
    "hit_rate": 50.2,
    "avg_edge": 0.08
   },
@@ -125,9 +125,9 @@
    "avg_edge": -0.15
   },
   "GLD": {
-   "evaluated": 470,
-   "hit_rate": 47.4,
-   "avg_edge": -0.05
+   "evaluated": 471,
+   "hit_rate": 47.6,
+   "avg_edge": -0.04
   },
   "HANA": {
    "evaluated": 173,
@@ -160,9 +160,9 @@
    "avg_edge": -0.23
   },
   "NEM": {
-   "evaluated": 470,
-   "hit_rate": 44.9,
-   "avg_edge": -0.44
+   "evaluated": 471,
+   "hit_rate": 45.0,
+   "avg_edge": -0.43
   },
   "NVDA": {
    "evaluated": 1005,
@@ -325,9 +325,9 @@
     "avg_edge": 0.08
    },
    "d5": {
-    "evaluated": 1195,
-    "hit_rate": 45.6,
-    "avg_edge": -0.31
+    "evaluated": 1197,
+    "hit_rate": 45.7,
+    "avg_edge": -0.3
    },
    "d20": {
     "evaluated": 1186,
