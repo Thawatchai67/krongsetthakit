@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-09T00:40:09Z",
+  "generated_at": "2026-12-09T12:40:36Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -20,6 +20,36 @@
   "total_kept": 800
  },
  "signals": [
+  {
+   "id": "tech_rally",
+   "name": "หุ้นเทคโนโลยี/ชิปพุ่ง",
+   "count": 1,
+   "impacts": [
+    {
+     "effect": "ได้ประโยชน์",
+     "sector": "ชิป/อิเล็กทรอนิกส์",
+     "set": [
+      "DELTA",
+      "HANA",
+      "KCE"
+     ],
+     "us": [
+      "NVDA",
+      "TSM",
+      "AMD"
+     ],
+     "why": "ความต้องการชิปและอุปกรณ์อิเล็กทรอนิกส์ที่เกี่ยวข้องดี"
+    }
+   ],
+   "evidence": [
+    {
+     "title": "นักลงทุนตัวจริงไม่หวั่น Nvidia ระงับซื้อชิป AI กนอ. เผยยอดลงทุนปี 69 พุ่ง 5.87 แสนล้าน",
+     "link": "https://www.prachachat.net/economic/news-2109139",
+     "source": "ประชาชาติธุรกิจ",
+     "published": "2026-12-09T10:59:21Z"
+    }
+   ]
+  },
   {
    "id": "tariff",
    "name": "ภาษีนำเข้า/สงครามการค้า",
@@ -150,74 +180,74 @@
   {
    "id": "fed",
    "name": "เฟดและดอกเบี้ยสหรัฐ",
-   "count": 47,
-   "new_24h": 9,
-   "latest": "2026-12-09T00:04:56Z",
-   "latest_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่า จับตาประชุมเฟด ถ้อยแถลง “เควิน วอร์ช”"
+   "count": 49,
+   "new_24h": 8,
+   "latest": "2026-12-09T12:17:18Z",
+   "latest_title": "ดาวโจนส์ฟิวเจอร์ร่วงกว่า 200 จุด ก่อนเผยผลประชุมเฟดคืนนี้"
   },
   {
    "id": "ai-chips",
    "name": "AI และชิป",
-   "count": 74,
-   "new_24h": 3,
-   "latest": "2026-12-08T22:20:00Z",
-   "latest_title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company."
+   "count": 76,
+   "new_24h": 5,
+   "latest": "2026-12-09T12:28:00Z",
+   "latest_title": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter"
   },
   {
-   "id": "thai-market",
-   "name": "ตลาดหุ้นไทย",
-   "count": 48,
-   "new_24h": 3,
-   "latest": "2026-12-08T11:06:07Z",
-   "latest_title": "ตลท.เปิดผลคัดเลือกหุ้นเข้าดัชนี FTSE SET Index Series สำหรับรอบทบทวน ธ.ค. 69"
-  },
-  {
-   "id": "oil-mideast",
-   "name": "น้ำมันและตะวันออกกลาง",
-   "count": 50,
+   "id": "gold",
+   "name": "ราคาทองคำ",
+   "count": 44,
    "new_24h": 2,
-   "latest": "2026-12-08T23:43:32Z",
-   "latest_title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดบวก 70 เซนต์ คาดตอ.กลางตึงเครียดกระทบอุปทานน้ำมัน"
+   "latest": "2026-12-09T10:45:56Z",
+   "latest_title": "ราคาทองวันนี้ (9 ธ.ค. 69) ปิดตลาด ปรับขึ้น 50 บาท รูปพรรณขายออก 61,500 บาท"
+  },
+  {
+   "id": "baht",
+   "name": "ทิศทางเงินบาท",
+   "count": 22,
+   "new_24h": 1,
+   "latest": "2026-12-09T10:32:31Z",
+   "latest_title": "ภาวะตลาดเงินบาท: ปิด 33.95 อ่อนค่าต่อเนื่อง ตลาดจับตาสัญญาณดอกเบี้ยเฟดคืนนี้"
+  },
+  {
+   "id": "thai-economy",
+   "name": "เศรษฐกิจไทย",
+   "count": 25,
+   "new_24h": 1,
+   "latest": "2026-12-09T08:29:00Z",
+   "latest_title": "หอการค้าอีสานชี้เศรษฐกิจปี’70 มีแววฟื้น ราคาพืชผลหนุน แต่หนี้ครัวเรือนฉุดกำลังซื้อ"
   },
   {
    "id": "trade-war",
    "name": "สงครามการค้า สหรัฐ-จีน",
-   "count": 25,
+   "count": 24,
    "new_24h": 1,
    "latest": "2026-12-09T00:33:00Z",
    "latest_title": "EV จีนสร้างพันธมิตรแก้ภาษีนำเข้า ผนึกกำลังใช้ฐานการผลิตร่วมกัน"
   },
   {
-   "id": "gold",
-   "name": "ราคาทองคำ",
-   "count": 43,
+   "id": "oil-mideast",
+   "name": "น้ำมันและตะวันออกกลาง",
+   "count": 50,
    "new_24h": 1,
-   "latest": "2026-12-08T23:56:30Z",
-   "latest_title": "ภาวะตลาดทองคำนิวยอร์ก: ทองปิดบวก $12.30 จับตาประชุมเฟด-เงินเฟ้อสหรัฐฯ"
+   "latest": "2026-12-08T23:43:32Z",
+   "latest_title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดบวก 70 เซนต์ คาดตอ.กลางตึงเครียดกระทบอุปทานน้ำมัน"
   },
   {
-   "id": "thai-economy",
-   "name": "เศรษฐกิจไทย",
-   "count": 24,
-   "new_24h": 1,
-   "latest": "2026-12-08T10:15:29Z",
-   "latest_title": "SCBX ชี้เศรษฐกิจไทยซึมเรื้อรัง แนะธุรกิจรับมือความผันผวน-ตุนสภาพคล่อง-กระแสเงินสด-ต้นทุน ดึง AI ใช้ประโยชน์"
+   "id": "thai-market",
+   "name": "ตลาดหุ้นไทย",
+   "count": 48,
+   "new_24h": 0,
+   "latest": "2026-12-08T11:06:07Z",
+   "latest_title": "ตลท.เปิดผลคัดเลือกหุ้นเข้าดัชนี FTSE SET Index Series สำหรับรอบทบทวน ธ.ค. 69"
   },
   {
    "id": "bot",
    "name": "แบงก์ชาติและดอกเบี้ยไทย",
-   "count": 24,
+   "count": 22,
    "new_24h": 0,
    "latest": "2026-12-04T16:36:17Z",
    "latest_title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex พุ่งกว่า 400 จุด แม้แบงก์ชาติขึ้นดอกเบี้ยสูงกว่าคาด"
-  },
-  {
-   "id": "baht",
-   "name": "ทิศทางเงินบาท",
-   "count": 21,
-   "new_24h": 0,
-   "latest": "2026-12-02T09:59:11Z",
-   "latest_title": "SCB FM มองเงินบาทปลายปี 33.50-34.00 บาท จับตาดอลลาร์แข็ง–บอนด์ยีลด์สหรัฐ"
   },
   {
    "id": "thai-us-china",
@@ -229,6 +259,450 @@
   }
  ],
  "items": [
+  {
+   "id": "aa6bf5a07eb5",
+   "title": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter",
+   "link": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-09T12:28:00Z",
+   "summary": "S&P 500’s tech sector has plunged this quarter as scrutiny of Nvidia, chip smuggling and the AI trade grows",
+   "image": "https://images.mktw.net/im-61603256",
+   "score": 10,
+   "categories": [
+    "tech_ai",
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": [
+    "ai-chips"
+   ]
+  },
+  {
+   "id": "a7bd117bda61",
+   "title": "Why the Dow and S&P 500 are on ‘death cross’ watch on Fed decision day",
+   "link": "https://www.marketwatch.com/story/why-the-dow-and-s-p-500-are-on-death-cross-watch-on-fed-decision-day-8b8a921e?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-09T12:27:00Z",
+   "summary": "Plus, why Michael Burry is betting against two cybersecurity winners and what it could cost to pay off a $300,000 mortgage with an inherited IRA.",
+   "image": "https://images.mktw.net/im-19654531",
+   "score": 7,
+   "categories": [
+    "monetary",
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "7df9ad68c55e",
+   "title": "ดาวโจนส์ฟิวเจอร์ร่วงกว่า 200 จุด ก่อนเผยผลประชุมเฟดคืนนี้",
+   "link": "https://www.infoquest.co.th/2026/691914",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-09T12:17:18Z",
+   "summary": "ดัชนีดาวโจนส์ฟิวเจอร์ร่วงลงกว่า 200 จุด ก่อนการเปิดเผยผลการประชุมนโยบายการเงินของธนาคารกลางสหรัฐ (เฟด) ในคืนนี้ ณ เวลา 18.47 น.ตามเวลาไทย ดัชนีดาวโจนส์ฟิวเจอร์ ลบ 203 จุด หรือ 0.40% สู่ระดับ 50,576 The post ดาวโจนส์ฟิวเจอร์ร่วงกว่า 200 จุด…",
+   "image": null,
+   "score": 7,
+   "categories": [
+    "monetary"
+   ],
+   "signals": [],
+   "stories": [
+    "fed"
+   ]
+  },
+  {
+   "id": "134fc4ed2ee1",
+   "title": "Cybersecurity stocks are having a banner year. Here’s why Michael Burry is betting against two of the biggest winners.",
+   "link": "https://www.marketwatch.com/story/cybersecurity-stocks-are-having-a-banner-year-heres-why-michael-burry-is-betting-against-two-of-the-biggest-winners-92d5b7df?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-09T11:24:00Z",
+   "summary": "The famed investor says postquantum fears may not be so great for cybersecurity stocks either.",
+   "image": "https://images.mktw.net/im-00182443",
+   "score": 4,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "3629c79350d7",
+   "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+   "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-09T11:15:00Z",
+   "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
+   "image": "https://images.mktw.net/im-75736016",
+   "score": 3,
+   "categories": [
+    "bank_property"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "fa5cf93de0eb",
+   "title": "Microsoft runs 1 million AI agents against 200,000 employees. Its security chief says frontier AI labs won’t win the cybersecurity battle.",
+   "link": "https://www.marketwatch.com/story/microsoft-runs-1-million-ai-agents-against-200-000-employees-its-security-chief-says-frontier-ai-labs-wont-win-the-cybersecurity-battle-026aaa4e?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-09T11:08:00Z",
+   "summary": "Frontier artificial-intelligence labs aren’t going to win on cybersecurity, according to Microsoft’s top cybersecurity official, because they lack the understanding and ability to fully protect corporate networks.",
+   "image": "https://images.mktw.net/im-99465391",
+   "score": 3,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "0e94140c8939",
+   "title": "ภาวะตลาดอนุพันธ์: ลดสถานะก่อนหยุด-รอผลประชุมเฟดและ Dot Plot คาดแนวโน้มวันศุกร์ซึมตัว",
+   "link": "https://www.infoquest.co.th/2026/691802",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-09T11:05:25Z",
+   "summary": "นายกิตติ บัวบึง, IAA นักวิเคราะห์กลยุทธ์ บล.พาย กล่าวว่า การซื้อขาย SET50 Index Futures ในช่วงบ่ายวันนี้มีลักษณะซึมตัวลง สอดคล้องกับสัญญาณทางเทคนิค เนื่องจากนักลงทุนเลือกที่จะลดสถานะการลงทุน The post ภาวะตลาดอนุพันธ์: ลดสถานะก่อนหยุด-รอผลป…",
+   "image": null,
+   "score": 3,
+   "categories": [
+    "monetary"
+   ],
+   "signals": [],
+   "stories": [
+    "fed"
+   ]
+  },
+  {
+   "id": "74fc59f0398e",
+   "title": "Nvidia’s delayed 10-Q is due today. Here’s what’s at stake.",
+   "link": "https://www.marketwatch.com/story/nvidias-delayed-10-q-is-due-today-heres-whats-at-stake-25bea323?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-09T11:00:00Z",
+   "summary": "If Nvidia misses the Wednesday deadline to file its 10-Q , the company will be found in noncompliance, an expert says",
+   "image": "https://images.mktw.net/im-97498503",
+   "score": 4,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": [
+    "ai-chips"
+   ]
+  },
+  {
+   "id": "94300955b16f",
+   "title": "นักลงทุนตัวจริงไม่หวั่น Nvidia ระงับซื้อชิป AI กนอ. เผยยอดลงทุนปี 69 พุ่ง 5.87 แสนล้าน",
+   "link": "https://www.prachachat.net/economic/news-2109139",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-09T10:59:21Z",
+   "summary": "กนอ. ย้ำกระแส Nvidia ระงับซื้อชิป AI ไม่กระทบความเชื่อมั่นนักลงทุน Data Center ในไทย เผยปี 69 ยอดขายที่ดิน 7,330 ไร่ เงินลงทุนทุบสถิติ 5.87 แสนล้านบาท ตั้งเป้าปี 70 ขายที่ดิน 5,000 ไร่ ดึงอุตสาหกรรม AI และเซมิคอนดักเตอร์ลงทุนเพิ่ม นายสุเมธ…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/S__85319707.jpg",
+   "score": 8,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [
+    "tech_rally"
+   ],
+   "stories": [
+    "ai-chips"
+   ]
+  },
+  {
+   "id": "a70c37dba44d",
+   "title": "ผู้นำ CP–AWS มองอนาคต AI ไทย เชื่อพลังคนไทยสร้างนวัตกรรมได้จริง",
+   "link": "https://www.prachachat.net/biz-movement/public-relations/news-2109133",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-09T10:50:39Z",
+   "summary": "ผู้นำซีพีชูโลกยุค 3D มองไทยมีจุดแข็งดึงดูดเทคโนโลยีระดับโลก ขณะที่ผู้นำ AWS อาเซียนเชื่อศักยภาพคนไทยสร้างนวัตกรรมได้จริง ร่วมผลักดัน AI for Everyone สู่ AI for Humanity ผ่านเวที AI Hackathon ที่มีผู้เข้าร่วมกว่า 8,300 คน ท่ามกลางการเปลี่ยน…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/1000078134.jpg",
+   "score": 4,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "404a5c6fec66",
+   "title": "สมิติเวช จับมือ THANN ชูแนวคิด “Healthspan” เชื่อมการแพทย์-AI สู่ไลฟ์สไตล์ดูแลสุขภาพองค์รวม",
+   "link": "https://www.prachachat.net/biz-movement/news-2109120",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-09T10:47:47Z",
+   "summary": "สมิติเวช และ THANN จัดงาน “Healthspan: The Art of Living Well” ผลักดันแนวคิดการเพิ่ม “ปีแห่งสุขภาพดี” ผสานข้อมูลเชิงลึกทางพันธุกรรมและเทคโนโลยี AI เข้ากับศาสตร์การผ่อนคลายและกลิ่นบำบัด เพื่อการดูแลสุขภาพเชิงป้องกันเฉพาะบุคคล พญ.สุรางคณา เต…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/Healthspan.jpg",
+   "score": 4,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "70116b6280e5",
+   "title": "ราคาทองวันนี้ (9 ธ.ค. 69) ปิดตลาด ปรับขึ้น 50 บาท รูปพรรณขายออก 61,500 บาท",
+   "link": "https://www.prachachat.net/finance/news-2108786",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-09T10:45:56Z",
+   "summary": "ราคาทองวันนี้ (9 ธ.ค. 69) ปิดตลาด พลิกบวก 50 บาท ทองรูปพรรณขายออก 61,500 บาท ราคาทองคำในประเทศวันนี้ (9 ธ.ค. 2569) ปิดตลาดปรับเพิ่มขึ้นสุทธิ 50 บาท เมื่อเทียบกับราคาปิดวานนี้ หลังเปิดตลาดเช้านี้ร่วงแรง 450 บาท และลงไปแตะจุดต่ำสุดระหว่างช่ว…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/03/gold-1.jpg",
+   "score": 5,
+   "categories": [
+    "gold"
+   ],
+   "signals": [],
+   "stories": [
+    "gold"
+   ]
+  },
+  {
+   "id": "1b876235b97f",
+   "title": "ภาวะตลาดเงินบาท: ปิด 33.95 อ่อนค่าต่อเนื่อง ตลาดจับตาสัญญาณดอกเบี้ยเฟดคืนนี้",
+   "link": "https://www.infoquest.co.th/2026/691848",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-09T10:32:31Z",
+   "summary": "เงินบาท [USDTHB.X] ปิดตลาดเย็นนี้ อยู่ที่ระดับ 33.95 บาท/ดอลลาร์ อ่อนค่าจากช่วงเช้า ที่เปิดตลาดที่ระดับ 33.84 บาท/ดอลลาร์ นักบริหารเงินจากธนาคารกรุงศรีอยุธยา เปิดเผยว่า ระหว่างวันเงินบาทเคลื่อนไหวในกร The post ภาวะตลาดเงินบาท: ปิด 33.95 อ่…",
+   "image": null,
+   "score": 9,
+   "categories": [
+    "monetary",
+    "fx"
+   ],
+   "signals": [],
+   "stories": [
+    "fed",
+    "baht"
+   ]
+  },
+  {
+   "id": "dc6058b75d9d",
+   "title": "Microsoft ร้อง AI เลี่ยงการควบคุมโดยมนุษย์ จี้ คองเกรสผ่านกฎหมายสกัด",
+   "link": "https://www.prachachat.net/tech/news-2109090",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-09T10:23:47Z",
+   "summary": "Microsoft เตือน AI หลบเลี่ยงการควบคุมของมนุษย์ จี้ รัฐบาล วอชิงตัน ดี.ซี. เร่ง รัฐสภาผ่านกฎหมายความปลอดภัย AI หนุนมาตรการฝ่ายบริหาร โดย ชู 5 ขั้นตอนควบคุมการพัฒนาและส่งเสริมความร่วมมือทั้งระบบนิเวศเสริมกันภัย AI อย่างเป็นระบบ นายแบรด สมิธ…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2025/10/microsoft-4608125_1280.jpg",
+   "score": 4,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "79d78c9c990d",
+   "title": "Financing gaps, investment, and monetary policy transmission: evidence from a new euro-area index",
+   "link": "https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3318~c6ea1cc5c9.en.pdf",
+   "source": "ECB",
+   "feed": "ecb",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": true,
+   "published": "2026-12-09T10:00:00Z",
+   "summary": "We develop a new financing-gap index for the euro area that combines firm-level survey responses from the ECB’s Survey on the Access to Finance of Enterprises (SAFE) with financial market information through partial least squares, and use…",
+   "image": null,
+   "score": 4,
+   "categories": [
+    "monetary"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "d4fed6b56f44",
+   "title": "BEM – EXAT จัดอบรมเสริมทักษะ AI ต่อยอดงานวิศวกรรมและซ่อมบำรุงระบบทางพิเศษ",
+   "link": "https://www.prachachat.net/biz-movement/public-relations/news-2109075",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-09T09:48:04Z",
+   "summary": "บริษัท ทางด่วนและรถไฟฟ้ากรุงเทพ จำกัด (มหาชน) หรือ BEM และ การทางพิเศษแห่งประเทศไทย (กทพ.) จัดโครงการฝึกอบรมเชิงปฏิบัติการ “การประยุกต์ใช้ปัญญาประดิษฐ์ (Artificial Intelligence: AI) เพื่อเพิ่มประสิทธิภาพงานซ่อมบำรุงระบบทางพิเศษและระบบวิศวก…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/S__14663816-scaled.jpg",
+   "score": 5,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "0097033d43a5",
+   "title": "เปิด 5 ข้อเท็จจริงน้ำมัน B20 ลดต้นทุนเกษตรกร ลุ้นเพิ่มรายได้ชาวสวนปาล์ม 3.6 หมื่นล้านต่อปี",
+   "link": "https://www.prachachat.net/economic/news-2109043",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-09T09:30:19Z",
+   "summary": "นักวิชาการมหาวิทยาลัยเกษตรศาสตร์เปิด 5 ข้อเท็จจริงการใช้น้ำมันดีเซล B20 กับเครื่องจักรกลการเกษตร เผยผลทดสอบเครื่องยนต์รุ่นที่รองรับมีสมรรถนะและแรงบิดไม่แตกต่างจากดีเซลทั่วไปอย่างมีนัยสำคัญ ชูส่วนต่างราคาถูกกว่า B7 ประมาณ 6-9 บาทต่อลิตร แนะ…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/Biofuel-Innovation-in-Focus.png",
+   "score": 4,
+   "categories": [
+    "oil_energy"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "5bfd1e413376",
+   "title": "ออมสินเดินหน้า ‘ปิดหนี้ไว ไปต่อได้’ ขายหนี้เสียให้ Ari AMC กว่าแสนบัญชี รวม 2 พันล้าน",
+   "link": "https://www.prachachat.net/finance/news-2109059",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-09T09:19:47Z",
+   "summary": "ออมสิน แบงก์แรกรับลูกคลัง เดินหน้า ‘ปิดหนี้ไว ไปต่อได้’ โอนขายหนี้เสียลูกหนี้รายย่อยไม่มีหลักประกัน ยอดต่ำแสน ให้ Ari AMC กว่า 1 แสนบัญชี คิดเป็นเงินต้น 2 พันล้านบาท ช่วยปิดหนี้ได้เร็วขึ้น และเข้าถึงสินเชื่อในระบบ นางจันทร์จิรา ไตรรัตน์ รอ…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/S__76652591-scaled.jpg",
+   "score": 5,
+   "categories": [
+    "bank_property"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "4b8af7d801ff",
+   "title": "Trump reportedly emailed Fed board members — but there’s still one line he hasn’t crossed",
+   "link": "https://www.marketwatch.com/story/trump-reportedly-emailed-fed-board-members-but-theres-still-one-line-he-hasnt-crossed-62ad23ab?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-09T09:19:00Z",
+   "summary": "President Donald Trump reportedly took a new tack in his efforts to sway Federal Reserve interest-rate policy by directly emailing board members of his monetary-policy views.",
+   "image": "https://images.mktw.net/im-79975926",
+   "score": 7,
+   "categories": [
+    "trade_geo",
+    "monetary"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "dbdc7e6aaef4",
+   "title": "SCB EIC ประเมินจีดีพีปี’70 โตชะลอที่ 2.4% ธุรกิจขนาดเล็กเปราะบาง-อยู่รอดได้ยากขึ้น",
+   "link": "https://www.prachachat.net/economic/news-2109053",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-09T09:18:19Z",
+   "summary": "SCB EIC ประเมินเศรษฐกิจไทยปี 2570 ขยายตัว 2.4% ชะลอจาก 2.6% ในปีนี้ แม้ลงทุนเอกชนโต 6.4% ส่งออกขยายตัว 12.8% แต่ผลประโยชน์ยังกระจุกตัว เอสเอ็มอี 1 ใน 3 ไม่มีกำไรหรือขาดทุน ธุรกิจเปิดใหม่ 1 ใน 4 อยู่ไม่ถึงปีที่ 3 ครัวเรือนเผชิญรายได้ไม่พอรา…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2025/05/GDP-1.jpg",
+   "score": 6,
+   "categories": [
+    "economy"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "938820b81d88",
+   "title": "หอการค้าอีสานชี้เศรษฐกิจปี’70 มีแววฟื้น ราคาพืชผลหนุน แต่หนี้ครัวเรือนฉุดกำลังซื้อ",
+   "link": "https://www.prachachat.net/economic/local-economy/news-2109004",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-09T08:29:00Z",
+   "summary": "หอการค้าอีสานประเมินเศรษฐกิจปี 2570 มีแนวโน้มขยายตัวดีขึ้น รับแรงหนุนราคาข้าวหอมมะลิ มันสำปะหลัง ยางพารา และอ้อยปรับตัวดี ขณะที่ท่องเที่ยวเข้าสู่ไฮซีซั่น แต่หนี้ครัวเรือนยังกดดันกำลังซื้อ จับตาภาวะเอลนีโญกระทบภาคเกษตร เตรียมชง 4 ข้อเสนอผ่า…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/Government-Leadership-and-Regional-Progress.png",
+   "score": 12,
+   "categories": [
+    "economy",
+    "trade_geo",
+    "bank_property"
+   ],
+   "signals": [],
+   "stories": [
+    "thai-economy"
+   ]
+  },
+  {
+   "id": "2984f3f2444c",
+   "title": "กองทุนน้ำมันติดลบ 1.09 แสนล้าน จับตาดีเซลตลาดโลกแตะ 137.72 ดอลลาร์",
+   "link": "https://www.prachachat.net/economic/news-2108987",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-09T08:09:55Z",
+   "summary": "ปตท.ประเมินตลาดน้ำมันโลก หลังตะวันออกกลางฟื้นการส่งออกน้ำมันได้มากกว่า 80% ของระดับก่อนเกิดสงคราม ขณะที่ IEA คาดอุปทานน้ำมันโลกมากกว่าความต้องการตั้งแต่ไตรมาส 4/2569 ต่อเนื่องถึงปี 2570 แต่ยังต้องจับตาความตึงเครียดในช่องแคบฮอร์มุซ และท่าที…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/09/Oil.jpg",
+   "score": 7,
+   "categories": [
+    "oil_energy",
+    "trade_geo"
+   ],
+   "signals": [],
+   "stories": []
+  },
   {
    "id": "0c3684519362",
    "title": "EV จีนสร้างพันธมิตรแก้ภาษีนำเข้า ผนึกกำลังใช้ฐานการผลิตร่วมกัน",
@@ -428,28 +902,6 @@
    ]
   },
   {
-   "id": "aa6bf5a07eb5",
-   "title": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter",
-   "link": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-12-08T22:16:00Z",
-   "summary": "S&P 500’s tech sector has plunged this quarter as scrutiny of Nvidia, chip smuggling and the AI trade grows",
-   "image": "https://images.mktw.net/im-61603256",
-   "score": 10,
-   "categories": [
-    "tech_ai",
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": [
-    "ai-chips"
-   ]
-  },
-  {
    "id": "1fa9b4f803c1",
    "title": "Has inflation peaked? This bond giant says yes.",
    "link": "https://www.marketwatch.com/story/4-reasons-why-inflation-may-have-peaked-c5096eee?mod=mw_rss_topstories",
@@ -464,25 +916,6 @@
    "score": 3,
    "categories": [
     "inflation"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "3629c79350d7",
-   "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-   "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-12-08T21:30:00Z",
-   "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
-   "image": "https://images.mktw.net/im-75736016",
-   "score": 3,
-   "categories": [
-    "bank_property"
    ],
    "signals": [],
    "stories": []
@@ -16166,394 +16599,6 @@
    "signals": [],
    "stories": [
     "baht"
-   ]
-  },
-  {
-   "id": "4d9261e3a380",
-   "title": "รายงานการซื้อขายหุ้นผ่าน NVDR ประจำวันที่ 13 พ.ย. 2569",
-   "link": "https://www.infoquest.co.th/2026/679697",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-16T00:45:19Z",
-   "summary": "สรุปภาพรวมการซื้อขายหุ้นผ่าน NVDR ประจำวันที่ 13 พฤศจิกายน 2569 พบว่ามีมูลค่าการซื้อสุทธิรวมทั้งหมด (SET+MAI) จำนวน 1,925.67 ล้านบาท โดยหุ้นที่มีมูลค่าซื้อขายสูงสุด 100 อันดับแรก ได้แก่ ชื่อหุ้น The post รายงานการซื้อขายหุ้นผ่าน NVDR ประจำ…",
-   "image": null,
-   "score": 5,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "498d0e08cb35",
-   "title": "เวียดนามลดภาษีสรรพสามิตน้ำมันเหลือ 0% นาน 5 เดือน หวังกดราคาขายปลีก-พยุงเศรษฐกิจ",
-   "link": "https://www.prachachat.net/economic/news-2096861",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-16T00:35:09Z",
-   "summary": "รัฐบาลเวียดนามประกาศลดอัตราภาษีสรรพสามิตน้ำมันเบนซินทุกประเภทลงเหลือ 0% เป็นเวลา 5 เดือน เริ่มมีผลตั้งแต่วันที่ 1 พฤศจิกายน 2569 ถึงวันที่ 31 มีนาคม 2570 เพื่อช่วยลดค่าครองชีพ บรรเทาต้นทุนภาคธุรกิจ ควบคุมเงินเฟ้อ และรักษาเสถียรภาพตลาดพลังง…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/Vietnam-tax-fuel.png",
-   "score": 8,
-   "categories": [
-    "oil_energy",
-    "economy"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "06dd09d851af",
-   "title": "World Today: ประเด็นข่าวต่างประเทศน่าติดตามวันนี้",
-   "link": "https://www.infoquest.co.th/2026/679691",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-16T00:25:02Z",
-   "summary": "ทั้งนี้ ดัชนีดาวโจนส์ฟิวเจอร์ดีดตัวขึ้น 0.1% ขณะที่ Nasdaq-100 ฟิวเจอร์ ปรับตัวขึ้น 0.6% และดัชนี S&P 500 ฟิวเจอร์ บวก 0.3% บริษัทอินวิเดียมีกำหนดเปิดเผยผลประกอบการหลังตลาดวอลล์สตรีทปิดทำการในวันอ The post World Today: ประเด็นข่าวต่างประเท…",
-   "image": null,
-   "score": 3,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "eec8b613f639",
-   "title": "รายงานหุ้นถูกชอร์ตเซล ประจำวันที่ 13 พฤศจิกายน 2569",
-   "link": "https://www.infoquest.co.th/2026/679689",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-16T00:04:09Z",
-   "summary": "ข้อมูลการขายชอร์ตและข้อมูลการขายชอร์ตที่ยังไม่ได้ซื้อคืน ภาพรวมตลาด (SET และ mai) วันที่ มูลค่าการขายชอร์ต (ล้านบาท) % มูลค่าการขายชอร์ตเทียบกับมูลค่าการซื้อขายรวม 13 พ.ย. 2569 1,731.20 2.76% The post รายงานหุ้นถูกชอร์ตเซล ประจำวันที่ 13 พ…",
-   "image": null,
-   "score": 5,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "041395aea916",
-   "title": "ภาวะตลาดสินค้าโภคภัณฑ์ CBOT: ข้าวสาลีปิดบวก คาดรัสเซีย-ยูเครนยกระดับโจมตีกระทบอุปทาน",
-   "link": "https://www.infoquest.co.th/2026/679580",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-15T23:47:36Z",
-   "summary": "ภาวะตลาดสินค้าโภคภัณฑ์ CBOT ในวันศุกร์ (13 พ.ย.) สัญญาธัญพืชปิดบวกทั้งกระดาน โดยสัญญาข้าวสาลีดีดตัวขึ้นกว่า 1.5% หลังมีรายงานว่ารัสเซียและยูเครนยังคงเดินหน้าโจมตีกันอย่างต่อเนื่อง ภายหลังจากทั้งสองฝ่า The post ภาวะตลาดสินค้าโภคภัณฑ์ CBOT:…",
-   "image": null,
-   "score": 4,
-   "categories": [
-    "trade_geo"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "d801db763011",
-   "title": "ภาวะตลาดทองแดงนิวยอร์ก: ทองแดงปิดลบ 1.7% เหตุดอลล์แข็ง-กังวลเฟดขึ้นดบ.กระทบดีมานด์",
-   "link": "https://www.infoquest.co.th/2026/679640",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-15T23:20:04Z",
-   "summary": "สัญญาทองแดงตลาดนิวยอร์กปิดลบในวันศุกร์ (13 พ.ย.) โดยตลาดถูกกดดันจากการแข็งค่าของสกุลเงินดอลลาร์ รวมทั้งความกังวลว่าภาวะเงินเฟ้อสูงอาจกดดันให้ธนาคารกลางสหรัฐฯ (เฟด) ปรับขึ้นอัตราดอกเบี้ยเชิงรุก The post ภาวะตลาดทองแดงนิวยอร์ก: ทองแดงปิดลบ 1…",
-   "image": null,
-   "score": 7,
-   "categories": [
-    "monetary"
-   ],
-   "signals": [],
-   "stories": [
-    "fed"
-   ]
-  },
-  {
-   "id": "bdde0de930e6",
-   "title": "The impact of monetary policy on productivity",
-   "link": "https://www.ecb.europa.eu//pub/pdf/scpops/ecb.op402.en.pdf",
-   "source": "ECB",
-   "feed": "ecb",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": true,
-   "published": "2026-11-15T23:00:00Z",
-   "summary": "This occasional paper extends previous analyses by the WGF Expert Group on Productivity of the impact of monetary policy on productivity by exploring new interactions, particularly the influence of market power and the role of productivity…",
-   "image": null,
-   "score": 5,
-   "categories": [
-    "monetary"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "8956f4d4e1c4",
-   "title": "China’s hottest stocks these days have one thing in common: names that sound like sheep",
-   "link": "https://www.marketwatch.com/story/chinas-hottest-stocks-these-days-have-one-thing-in-common-names-that-sound-like-sheep-6176e521?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-15T15:22:00Z",
-   "summary": "Shares of fish processors, lighting manufacturers and appliance makers have soared ahead of the Year of the Sheep. Investor appetite has had little to do with the status of their businesses.",
-   "image": "https://images.mktw.net/im-49936413",
-   "score": 3,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "b7b507c9ddb1",
-   "title": "The U.S. is turning more socialist under Trump 2.0, one analyst says. What could change with a Democratic-run Congress?",
-   "link": "https://www.marketwatch.com/story/the-u-s-is-turning-more-socialist-under-trump-2-0-one-analyst-says-what-could-change-with-a-democratic-run-congress-95d7ff17?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-15T13:30:00Z",
-   "summary": "A handy chart shows how the U.S. used to be among the economies with the least state control — until that changed last year.",
-   "score": 3,
-   "categories": [
-    "trade_geo"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "ede6dc09a9f2",
-   "title": "อนุทิน คุย ผู้นำ-เอกชนอาเซียน ชง 3 ทางเชื่อมโยงเศรษฐกิจ หนุนขับเคลื่อนดิจิทัล",
-   "link": "https://www.prachachat.net/politics/news-2096840",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-15T12:53:31Z",
-   "summary": "นายกฯ หารือ ผู้นำ-สภาที่ปรึกษาธุรกิจอาเซียน เสนอ 3 แนวทางเชื่อมโยงเศรษฐกิจดิจิทัล ร่วมสร้างสรรค์นวัตกรรมและการลงทุนร่วมกัน เพื่อเพิ่มโอกาสธุรกิจ ย้ำไทยพร้อมผลักดันความตกลงกรอบเศรษฐกิจดิจิทัลอาเซียน นายอนุทิน ชาญวีรกูล นายกรัฐมนตรี และ รมว.…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/20261115153831_4857.jpg",
-   "score": 4,
-   "categories": [
-    "economy"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "54e30db5bda5",
-   "title": "Gold and silver are supposed to protect against inflation. So why are both metals tumbling instead?",
-   "link": "https://www.marketwatch.com/story/gold-and-silver-are-supposed-to-protect-against-inflation-so-why-are-both-metals-tumbling-instead-1735eca7?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-15T12:30:00Z",
-   "summary": "Charts show the potential for more pain ahead",
-   "score": 6,
-   "categories": [
-    "inflation",
-    "gold"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "808af4001632",
-   "title": "นายกฯ เสนออาเซียนขยายหุ้นส่วนความร่วมมือ เสริมมั่นคงพลังงาน เพิ่มประสิทธิภาพกลไก ASEAN Troika",
-   "link": "https://www.infoquest.co.th/2026/679657",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-15T10:20:55Z",
-   "summary": "นายเอกภพ เพียรพิเศษ โฆษกประจำสำนักนายกรัฐมนตรี เปิดเผยว่า นายอนุทิน ชาญวีรกูล นายกรัฐมนตรี และรมว.มหาดไทย เข้าร่วมการประชุมสุดยอดอาเซียน ครั้งที่ 49 (แบบไม่เป็นทางการ หรือ Retreat Session) ณ The post นายกฯ เสนออาเซียนขยายหุ้นส่วนความร่วมมื…",
-   "score": 7,
-   "categories": [
-    "stock_market",
-    "oil_energy"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "e2d89620771f",
-   "title": "เปิดปมร้าว ประธานบอร์ด-ผู้ว่าฯ แบงก์ชาติ",
-   "link": "https://www.prachachat.net/business/news-2096813",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-15T09:32:22Z",
-   "summary": "นับว่าสร้างความประหลาดใจให้กับสังคม เป็นอย่างมาก ที่อยู่ ๆ “สมชัย สัจจพงษ์” ประธานกรรมการธนาคารแห่งประเทศไทย (ธปท.) ที่เคยอยู่แบบเงียบ ๆ มาตลอด หลังจากเข้าดำรงตำแหน่งประธานบอร์ด ธปท. ตั้งแต่เมื่อวันที่ 2 มิถุนายน 2568 เป็นต้นมา ก็ออกมาให้…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/656678.jpg",
-   "score": 3,
-   "categories": [
-    "monetary"
-   ],
-   "signals": [],
-   "stories": [
-    "bot"
-   ]
-  },
-  {
-   "id": "b48948191146",
-   "title": "บสย. โชว์ผลงาน 10 เดือน ยอดค้ำประกันกว่า 5.8 หมื่นลบ. เตรียมเปิดตัวสินเชื่อโซลาร์พลัส หนุน SMEs รับงานรัฐ",
-   "link": "https://www.infoquest.co.th/2026/679619",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-15T09:04:37Z",
-   "summary": "บสย. โชว์ผลงาน 10 เดือนปี 2569 เปิดตัวโครงการค้ำประกันสินเชื่อ “โซลาร์พลัส” วงเงิน 1,000 ล้านบาท ขานรับนโยบายรัฐ ช่วย SMEs กลุ่มผู้รับเหมาติดตั้งระบบโซลาร์เซลล์ รับงานโครงการ “โซลาร์ภาคประชาชน” The post บสย. โชว์ผลงาน 10 เดือน ยอดค้ำประกัน…",
-   "score": 6,
-   "categories": [
-    "bank_property"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "b19171fc410b",
-   "title": "“วิทัย” เปิดเวที 16 พ.ย. แจงการแก้ไข พ.ร.บ. ธปท. หลัง ปธ.บอร์ดแบงก์ชาติ วิจารณ์ฉ่ำ! ทำงานล้มเหลว",
-   "link": "https://www.infoquest.co.th/2026/679645",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-15T08:32:40Z",
-   "summary": "รายงานข่าวจากธนาคารแห่งประเทศไทย (ธปท.) แจ้งว่า ในวันพรุ่งนี้ (16 พ.ย.) เวลา 14.00 น. ธนาคารแห่งประเทศไทย จะมีการมีการจัดงาน “เล่าสู่กันฟัง เรื่องการแก้ไข พ.ร.บ. ธปท.” นำโดย นายวิทัย รัตนากร The post “วิทัย” เปิดเวที 16 พ.ย. แจงการแก้ไข พ.…",
-   "score": 6,
-   "categories": [
-    "monetary"
-   ],
-   "signals": [],
-   "stories": [
-    "bot"
-   ]
-  },
-  {
-   "id": "92ede3f8b19f",
-   "title": "ไซเบอร์ป่วนตู้แช่ยุโรป อาหารเสียหาย สนค.ชี้ความเสี่ยงใหม่ส่งออกอาหารไทย",
-   "link": "https://www.prachachat.net/economic/news-2096803",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-15T08:13:02Z",
-   "summary": "สนค.จับตาภัยไซเบอร์โจมตีระบบตู้แช่ซูเปอร์มาร์เก็ตยุโรป ทำระบบทำความเย็นผิดปกติ สินค้าอาหารเสียหาย สะท้อนความเสี่ยงใหม่ต่อความมั่นคงทางอาหารโลก เปิด 6 ปัจจัยท้าทายอุตสาหกรรมอาหาร แนะไทยเร่งยกระดับมาตรฐานความปลอดภัย-ระบบตรวจสอบย้อนกลับ เพิ่ม…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/S__121323535.jpg",
-   "score": 3,
-   "categories": [
-    "economy"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "c71bc6b55c87",
-   "title": "เกษตรฯ งัด 2 สินเชื่อพยุงข้าวนาปี เตรียมเงินฉุกเฉินให้สหกรณ์รับซื้อ",
-   "link": "https://www.prachachat.net/economic/news-2096789",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-15T08:04:47Z",
-   "summary": "“ปิยะรัฐชย์” คิกออฟจุดรับซื้อข้าวเปลือกปีการผลิต 2569/70 ที่ร้อยเอ็ด เดินหน้าใช้กลไกสหกรณ์พยุงราคาข้าว เพิ่มอำนาจต่อรองเกษตรกร ชู 2 โครงการสินเชื่อรวบรวมข้าว-ชะลอขาย พร้อมเตรียมเงินสำรองฉุกเฉินจากกองทุนพัฒนาสหกรณ์ รองรับการรับซื้อผลผลิตระห…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/557565.jpg",
-   "score": 4,
-   "categories": [
-    "bank_property"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "af004fbaab53",
-   "title": "พาณิชย์เร่งช่วยเหลือชาวสวนลำไย ดูดซับขายทั่วประเทศ 4 หมื่นตัน",
-   "link": "https://www.prachachat.net/economic/news-2096779",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-15T07:58:11Z",
-   "summary": "กรมการค้าภายในลุยเชียงใหม่-ลำพูน แก้ปัญหาลำไยนอกฤดู 7 แสนตัน หลังประเทศคู่ค้าเข้มงวดนำเข้า ฉุดส่งออกชะลอตัว ขณะที่ผลผลิตออกตลาดแล้ว 20-30% เร่งดูดซับ 4 หมื่นตัน ดึงห้างค้าปลีก-ค้าส่ง ไปรษณีย์ไทย และค่ายอสังหาฯ “แสนสิริ-ศุภาลัย-เอพี-ไอริส”…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/S__257908758.jpg",
-   "score": 4,
-   "categories": [
-    "economy"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "e03c69a687b9",
-   "title": "‘เสนาฯ’ พลิกเกมตลาดอสังหาฯ ดัน ‘โคซี่’ เรือธง ปั้นโมเดลใหม่",
-   "link": "https://www.prachachat.net/real-estate/news-2095943",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-15T07:54:00Z",
-   "summary": "ร่วม 10 ปีที่บริษัท เสนา ดีเวลลอปเม้นท์ จำกัด (มหาชน) และ บริษัท ฮันคิว ฮันชิน พร็อพเพอร์ตี้ส์ คอร์ป บิ๊กอสังหาฯญี่ปุ่นอายุกว่า 100 ปี จับมือกันพัฒนาที่อยู่อาศัยในไทย 69 โครงการ มูลค่ารวม 84,558 ล้านบาท ภายใต้บริษัทร่วมทุน “เสนา ฮันคิว ฮัน…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/6-1POK-4.jpg",
-   "score": 4,
-   "categories": [
-    "bank_property"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "606f0025edf6",
-   "title": "สนค. ชี้จุดเปลี่ยนยานยนต์ไทย ภาษีนำเข้าใหม่ 35% ดึงฐานผลิต EV ลงทุนไทย หนุนห่วงโซ่ HEV-ชิ้นส่วน",
-   "link": "https://www.infoquest.co.th/2026/679623",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-15T07:14:55Z",
-   "summary": "นายนันทพงษ์ จิระเลิศพงษ์ ผู้อำนวยการสำนักงานนโยบายและยุทธศาสตร์การค้า (สนค.) กระทรวงพาณิชย์ เปิดเผยว่า อุตสาหกรรมยานยนต์ไทย กำลังเผชิญกับจุดเปลี่ยนสำคัญเมื่อโลกกำลังเปลี่ยนผ่านไปสู่พลังงานสะอาด The post สนค. ชี้จุดเปลี่ยนยานยนต์ไทย ภาษีนำเ…",
-   "score": 10,
-   "categories": [
-    "trade_geo",
-    "economy"
-   ],
-   "signals": [
-    "tariff"
-   ],
-   "stories": [
-    "trade-war"
    ]
   }
  ]

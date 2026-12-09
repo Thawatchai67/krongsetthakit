@@ -7301,7 +7301,9 @@
   "news_link": "https://www.infoquest.co.th/2026/689029",
   "r1": 0.39,
   "x1": 0.79,
-  "base_date": "2026-12-01"
+  "base_date": "2026-12-01",
+  "r5": -2.75,
+  "x5": -2.04
  },
  "gold_up|AURA|2026-12-03": {
   "signal": "gold_up",
@@ -122376,7 +122378,9 @@
   "news_link": "https://www.infoquest.co.th/2026/689025",
   "r1": -7.46,
   "x1": -7.06,
-  "base_date": "2026-12-01"
+  "base_date": "2026-12-01",
+  "r5": -14.93,
+  "x5": -14.22
  },
  "oil_up|AAV|2026-12-06": {
   "signal": "oil_up",
@@ -133116,7 +133120,9 @@
   "news_link": "https://www.infoquest.co.th/2026/689025",
   "r1": -1.25,
   "x1": -0.85,
-  "base_date": "2026-12-01"
+  "base_date": "2026-12-01",
+  "r5": 0.75,
+  "x5": 1.45
  },
  "oil_up|BCP|2026-12-06": {
   "signal": "oil_up",
@@ -176082,7 +176088,9 @@
   "news_link": "https://www.infoquest.co.th/2026/689025",
   "r1": 1.04,
   "x1": 1.44,
-  "base_date": "2026-12-01"
+  "base_date": "2026-12-01",
+  "r5": 0.0,
+  "x5": 0.7
  },
  "oil_up|PTTEP|2026-12-06": {
   "signal": "oil_up",
@@ -186822,7 +186830,9 @@
   "news_link": "https://www.infoquest.co.th/2026/689025",
   "r1": 0.0,
   "x1": 0.4,
-  "base_date": "2026-12-01"
+  "base_date": "2026-12-01",
+  "r5": 0.79,
+  "x5": 1.49
  },
  "oil_up|PTT|2026-12-06": {
   "signal": "oil_up",
@@ -197562,7 +197572,9 @@
   "news_link": "https://www.infoquest.co.th/2026/689025",
   "r1": 0.43,
   "x1": 0.83,
-  "base_date": "2026-12-01"
+  "base_date": "2026-12-01",
+  "r5": 0.0,
+  "x5": 0.7
  },
  "oil_up|TOP|2026-12-06": {
   "signal": "oil_up",
@@ -299012,7 +299024,9 @@
   "news_link": "https://www.infoquest.co.th/2026/689029",
   "r1": -1.64,
   "x1": -1.24,
-  "base_date": "2026-12-01"
+  "base_date": "2026-12-01",
+  "r5": -1.64,
+  "x5": -0.94
  },
  "rate_hike|BBL|2026-12-04": {
   "signal": "rate_hike",
@@ -307717,7 +307731,9 @@
   "news_link": "https://www.infoquest.co.th/2026/689029",
   "r1": 0.0,
   "x1": 0.4,
-  "base_date": "2026-12-01"
+  "base_date": "2026-12-01",
+  "r5": 0.38,
+  "x5": 1.09
  },
  "rate_hike|CPN|2026-12-04": {
   "signal": "rate_hike",
@@ -316422,7 +316438,9 @@
   "news_link": "https://www.infoquest.co.th/2026/689029",
   "r1": -1.96,
   "x1": -1.56,
-  "base_date": "2026-12-01"
+  "base_date": "2026-12-01",
+  "r5": -1.68,
+  "x5": -0.98
  },
  "rate_hike|DELTA|2026-12-04": {
   "signal": "rate_hike",
@@ -333834,7 +333852,9 @@
   "news_link": "https://www.infoquest.co.th/2026/689029",
   "r1": -1.19,
   "x1": -0.78,
-  "base_date": "2026-12-01"
+  "base_date": "2026-12-01",
+  "r5": -0.4,
+  "x5": 0.31
  },
  "rate_hike|KBANK|2026-12-04": {
   "signal": "rate_hike",
@@ -342539,7 +342559,9 @@
   "news_link": "https://www.infoquest.co.th/2026/689029",
   "r1": 1.14,
   "x1": 1.54,
-  "base_date": "2026-12-01"
+  "base_date": "2026-12-01",
+  "r5": 4.55,
+  "x5": 5.25
  },
  "rate_hike|LH|2026-12-04": {
   "signal": "rate_hike",
@@ -367545,7 +367567,9 @@
   "news_link": "https://www.infoquest.co.th/2026/689029",
   "r1": -0.96,
   "x1": -0.56,
-  "base_date": "2026-12-01"
+  "base_date": "2026-12-01",
+  "r5": -0.96,
+  "x5": -0.26
  },
  "rate_hike|SCB|2026-12-04": {
   "signal": "rate_hike",
@@ -395577,7 +395601,9 @@
   "news_link": "https://www.infoquest.co.th/2026/689009",
   "r1": -0.77,
   "x1": -0.36,
-  "base_date": "2026-12-01"
+  "base_date": "2026-12-01",
+  "r5": -0.26,
+  "x5": 0.45
  },
  "tariff|CPF|2026-12-09": {
   "signal": "tariff",
@@ -395588,7 +395614,9 @@
   "date": "2026-12-09",
   "news_title": "EV จีนสร้างพันธมิตรแก้ภาษีนำเข้า ผนึกกำลังใช้ฐานการผลิตร่วมกัน",
   "news_link": "https://www.prachachat.net/no1/news-2108622",
-  "base_date": "2026-12-08"
+  "base_date": "2026-12-08",
+  "r1": -0.76,
+  "x1": -0.56
  },
  "tariff|DELTA|2020-12-31": {
   "signal": "tariff",
@@ -409571,7 +409599,9 @@
   "news_link": "https://www.infoquest.co.th/2026/689009",
   "r1": -1.96,
   "x1": -1.56,
-  "base_date": "2026-12-01"
+  "base_date": "2026-12-01",
+  "r5": -1.68,
+  "x5": -0.98
  },
  "tariff|DELTA|2026-12-09": {
   "signal": "tariff",
@@ -409582,7 +409612,9 @@
   "date": "2026-12-09",
   "news_title": "EV จีนสร้างพันธมิตรแก้ภาษีนำเข้า ผนึกกำลังใช้ฐานการผลิตร่วมกัน",
   "news_link": "https://www.prachachat.net/no1/news-2108622",
-  "base_date": "2026-12-08"
+  "base_date": "2026-12-08",
+  "r1": -1.96,
+  "x1": -1.75
  },
  "tariff|HANA|2020-12-31": {
   "signal": "tariff",
@@ -423565,7 +423597,9 @@
   "news_link": "https://www.infoquest.co.th/2026/689009",
   "r1": -0.64,
   "x1": -0.24,
-  "base_date": "2026-12-01"
+  "base_date": "2026-12-01",
+  "r5": -6.4,
+  "x5": -5.69
  },
  "tariff|HANA|2026-12-09": {
   "signal": "tariff",
@@ -423576,7 +423610,9 @@
   "date": "2026-12-09",
   "news_title": "EV จีนสร้างพันธมิตรแก้ภาษีนำเข้า ผนึกกำลังใช้ฐานการผลิตร่วมกัน",
   "news_link": "https://www.prachachat.net/no1/news-2108622",
-  "base_date": "2026-12-08"
+  "base_date": "2026-12-08",
+  "r1": -2.01,
+  "x1": -1.81
  },
  "tariff|KCE|2020-12-31": {
   "signal": "tariff",
@@ -437559,7 +437595,9 @@
   "news_link": "https://www.infoquest.co.th/2026/689009",
   "r1": -2.6,
   "x1": -2.2,
-  "base_date": "2026-12-01"
+  "base_date": "2026-12-01",
+  "r5": -3.03,
+  "x5": -2.33
  },
  "tariff|KCE|2026-12-09": {
   "signal": "tariff",
@@ -437570,7 +437608,9 @@
   "date": "2026-12-09",
   "news_title": "EV จีนสร้างพันธมิตรแก้ภาษีนำเข้า ผนึกกำลังใช้ฐานการผลิตร่วมกัน",
   "news_link": "https://www.prachachat.net/no1/news-2108622",
-  "base_date": "2026-12-08"
+  "base_date": "2026-12-08",
+  "r1": -0.88,
+  "x1": -0.68
  },
  "tariff|TSM|2020-12-31": {
   "signal": "tariff",
@@ -465550,7 +465590,9 @@
   "news_link": "https://www.infoquest.co.th/2026/689009",
   "r1": 0.37,
   "x1": 0.78,
-  "base_date": "2026-12-01"
+  "base_date": "2026-12-01",
+  "r5": 7.87,
+  "x5": 8.57
  },
  "tariff|TU|2026-12-09": {
   "signal": "tariff",
@@ -465561,7 +465603,9 @@
   "date": "2026-12-09",
   "news_title": "EV จีนสร้างพันธมิตรแก้ภาษีนำเข้า ผนึกกำลังใช้ฐานการผลิตร่วมกัน",
   "news_link": "https://www.prachachat.net/no1/news-2108622",
-  "base_date": "2026-12-08"
+  "base_date": "2026-12-08",
+  "r1": 1.77,
+  "x1": 1.97
  },
  "tech_rally|AMD|2021-02-25": {
   "signal": "tech_rally",
@@ -468672,6 +468716,17 @@
   "r5": 6.2,
   "x5": 6.2
  },
+ "tech_rally|AMD|2026-12-09": {
+  "signal": "tech_rally",
+  "signal_name": "หุ้นเทคโนโลยี/ชิปพุ่ง",
+  "ticker": "AMD",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-09",
+  "news_title": "นักลงทุนตัวจริงไม่หวั่น Nvidia ระงับซื้อชิป AI กนอ. เผยยอดลงทุนปี 69 พุ่ง 5.87 แสนล้าน",
+  "news_link": "https://www.prachachat.net/economic/news-2109139",
+  "base_date": "2026-12-08"
+ },
  "tech_rally|DELTA|2021-02-25": {
   "signal": "tech_rally",
   "signal_name": "หุ้นเทคโนโลยี/ชิปพุ่ง",
@@ -471780,6 +471835,19 @@
   "x1": 0.09,
   "r5": 2.23,
   "x5": 0.7
+ },
+ "tech_rally|DELTA|2026-12-09": {
+  "signal": "tech_rally",
+  "signal_name": "หุ้นเทคโนโลยี/ชิปพุ่ง",
+  "ticker": "DELTA",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-09",
+  "news_title": "นักลงทุนตัวจริงไม่หวั่น Nvidia ระงับซื้อชิป AI กนอ. เผยยอดลงทุนปี 69 พุ่ง 5.87 แสนล้าน",
+  "news_link": "https://www.prachachat.net/economic/news-2109139",
+  "r1": -1.96,
+  "x1": -1.75,
+  "base_date": "2026-12-08"
  },
  "tech_rally|HANA|2021-02-25": {
   "signal": "tech_rally",
@@ -474890,6 +474958,19 @@
   "r5": 0.22,
   "x5": -1.31
  },
+ "tech_rally|HANA|2026-12-09": {
+  "signal": "tech_rally",
+  "signal_name": "หุ้นเทคโนโลยี/ชิปพุ่ง",
+  "ticker": "HANA",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-09",
+  "news_title": "นักลงทุนตัวจริงไม่หวั่น Nvidia ระงับซื้อชิป AI กนอ. เผยยอดลงทุนปี 69 พุ่ง 5.87 แสนล้าน",
+  "news_link": "https://www.prachachat.net/economic/news-2109139",
+  "r1": -2.01,
+  "x1": -1.81,
+  "base_date": "2026-12-08"
+ },
  "tech_rally|KCE|2021-02-25": {
   "signal": "tech_rally",
   "signal_name": "หุ้นเทคโนโลยี/ชิปพุ่ง",
@@ -477998,6 +478079,19 @@
   "x1": -0.34,
   "r5": 2.7,
   "x5": 1.17
+ },
+ "tech_rally|KCE|2026-12-09": {
+  "signal": "tech_rally",
+  "signal_name": "หุ้นเทคโนโลยี/ชิปพุ่ง",
+  "ticker": "KCE",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-09",
+  "news_title": "นักลงทุนตัวจริงไม่หวั่น Nvidia ระงับซื้อชิป AI กนอ. เผยยอดลงทุนปี 69 พุ่ง 5.87 แสนล้าน",
+  "news_link": "https://www.prachachat.net/economic/news-2109139",
+  "r1": -0.88,
+  "x1": -0.68,
+  "base_date": "2026-12-08"
  },
  "tech_rally|NVDA|2021-02-25": {
   "signal": "tech_rally",
@@ -481108,6 +481202,17 @@
   "r5": -7.62,
   "x5": -7.61
  },
+ "tech_rally|NVDA|2026-12-09": {
+  "signal": "tech_rally",
+  "signal_name": "หุ้นเทคโนโลยี/ชิปพุ่ง",
+  "ticker": "NVDA",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-09",
+  "news_title": "นักลงทุนตัวจริงไม่หวั่น Nvidia ระงับซื้อชิป AI กนอ. เผยยอดลงทุนปี 69 พุ่ง 5.87 แสนล้าน",
+  "news_link": "https://www.prachachat.net/economic/news-2109139",
+  "base_date": "2026-12-08"
+ },
  "tech_rally|TSM|2021-02-25": {
   "signal": "tech_rally",
   "signal_name": "หุ้นเทคโนโลยี/ชิปพุ่ง",
@@ -484216,5 +484321,16 @@
   "x1": 2.76,
   "r5": 1.92,
   "x5": 1.92
+ },
+ "tech_rally|TSM|2026-12-09": {
+  "signal": "tech_rally",
+  "signal_name": "หุ้นเทคโนโลยี/ชิปพุ่ง",
+  "ticker": "TSM",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-09",
+  "news_title": "นักลงทุนตัวจริงไม่หวั่น Nvidia ระงับซื้อชิป AI กนอ. เผยยอดลงทุนปี 69 พุ่ง 5.87 แสนล้าน",
+  "news_link": "https://www.prachachat.net/economic/news-2109139",
+  "base_date": "2026-12-08"
  }
 }
