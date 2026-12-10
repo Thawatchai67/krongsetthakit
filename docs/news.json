@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-09T12:40:36Z",
+  "generated_at": "2026-12-10T04:04:33Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -20,6 +20,96 @@
   "total_kept": 800
  },
  "signals": [
+  {
+   "id": "rate_hike",
+   "name": "ขึ้นดอกเบี้ย",
+   "count": 5,
+   "impacts": [
+    {
+     "effect": "ได้ประโยชน์",
+     "sector": "ธนาคาร",
+     "set": [
+      "KBANK",
+      "SCB",
+      "BBL"
+     ],
+     "us": [
+      "JPM",
+      "BAC"
+     ],
+     "why": "ส่วนต่างดอกเบี้ย (NIM) มักกว้างขึ้น"
+    },
+    {
+     "effect": "ถูกกดดัน",
+     "sector": "อสังหาริมทรัพย์",
+     "set": [
+      "LH",
+      "CPN"
+     ],
+     "us": [],
+     "why": "ต้นทุนการเงินสูงขึ้น"
+    },
+    {
+     "effect": "ถูกกดดัน",
+     "sector": "หุ้นเติบโต/เทคโนโลยี",
+     "set": [
+      "DELTA"
+     ],
+     "us": [
+      "NVDA",
+      "MSFT"
+     ],
+     "why": "อัตราคิดลดสูงขึ้นกดมูลค่าหุ้นเติบโต"
+    }
+   ],
+   "evidence": [
+    {
+     "title": "ฮั่วเซ่งเฮง แนะกลยุทธ์ลงทุนทองคำ หลัง “เฟด” ขึ้นดอกเบี้ย เสี่ยงเผชิญแรงเทขาย",
+     "link": "https://www.prachachat.net/finance/news-2109233",
+     "source": "ประชาชาติธุรกิจ",
+     "published": "2026-12-10T03:46:35Z"
+    },
+    {
+     "title": "ธนาคารกลางฮ่องกงประกาศขึ้นดอกเบี้ย 0.25% ตามทิศทางเฟด",
+     "link": "https://www.infoquest.co.th/2026/691987",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-10T02:17:48Z"
+    },
+    {
+     "title": "เฟดขึ้นดอกเบี้ย 0.25 % Dot plot เสียงแตกชี้อาจขึ้นสูงถึง 0.50-0.75 % ในปี 2027",
+     "link": "https://www.prachachat.net/world/news-2109199",
+     "source": "ประชาชาติธุรกิจ",
+     "published": "2026-12-09T23:40:05Z"
+    }
+   ]
+  },
+  {
+   "id": "gold_up",
+   "name": "ทองคำขึ้น",
+   "count": 1,
+   "impacts": [
+    {
+     "effect": "ได้ประโยชน์",
+     "sector": "ธุรกิจทอง/เหมืองทอง",
+     "set": [
+      "AURA"
+     ],
+     "us": [
+      "NEM",
+      "GLD"
+     ],
+     "why": "ราคาทองสูงขึ้นหนุนรายได้และมูลค่าสินทรัพย์ (GLD เป็นกองทุน ETF ทองคำ)"
+    }
+   ],
+   "evidence": [
+    {
+     "title": "ฮั่วเซ่งเฮง แนะกลยุทธ์ลงทุนทองคำ หลัง “เฟด” ขึ้นดอกเบี้ย เสี่ยงเผชิญแรงเทขาย",
+     "link": "https://www.prachachat.net/finance/news-2109233",
+     "source": "ประชาชาติธุรกิจ",
+     "published": "2026-12-10T03:46:35Z"
+    }
+   ]
+  },
   {
    "id": "tech_rally",
    "name": "หุ้นเทคโนโลยี/ชิปพุ่ง",
@@ -123,120 +213,69 @@
      "published": "2026-12-08T11:21:48Z"
     }
    ]
-  },
-  {
-   "id": "rate_hike",
-   "name": "ขึ้นดอกเบี้ย",
-   "count": 1,
-   "impacts": [
-    {
-     "effect": "ได้ประโยชน์",
-     "sector": "ธนาคาร",
-     "set": [
-      "KBANK",
-      "SCB",
-      "BBL"
-     ],
-     "us": [
-      "JPM",
-      "BAC"
-     ],
-     "why": "ส่วนต่างดอกเบี้ย (NIM) มักกว้างขึ้น"
-    },
-    {
-     "effect": "ถูกกดดัน",
-     "sector": "อสังหาริมทรัพย์",
-     "set": [
-      "LH",
-      "CPN"
-     ],
-     "us": [],
-     "why": "ต้นทุนการเงินสูงขึ้น"
-    },
-    {
-     "effect": "ถูกกดดัน",
-     "sector": "หุ้นเติบโต/เทคโนโลยี",
-     "set": [
-      "DELTA"
-     ],
-     "us": [
-      "NVDA",
-      "MSFT"
-     ],
-     "why": "อัตราคิดลดสูงขึ้นกดมูลค่าหุ้นเติบโต"
-    }
-   ],
-   "evidence": [
-    {
-     "title": "SCB CIO มองเฟดขึ้นดอกเบี้ยอีก 2 ครั้ง ชูบอนด์สหรัฐกระจายพอร์ตสู่อินเดีย-สุขภาพ",
-     "link": "https://www.prachachat.net/finance/news-2108496",
-     "source": "ประชาชาติธุรกิจ",
-     "published": "2026-12-08T09:16:52Z"
-    }
-   ]
   }
  ],
  "stories": [
   {
    "id": "fed",
    "name": "เฟดและดอกเบี้ยสหรัฐ",
-   "count": 49,
-   "new_24h": 8,
-   "latest": "2026-12-09T12:17:18Z",
-   "latest_title": "ดาวโจนส์ฟิวเจอร์ร่วงกว่า 200 จุด ก่อนเผยผลประชุมเฟดคืนนี้"
+   "count": 54,
+   "new_24h": 9,
+   "latest": "2026-12-10T03:46:35Z",
+   "latest_title": "ฮั่วเซ่งเฮง แนะกลยุทธ์ลงทุนทองคำ หลัง “เฟด” ขึ้นดอกเบี้ย เสี่ยงเผชิญแรงเทขาย"
   },
   {
    "id": "ai-chips",
    "name": "AI และชิป",
-   "count": 76,
-   "new_24h": 5,
-   "latest": "2026-12-09T12:28:00Z",
-   "latest_title": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter"
+   "count": 75,
+   "new_24h": 6,
+   "latest": "2026-12-10T01:28:40Z",
+   "latest_title": "ซีอีโอ Nvidia ถูกหั่นเงินเดือนเหลือ 1 ดอลลาร์ งดหุ้นตอบแทนกว่า 189 ล้านดอลลาร์"
   },
   {
    "id": "gold",
    "name": "ราคาทองคำ",
-   "count": 44,
-   "new_24h": 2,
-   "latest": "2026-12-09T10:45:56Z",
-   "latest_title": "ราคาทองวันนี้ (9 ธ.ค. 69) ปิดตลาด ปรับขึ้น 50 บาท รูปพรรณขายออก 61,500 บาท"
-  },
-  {
-   "id": "baht",
-   "name": "ทิศทางเงินบาท",
-   "count": 22,
-   "new_24h": 1,
-   "latest": "2026-12-09T10:32:31Z",
-   "latest_title": "ภาวะตลาดเงินบาท: ปิด 33.95 อ่อนค่าต่อเนื่อง ตลาดจับตาสัญญาณดอกเบี้ยเฟดคืนนี้"
+   "count": 45,
+   "new_24h": 3,
+   "latest": "2026-12-10T03:46:35Z",
+   "latest_title": "ฮั่วเซ่งเฮง แนะกลยุทธ์ลงทุนทองคำ หลัง “เฟด” ขึ้นดอกเบี้ย เสี่ยงเผชิญแรงเทขาย"
   },
   {
    "id": "thai-economy",
    "name": "เศรษฐกิจไทย",
    "count": 25,
-   "new_24h": 1,
-   "latest": "2026-12-09T08:29:00Z",
-   "latest_title": "หอการค้าอีสานชี้เศรษฐกิจปี’70 มีแววฟื้น ราคาพืชผลหนุน แต่หนี้ครัวเรือนฉุดกำลังซื้อ"
-  },
-  {
-   "id": "trade-war",
-   "name": "สงครามการค้า สหรัฐ-จีน",
-   "count": 24,
-   "new_24h": 1,
-   "latest": "2026-12-09T00:33:00Z",
-   "latest_title": "EV จีนสร้างพันธมิตรแก้ภาษีนำเข้า ผนึกกำลังใช้ฐานการผลิตร่วมกัน"
+   "new_24h": 2,
+   "latest": "2026-12-09T13:46:27Z",
+   "latest_title": "แจงอัดยา 3 เม็ดแก้เศรษฐกิจไทย โต้ ‘ฝ่ายค้าน’ เปรียบรักษาผิด แต่หมอทั้งโลกชี้นโยบาย ศก.มาถูกทาง"
   },
   {
    "id": "oil-mideast",
    "name": "น้ำมันและตะวันออกกลาง",
-   "count": 50,
+   "count": 51,
    "new_24h": 1,
-   "latest": "2026-12-08T23:43:32Z",
-   "latest_title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดบวก 70 เซนต์ คาดตอ.กลางตึงเครียดกระทบอุปทานน้ำมัน"
+   "latest": "2026-12-10T00:51:16Z",
+   "latest_title": "ราคาน้ำมันวันนี้ (10 ธ.ค. 69) เช็กราคาดีเซล-แก๊สโซฮอล์ล่าสุด"
+  },
+  {
+   "id": "baht",
+   "name": "ทิศทางเงินบาท",
+   "count": 20,
+   "new_24h": 1,
+   "latest": "2026-12-09T10:32:31Z",
+   "latest_title": "ภาวะตลาดเงินบาท: ปิด 33.95 อ่อนค่าต่อเนื่อง ตลาดจับตาสัญญาณดอกเบี้ยเฟดคืนนี้"
+  },
+  {
+   "id": "trade-war",
+   "name": "สงครามการค้า สหรัฐ-จีน",
+   "count": 23,
+   "new_24h": 0,
+   "latest": "2026-12-09T00:33:00Z",
+   "latest_title": "EV จีนสร้างพันธมิตรแก้ภาษีนำเข้า ผนึกกำลังใช้ฐานการผลิตร่วมกัน"
   },
   {
    "id": "thai-market",
    "name": "ตลาดหุ้นไทย",
-   "count": 48,
+   "count": 47,
    "new_24h": 0,
    "latest": "2026-12-08T11:06:07Z",
    "latest_title": "ตลท.เปิดผลคัดเลือกหุ้นเข้าดัชนี FTSE SET Index Series สำหรับรอบทบทวน ธ.ค. 69"
@@ -244,7 +283,7 @@
   {
    "id": "bot",
    "name": "แบงก์ชาติและดอกเบี้ยไทย",
-   "count": 22,
+   "count": 21,
    "new_24h": 0,
    "latest": "2026-12-04T16:36:17Z",
    "latest_title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex พุ่งกว่า 400 จุด แม้แบงก์ชาติขึ้นดอกเบี้ยสูงกว่าคาด"
@@ -259,6 +298,447 @@
   }
  ],
  "items": [
+  {
+   "id": "5281e11a7a52",
+   "title": "ฮั่วเซ่งเฮง แนะกลยุทธ์ลงทุนทองคำ หลัง “เฟด” ขึ้นดอกเบี้ย เสี่ยงเผชิญแรงเทขาย",
+   "link": "https://www.prachachat.net/finance/news-2109233",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-10T03:46:35Z",
+   "summary": "ฮั่วเซ่งเฮง ชี้เฟดขึ้นดอกเบี้ยตามคาด พร้อมส่งสัญญาณขึ้นต่อ ทองคำเสี่ยงเผชิญแรงขาย แนะจุดทยอยซื้อ ผู้สื่อข่าวรายงานว่า แนวโน้มราคาทองคำล่าสุด หลังจากธนาคารกลางสหรัฐ (เฟด) มีมติปรับขึ้นอัตราดอกเบี้ยนโยบายอีก 0.25% โดย “ฮั่วเซ่งเฮง” ชี้ว่า เ…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2022/07/%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B8%9B%E0%B8%81-facebook-6.jpg",
+   "score": 16,
+   "categories": [
+    "monetary",
+    "gold"
+   ],
+   "signals": [
+    "rate_hike",
+    "gold_up"
+   ],
+   "stories": [
+    "fed",
+    "gold"
+   ]
+  },
+  {
+   "id": "49226fd099ec",
+   "title": "มองมุมต่าง: ถึงเวลาแล้ว!!…”รายย่อย” เรียกร้องให้ทุกโบรกฯ มีบริการให้ยืมชอร์ตหุ้น เพื่อความเท่าเทียม",
+   "link": "https://www.infoquest.co.th/2026/691354",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-10T03:32:25Z",
+   "summary": "นักลงทุนรายย่อย สองคนมองหุ้นตัวเดียวกันและเห็นความเสี่ยงเหมือนกัน คนหนึ่งเปิดแอปแล้วเช็คได้ว่ามีหุ้นให้ยืมกี่หุ้น ค่ายืมเท่าไร และต้องวางหลักประกันแค่ไหน แต่รายย่อยอีกคนต้องโทรถามโบรกเกอร์ว่า The post มองมุมต่าง: ถึงเวลาแล้ว!!…”รายย่อย” เร…",
+   "image": null,
+   "score": 4,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "77f2c8038e12",
+   "title": "“สุรศักดิ์” กางตัวเลข MotoGP 7 ปีหนุนศก. 3 หมื่นล้าน ยอมรับ กกท.ขาดทุน แต่ประเทศได้กำไร",
+   "link": "https://www.infoquest.co.th/2026/691974",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-10T03:08:25Z",
+   "summary": "นายสุรศักดิ์ พันธ์เจริญวรกุล รมว.ท่องเที่ยวและกีฬา ชี้แจงในการอภิปรายไม่ไว้วางใจ ถึงความคุ้มค่าการจัดการแข่งขันรถจักรยานยนต์ทางเรียบชิงแชมป์โลก MotoGP ว่า การประเมินโครงการ ไม่ควรมองเฉพาะรายรับจากค่าบ The post “สุรศักดิ์” กางตัวเลข MotoGP…",
+   "image": null,
+   "score": 3,
+   "categories": [
+    "earnings"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "3f2a68e9b82e",
+   "title": "ราคาทองในประเทศเช้านี้ ปรับลดบาทละ 250 สวนทางตลาดโลกที่ฟื้นตัว",
+   "link": "https://www.infoquest.co.th/2026/691996",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-10T02:47:57Z",
+   "summary": "ราคาขายปลีกทองคำ (96.5%) ในประเทศ เปิดตลาดเช้านี้ ปรับลดลงบาททองคำละ 250 บาท สวนทางราคาทองคำตลาดโลกที่ฟื้นตัวขึ้น หลังประธานเฟดไม่กังวลเงินเฟ้อสหรัฐ โดยสมาคมค้าทองคำ ประกาศราคาทองคำ ครั้งที่ 1 The post ราคาทองในประเทศเช้านี้ ปรับลดบาทละ 25…",
+   "image": null,
+   "score": 7,
+   "categories": [
+    "gold"
+   ],
+   "signals": [],
+   "stories": [
+    "gold"
+   ]
+  },
+  {
+   "id": "f814818eaca2",
+   "title": "ธนาคารกลางฮ่องกงประกาศขึ้นดอกเบี้ย 0.25% ตามทิศทางเฟด",
+   "link": "https://www.infoquest.co.th/2026/691987",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-10T02:17:48Z",
+   "summary": "ธนาคารกลางฮ่องกง (HKMA) ประกาศขึ้นอัตราดอกเบี้ยนโยบาย 0.25% สู่ระดับ 4.50% ในวันนี้ (10 ธ.ค.) โดยดำเนินการตามธนาคารกลางสหรัฐฯ (เฟด) ที่ปรับขึ้นอัตราดอกเบี้ยในการประชุมครั้งล่าสุด คณะกรรมการกำหนดนโยบาย The post ธนาคารกลางฮ่องกงประกาศขึ้นดอก…",
+   "image": null,
+   "score": 12,
+   "categories": [
+    "monetary",
+    "bank_property"
+   ],
+   "signals": [
+    "rate_hike"
+   ],
+   "stories": [
+    "fed"
+   ]
+  },
+  {
+   "id": "3629c79350d7",
+   "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+   "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-10T02:00:00Z",
+   "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
+   "image": "https://images.mktw.net/im-75736016",
+   "score": 3,
+   "categories": [
+    "bank_property"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "302fc979c565",
+   "title": "ปธ.เฟดมั่นใจสถานการณ์เงินเฟ้อไม่ย่ำแย่ลง ชี้เฟดคุมปัญหาเงินเฟ้อได้ระดับหนึ่งแล้ว",
+   "link": "https://www.infoquest.co.th/2026/691971",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-10T01:52:21Z",
+   "summary": "เควิน วอร์ช ประธานธนาคารกลางสหรัฐฯ (เฟด) ได้จัดแถลงข่าวต่อสื่อมวลชน หลังเสร็จสิ้นการประชุมนโยบายการเงินในวันพุธ (9 ธ.ค.) โดยคณะกรรมการกำหนดนโยบายการเงิน (FOMC) ของเฟดมีมติเป็นเอกฉันท์ 12-0 The post ปธ.เฟดมั่นใจสถานการณ์เงินเฟ้อไม่ย่ำแย่ลง…",
+   "image": null,
+   "score": 10,
+   "categories": [
+    "monetary",
+    "inflation"
+   ],
+   "signals": [],
+   "stories": [
+    "fed"
+   ]
+  },
+  {
+   "id": "93e8c5ca3d06",
+   "title": "ซีอีโอ Nvidia ถูกหั่นเงินเดือนเหลือ 1 ดอลลาร์ งดหุ้นตอบแทนกว่า 189 ล้านดอลลาร์",
+   "link": "https://www.prachachat.net/tech/news-2109211",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-10T01:28:40Z",
+   "summary": "Nvidia ผู้ผลิตชิป AI ประกาศลดเงินเดือน ประธานเจ้าหน้าที่บริหาร (ซีอีโอ) ‘เจนเซน หวง’ ผู้ร่วมก่อตั้งบริษัท เหลือเพียง 1 ดอลลาร์สหรัฐต่อปี หรือประมาณ 33.88 บาท (ตามอัตราแลกเปลี่ยนกลางของตลาดล่าสุด) ทั้งระงับโบนัสเงินสดและการจัดสรรหุ้นตอบแทน…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/AP26337674790183-1-scaled.jpg",
+   "score": 9,
+   "categories": [
+    "tech_ai",
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": [
+    "ai-chips"
+   ]
+  },
+  {
+   "id": "ecbea2067345",
+   "title": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
+   "link": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-10T01:05:00Z",
+   "summary": "Nvidia was able to get the much-anticipated filing out by its extended deadline.",
+   "image": "https://images.mktw.net/im-57494051",
+   "score": 4,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": [
+    "ai-chips"
+   ]
+  },
+  {
+   "id": "a0a9334d3cc9",
+   "title": "Broadcom’s stock rises as the chip maker expects revenue to double",
+   "link": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-10T01:04:00Z",
+   "summary": "Broadcom issued an upbeat forecast that comes on the heels of 245% growth in its AI chip revenue for the latest quarter.",
+   "image": "https://images.mktw.net/im-93154663",
+   "score": 9,
+   "categories": [
+    "tech_ai",
+    "earnings"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "35dc4ba5a857",
+   "title": "ราคาน้ำมันวันนี้ (10 ธ.ค. 69) เช็กราคาดีเซล-แก๊สโซฮอล์ล่าสุด",
+   "link": "https://www.prachachat.net/finance/news-2109209",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-10T00:51:16Z",
+   "summary": "ราคาน้ำมันประจำวันนี้ (10 ธ.ค. 69) ตามข้อมูลจาก บมจ.บางจากฯ แก๊สโซฮอล์ 95 จำหน่ายที่ราคาลิตรละ 38.19 บาท ส่วนแก๊สโซฮอล์ 91 จำหน่ายที่ราคาลิตรละ 37.82 บาท ราคาดีเซลวันนี้ B7 อยู่ที่ลิตรละ 39.34 บาท ขณะที่ดีเซล B20 จำหน่ายที่ราคา 32.9 บาท ไม…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/Oil-1.jpg",
+   "score": 4,
+   "categories": [
+    "oil_energy"
+   ],
+   "signals": [],
+   "stories": [
+    "oil-mideast"
+   ]
+  },
+  {
+   "id": "b26080cbaee2",
+   "title": "คำต่อคำ: แถลงการณ์ประชุมธนาคารกลางสหรัฐฯ เดือนธันวาคม 2569",
+   "link": "https://www.infoquest.co.th/2026/691967",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-10T00:30:40Z",
+   "summary": "ธนาคารกลางสหรัฐฯ (เฟด) ออกแถลงการณ์ภายหลังการประชุมคณะกรรมการกำหนดนโยบายการเงิน (FOMC) ซึ่งเสร็จสิ้นลงในวันพุธที่ 9 ธ.ค. ตามเวลาสหรัฐฯ คณะกรรมการมีมติเป็นเอกฉันท์ 12-0 เสียง ให้ปรับขึ้นอัตราดอกเบี้ยระ The post คำต่อคำ: แถลงการณ์ประชุมธนาคา…",
+   "image": null,
+   "score": 9,
+   "categories": [
+    "monetary",
+    "bank_property"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "d6658c59d1b1",
+   "title": "ภาวะตลาดหุ้นลอนดอน: FTSE 100 ปิดบวก 0.24% หุ้นกลุ่มยุทโธปกรณ์-กลุ่มการเงินหนุนตลาด",
+   "link": "https://www.infoquest.co.th/2026/691905",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-10T00:09:54Z",
+   "summary": "ตลาดหุ้นลอนดอนปิดบวกในวันพุธ (9 ธ.ค.) โดยดัชนีทำสถิติปิดตลาดที่ระดับสูงสุดเป็นประวัติการณ์ เนื่องจากแรงซื้อหุ้นกลุ่มยุทโธปกรณ์และกลุ่มการเงินเป็นปัจจัยหนุนตลาด นอกจากนี้ ตลาดยังได้รับปัจจัยบวกจากการพ The post ภาวะตลาดหุ้นลอนดอน: FTSE 100 ป…",
+   "image": null,
+   "score": 6,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "89145a26f883",
+   "title": "ภาวะตลาดหุ้นยุโรป: หุ้นยุโรปปิดบวก รับแรงซื้อหุ้นกลุ่มยุทโธปกรณ์",
+   "link": "https://www.infoquest.co.th/2026/691907",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-10T00:02:18Z",
+   "summary": "ตลาดหุ้นยุโรปปิดบวกในวันพุธ (9 ธ.ค.) โดยได้ปัจจัยหนุนจากแรงซื้อหุ้นกลุ่มผู้ผลิตยุทโธปกรณ์ หลังจากบริษัท Melrose Industries ของอังกฤษได้รับข้อเสนอซื้อกิจการ ขณะที่นักลงทุนจับตาผลการประชุมนโยบายการเงินข The post ภาวะตลาดหุ้นยุโรป: หุ้นยุโรปป…",
+   "image": null,
+   "score": 7,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "848f52848fdd",
+   "title": "เฟดขึ้นดอกเบี้ย 0.25 % Dot plot เสียงแตกชี้อาจขึ้นสูงถึง 0.50-0.75 % ในปี 2027",
+   "link": "https://www.prachachat.net/world/news-2109199",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-09T23:40:05Z",
+   "summary": "ธนาคารกลางสหรัฐ (เฟด) เสียงเอกฉันท์มีมติขึ้นอัตราดอกเบี้ย 0.25 % ในกรอบ 4-4.25% ตามตลาดคาดการณ์ ด้าน Dot Plot สะท้อนเจ้าหน้าที่เสียงแตก ในทิศทางที่ยังเข้มงวดเงินเฟ้อ บางส่วนคาดว่าจะขึ้นดอกเบี้ยรวมสูงถึง 0.75% ในปีหน้า ในขณะที่ค่ากลางชี้ขึ้…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/2026-12-09T224604Z_1143456292_RC2M4PACJ1KV_RTRMADP_3_USA-FED-DOT-PLOT-scaled.jpg",
+   "score": 10,
+   "categories": [
+    "monetary"
+   ],
+   "signals": [
+    "rate_hike"
+   ],
+   "stories": [
+    "fed"
+   ]
+  },
+  {
+   "id": "aab7cc06eeb8",
+   "title": "Jensen Huang’s Nvidia pay is now just $1 — while his fellow executives get big bonuses if they stay on",
+   "link": "https://www.marketwatch.com/story/jensen-huangs-nvidia-pay-is-now-just-1-while-his-fellow-executives-get-big-bonuses-if-they-stay-on-67d227d6?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-09T22:52:00Z",
+   "summary": "The Nvidia chief took a massive pay cut when he returned to the company after last month’s upheaval.",
+   "image": "https://images.mktw.net/im-14647584",
+   "score": 4,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": [
+    "ai-chips"
+   ]
+  },
+  {
+   "id": "2024d5f810c7",
+   "title": "The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.",
+   "link": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-09T22:27:00Z",
+   "summary": "The Federal Reserve sent a clear message to Wall Street and Main Street alike: It’s going to jack up interest rates as much as needed to bring stubborn U.S. inflation under control.",
+   "image": "https://images.mktw.net/im-77705899",
+   "score": 11,
+   "categories": [
+    "monetary",
+    "inflation"
+   ],
+   "signals": [
+    "rate_hike"
+   ],
+   "stories": []
+  },
+  {
+   "id": "df5e436ca74d",
+   "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+   "source": "Federal Reserve",
+   "feed": "fed",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": true,
+   "published": "2026-12-09T19:00:00Z",
+   "summary": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+   "image": null,
+   "score": 11,
+   "categories": [
+    "monetary",
+    "economy"
+   ],
+   "signals": [],
+   "stories": [
+    "fed"
+   ]
+  },
+  {
+   "id": "7d236629684d",
+   "title": "Federal Reserve issues FOMC statement",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "source": "Federal Reserve",
+   "feed": "fed",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": true,
+   "published": "2026-12-09T19:00:00Z",
+   "summary": "Federal Reserve issues FOMC statement",
+   "image": null,
+   "score": 5,
+   "categories": [
+    "monetary"
+   ],
+   "signals": [],
+   "stories": [
+    "fed"
+   ]
+  },
+  {
+   "id": "05e1b077f1b7",
+   "title": "ปัดเอี่ยว ‘ฮั้วเลือกตั้ง สว.’ โวจัด ‘MotoGP’ คุ้มค่า สร้างมูลค่าเศรษฐกิจให้ประเทศ",
+   "link": "https://www.prachachat.net/politics/news-2109193",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-09T14:18:59Z",
+   "summary": "สุรศักดิ์ ปัดเอี่ยว ‘ฮั้วเลือกตั้ง สว.’ ยกมติ กกต.การันตี – โวจัด MotoGP คุ้มค่า สร้างมูลค่าทางเศรษฐกิจให้ประเทศ รับเอื้อประโยชน์ให้ประเทศและประชาชน เมื่อเวลา 20.00 น. นายสุรศักดิ์ พันธ์เจริญวรกุล รัฐมนตรีว่าการกระทรวงท่องเที่ยวและก … อ่าน…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/313642.jpg",
+   "score": 4,
+   "categories": [
+    "economy"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "7cd0a4ed5cd0",
+   "title": "แจงอัดยา 3 เม็ดแก้เศรษฐกิจไทย โต้ ‘ฝ่ายค้าน’ เปรียบรักษาผิด แต่หมอทั้งโลกชี้นโยบาย ศก.มาถูกทาง",
+   "link": "https://www.prachachat.net/politics/news-2109176",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-09T13:46:27Z",
+   "summary": "‘เอกนิติ’ สวมบทหมอแจงอัดยา 3 เม็ด แก้เศรษฐกิจไทยป่วยเรื้อรัง ชี้เจอโรคแทรกซ้อน ต้องเพิ่มการลงทุน-ช่วยกลุ่มเปราะบาง-เปลี่ยนผ่านพลังงาน โต้ ‘ฝ่ายค้าน’ เปรียบรักษาผิด แต่หมอทั้งโลกบอกนโยบายเศรษฐกิจไทยมาถูกทางแล้ว เมื่อเวลา 19.00 น. นายเอกนิต…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/313465.jpg",
+   "score": 5,
+   "categories": [
+    "economy"
+   ],
+   "signals": [],
+   "stories": [
+    "thai-economy"
+   ]
+  },
   {
    "id": "aa6bf5a07eb5",
    "title": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter",
@@ -337,25 +817,6 @@
    "score": 4,
    "categories": [
     "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "3629c79350d7",
-   "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-   "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-12-09T11:15:00Z",
-   "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
-   "image": "https://images.mktw.net/im-75736016",
-   "score": 3,
-   "categories": [
-    "bank_property"
    ],
    "signals": [],
    "stories": []
@@ -16188,418 +16649,6 @@
    ],
    "signals": [],
    "stories": []
-  },
-  {
-   "id": "b4020464b021",
-   "title": "RAM ทุ่มงบเฉียด 6 พันลบ. ทำเทนเดอร์หุ้น THG อีก 41.63%ที่ 8 บ./หุ้น ตลท.ออกโรงเตือนนลท.ศึกษาให้ดี",
-   "link": "https://www.infoquest.co.th/2026/680151",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-16T07:44:08Z",
-   "summary": "ตลาดหลักทรัพย์แห่งประเทศไทย ขอให้ผู้ลงทุนศึกษาข่าวของ บมจ.โรงพยาบาลรามคำแหง [RAM] ที่เผยแพร่ผ่านระบบตลาดหลักทรัพย์ วันที่ 16 พฤศจิกายน 2569 โดย RAM แจ้งมติที่ประชุมคณะกรรมการ อนุมัติการได้มาซึ่งหลักทร The post RAM ทุ่มงบเฉียด 6 พันลบ. ทำเท…",
-   "image": null,
-   "score": 3,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": [
-    "thai-market"
-   ]
-  },
-  {
-   "id": "509e0ae6c3e6",
-   "title": "THAI ยืนยัน FAA สั่งตรวจสอบถังน้ำมันเชื้อเพลิงเครื่องโบอิ้ง 787 Dreamliner ไม่กระทบความปลอดภัย-ปฏิบัติการบิน",
-   "link": "https://www.infoquest.co.th/2026/680179",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-16T07:36:25Z",
-   "summary": "บมจ.การบินไทย [THAI] เปิดเผยว่า จากรายงานกรณีสำนักงานบริหารการบินแห่งชาติสหรัฐอเมริกา (Federal Aviation Administration: FAA) ออกคำสั่งความสมควรเดินอากาศ (Airworthiness Directive: AD) The post THAI ยืนยัน FAA สั่งตรวจสอบถังน้ำมันเชื้อเพลิงเ…",
-   "image": null,
-   "score": 4,
-   "categories": [
-    "oil_energy"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "b847fb60ad35",
-   "title": "AGE ฟอร์มแกร่งโชว์กำไร 9 เดือนปี 69 พุ่งแรง 43.7% รับแรงหนุนธุรกิจถ่านหินผสานธุรกิจ EV โต มั่นใจทั้งปีรายได้เข้าเป้า 1.75 หมื่นลบ.",
-   "link": "https://www.infoquest.co.th/2026/680199",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-16T07:27:42Z",
-   "summary": "บมจ.เอเชีย กรีน เอนเนอจี [AGE] รายงานผลการดำเนินงานไตรมาส 3/69 มีรายได้รวมจากการดำเนินงาน 4,552 ล้านบาท เพิ่มขึ้น 22.1% จากช่วงเดียวกันของปีก่อน และมีกำไรสุทธิส่วนที่เป็นของผู้ถือหุ้นบริษัทใหญ่ 113 The post AGE ฟอร์มแกร่งโชว์กำไร 9 เดือนปี…",
-   "image": null,
-   "score": 5,
-   "categories": [
-    "earnings"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "7f3d746efd09",
-   "title": "เปิดประตูตลาดจีน ! หอการค้าไทยผนึก 2 พันธมิตร ดันสินค้าไทยขายหลัวซือวาน",
-   "link": "https://www.prachachat.net/economic/news-2097154",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-16T07:25:14Z",
-   "summary": "หอการค้าไทยลงนาม MOU กับ LUOFENG และ KEX เปิดช่องทางส่งสินค้าไทยเข้าสู่ศูนย์ค้าส่งหลัวซือวานในจีน เล็งจัดพื้นที่แสดงสินค้าไทยตลอดทั้งปี ดัน SMEs ขยายตลาด เชื่อมระบบขนส่ง-ศุลกากรครบวงจร พร้อมต่อยอดความร่วมมือระดับผู้นำไทย-จีน ชูทุเรียนไทยส่…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/TCC_8557.jpg",
-   "score": 5,
-   "categories": [
-    "trade_geo"
-   ],
-   "signals": [],
-   "stories": [
-    "thai-economy"
-   ]
-  },
-  {
-   "id": "0eaad2c5f72d",
-   "title": "ทรัมป์ป๋าดัน NVIDIA เป็น National Champion ด้าน AI",
-   "link": "https://www.prachachat.net/tech/news-2097090",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-16T07:22:04Z",
-   "summary": "ทรัมป์เล็งดัน NVIDIA และ 24 บริษัท AI เป็นแชมป์แห่งชาติ แข่งจีนหวังช่วยขยายตลาดต่างประเทศและแข่งขันกับจีน Reuters รายงานว่า รัฐบาลประธานาธิบดีโดนัลด์ ทรัมป์ ของสหรัฐ มีแผนคัดเลือกบริษัทด้านปัญญาประดิษฐ์ (AI) มากกว่า 24 แห่ง ให้เป็นบริษัทแช…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/1794813670409.jpg",
-   "score": 10,
-   "categories": [
-    "tech_ai",
-    "trade_geo"
-   ],
-   "signals": [],
-   "stories": [
-    "ai-chips"
-   ]
-  },
-  {
-   "id": "fb243f66e4f1",
-   "title": "จีนเปลี่ยนเกณฑ์ตรวจลำไยไทย เช็กทั้งเปลือก-เนื้อ ส่งออกสะดุด ราคาลด",
-   "link": "https://www.prachachat.net/economic/news-2097147",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-16T07:19:25Z",
-   "summary": "กรมส่งเสริมการเกษตรเผยจีนปรับเกณฑ์ตรวจสารตกค้างลำไย จากเดิมตรวจเฉพาะเนื้อผลเป็นตรวจทั้งเปลือกและเนื้อ ส่งผลให้ลำไยไทยบางส่วนถูกปฏิเสธนำเข้า ซ้ำเติมกำลังซื้อจีนชะลอตัว ผู้ประกอบการบางรายหยุดรับซื้อ กดดันราคาลำไยเชียงใหม่-ลำพูน-จันทบุรี คาดผ…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/1563019_0.jpg",
-   "score": 4,
-   "categories": [
-    "economy"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "595364179147",
-   "title": "“ศุภจี” เร่งปิดดีล FTA ไทย-แคนาดาปี’70 ชวนลงทุนชิป-พลังงานสะอาด-ยา",
-   "link": "https://www.prachachat.net/economic/news-2097132",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-16T07:10:04Z",
-   "summary": "“ศุภจี” หารือรัฐมนตรีการค้าแคนาดา ดัน FTA ไทย-แคนาดา หลังเปิดเจรจารอบแรกที่โทรอนโต ตั้งเป้าสรุปผลภายในปี 2570 พร้อมต่อยอด FTA อาเซียน-แคนาดา ที่ประกาศความคืบหน้าครั้งสำคัญ ชวนลงทุน 5 อุตสาหกรรมเป้าหมาย เซมิคอนดักเตอร์ พลังงานสะอาด อาหารแห่…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/S__368959509.jpg",
-   "score": 9,
-   "categories": [
-    "oil_energy",
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": [
-    "ai-chips"
-   ]
-  },
-  {
-   "id": "bc1effab79f7",
-   "title": "สภาพัฒน์ปรับจีดีพี Q3 รับ MPI ใหม่โต 2.9% คาดทั้งปีแตะ 2.5% ปีหน้ายังขยายตัว 2.5%",
-   "link": "https://www.prachachat.net/finance/news-2097136",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-16T07:09:22Z",
-   "summary": "สภาพัฒน์ปรับจีดีพี Q3/69 รับ MPI ใหม่โต 2.9% เร่งขึ้นจาก Q2 ที่ 1.9% ผลบวกจากการลงทุนรวม-ส่งออก-การผลิตภาคอุตสาหกรรม ด้านไทยช่วยไทยพลัสดันการบริโภค ปรับคาดการณ์ทั้งปีแตะ 2.5% จากการคาดการณ์รอบก่อน 2.2% ขณะที่ปี 2570 ขยายตัวอยู่ที่ 2.0-3.0%…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/S__41607171.jpg",
-   "score": 5,
-   "categories": [
-    "economy"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "47ee4171deb5",
-   "title": "FBI ตามล่า 8 ปี แฮกกอร์เกาหลีเหนือ ปล้นธนาคาร-ปล่อยไวรัส 150 ประเทศ",
-   "link": "https://www.prachachat.net/news/news-2096987",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-16T06:32:18Z",
-   "summary": "เปิดประวัติ ‘พัค จินฮยอก’ แฮกเกอร์เกาหลีเหนือที่ FBI ตามล่า พัวพันโจรกรรมธนาคาร-ปล่อยไวรัสโจมตี 150 ประเทศ Mastering Crypto จาก Binance รายงานว่า พัค จินฮยอก โปรแกรมเมอร์ชาวเกาหลีเหนือ ผู้ต้องหาคดีอาชญากรรมไซเบอร์ระดับโลก ที่สหรัฐกล่าวหาว่…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/eb2d4de38098407fb37e99daf572bff5.jpg",
-   "score": 4,
-   "categories": [
-    "bank_property"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "9930ad63c586",
-   "title": "กลุ่มเซ็นทรัล เผย ‘เซลฟริดเจส’ โตสวนตลาดค้าปลีก ยอดขายรวมทะลุ 7 หมื่นล้านบาท",
-   "link": "https://www.prachachat.net/business/news-2097066",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-16T06:26:30Z",
-   "summary": "กลุ่มเซ็นทรัล เผยผลงาน เซลฟริดเจส เชนห้างหรูในอังกฤษทำยอดขายรวมกว่า 71,000 ล้านบาท พร้อมกำไรจากการดำเนินงานเพิ่ม 89% และลูกค้าทั้ง 4 สาขา เพิ่มขึ้น 7% ผลประกอบการโตยกแผง “ทศ จิราธิวัฒน์” ประธานกรรมการบริหาร กลุ่มเซ็นทรัล กล่าวว่า ตามรายง ……",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/Selfridges-Disney-Christmas_0.jpg",
-   "score": 5,
-   "categories": [
-    "economy",
-    "earnings"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "50682c3a933a",
-   "title": "ทีทีบี คาดเงินบาทสัปดาห์นี้ เคลื่อนไหวกรอบ 33.51-34.10 บาทต่อดอลลาร์ ตลาดกังวลเฟดขึ้นดอกเบี้ย",
-   "link": "https://www.prachachat.net/finance/news-2097065",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-16T06:21:30Z",
-   "summary": "ทีทีบี ประเมินเงินบาทสัปดาห์นี้เคลื่อนไหว 33.51-34.10 บาทต่อดอลลาร์ ตลาดติดตามท่าทีผู้ว่าการเฟด ส่งสัญญาณมีโอกาสปรับขึ้นดอกเบี้ยในเดือน ธ.ค. รายงานข่าวจากฝ่ายธุรกิจตลาดเงินและธุรกรรมระหว่างประเทศ ทีทีบี เปิดเผยว่า ค่าเงินบาทเทียบดอลลาร์สหร…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/06/Money-2.jpg",
-   "score": 13,
-   "categories": [
-    "monetary",
-    "fx"
-   ],
-   "signals": [
-    "rate_hike"
-   ],
-   "stories": [
-    "fed",
-    "baht"
-   ]
-  },
-  {
-   "id": "94e95d25156c",
-   "title": "ปี’70 หุ้นโลกยังไปต่อ! AI หนุนกำไรโต แนะกระจายพอร์ตเทคฯ-สุขภาพ-ทองคำ",
-   "link": "https://www.prachachat.net/finance/news-2097057",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-16T06:14:38Z",
-   "summary": "บลจ.กรุงไทย มองเศรษฐกิจโลกปี 2570 ยังเติบโตต่อเนื่อง รับแรงหนุน AI และกำไรภาคธุรกิจ แม้เผชิญความเสี่ยงภูมิรัฐศาสตร์ เงินเฟ้อ และดอกเบี้ยสูงยาวนาน แนะกระจายลงทุนหุ้นเทคโนโลยี สุขภาพ หุ้นคุณภาพ และทองคำ ลดความผันผวนของพอร์ต พร้อมมองหุ้นไทยยั…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/Stock-Investment.png",
-   "score": 20,
-   "categories": [
-    "stock_market",
-    "gold",
-    "earnings"
-   ],
-   "signals": [],
-   "stories": [
-    "gold"
-   ]
-  },
-  {
-   "id": "ab03f89f9061",
-   "title": "โนเบิล ระบายสต็อกดันยอดขายโต 391% จ่อผุดคอนโด-ขายหุ้นระดมทุน 800 ล้าน",
-   "link": "https://www.prachachat.net/real-estate/news-2097051",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-16T05:57:33Z",
-   "summary": "บมจ. โนเบิล ดีเวลลอปเมนท์ ยอดขายไตรมาส 3 พุ่ง 391% จากแคมเปญเร่งระบายสต็อก ไตรมาส 4 เตรียมเปิดตัว ‘โนเบิล เอ็มเมิร์ส พร้อมพงษ์’ ขายหุ้นเพิ่มทุน 800-900 ล้านบาท พร้อมเล็งซื้อที่ดิน 2 แปลงใจกลางกรุงเทพฯ พัฒนาคอนโดใหม่ นายธงชัย บุศราพันธ์ รอ…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/Untitled-Design-2026-11-16T125627.039.jpg",
-   "score": 4,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "8196f9a5c2e4",
-   "title": "ครั้งแรกของไทย สยามพิวรรธน์ ผนึก Amity Robotics นำหุ่นยนต์ AI ยกระดับมาตรฐานบริการ",
-   "link": "https://www.prachachat.net/tech/news-2097032",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-16T05:43:58Z",
-   "summary": "กลุ่มบริษัทสยามพิวรรธน์ ประกาศความร่วมมือกับ Amity Robotics สร้างสรรค์นวัตกรรมการบริการแห่งอนาคต และสะท้อนวิสัยทัศน์ร่วมกันในการนำเทคโนโลยีปัญญาประดิษฐ์ หรือ AI มาต่อยอดการสร้างประสบการณ์ที่เหนือความคาดหมายให้แก่ลูกค้า โดยความร่วมมือครั้งน…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/03_0-1.jpg",
-   "score": 5,
-   "categories": [
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "e09bfa0a87bf",
-   "title": "‘อินเวนเทค’ ลงทุนไทยกว่า 2 หมื่นล้าน เสริมห่วงโซ่ AI จ้างงานไทยกว่า 8,500 คน",
-   "link": "https://www.prachachat.net/economic/news-2097022",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-16T05:35:12Z",
-   "summary": "บีโอไอไฟเขียว “อินเวนเทค” ผู้ผลิตอุปกรณ์อิเล็กทรอนิกส์รายใหญ่จากไต้หวัน เดินหน้าขยายการลงทุนในไทยอีกกว่า 2,500 ล้านบาท ผลิตแผงวงจรอิเล็กทรอนิกส์และชิ้นส่วนสำคัญสำหรับเซิร์ฟเวอร์ที่ใช้ในดาต้าเซ็นเตอร์ ต่อยอดการลงทุนตั้งแต่ปี 2566 รวม 4 โครง…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/S__84803663.jpg",
-   "score": 4,
-   "categories": [
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "a1ca33cd6252",
-   "title": "ธีระชัย อดีต รมว.คลัง ร่อน จม.เปิดผนึกถึงประธานบอร์ด ธปท. เสนอแนะ 5 ประเด็นถกผู้ว่าฯ แบงก์ชาติ",
-   "link": "https://www.prachachat.net/finance/news-2097005",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-16T04:58:49Z",
-   "summary": "ธีระชัย ภูวนาถนรานุบาล อดีต รมว.คลัง ทำจดหมายเปิดผนึกถึงประธานกรรมการธนาคารแห่งประเทศไทย ชงข้อเสนอ 5 ข้อ ใช้เป็นแนวทางหารือกับผู้ว่า ธปท. หลังเกิดปมเห็นต่าง นายธีระชัย ภูวนาถนรานุบาล อดีต รมว.คลัง เปิดเผยว่า ได้ทำจดหมายเปิดผนึกถึง ดร.สมชัย…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2024/01/%E0%B8%9B%E0%B8%81%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87-3.jpg",
-   "score": 6,
-   "categories": [
-    "monetary"
-   ],
-   "signals": [],
-   "stories": [
-    "bot"
-   ]
-  },
-  {
-   "id": "7cc633d2bc1e",
-   "title": "ช็อกสายช็อป ภาษีสินค้าออนไลน์ 30% ดันราคาแพงขึ้น เปิด 5 กลุ่มกระทบหนัก",
-   "link": "https://www.prachachat.net/economic/news-2096998",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-16T04:46:14Z",
-   "summary": "“อัทธ์ พิศาลวานิช” เปิดผลวิเคราะห์เก็บภาษีนำเข้าสินค้าออนไลน์เพดาน 30% คาดดันราคาสินค้าพุ่ง 8-30% เครื่องประดับ-อุปกรณ์สื่อสารกระทบหนักสุด รัฐมีรายได้เพิ่มปีละ 1.1-1.3 หมื่นล้านบาท ชี้ SMEs ไทยได้ประโยชน์ แต่ยังเสียเปรียบสินค้าจีนที่มีต้นท…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/03/%E0%B8%AD%E0%B8%B1%E0%B8%97%E0%B8%98%E0%B9%8C-%E0%B8%9E%E0%B8%B4%E0%B8%A8%E0%B8%B2%E0%B8%A5%E0%B8%A7%E0%B8%B2%E0%B8%99%E0%B8%B4%E0%B8%8A.jpg",
-   "score": 5,
-   "categories": [],
-   "signals": [
-    "tariff"
-   ],
-   "stories": [
-    "trade-war"
-   ]
-  },
-  {
-   "id": "7a4d164cc1d8",
-   "title": "A big chunk of your 401(k) is likely invested in Nvidia",
-   "link": "https://www.marketwatch.com/story/the-scandal-at-nvidia-is-exactly-whats-wrong-with-the-s-p-500-7307457e?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-16T03:11:00Z",
-   "summary": "The scandal at the computer-chip giant is exactly what’s wrong with the S&P 500.",
-   "image": "https://images.mktw.net/im-61305338",
-   "score": 5,
-   "categories": [
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": [
-    "ai-chips"
-   ]
-  },
-  {
-   "id": "547aba4bb0bf",
-   "title": "ภาวะตลาดหุ้นโตเกียว: นิกเกอิร่วงกว่า 400 จุดเช้านี้ กังวลอนาคต Nvidia ไม่แน่นอน",
-   "link": "https://www.infoquest.co.th/2026/679693",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-16T00:54:05Z",
-   "summary": "ดัชนีนิกเกอิตลาดหุ้นโตเกียวร่วงลงกว่า 400 จุดหลังตลาดเปิดทำการได้เพียง 15 นาทีในวันนี้ (16 พ.ย.) โดยถูกกดดันจากแรงเทขายหุ้นกลุ่มที่เกี่ยวข้องกับเซมิคอนดักเตอร์ ท่ามกลางความไม่แน่นอนที่เพิ่มขึ้นเกี่ยวก The post ภาวะตลาดหุ้นโตเกียว: นิกเกอิร…",
-   "image": null,
-   "score": 10,
-   "categories": [
-    "stock_market",
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": [
-    "ai-chips"
-   ]
-  },
-  {
-   "id": "2960c9d0bd7b",
-   "title": "ค่าเงินบาทวันนี้ (16 พ.ย. 69) เปิดตลาด 33.87 บาท บทวิเคราะห์ล่าสุด",
-   "link": "https://www.prachachat.net/finance/news-2096870",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-16T00:53:32Z",
-   "summary": "ค่าเงินบาทวันนี้ (16 พ.ย. 69) เปิดตลาดที่ระดับ 33.87 บาทต่อดอลลาร์ โดยกรอบแนวรับอยู่ที่ 33.60 บาท แนวต้าน 34.00 บาทต่อดอลลาร์ ผู้สื่อข่าวรายงานว่า ฝ่ายธุรกิจตลาดเงินและธุรกรรมระหว่างประเทศ ทีทีบี เปิดเผยว่า ค่าเงินบาทเช้านี้เปิดตลาดที่ระดั…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/10/money.jpg",
-   "score": 6,
-   "categories": [
-    "fx"
-   ],
-   "signals": [],
-   "stories": [
-    "baht"
-   ]
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T16:27:06Z",
+ "generated_at": "2026-12-10T04:05:04Z",
  "since": "2020-10-02",
  "by_year": {
   "2020": {
@@ -40,10 +40,10 @@
  },
  "backfill": 26642,
  "overall": {
-  "total": 27161,
-  "news": 3282,
+  "total": 27174,
+  "news": 3283,
   "d1": {
-   "evaluated": 21294,
+   "evaluated": 21297,
    "hit_rate": 50.5,
    "avg_edge": 0.12
   },
@@ -254,6 +254,27 @@
    "name": "ภาษีนำเข้า/สงครามการค้า"
   },
   {
+   "total": 4880,
+   "news": 488,
+   "d1": {
+    "evaluated": 4711,
+    "hit_rate": 48.2,
+    "avg_edge": -0.03
+   },
+   "d5": {
+    "evaluated": 4671,
+    "hit_rate": 47.7,
+    "avg_edge": -0.25
+   },
+   "d20": {
+    "evaluated": 4541,
+    "hit_rate": 46.8,
+    "avg_edge": -0.9
+   },
+   "id": "rate_hike",
+   "name": "ขึ้นดอกเบี้ย"
+  },
+  {
    "total": 4870,
    "news": 487,
    "d1": {
@@ -273,27 +294,6 @@
    },
    "id": "oil_down",
    "name": "น้ำมันลง"
-  },
-  {
-   "total": 4870,
-   "news": 487,
-   "d1": {
-    "evaluated": 4711,
-    "hit_rate": 48.2,
-    "avg_edge": -0.03
-   },
-   "d5": {
-    "evaluated": 4671,
-    "hit_rate": 47.7,
-    "avg_edge": -0.25
-   },
-   "d20": {
-    "evaluated": 4541,
-    "hit_rate": 46.8,
-    "avg_edge": -0.9
-   },
-   "id": "rate_hike",
-   "name": "ขึ้นดอกเบี้ย"
   },
   {
    "total": 3490,
@@ -317,8 +317,8 @@
    "name": "ลดดอกเบี้ย"
   },
   {
-   "total": 1413,
-   "news": 471,
+   "total": 1416,
+   "news": 472,
    "d1": {
     "evaluated": 1198,
     "hit_rate": 51.1,
@@ -341,9 +341,9 @@
    "total": 1044,
    "news": 174,
    "d1": {
-    "evaluated": 1041,
-    "hit_rate": 49.4,
-    "avg_edge": 0.28
+    "evaluated": 1044,
+    "hit_rate": 49.5,
+    "avg_edge": 0.29
    },
    "d5": {
     "evaluated": 1038,
