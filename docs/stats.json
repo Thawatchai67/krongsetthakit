@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T08:05:18Z",
+ "generated_at": "2026-12-10T19:37:01Z",
  "since": "2020-10-02",
  "by_year": {
   "2020": {
@@ -33,22 +33,22 @@
    "avg_edge": -0.1
   },
   "2026": {
-   "evaluated": 2989,
-   "hit_rate": 52.5,
+   "evaluated": 2993,
+   "hit_rate": 52.6,
    "avg_edge": 0.31
   }
  },
  "backfill": 26642,
  "overall": {
-  "total": 27174,
-  "news": 3283,
+  "total": 27204,
+  "news": 3285,
   "d1": {
-   "evaluated": 21297,
+   "evaluated": 21313,
    "hit_rate": 50.5,
    "avg_edge": 0.12
   },
   "d5": {
-   "evaluated": 21230,
+   "evaluated": 21234,
    "hit_rate": 50.2,
    "avg_edge": 0.08
   },
@@ -80,7 +80,7 @@
    "avg_edge": -0.56
   },
   "BAC": {
-   "evaluated": 832,
+   "evaluated": 833,
    "hit_rate": 45.0,
    "avg_edge": -0.32
   },
@@ -135,8 +135,8 @@
    "avg_edge": 0.04
   },
   "JPM": {
-   "evaluated": 832,
-   "hit_rate": 44.5,
+   "evaluated": 833,
+   "hit_rate": 44.4,
    "avg_edge": -0.23
   },
   "KBANK": {
@@ -155,7 +155,7 @@
    "avg_edge": -0.13
   },
   "MSFT": {
-   "evaluated": 832,
+   "evaluated": 833,
    "hit_rate": 47.5,
    "avg_edge": -0.23
   },
@@ -165,9 +165,9 @@
    "avg_edge": -0.43
   },
   "NVDA": {
-   "evaluated": 1005,
+   "evaluated": 1006,
    "hit_rate": 49.3,
-   "avg_edge": -0.04
+   "avg_edge": -0.03
   },
   "PTT": {
    "evaluated": 1084,
@@ -212,10 +212,10 @@
  },
  "signals": [
   {
-   "total": 5990,
-   "news": 599,
+   "total": 6000,
+   "news": 600,
    "d1": {
-    "evaluated": 5990,
+    "evaluated": 5995,
     "hit_rate": 53.1,
     "avg_edge": 0.21
    },
@@ -254,17 +254,17 @@
    "name": "ภาษีนำเข้า/สงครามการค้า"
   },
   {
-   "total": 4880,
-   "news": 488,
+   "total": 4890,
+   "news": 489,
    "d1": {
-    "evaluated": 4711,
-    "hit_rate": 48.2,
-    "avg_edge": -0.03
+    "evaluated": 4715,
+    "hit_rate": 48.3,
+    "avg_edge": -0.02
    },
    "d5": {
-    "evaluated": 4671,
-    "hit_rate": 47.7,
-    "avg_edge": -0.25
+    "evaluated": 4675,
+    "hit_rate": 47.8,
+    "avg_edge": -0.24
    },
    "d20": {
     "evaluated": 4541,
@@ -275,10 +275,10 @@
    "name": "ขึ้นดอกเบี้ย"
   },
   {
-   "total": 4870,
-   "news": 487,
+   "total": 4880,
+   "news": 488,
    "d1": {
-    "evaluated": 4870,
+    "evaluated": 4875,
     "hit_rate": 53.4,
     "avg_edge": 0.22
    },
@@ -320,8 +320,8 @@
    "total": 1416,
    "news": 472,
    "d1": {
-    "evaluated": 1198,
-    "hit_rate": 51.1,
+    "evaluated": 1200,
+    "hit_rate": 51.0,
     "avg_edge": 0.08
    },
    "d5": {

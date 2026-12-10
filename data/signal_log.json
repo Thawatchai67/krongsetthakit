@@ -15804,7 +15804,9 @@
   "date": "2026-12-10",
   "news_title": "ฮั่วเซ่งเฮง แนะกลยุทธ์ลงทุนทองคำ หลัง “เฟด” ขึ้นดอกเบี้ย เสี่ยงเผชิญแรงเทขาย",
   "news_link": "https://www.prachachat.net/finance/news-2109233",
-  "base_date": "2026-12-09"
+  "base_date": "2026-12-09",
+  "r1": -3.72,
+  "x1": -1.32
  },
  "gold_up|NEM|2020-12-29": {
   "signal": "gold_up",
@@ -24281,7 +24283,9 @@
   "date": "2026-12-10",
   "news_title": "ฮั่วเซ่งเฮง แนะกลยุทธ์ลงทุนทองคำ หลัง “เฟด” ขึ้นดอกเบี้ย เสี่ยงเผชิญแรงเทขาย",
   "news_link": "https://www.prachachat.net/finance/news-2109233",
-  "base_date": "2026-12-09"
+  "base_date": "2026-12-09",
+  "r1": -5.49,
+  "x1": -3.08
  },
  "oil_down|AAV|2020-10-02": {
   "signal": "oil_down",
@@ -33025,6 +33029,17 @@
   "r5": -2.9,
   "x5": -3.61
  },
+ "oil_down|AAV|2026-12-10": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "AAV",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-10",
+  "news_title": "ราคาน้ำมันโลกดีดตัว หลังร่วงลงช่วงแรก กังวลน้ำมันล้นตลาด",
+  "news_link": "https://www.infoquest.co.th/2026/692106",
+  "base_date": "2026-12-09"
+ },
  "oil_down|BCP|2020-10-02": {
   "signal": "oil_down",
   "signal_name": "น้ำมันลง",
@@ -41766,6 +41781,17 @@
   "base_date": "2026-11-24",
   "r5": -6.1,
   "x5": -6.81
+ },
+ "oil_down|BCP|2026-12-10": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "BCP",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-10",
+  "news_title": "ราคาน้ำมันโลกดีดตัว หลังร่วงลงช่วงแรก กังวลน้ำมันล้นตลาด",
+  "news_link": "https://www.infoquest.co.th/2026/692106",
+  "base_date": "2026-12-09"
  },
  "oil_down|COP|2020-10-02": {
   "signal": "oil_down",
@@ -50509,6 +50535,19 @@
   "r5": 5.57,
   "x5": 2.73
  },
+ "oil_down|COP|2026-12-10": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "COP",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-10",
+  "news_title": "ราคาน้ำมันโลกดีดตัว หลังร่วงลงช่วงแรก กังวลน้ำมันล้นตลาด",
+  "news_link": "https://www.infoquest.co.th/2026/692106",
+  "r1": -0.43,
+  "x1": 1.97,
+  "base_date": "2026-12-09"
+ },
  "oil_down|CVX|2020-10-02": {
   "signal": "oil_down",
   "signal_name": "น้ำมันลง",
@@ -59250,6 +59289,19 @@
   "x1": 3.48,
   "r5": 4.05,
   "x5": 1.2
+ },
+ "oil_down|CVX|2026-12-10": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "CVX",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-10",
+  "news_title": "ราคาน้ำมันโลกดีดตัว หลังร่วงลงช่วงแรก กังวลน้ำมันล้นตลาด",
+  "news_link": "https://www.infoquest.co.th/2026/692106",
+  "r1": -0.96,
+  "x1": 1.45,
+  "base_date": "2026-12-09"
  },
  "oil_down|DAL|2020-10-02": {
   "signal": "oil_down",
@@ -67993,6 +68045,19 @@
   "r5": -1.98,
   "x5": -4.83
  },
+ "oil_down|DAL|2026-12-10": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "DAL",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-10",
+  "news_title": "ราคาน้ำมันโลกดีดตัว หลังร่วงลงช่วงแรก กังวลน้ำมันล้นตลาด",
+  "news_link": "https://www.infoquest.co.th/2026/692106",
+  "r1": -1.79,
+  "x1": 0.62,
+  "base_date": "2026-12-09"
+ },
  "oil_down|PTTEP|2020-10-02": {
   "signal": "oil_down",
   "signal_name": "น้ำมันลง",
@@ -76734,6 +76799,17 @@
   "base_date": "2026-11-24",
   "r5": 2.14,
   "x5": 1.43
+ },
+ "oil_down|PTTEP|2026-12-10": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "PTTEP",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-10",
+  "news_title": "ราคาน้ำมันโลกดีดตัว หลังร่วงลงช่วงแรก กังวลน้ำมันล้นตลาด",
+  "news_link": "https://www.infoquest.co.th/2026/692106",
+  "base_date": "2026-12-09"
  },
  "oil_down|PTT|2020-10-02": {
   "signal": "oil_down",
@@ -85477,6 +85553,17 @@
   "r5": 1.34,
   "x5": 0.63
  },
+ "oil_down|PTT|2026-12-10": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "PTT",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-10",
+  "news_title": "ราคาน้ำมันโลกดีดตัว หลังร่วงลงช่วงแรก กังวลน้ำมันล้นตลาด",
+  "news_link": "https://www.infoquest.co.th/2026/692106",
+  "base_date": "2026-12-09"
+ },
  "oil_down|TOP|2020-10-02": {
   "signal": "oil_down",
   "signal_name": "น้ำมันลง",
@@ -94218,6 +94305,17 @@
   "base_date": "2026-11-24",
   "r5": 6.45,
   "x5": 5.74
+ },
+ "oil_down|TOP|2026-12-10": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "TOP",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-10",
+  "news_title": "ราคาน้ำมันโลกดีดตัว หลังร่วงลงช่วงแรก กังวลน้ำมันล้นตลาด",
+  "news_link": "https://www.infoquest.co.th/2026/692106",
+  "base_date": "2026-12-09"
  },
  "oil_down|UAL|2020-10-02": {
   "signal": "oil_down",
@@ -102961,6 +103059,19 @@
   "r5": -1.23,
   "x5": -4.08
  },
+ "oil_down|UAL|2026-12-10": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "UAL",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-10",
+  "news_title": "ราคาน้ำมันโลกดีดตัว หลังร่วงลงช่วงแรก กังวลน้ำมันล้นตลาด",
+  "news_link": "https://www.infoquest.co.th/2026/692106",
+  "r1": -2.9,
+  "x1": -0.49,
+  "base_date": "2026-12-09"
+ },
  "oil_down|XOM|2020-10-02": {
   "signal": "oil_down",
   "signal_name": "น้ำมันลง",
@@ -111702,6 +111813,19 @@
   "x1": 3.28,
   "r5": 3.92,
   "x5": 1.08
+ },
+ "oil_down|XOM|2026-12-10": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "XOM",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-10",
+  "news_title": "ราคาน้ำมันโลกดีดตัว หลังร่วงลงช่วงแรก กังวลน้ำมันล้นตลาด",
+  "news_link": "https://www.infoquest.co.th/2026/692106",
+  "r1": -1.59,
+  "x1": 0.82,
+  "base_date": "2026-12-09"
  },
  "oil_up|AAV|2020-10-06": {
   "signal": "oil_up",
@@ -122445,6 +122569,17 @@
   "x1": 0.3,
   "base_date": "2026-12-04"
  },
+ "oil_up|AAV|2026-12-10": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "AAV",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-10",
+  "news_title": "ราคาน้ำมันโลกดีดตัว หลังร่วงลงช่วงแรก กังวลน้ำมันล้นตลาด",
+  "news_link": "https://www.infoquest.co.th/2026/692106",
+  "base_date": "2026-12-09"
+ },
  "oil_up|BCP|2020-10-06": {
   "signal": "oil_up",
   "signal_name": "น้ำมันขึ้น",
@@ -133186,6 +133321,17 @@
   "r1": 2.22,
   "x1": 2.52,
   "base_date": "2026-12-04"
+ },
+ "oil_up|BCP|2026-12-10": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "BCP",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-10",
+  "news_title": "ราคาน้ำมันโลกดีดตัว หลังร่วงลงช่วงแรก กังวลน้ำมันล้นตลาด",
+  "news_link": "https://www.infoquest.co.th/2026/692106",
+  "base_date": "2026-12-09"
  },
  "oil_up|COP|2020-10-06": {
   "signal": "oil_up",
@@ -143929,6 +144075,19 @@
   "r1": 0.54,
   "x1": 0.07
  },
+ "oil_up|COP|2026-12-10": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "COP",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-10",
+  "news_title": "ราคาน้ำมันโลกดีดตัว หลังร่วงลงช่วงแรก กังวลน้ำมันล้นตลาด",
+  "news_link": "https://www.infoquest.co.th/2026/692106",
+  "r1": -0.43,
+  "x1": 1.97,
+  "base_date": "2026-12-09"
+ },
  "oil_up|CVX|2020-10-06": {
   "signal": "oil_up",
   "signal_name": "น้ำมันขึ้น",
@@ -154670,6 +154829,19 @@
   "base_date": "2026-12-07",
   "r1": 0.2,
   "x1": -0.28
+ },
+ "oil_up|CVX|2026-12-10": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "CVX",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-10",
+  "news_title": "ราคาน้ำมันโลกดีดตัว หลังร่วงลงช่วงแรก กังวลน้ำมันล้นตลาด",
+  "news_link": "https://www.infoquest.co.th/2026/692106",
+  "r1": -0.96,
+  "x1": 1.45,
+  "base_date": "2026-12-09"
  },
  "oil_up|DAL|2020-10-06": {
   "signal": "oil_up",
@@ -165413,6 +165585,19 @@
   "r1": -1.45,
   "x1": -1.93
  },
+ "oil_up|DAL|2026-12-10": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "DAL",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-10",
+  "news_title": "ราคาน้ำมันโลกดีดตัว หลังร่วงลงช่วงแรก กังวลน้ำมันล้นตลาด",
+  "news_link": "https://www.infoquest.co.th/2026/692106",
+  "r1": -1.79,
+  "x1": 0.62,
+  "base_date": "2026-12-09"
+ },
  "oil_up|PTTEP|2020-10-06": {
   "signal": "oil_up",
   "signal_name": "น้ำมันขึ้น",
@@ -176154,6 +176339,17 @@
   "r1": 0.35,
   "x1": 0.65,
   "base_date": "2026-12-04"
+ },
+ "oil_up|PTTEP|2026-12-10": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "PTTEP",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-10",
+  "news_title": "ราคาน้ำมันโลกดีดตัว หลังร่วงลงช่วงแรก กังวลน้ำมันล้นตลาด",
+  "news_link": "https://www.infoquest.co.th/2026/692106",
+  "base_date": "2026-12-09"
  },
  "oil_up|PTT|2020-10-06": {
   "signal": "oil_up",
@@ -186897,6 +187093,17 @@
   "x1": 0.83,
   "base_date": "2026-12-04"
  },
+ "oil_up|PTT|2026-12-10": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "PTT",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-10",
+  "news_title": "ราคาน้ำมันโลกดีดตัว หลังร่วงลงช่วงแรก กังวลน้ำมันล้นตลาด",
+  "news_link": "https://www.infoquest.co.th/2026/692106",
+  "base_date": "2026-12-09"
+ },
  "oil_up|TOP|2020-10-06": {
   "signal": "oil_up",
   "signal_name": "น้ำมันขึ้น",
@@ -197638,6 +197845,17 @@
   "r1": 1.72,
   "x1": 2.02,
   "base_date": "2026-12-04"
+ },
+ "oil_up|TOP|2026-12-10": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "TOP",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-10",
+  "news_title": "ราคาน้ำมันโลกดีดตัว หลังร่วงลงช่วงแรก กังวลน้ำมันล้นตลาด",
+  "news_link": "https://www.infoquest.co.th/2026/692106",
+  "base_date": "2026-12-09"
  },
  "oil_up|UAL|2020-10-06": {
   "signal": "oil_up",
@@ -208381,6 +208599,19 @@
   "r1": -0.92,
   "x1": -1.4
  },
+ "oil_up|UAL|2026-12-10": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "UAL",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-10",
+  "news_title": "ราคาน้ำมันโลกดีดตัว หลังร่วงลงช่วงแรก กังวลน้ำมันล้นตลาด",
+  "news_link": "https://www.infoquest.co.th/2026/692106",
+  "r1": -2.9,
+  "x1": -0.49,
+  "base_date": "2026-12-09"
+ },
  "oil_up|XOM|2020-10-06": {
   "signal": "oil_up",
   "signal_name": "น้ำมันขึ้น",
@@ -219122,6 +219353,19 @@
   "base_date": "2026-12-07",
   "r1": 0.36,
   "x1": -0.11
+ },
+ "oil_up|XOM|2026-12-10": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "XOM",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-10",
+  "news_title": "ราคาน้ำมันโลกดีดตัว หลังร่วงลงช่วงแรก กังวลน้ำมันล้นตลาด",
+  "news_link": "https://www.infoquest.co.th/2026/692106",
+  "r1": -1.59,
+  "x1": 0.82,
+  "base_date": "2026-12-09"
  },
  "rate_cut|BAC|2020-10-21": {
   "signal": "rate_cut",
@@ -290369,7 +290613,9 @@
   "news_link": "https://www.marketwatch.com/story/why-schwabs-liz-ann-sonders-says-the-pace-of-fed-rate-hikes-could-shape-stock-returns-in-2027-b9fcad6f?mod=mw_rss_topstories",
   "base_date": "2026-12-03",
   "r1": -1.95,
-  "x1": -0.48
+  "x1": -0.48,
+  "r5": -3.65,
+  "x5": 0.7
  },
  "rate_hike|BAC|2026-12-05": {
   "signal": "rate_hike",
@@ -290419,7 +290665,20 @@
   "date": "2026-12-10",
   "news_title": "ฮั่วเซ่งเฮง แนะกลยุทธ์ลงทุนทองคำ หลัง “เฟด” ขึ้นดอกเบี้ย เสี่ยงเผชิญแรงเทขาย",
   "news_link": "https://www.prachachat.net/finance/news-2109233",
-  "base_date": "2026-12-09"
+  "base_date": "2026-12-09",
+  "r1": -1.48,
+  "x1": 0.93
+ },
+ "rate_hike|BAC|2026-12-11": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "BAC",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-11",
+  "news_title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+  "news_link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+  "base_date": "2026-12-10"
  },
  "rate_hike|BBL|2020-10-05": {
   "signal": "rate_hike",
@@ -299137,6 +299396,17 @@
   "date": "2026-12-10",
   "news_title": "ฮั่วเซ่งเฮง แนะกลยุทธ์ลงทุนทองคำ หลัง “เฟด” ขึ้นดอกเบี้ย เสี่ยงเผชิญแรงเทขาย",
   "news_link": "https://www.prachachat.net/finance/news-2109233",
+  "base_date": "2026-12-09"
+ },
+ "rate_hike|BBL|2026-12-11": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "BBL",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-11",
+  "news_title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+  "news_link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
   "base_date": "2026-12-09"
  },
  "rate_hike|CPN|2020-10-05": {
@@ -307857,6 +308127,17 @@
   "news_link": "https://www.prachachat.net/finance/news-2109233",
   "base_date": "2026-12-09"
  },
+ "rate_hike|CPN|2026-12-11": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "CPN",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-11",
+  "news_title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+  "news_link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+  "base_date": "2026-12-09"
+ },
  "rate_hike|DELTA|2020-10-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -316575,6 +316856,17 @@
   "news_link": "https://www.prachachat.net/finance/news-2109233",
   "base_date": "2026-12-09"
  },
+ "rate_hike|DELTA|2026-12-11": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "DELTA",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-11",
+  "news_title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+  "news_link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+  "base_date": "2026-12-09"
+ },
  "rate_hike|JPM|2020-10-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -325241,7 +325533,9 @@
   "news_link": "https://www.marketwatch.com/story/why-schwabs-liz-ann-sonders-says-the-pace-of-fed-rate-hikes-could-shape-stock-returns-in-2027-b9fcad6f?mod=mw_rss_topstories",
   "base_date": "2026-12-03",
   "r1": -0.76,
-  "x1": 0.7
+  "x1": 0.7,
+  "r5": -4.58,
+  "x5": -0.22
  },
  "rate_hike|JPM|2026-12-05": {
   "signal": "rate_hike",
@@ -325291,7 +325585,20 @@
   "date": "2026-12-10",
   "news_title": "ฮั่วเซ่งเฮง แนะกลยุทธ์ลงทุนทองคำ หลัง “เฟด” ขึ้นดอกเบี้ย เสี่ยงเผชิญแรงเทขาย",
   "news_link": "https://www.prachachat.net/finance/news-2109233",
-  "base_date": "2026-12-09"
+  "base_date": "2026-12-09",
+  "r1": -2.07,
+  "x1": 0.34
+ },
+ "rate_hike|JPM|2026-12-11": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "JPM",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-11",
+  "news_title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+  "news_link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+  "base_date": "2026-12-10"
  },
  "rate_hike|KBANK|2020-10-05": {
   "signal": "rate_hike",
@@ -334009,6 +334316,17 @@
   "date": "2026-12-10",
   "news_title": "ฮั่วเซ่งเฮง แนะกลยุทธ์ลงทุนทองคำ หลัง “เฟด” ขึ้นดอกเบี้ย เสี่ยงเผชิญแรงเทขาย",
   "news_link": "https://www.prachachat.net/finance/news-2109233",
+  "base_date": "2026-12-09"
+ },
+ "rate_hike|KBANK|2026-12-11": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "KBANK",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-11",
+  "news_title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+  "news_link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
   "base_date": "2026-12-09"
  },
  "rate_hike|LH|2020-10-05": {
@@ -342729,6 +343047,17 @@
   "news_link": "https://www.prachachat.net/finance/news-2109233",
   "base_date": "2026-12-09"
  },
+ "rate_hike|LH|2026-12-11": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "LH",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-11",
+  "news_title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+  "news_link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+  "base_date": "2026-12-09"
+ },
  "rate_hike|MSFT|2020-10-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -351395,7 +351724,9 @@
   "news_link": "https://www.marketwatch.com/story/why-schwabs-liz-ann-sonders-says-the-pace-of-fed-rate-hikes-could-shape-stock-returns-in-2027-b9fcad6f?mod=mw_rss_topstories",
   "base_date": "2026-12-03",
   "r1": -4.05,
-  "x1": -2.59
+  "x1": -2.59,
+  "r5": -4.92,
+  "x5": -0.56
  },
  "rate_hike|MSFT|2026-12-05": {
   "signal": "rate_hike",
@@ -351445,7 +351776,20 @@
   "date": "2026-12-10",
   "news_title": "ฮั่วเซ่งเฮง แนะกลยุทธ์ลงทุนทองคำ หลัง “เฟด” ขึ้นดอกเบี้ย เสี่ยงเผชิญแรงเทขาย",
   "news_link": "https://www.prachachat.net/finance/news-2109233",
-  "base_date": "2026-12-09"
+  "base_date": "2026-12-09",
+  "r1": -3.0,
+  "x1": -0.6
+ },
+ "rate_hike|MSFT|2026-12-11": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "MSFT",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-11",
+  "news_title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+  "news_link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+  "base_date": "2026-12-10"
  },
  "rate_hike|NVDA|2020-10-05": {
   "signal": "rate_hike",
@@ -360113,7 +360457,9 @@
   "news_link": "https://www.marketwatch.com/story/why-schwabs-liz-ann-sonders-says-the-pace-of-fed-rate-hikes-could-shape-stock-returns-in-2027-b9fcad6f?mod=mw_rss_topstories",
   "base_date": "2026-12-03",
   "r1": -7.66,
-  "x1": -6.2
+  "x1": -6.2,
+  "r5": -15.94,
+  "x5": -11.58
  },
  "rate_hike|NVDA|2026-12-05": {
   "signal": "rate_hike",
@@ -360163,7 +360509,20 @@
   "date": "2026-12-10",
   "news_title": "ฮั่วเซ่งเฮง แนะกลยุทธ์ลงทุนทองคำ หลัง “เฟด” ขึ้นดอกเบี้ย เสี่ยงเผชิญแรงเทขาย",
   "news_link": "https://www.prachachat.net/finance/news-2109233",
-  "base_date": "2026-12-09"
+  "base_date": "2026-12-09",
+  "r1": -4.71,
+  "x1": -2.3
+ },
+ "rate_hike|NVDA|2026-12-11": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "NVDA",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-11",
+  "news_title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+  "news_link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+  "base_date": "2026-12-10"
  },
  "rate_hike|SCB|2020-10-05": {
   "signal": "rate_hike",
@@ -367768,6 +368127,17 @@
   "date": "2026-12-10",
   "news_title": "ฮั่วเซ่งเฮง แนะกลยุทธ์ลงทุนทองคำ หลัง “เฟด” ขึ้นดอกเบี้ย เสี่ยงเผชิญแรงเทขาย",
   "news_link": "https://www.prachachat.net/finance/news-2109233",
+  "base_date": "2026-12-09"
+ },
+ "rate_hike|SCB|2026-12-11": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "SCB",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-11",
+  "news_title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+  "news_link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
   "base_date": "2026-12-09"
  },
  "tariff|AAPL|2020-12-31": {
