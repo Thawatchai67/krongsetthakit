@@ -382187,6 +382187,17 @@
   "r1": -0.5,
   "x1": -0.53
  },
+ "tariff|AAPL|2026-12-11": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "AAPL",
+  "market": "US",
+  "effect": "watch",
+  "date": "2026-12-11",
+  "news_title": "Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
+  "news_link": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
+  "base_date": "2026-12-10"
+ },
  "tariff|CPF|2020-12-31": {
   "signal": "tariff",
   "signal_name": "ภาษีนำเข้า/สงครามการค้า",
@@ -396184,6 +396195,19 @@
   "base_date": "2026-12-08",
   "r1": -0.76,
   "x1": -0.56
+ },
+ "tariff|CPF|2026-12-11": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "CPF",
+  "market": "SET",
+  "effect": "watch",
+  "date": "2026-12-11",
+  "news_title": "Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
+  "news_link": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
+  "r1": 0.0,
+  "x1": 1.21,
+  "base_date": "2026-12-09"
  },
  "tariff|DELTA|2020-12-31": {
   "signal": "tariff",
@@ -410183,6 +410207,19 @@
   "r1": -1.96,
   "x1": -1.75
  },
+ "tariff|DELTA|2026-12-11": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "DELTA",
+  "market": "SET",
+  "effect": "watch",
+  "date": "2026-12-11",
+  "news_title": "Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
+  "news_link": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
+  "r1": -3.7,
+  "x1": -2.49,
+  "base_date": "2026-12-09"
+ },
  "tariff|HANA|2020-12-31": {
   "signal": "tariff",
   "signal_name": "ภาษีนำเข้า/สงครามการค้า",
@@ -424181,6 +424218,19 @@
   "r1": -2.01,
   "x1": -1.81
  },
+ "tariff|HANA|2026-12-11": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "HANA",
+  "market": "SET",
+  "effect": "watch",
+  "date": "2026-12-11",
+  "news_title": "Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
+  "news_link": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
+  "r1": -8.43,
+  "x1": -7.22,
+  "base_date": "2026-12-09"
+ },
  "tariff|KCE|2020-12-31": {
   "signal": "tariff",
   "signal_name": "ภาษีนำเข้า/สงครามการค้า",
@@ -438178,6 +438228,19 @@
   "base_date": "2026-12-08",
   "r1": -0.88,
   "x1": -0.68
+ },
+ "tariff|KCE|2026-12-11": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "KCE",
+  "market": "SET",
+  "effect": "watch",
+  "date": "2026-12-11",
+  "news_title": "Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
+  "news_link": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
+  "r1": -8.04,
+  "x1": -6.82,
+  "base_date": "2026-12-09"
  },
  "tariff|TSM|2020-12-31": {
   "signal": "tariff",
@@ -452178,6 +452241,17 @@
   "r1": 0.79,
   "x1": 0.76
  },
+ "tariff|TSM|2026-12-11": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "TSM",
+  "market": "US",
+  "effect": "watch",
+  "date": "2026-12-11",
+  "news_title": "Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
+  "news_link": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
+  "base_date": "2026-12-10"
+ },
  "tariff|TU|2020-12-31": {
   "signal": "tariff",
   "signal_name": "ภาษีนำเข้า/สงครามการค้า",
@@ -466175,6 +466249,19 @@
   "base_date": "2026-12-08",
   "r1": 1.77,
   "x1": 1.97
+ },
+ "tariff|TU|2026-12-11": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "TU",
+  "market": "SET",
+  "effect": "watch",
+  "date": "2026-12-11",
+  "news_title": "Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
+  "news_link": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
+  "r1": -0.69,
+  "x1": 0.52,
+  "base_date": "2026-12-09"
  },
  "tech_rally|AMD|2021-02-25": {
   "signal": "tech_rally",

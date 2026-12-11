@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-10T19:36:34Z",
+  "generated_at": "2026-12-11T10:09:21Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -80,6 +80,37 @@
      "link": "https://www.marketwatch.com/story/why-the-bull-market-is-likely-to-survive-the-feds-latest-interest-rate-hike-38b44967?mod=mw_rss_topstories",
      "source": "MarketWatch",
      "published": "2026-12-10T17:46:00Z"
+    }
+   ]
+  },
+  {
+   "id": "tariff",
+   "name": "ภาษีนำเข้า/สงครามการค้า",
+   "count": 1,
+   "impacts": [
+    {
+     "effect": "ต้องจับตา",
+     "sector": "ผู้ส่งออก/ห่วงโซ่อุปทานโลก",
+     "set": [
+      "DELTA",
+      "HANA",
+      "KCE",
+      "CPF",
+      "TU"
+     ],
+     "us": [
+      "AAPL",
+      "TSM"
+     ],
+     "why": "ภาษีและข้อจำกัดการค้ากระทบต้นทุนและความต้องการสินค้า"
+    }
+   ],
+   "evidence": [
+    {
+     "title": "Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
+     "link": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published": "2026-12-10T23:32:00Z"
     }
    ]
   },
@@ -225,45 +256,14 @@
      "published": "2026-12-09T10:59:21Z"
     }
    ]
-  },
-  {
-   "id": "tariff",
-   "name": "ภาษีนำเข้า/สงครามการค้า",
-   "count": 1,
-   "impacts": [
-    {
-     "effect": "ต้องจับตา",
-     "sector": "ผู้ส่งออก/ห่วงโซ่อุปทานโลก",
-     "set": [
-      "DELTA",
-      "HANA",
-      "KCE",
-      "CPF",
-      "TU"
-     ],
-     "us": [
-      "AAPL",
-      "TSM"
-     ],
-     "why": "ภาษีและข้อจำกัดการค้ากระทบต้นทุนและความต้องการสินค้า"
-    }
-   ],
-   "evidence": [
-    {
-     "title": "EV จีนสร้างพันธมิตรแก้ภาษีนำเข้า ผนึกกำลังใช้ฐานการผลิตร่วมกัน",
-     "link": "https://www.prachachat.net/no1/news-2108622",
-     "source": "ประชาชาติธุรกิจ",
-     "published": "2026-12-09T00:33:00Z"
-    }
-   ]
   }
  ],
  "stories": [
   {
    "id": "fed",
    "name": "เฟดและดอกเบี้ยสหรัฐ",
-   "count": 58,
-   "new_24h": 9,
+   "count": 55,
+   "new_24h": 5,
    "latest": "2026-12-10T16:47:29Z",
    "latest_title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex ร่วงกว่า 600 จุด กังวลเฟดใช้นโยบายดอกเบี้ยขาขึ้น"
   },
@@ -272,24 +272,32 @@
    "name": "น้ำมันและตะวันออกกลาง",
    "count": 53,
    "new_24h": 3,
-   "latest": "2026-12-10T19:21:00Z",
-   "latest_title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse."
+   "latest": "2026-12-11T09:25:02Z",
+   "latest_title": "รมว.ต่างประเทศญี่ปุ่น-เยเมนเตรียมหารือที่โตเกียว จันทร์นี้ ถกปมตึงเครียดตอ.กลาง"
   },
   {
    "id": "gold",
    "name": "ราคาทองคำ",
    "count": 45,
-   "new_24h": 3,
-   "latest": "2026-12-10T12:39:50Z",
-   "latest_title": "ราคาทองปรับตัวแคบ ซื้อขายระมัดระวัง ก่อนเผยดัชนี CPI"
+   "new_24h": 2,
+   "latest": "2026-12-11T08:14:02Z",
+   "latest_title": "ราคาทองวันนี้ (11 ธ.ค. 69) ร่วงแรง 1,000 บาท รูปพรรณขายออก 60,350 บาท"
   },
   {
    "id": "ai-chips",
    "name": "AI และชิป",
    "count": 73,
-   "new_24h": 3,
-   "latest": "2026-12-10T01:28:40Z",
-   "latest_title": "ซีอีโอ Nvidia ถูกหั่นเงินเดือนเหลือ 1 ดอลลาร์ งดหุ้นตอบแทนกว่า 189 ล้านดอลลาร์"
+   "new_24h": 2,
+   "latest": "2026-12-10T22:41:00Z",
+   "latest_title": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang’s return"
+  },
+  {
+   "id": "trade-war",
+   "name": "สงครามการค้า สหรัฐ-จีน",
+   "count": 24,
+   "new_24h": 1,
+   "latest": "2026-12-10T23:32:00Z",
+   "latest_title": "Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out"
   },
   {
    "id": "thai-economy",
@@ -306,14 +314,6 @@
    "new_24h": 0,
    "latest": "2026-12-09T10:32:31Z",
    "latest_title": "ภาวะตลาดเงินบาท: ปิด 33.95 อ่อนค่าต่อเนื่อง ตลาดจับตาสัญญาณดอกเบี้ยเฟดคืนนี้"
-  },
-  {
-   "id": "trade-war",
-   "name": "สงครามการค้า สหรัฐ-จีน",
-   "count": 23,
-   "new_24h": 0,
-   "latest": "2026-12-09T00:33:00Z",
-   "latest_title": "EV จีนสร้างพันธมิตรแก้ภาษีนำเข้า ผนึกกำลังใช้ฐานการผลิตร่วมกัน"
   },
   {
    "id": "thai-market",
@@ -341,6 +341,286 @@
   }
  ],
  "items": [
+  {
+   "id": "ed4414d78292",
+   "title": "BIG LOT: วันนี้ BSET100 มูลค่าสูงสุด 71.49 ลบ.ราคาเฉลี่ย 10.88 บ./หุ้น",
+   "link": "https://www.infoquest.co.th/2026/692613",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-11T10:02:03Z",
+   "summary": "ปิดตลาดหุ้นไทยวันนี้ พบมีการซื้อขายบิ๊กล็อต 17 หลักทรัพย์ 18 รายการ พบ BSET100 มีมูลค่าสูงสุด 71.49 ล้านบาท ราคาเฉลี่ยหุ้นละ 10.88 บาท รายงานหลังปิดทำการซื้อขายหลักทรัพย์ของตลาดหลักทรัพย์แห่งประเทศไทย The post BIG LOT: วันนี้ BSET100 มูลค่…",
+   "image": null,
+   "score": 5,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "d96c935b943b",
+   "title": "ORN ประเดิมรุกอสังหาฯ เกาะสมุยปั้นคอนโดแรก THE ASTRA SAMUI มูลค่า 938 ลบ.",
+   "link": "https://www.infoquest.co.th/2026/692558",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-11T09:54:27Z",
+   "summary": "บมจ.อรสิริน โฮลดิ้ง [ORN] ขยายอาณาจักรสู่เมืองท่องเที่ยวระดับโลก ปักหมุดโครงการแรกบนเกาะสมุย “THE ASTRA SAMUI” คอนโดสไตล์รีสอร์ต Low-density ทำเลบ่อผุด มูลค่าโครงการรวม 938 ล้านบาท The post ORN ประเดิมรุกอสังหาฯ เกาะสมุยปั้นคอนโดแรก THE AS…",
+   "image": null,
+   "score": 4,
+   "categories": [
+    "bank_property"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "393048acefa5",
+   "title": "ORI จ่อออกหุ้นกู้ 2 ชุด ชูดอกเบี้ย 5.50-6.00% คาดเปิดขาย 11-13 ม.ค.70",
+   "link": "https://www.infoquest.co.th/2026/692196",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-11T09:53:11Z",
+   "summary": "บมจ.ออริจิ้น พร็อพเพอร์ตี้ [ORI] ยื่นร่างแบบแสดงรายการต่อสำนักงานคณะกรรมการกำกับหลักทรัพย์และตลาดหลักทรัพย์ (ก.ล.ต.) โดยคาดว่าออกและเสนอขายหุ้นกู้เสี่ยงสูง ไม่ด้อยสิทธิ ไม่มีประกัน จ่ายดอกเบี้ยทุก 3 The post ORI จ่อออกหุ้นกู้ 2 ชุด ชูดอกเบ…",
+   "image": null,
+   "score": 8,
+   "categories": [
+    "monetary",
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "75288649333a",
+   "title": "“สี จิ้นผิง” เตรียมร่วมประชุม G20 ที่ฟลอริดาสัปดาห์หน้า จ่อพบหารือ “ทรัมป์”",
+   "link": "https://www.infoquest.co.th/2026/692556",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-11T09:49:12Z",
+   "summary": "กระทรวงการต่างประเทศจีนเปิดเผยในวันนี้ (11 ธ.ค.) ว่า ประธานาธิบดีสี จิ้นผิง ผู้นำจีน จะเดินทางไปเข้าร่วมการประชุมสุดยอดผู้นำกลุ่ม G20 ที่เมืองไมอามี รัฐฟลอริดา ในสัปดาห์หน้า ตามคำเชิญของประธานาธิบดีโด The post “สี จิ้นผิง” เตรียมร่วมประชุม…",
+   "image": null,
+   "score": 3,
+   "categories": [
+    "trade_geo"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "35839cdbae89",
+   "title": "Investors hiding out in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
+   "link": "https://www.marketwatch.com/story/investors-hiding-out-in-walmart-apple-and-costco-could-be-walking-into-a-recession-trap-bank-of-america-warns-d6d80c98?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-11T09:32:00Z",
+   "summary": "Recession risks are still underpriced by the market — and a simple collection of nine stocks that has thrived as the broader stock market has tumbled since its October peak are ripe for faltering, said a team of Wall Street strategists on…",
+   "image": "https://images.mktw.net/im-15776498",
+   "score": 6,
+   "categories": [
+    "economy",
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "d96069bbc88a",
+   "title": "รมว.ต่างประเทศญี่ปุ่น-เยเมนเตรียมหารือที่โตเกียว จันทร์นี้ ถกปมตึงเครียดตอ.กลาง",
+   "link": "https://www.infoquest.co.th/2026/692517",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-11T09:25:02Z",
+   "summary": "โทชิมิตสึ โมเตกิ รัฐมนตรีว่าการกระทรวงการต่างประเทศญี่ปุ่น เปิดเผยในวันนี้ (11 ธ.ค.) ว่า เขาจะพบกับ อัฟราห์ อัล-ซูบา รัฐมนตรีว่าการกระทรวงการต่างประเทศเยเมน ณ กรุงโตเกียว ในสัปดาห์หน้า The post รมว.ต่างประเทศญี่ปุ่น-เยเมนเตรียมหารือที่โตเก…",
+   "image": null,
+   "score": 3,
+   "categories": [
+    "trade_geo"
+   ],
+   "signals": [],
+   "stories": [
+    "oil-mideast"
+   ]
+  },
+  {
+   "id": "ff44504478f8",
+   "title": "ทีทีบี โชว์สินเชื่อคนผ่อนดีอนุมัติ 1.03 หมื่นล้าน รุก EV-ขยายฐาน Wealth Banking",
+   "link": "https://www.prachachat.net/finance/news-2109984",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-11T09:12:13Z",
+   "summary": "ทีทีบีชู ‘ผ่อนดีต้องได้ดี’ ปลุกตลาดสินเชื่อไทย สินเชื่อคนผ่อนดี ยอดอนุมัติทะลุ 10,300 ล้านบาท ช่วยลูกค้าลดภาระดอกเบี้ย พร้อมขยายสินเชื่อ EV ทั้งรถใหม่และมือสอง ดันทีทีบี ลีสซิ่งติดท็อป 3 ใน 3 ปี เตรียมขยายกลุ่มมั่งคั่ง 300 ล้านบาท นายฐากร…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/674056-scaled.jpg",
+   "score": 5,
+   "categories": [
+    "bank_property"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "812f999bad3e",
+   "title": "ราคาทองวันนี้ (11 ธ.ค. 69) ร่วงแรง 1,000 บาท รูปพรรณขายออก 60,350 บาท",
+   "link": "https://www.prachachat.net/finance/news-2109953",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-11T08:14:02Z",
+   "summary": "ราคาทองวันนี้ (11 ธ.ค. 69) ล่าสุด ร่วงแรง 1,000 บาท ทองรูปพรรณขายออก 60,350 บาท ราคาทองคำในประเทศวันนี้ (11 ธ.ค. 2569) ล่าสุด ปรับลดลง 1,000 บาท เมื่อเทียบกับราคาปิดวานนี้ (หลังเปิดตลาดเช้านี้ดิ่งหนัก 1,450 บาท และร่วงลงไปแตะจุดต่ำสุดระหว่…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/03/gold-1.jpg",
+   "score": 5,
+   "categories": [
+    "gold"
+   ],
+   "signals": [],
+   "stories": [
+    "gold"
+   ]
+  },
+  {
+   "id": "9c318c3bec7b",
+   "title": "Lenovo เปิดตัว ‘IdeaPad Vibe’ ชูดีไซน์ 7 สี รุกตลาด Personal AI เชื่อมประสบการณ์ข้ามอุปกรณ์",
+   "link": "https://www.prachachat.net/tech/news-2109785",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-11T05:51:13Z",
+   "summary": "เลอโนโวเปิดตัวผลิตภัณฑ์สำหรับผู้บริโภครุ่นใหม่ IdeaPad Vibe Series, Idea Tab One และ IdeaCentre AIO i ภายใต้แนวคิด “Feel Your Vibe” ชูดีไซน์-สีสันที่สะท้อนตัวตนผู้ใช้งาน ควบคู่เทคโนโลยี AI พร้อมเดินหน้าวิสัยทัศน์ “One Personal AI, Multiple…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/IdeaPad-Vibe-7-Colors-Lenovo-scaled.jpg",
+   "score": 4,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "eb4690566a21",
+   "title": "‘ทรัมป์’ เผยขยายเวลาพักรบศึกการค้าจีน ก่อนเจอ ‘สีจิ้นผิง’ เวที G20",
+   "link": "https://www.prachachat.net/world/news-2109746",
+   "source": "ประชาชาติธุรกิจ",
+   "feed": "prachachat",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-11T05:29:39Z",
+   "summary": "ประธานาธิบดีทรัมป์เผยว่าสหรัฐจะขยายเวลาข้อตกลงพับรบทางการค้ากับจีน ซึ่งกำลังจะหมดอายุในเดือนมกราคมปี 2027 นี้ ความเคลื่อนไหวที่เกิดขึ้นก่อนการพบหารือกับสี จิ้นผิง ผู้นำจีนในการประชุมผู้นำกลุ่ม G20 (จี20) ในสัปดาห์หน้า ทำให้ภาษีของจีนจะอยู่…",
+   "image": "https://www.prachachat.net/wp-content/uploads/2025/02/Trump-Trade-War.png",
+   "score": 6,
+   "categories": [
+    "trade_geo"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "572a9ca4cbe9",
+   "title": "Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
+   "link": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-10T23:32:00Z",
+   "summary": "Costco said it had received $489 million so far in refunds from Trump’s emergency-powers tariffs, or 90% of the refunds expected.",
+   "image": "https://images.mktw.net/im-09101495",
+   "score": 7,
+   "categories": [
+    "trade_geo"
+   ],
+   "signals": [
+    "tariff"
+   ],
+   "stories": [
+    "trade-war"
+   ]
+  },
+  {
+   "id": "ced61c200a5e",
+   "title": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang’s return",
+   "link": "https://www.marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-10T22:41:00Z",
+   "summary": "The chip maker’s stock has basically erased all of the gains it racked up following its CEO’s reinstatement.",
+   "image": "https://images.mktw.net/im-29359838",
+   "score": 4,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": [
+    "ai-chips"
+   ]
+  },
+  {
+   "id": "44cff419c2b8",
+   "title": "Private equity in your 401(k)? Trump says yes. Warren Buffett said no.",
+   "link": "https://www.marketwatch.com/story/private-equity-in-your-401-k-trump-says-yes-warren-buffett-said-no-e6565327?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-10T22:26:00Z",
+   "summary": "Many 401(k) already offer hedge funds, gold and crypto. Few take the option to buy them — usually for good reason.",
+   "image": "https://images.mktw.net/im-87867666",
+   "score": 4,
+   "categories": [
+    "trade_geo"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "b0cc1a635879",
+   "title": "Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more",
+   "link": "https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-10T22:25:00Z",
+   "summary": "Huang’s prepared remarks for House appearance reveal plans for a system that “would have addressed the diversion concerns raised about Megaspeed” had they been in place earlier.",
+   "image": "https://images.mktw.net/im-85694323",
+   "score": 4,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": [
+    "ai-chips"
+   ]
+  },
   {
    "id": "578e2637970a",
    "title": "Time’s ‘Person of the Year’ Dario Amodei is now the face of AI",
@@ -420,25 +700,6 @@
    "score": 3,
    "categories": [
     "tech_ai"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "44cff419c2b8",
-   "title": "Private equity in your 401(k)? Trump says yes. Warren Buffett said no.",
-   "link": "https://www.marketwatch.com/story/private-equity-in-your-401-k-trump-says-yes-warren-buffett-said-no-e6565327?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-12-10T18:20:00Z",
-   "summary": "Many 401(k) already offer hedge funds, gold and crypto. Few take the option to buy them — usually for good reason.",
-   "image": "https://images.mktw.net/im-57403022",
-   "score": 4,
-   "categories": [
-    "trade_geo"
    ],
    "signals": [],
    "stories": []
@@ -16440,277 +16701,6 @@
    "score": 3,
    "categories": [
     "tech_ai"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "96dcbcfad7c4",
-   "title": "Berkshire upped its bet on a beleaguered U.S. housing market, while souring on these bank stocks",
-   "link": "https://www.marketwatch.com/story/berkshire-upped-its-bet-on-a-beleaguered-u-s-housing-market-while-souring-on-these-bank-stocks-2e8de402?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-16T22:33:00Z",
-   "summary": "Berkshire Hathaway stepped up its investments in the U.S. housing market last quarter, nearly doubling its stake in home builder Lennar.",
-   "image": "https://images.mktw.net/im-96950195",
-   "score": 8,
-   "categories": [
-    "bank_property",
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "7a1df2698c83",
-   "title": "Nvidia’s stock extends decline following harsh words from the U.S. government",
-   "link": "https://www.marketwatch.com/story/nvidias-stock-extends-declines-following-harsh-words-from-the-u-s-government-d721188e?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-16T21:53:00Z",
-   "summary": "The Commerce Department announced a new rule aimed at restricting China’s remote access to advanced chips.",
-   "image": "https://images.mktw.net/im-76010631",
-   "score": 4,
-   "categories": [
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": [
-    "ai-chips"
-   ]
-  },
-  {
-   "id": "26fce05f4bae",
-   "title": "“ทรัมป์” อาจนำเรื่อง “เจนเซน หวง” ถก “สี จิ้นผิง” นอกรอบประชุมเอเปก",
-   "link": "https://www.infoquest.co.th/2026/680583",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-16T18:07:30Z",
-   "summary": "ประธานาธิบดีโดนัลด์ ทรัมป์ ผู้นำสหรัฐ กล่าวในวันนี้ (16 พ.ย.) ว่า เขาอาจหยิบยกประเด็นข้อกล่าวหาเรื่องการจารกรรมของจีนที่เกี่ยวข้องกับเจนเซน หวง อดีตซีอีโอของ Nvidia ขึ้นมาหารือในการพบปะกับประธานาธิบดี The post “ทรัมป์” อาจนำเรื่อง “เจนเซน…",
-   "image": null,
-   "score": 5,
-   "categories": [
-    "trade_geo"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "86245ac55376",
-   "title": "How will AI shake up the economy? Warsh says the Fed is starting to figure that out.",
-   "link": "https://www.marketwatch.com/story/how-will-ai-shake-up-the-economy-warsh-says-the-fed-is-starting-to-figure-that-out-a72f80c4?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-16T17:53:00Z",
-   "summary": "The Federal Reserve staff is in the early days of developing various scenarios of how artificial intelligence’s growing role in business and daily life will impact the economy, Fed Chairman Kevin Warsh said Monday.",
-   "image": "https://images.mktw.net/im-09646512",
-   "score": 11,
-   "categories": [
-    "monetary",
-    "economy",
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": [
-    "fed"
-   ]
-  },
-  {
-   "id": "88b2060b0531",
-   "title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex พุ่งกว่า 500 จุด หุ้นแบงก์นำตลาด",
-   "link": "https://www.infoquest.co.th/2026/680581",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-16T16:55:41Z",
-   "summary": "ดัชนี Sensex ตลาดหุ้นอินเดีย พุ่งขึ้นกว่า 500 จุดในวันนี้ ตามทิศทางตลาดหุ้นทั่วโลก แม้นักลงทุนยังคงมีความกังวลเกี่ยวกับการปรับขึ้นอัตราดอกเบี้ยของธนาคารกลางสหรัฐ (เฟด) เพื่อสกัดเงินเฟ้อ ดัชนี S&P The post ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex…",
-   "image": null,
-   "score": 10,
-   "categories": [
-    "stock_market",
-    "monetary"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "ac376635d63e",
-   "title": "ราคาทองโลกดิ่งต่ำสุดกว่า 1 ปี ดอลล์แข็งทุบตลาด เก็งเฟดขึ้นดอกเบี้ย",
-   "link": "https://www.infoquest.co.th/2026/680579",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-16T16:42:56Z",
-   "summary": "ราคาทองคำดิ่งลงแตะระดับต่ำสุดในรอบกว่า 1 ปีในวันนี้ โดยได้รับผลกระทบจากการแข็งค่าของดอลลาร์ ขณะที่นักลงทุนคาดการณ์ว่า ธนาคารกลางสหรัฐ (เฟด) จะเดินหน้าปรับขึ้นอัตราดอกเบี้ย หลังเจ้าหน้าที่เฟดส่งสัญญาณก The post ราคาทองโลกดิ่งต่ำสุดกว่า 1 ปี…",
-   "image": null,
-   "score": 14,
-   "categories": [
-    "monetary",
-    "gold"
-   ],
-   "signals": [
-    "rate_hike"
-   ],
-   "stories": [
-    "fed",
-    "gold"
-   ]
-  },
-  {
-   "id": "d842a4d076ed",
-   "title": "Nvidia is gearing up for one of Wall Street’s most anticipated earnings calls in years",
-   "link": "https://www.marketwatch.com/story/nvidia-is-gearing-up-for-one-of-wall-streets-most-anticipated-earnings-calls-in-years-91855b1e?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-16T16:37:00Z",
-   "summary": "Jensen Huang’s sudden departure has made Tuesday’s earnings call “the most important in the company’s history.”",
-   "image": "https://images.mktw.net/im-53662543",
-   "score": 10,
-   "categories": [
-    "earnings",
-    "tech_ai",
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": [
-    "ai-chips"
-   ]
-  },
-  {
-   "id": "4ff4d6b1cb68",
-   "title": "น้ำมันโลกดิ่งกว่า 2% หลัง IEA เตือนน้ำมันล้นตลาดใน Q4/69",
-   "link": "https://www.infoquest.co.th/2026/680577",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-16T16:07:58Z",
-   "summary": "ราคาน้ำมันดิบในตลาดโลกร่วงลงในวันนี้ ล่าสุด ราคาน้ำมันดิบเบรนท์ใกล้หลุดระดับ 93 ดอลลาร์/บาร์เรล ส่วนราคาน้ำมันดิบเวสต์เท็กซัส (WTI) ร่วงหลุด 87 ดอลลาร์/บาร์เรล หลังมีสัญญาณการฟื้นตัวของการขนส่งน้ำมันผ The post น้ำมันโลกดิ่งกว่า 2% หลัง IEA…",
-   "image": null,
-   "score": 7,
-   "categories": [
-    "oil_energy"
-   ],
-   "signals": [
-    "oil_down"
-   ],
-   "stories": [
-    "oil-mideast"
-   ]
-  },
-  {
-   "id": "a47076ccacf7",
-   "title": "These 13 S&P 500 stocks can rise up to 70% over the next year, according to analysts",
-   "link": "https://www.marketwatch.com/story/these-13-s-p-500-stocks-can-rise-up-to-70-over-the-next-year-according-to-analysts-21119af9?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-16T15:47:00Z",
-   "summary": "Consensus earnings estimates have continued to increase, especially for semiconductor manufacturers whose share have declined significantly since the end of September, which underscores several calls for investors to load up on stocks.",
-   "image": "https://images.mktw.net/im-84102615",
-   "score": 7,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "a1a0889373b3",
-   "title": "“ทรัมป์” เชื่อพฤติกรรม “เจนเซน หวง” ไม่กระทบความมั่นคงแห่งชาติสหรัฐ",
-   "link": "https://www.infoquest.co.th/2026/680575",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-16T15:26:39Z",
-   "summary": "ประธานาธิบดีโดนัลด์ ทรัมป์ ผู้นำสหรัฐ กล่าวว่า เขาไม่คิดว่าความสัมพันธ์เชิงชู้สาวระหว่างเจนเซน หวง อดีตซีอีโอของบริษัท Nvidia กับผู้หญิงที่ถูกกล่าวหาว่าเป็นสายลับจีน จะทำให้เกิดความเสี่ยงต่อความมั่นคง The post “ทรัมป์” เชื่อพฤติกรรม “เจนเซ…",
-   "image": null,
-   "score": 5,
-   "categories": [
-    "trade_geo"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "72c13bfc0b80",
-   "title": "ดาวโจนส์ดิ่งกว่า 200 จุด S&P 500/Nasdaq ร่วง หุ้นเทคฯ ฉุดตลาด",
-   "link": "https://www.infoquest.co.th/2026/680573",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-16T15:07:53Z",
-   "summary": "ดัชนีดาวโจนส์ดิ่งลงกว่า 200 จุดในวันนี้ สอดคล้องดัชนี S&P 500 และ Nasdaq ที่ปรับตัวลงเช่นกัน โดยได้รับแรงกดดันจากหุ้นกลุ่มเทคโนโลยี ขณะที่นักลงทุนรอการเปิดเผยผลประกอบการของบริษัท Nvidia The post ดาวโจนส์ดิ่งกว่า 200 จุด S&P 500/Nasdaq ร่วง…",
-   "image": null,
-   "score": 8,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "e5e252879905",
-   "title": "ดอลลาร์ดีดตัววันที่ 5 ทำนิวไฮ 19 เดือน จับตาถ้อยแถลง “เควิน วอร์ช”",
-   "link": "https://www.infoquest.co.th/2026/680571",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-16T14:50:15Z",
-   "summary": "ดอลลาร์ดีดตัวขึ้นเป็นวันที่ 5 ติดต่อกัน แตะระดับสูงสุดในรอบ 19 เดือน ขณะที่นักลงทุนจับตาถ้อยแถลงของนายเควิน วอร์ช ประธานธนาคารกลางสหรัฐ (เฟด) ในวันนี้ (16 พ.ย.) เพื่อหาสัญญาณบ่งชี้ทิศทางนโยบายการเงินข The post ดอลลาร์ดีดตัววันที่ 5 ทำนิวไฮ…",
-   "image": null,
-   "score": 3,
-   "categories": [
-    "monetary"
-   ],
-   "signals": [],
-   "stories": [
-    "fed"
-   ]
-  },
-  {
-   "id": "0c4def340ed8",
-   "title": "“บัฟเฟตต์” บริจาคหุ้น “เบิร์กเชียร์” เกือบ 2 แสนล้านบาทแก่การกุศลในเทศกาล Thanksgiving",
-   "link": "https://www.infoquest.co.th/2026/680569",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-16T14:25:28Z",
-   "summary": "วอร์เรน บัฟเฟตต์ นักลงทุนระดับอภิมหาเศรษฐี ประกาศบริจาคหุ้นของบริษัทเบิร์กเชียร์ แฮธาเวย์ มูลค่าราว 5,500 ล้านดอลลาร์สหรัฐ หรือราว 186,400 ล้านบาท ให้แก่กองทุนเพื่อการกุศล 4 แห่ง โดยการบริจาคของเขาในป The post “บัฟเฟตต์” บริจาคหุ้น “เบิร์ก…",
-   "image": null,
-   "score": 4,
-   "categories": [
-    "stock_market"
    ],
    "signals": [],
    "stories": []
