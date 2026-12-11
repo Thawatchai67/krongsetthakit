@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T19:37:01Z",
+ "generated_at": "2026-12-11T03:48:24Z",
  "since": "2020-10-02",
  "by_year": {
   "2020": {
@@ -33,8 +33,8 @@
    "avg_edge": -0.1
   },
   "2026": {
-   "evaluated": 2993,
-   "hit_rate": 52.6,
+   "evaluated": 2994,
+   "hit_rate": 52.5,
    "avg_edge": 0.31
   }
  },
@@ -43,12 +43,12 @@
   "total": 27204,
   "news": 3285,
   "d1": {
-   "evaluated": 21313,
+   "evaluated": 21336,
    "hit_rate": 50.5,
    "avg_edge": 0.12
   },
   "d5": {
-   "evaluated": 21234,
+   "evaluated": 21235,
    "hit_rate": 50.2,
    "avg_edge": 0.08
   },
@@ -75,8 +75,8 @@
    "avg_edge": 0.88
   },
   "AURA": {
-   "evaluated": 255,
-   "hit_rate": 43.5,
+   "evaluated": 256,
+   "hit_rate": 43.4,
    "avg_edge": -0.56
   },
   "BAC": {
@@ -215,7 +215,7 @@
    "total": 6000,
    "news": 600,
    "d1": {
-    "evaluated": 5995,
+    "evaluated": 6000,
     "hit_rate": 53.1,
     "avg_edge": 0.21
    },
@@ -257,7 +257,7 @@
    "total": 4890,
    "news": 489,
    "d1": {
-    "evaluated": 4715,
+    "evaluated": 4727,
     "hit_rate": 48.3,
     "avg_edge": -0.02
    },
@@ -278,7 +278,7 @@
    "total": 4880,
    "news": 488,
    "d1": {
-    "evaluated": 4875,
+    "evaluated": 4880,
     "hit_rate": 53.4,
     "avg_edge": 0.22
    },
@@ -320,14 +320,14 @@
    "total": 1416,
    "news": 472,
    "d1": {
-    "evaluated": 1200,
+    "evaluated": 1201,
     "hit_rate": 51.0,
     "avg_edge": 0.08
    },
    "d5": {
-    "evaluated": 1197,
+    "evaluated": 1198,
     "hit_rate": 45.7,
-    "avg_edge": -0.3
+    "avg_edge": -0.31
    },
    "d20": {
     "evaluated": 1186,

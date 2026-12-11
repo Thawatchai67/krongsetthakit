@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T19:37:03Z",
+ "generated_at": "2026-12-11T03:48:27Z",
  "horizon_days": 5,
  "min_events": 30,
  "rules": [
@@ -132,7 +132,7 @@
    "events": 168,
    "since": "2017-03-01",
    "hit_after": 51.8,
-   "edge_after": 0.0,
+   "edge_after": 0.01,
    "hit_week": 57.1,
    "ci": [
     45.5,
@@ -146,14 +146,14 @@
    "effect": "ถูกกดดัน",
    "proxy": "วันที่บอนด์ยีลด์สหรัฐ 10 ปี ขึ้นเกิน 0.08%",
    "status": "unclear",
-   "events": 167,
+   "events": 168,
    "since": "2017-03-01",
-   "hit_after": 55.1,
-   "edge_after": 0.25,
-   "hit_week": 52.7,
+   "hit_after": 54.8,
+   "edge_after": 0.23,
+   "hit_week": 52.4,
    "ci": [
-    48.7,
-    61.3
+    48.4,
+    61.0
    ]
   },
   {
