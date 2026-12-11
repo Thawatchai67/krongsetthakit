@@ -144078,7 +144078,9 @@
   "news_link": "https://www.infoquest.co.th/2026/690467",
   "base_date": "2026-12-04",
   "r1": -0.96,
-  "x1": 0.06
+  "x1": 0.06,
+  "r5": -6.05,
+  "x5": -2.94
  },
  "oil_up|COP|2026-12-08": {
   "signal": "oil_up",
@@ -154833,7 +154835,9 @@
   "news_link": "https://www.infoquest.co.th/2026/690467",
   "base_date": "2026-12-04",
   "r1": -0.14,
-  "x1": 0.88
+  "x1": 0.88,
+  "r5": -6.19,
+  "x5": -3.08
  },
  "oil_up|CVX|2026-12-08": {
   "signal": "oil_up",
@@ -165588,7 +165592,9 @@
   "news_link": "https://www.infoquest.co.th/2026/690467",
   "base_date": "2026-12-04",
   "r1": -3.32,
-  "x1": -2.3
+  "x1": -2.3,
+  "r5": 2.1,
+  "x5": 5.21
  },
  "oil_up|DAL|2026-12-08": {
   "signal": "oil_up",
@@ -208608,7 +208614,9 @@
   "news_link": "https://www.infoquest.co.th/2026/690467",
   "base_date": "2026-12-04",
   "r1": -4.64,
-  "x1": -3.62
+  "x1": -3.62,
+  "r5": 4.09,
+  "x5": 7.19
  },
  "oil_up|UAL|2026-12-08": {
   "signal": "oil_up",
@@ -219363,7 +219371,9 @@
   "news_link": "https://www.infoquest.co.th/2026/690467",
   "base_date": "2026-12-04",
   "r1": -0.09,
-  "x1": 0.93
+  "x1": 0.93,
+  "r5": -5.79,
+  "x5": -2.68
  },
  "oil_up|XOM|2026-12-08": {
   "signal": "oil_up",
@@ -290652,7 +290662,9 @@
   "news_link": "https://www.infoquest.co.th/2026/690358",
   "base_date": "2026-12-04",
   "r1": -0.56,
-  "x1": 0.47
+  "x1": 0.47,
+  "r5": -2.9,
+  "x5": 0.21
  },
  "rate_hike|BAC|2026-12-06": {
   "signal": "rate_hike",
@@ -290665,7 +290677,9 @@
   "news_link": "https://www.infoquest.co.th/2026/690467",
   "base_date": "2026-12-04",
   "r1": -0.56,
-  "x1": 0.47
+  "x1": 0.47,
+  "r5": -2.9,
+  "x5": 0.21
  },
  "rate_hike|BAC|2026-12-08": {
   "signal": "rate_hike",
@@ -290702,7 +290716,9 @@
   "date": "2026-12-11",
   "news_title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
   "news_link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
-  "base_date": "2026-12-10"
+  "base_date": "2026-12-10",
+  "r1": 0.28,
+  "x1": -0.06
  },
  "rate_hike|BBL|2020-10-05": {
   "signal": "rate_hike",
@@ -325584,7 +325600,9 @@
   "news_link": "https://www.infoquest.co.th/2026/690358",
   "base_date": "2026-12-04",
   "r1": -0.97,
-  "x1": 0.06
+  "x1": 0.06,
+  "r5": -4.77,
+  "x5": -1.67
  },
  "rate_hike|JPM|2026-12-06": {
   "signal": "rate_hike",
@@ -325597,7 +325615,9 @@
   "news_link": "https://www.infoquest.co.th/2026/690467",
   "base_date": "2026-12-04",
   "r1": -0.97,
-  "x1": 0.06
+  "x1": 0.06,
+  "r5": -4.77,
+  "x5": -1.67
  },
  "rate_hike|JPM|2026-12-08": {
   "signal": "rate_hike",
@@ -325634,7 +325654,9 @@
   "date": "2026-12-11",
   "news_title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
   "news_link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
-  "base_date": "2026-12-10"
+  "base_date": "2026-12-10",
+  "r1": -0.17,
+  "x1": -0.5
  },
  "rate_hike|KBANK|2020-10-05": {
   "signal": "rate_hike",
@@ -351783,7 +351805,9 @@
   "news_link": "https://www.infoquest.co.th/2026/690358",
   "base_date": "2026-12-04",
   "r1": 1.9,
-  "x1": 2.93
+  "x1": 2.93,
+  "r5": -1.99,
+  "x5": 1.12
  },
  "rate_hike|MSFT|2026-12-06": {
   "signal": "rate_hike",
@@ -351796,7 +351820,9 @@
   "news_link": "https://www.infoquest.co.th/2026/690467",
   "base_date": "2026-12-04",
   "r1": 1.9,
-  "x1": 2.93
+  "x1": 2.93,
+  "r5": -1.99,
+  "x5": 1.12
  },
  "rate_hike|MSFT|2026-12-08": {
   "signal": "rate_hike",
@@ -351833,7 +351859,9 @@
   "date": "2026-12-11",
   "news_title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
   "news_link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
-  "base_date": "2026-12-10"
+  "base_date": "2026-12-10",
+  "r1": -0.12,
+  "x1": -0.46
  },
  "rate_hike|NVDA|2020-10-05": {
   "signal": "rate_hike",
@@ -360516,7 +360544,9 @@
   "news_link": "https://www.infoquest.co.th/2026/690358",
   "base_date": "2026-12-04",
   "r1": -5.72,
-  "x1": -4.7
+  "x1": -4.7,
+  "r5": -7.59,
+  "x5": -4.48
  },
  "rate_hike|NVDA|2026-12-06": {
   "signal": "rate_hike",
@@ -360529,7 +360559,9 @@
   "news_link": "https://www.infoquest.co.th/2026/690467",
   "base_date": "2026-12-04",
   "r1": -5.72,
-  "x1": -4.7
+  "x1": -4.7,
+  "r5": -7.59,
+  "x5": -4.48
  },
  "rate_hike|NVDA|2026-12-08": {
   "signal": "rate_hike",
@@ -360566,7 +360598,9 @@
   "date": "2026-12-11",
   "news_title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
   "news_link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
-  "base_date": "2026-12-10"
+  "base_date": "2026-12-10",
+  "r1": 2.15,
+  "x1": 1.82
  },
  "rate_hike|SCB|2020-10-05": {
   "signal": "rate_hike",
@@ -382007,7 +382041,9 @@
   "x1": 0.8,
   "base_date": "2026-11-12",
   "r5": -1.59,
-  "x5": 3.75
+  "x5": 3.75,
+  "r20": -4.22,
+  "x20": 2.65
  },
  "tariff|AAPL|2026-11-14": {
   "signal": "tariff",
@@ -382196,7 +382232,9 @@
   "date": "2026-12-11",
   "news_title": "Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
   "news_link": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
-  "base_date": "2026-12-10"
+  "base_date": "2026-12-10",
+  "r1": -0.45,
+  "x1": -0.79
  },
  "tariff|CPF|2020-12-31": {
   "signal": "tariff",
@@ -452061,7 +452099,9 @@
   "x1": -1.26,
   "base_date": "2026-11-12",
   "r5": -12.65,
-  "x5": -7.32
+  "x5": -7.32,
+  "r20": -18.64,
+  "x20": -11.76
  },
  "tariff|TSM|2026-11-14": {
   "signal": "tariff",
@@ -452250,7 +452290,9 @@
   "date": "2026-12-11",
   "news_title": "Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
   "news_link": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
-  "base_date": "2026-12-10"
+  "base_date": "2026-12-10",
+  "r1": 1.74,
+  "x1": 1.41
  },
  "tariff|TU|2020-12-31": {
   "signal": "tariff",
