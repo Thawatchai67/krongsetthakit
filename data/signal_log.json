@@ -290720,6 +290720,17 @@
   "r1": 0.28,
   "x1": -0.06
  },
+ "rate_hike|BAC|2026-12-12": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "BAC",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-12",
+  "news_title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
+  "news_link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
+  "base_date": "2026-12-11"
+ },
  "rate_hike|BBL|2020-10-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -299452,6 +299463,17 @@
   "base_date": "2026-12-09",
   "r1": -0.28,
   "x1": 0.33
+ },
+ "rate_hike|BBL|2026-12-12": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "BBL",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-12",
+  "news_title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
+  "news_link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
+  "base_date": "2026-12-11"
  },
  "rate_hike|CPN|2020-10-05": {
   "signal": "rate_hike",
@@ -308186,6 +308208,17 @@
   "r1": -0.38,
   "x1": 0.22
  },
+ "rate_hike|CPN|2026-12-12": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "CPN",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-12",
+  "news_title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
+  "news_link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
+  "base_date": "2026-12-11"
+ },
  "rate_hike|DELTA|2020-10-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -316918,6 +316951,17 @@
   "base_date": "2026-12-09",
   "r1": -3.99,
   "x1": -3.38
+ },
+ "rate_hike|DELTA|2026-12-12": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "DELTA",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-12",
+  "news_title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
+  "news_link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
+  "base_date": "2026-12-11"
  },
  "rate_hike|JPM|2020-10-05": {
   "signal": "rate_hike",
@@ -325658,6 +325702,17 @@
   "r1": -0.17,
   "x1": -0.5
  },
+ "rate_hike|JPM|2026-12-12": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "JPM",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-12",
+  "news_title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
+  "news_link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
+  "base_date": "2026-12-11"
+ },
  "rate_hike|KBANK|2020-10-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -334391,6 +334446,17 @@
   "r1": -0.79,
   "x1": -0.19
  },
+ "rate_hike|KBANK|2026-12-12": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "KBANK",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-12",
+  "news_title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
+  "news_link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
+  "base_date": "2026-12-11"
+ },
  "rate_hike|LH|2020-10-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -343123,6 +343189,17 @@
   "base_date": "2026-12-09",
   "r1": -0.54,
   "x1": 0.06
+ },
+ "rate_hike|LH|2026-12-12": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "LH",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-12",
+  "news_title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
+  "news_link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
+  "base_date": "2026-12-11"
  },
  "rate_hike|MSFT|2020-10-05": {
   "signal": "rate_hike",
@@ -351863,6 +351940,17 @@
   "r1": -0.12,
   "x1": -0.46
  },
+ "rate_hike|MSFT|2026-12-12": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "MSFT",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-12",
+  "news_title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
+  "news_link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
+  "base_date": "2026-12-11"
+ },
  "rate_hike|NVDA|2020-10-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -360602,6 +360690,17 @@
   "r1": 2.15,
   "x1": 1.82
  },
+ "rate_hike|NVDA|2026-12-12": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "NVDA",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-12",
+  "news_title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
+  "news_link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
+  "base_date": "2026-12-11"
+ },
  "rate_hike|SCB|2020-10-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -368221,6 +368320,17 @@
   "base_date": "2026-12-09",
   "r1": -0.65,
   "x1": -0.04
+ },
+ "rate_hike|SCB|2026-12-12": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "SCB",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-12",
+  "news_title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
+  "news_link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
+  "base_date": "2026-12-11"
  },
  "tariff|AAPL|2020-12-31": {
   "signal": "tariff",
@@ -382236,6 +382346,17 @@
   "r1": -0.45,
   "x1": -0.79
  },
+ "tariff|AAPL|2026-12-12": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "AAPL",
+  "market": "US",
+  "effect": "watch",
+  "date": "2026-12-12",
+  "news_title": "ฮุนไดจี้รัฐเร่งกระตุ้นดีมานด์ ปรับเกณฑ์โควตานำเข้าดูแลโรงงาน Tier 2",
+  "news_link": "https://www.prachachat.net/automotive/news-2109486",
+  "base_date": "2026-12-11"
+ },
  "tariff|CPF|2020-12-31": {
   "signal": "tariff",
   "signal_name": "ภาษีนำเข้า/สงครามการค้า",
@@ -396246,6 +396367,17 @@
   "r1": 0.0,
   "x1": 1.21,
   "base_date": "2026-12-09"
+ },
+ "tariff|CPF|2026-12-12": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "CPF",
+  "market": "SET",
+  "effect": "watch",
+  "date": "2026-12-12",
+  "news_title": "ฮุนไดจี้รัฐเร่งกระตุ้นดีมานด์ ปรับเกณฑ์โควตานำเข้าดูแลโรงงาน Tier 2",
+  "news_link": "https://www.prachachat.net/automotive/news-2109486",
+  "base_date": "2026-12-11"
  },
  "tariff|DELTA|2020-12-31": {
   "signal": "tariff",
@@ -410258,6 +410390,17 @@
   "x1": -2.49,
   "base_date": "2026-12-09"
  },
+ "tariff|DELTA|2026-12-12": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "DELTA",
+  "market": "SET",
+  "effect": "watch",
+  "date": "2026-12-12",
+  "news_title": "ฮุนไดจี้รัฐเร่งกระตุ้นดีมานด์ ปรับเกณฑ์โควตานำเข้าดูแลโรงงาน Tier 2",
+  "news_link": "https://www.prachachat.net/automotive/news-2109486",
+  "base_date": "2026-12-11"
+ },
  "tariff|HANA|2020-12-31": {
   "signal": "tariff",
   "signal_name": "ภาษีนำเข้า/สงครามการค้า",
@@ -424269,6 +424412,17 @@
   "x1": -7.22,
   "base_date": "2026-12-09"
  },
+ "tariff|HANA|2026-12-12": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "HANA",
+  "market": "SET",
+  "effect": "watch",
+  "date": "2026-12-12",
+  "news_title": "ฮุนไดจี้รัฐเร่งกระตุ้นดีมานด์ ปรับเกณฑ์โควตานำเข้าดูแลโรงงาน Tier 2",
+  "news_link": "https://www.prachachat.net/automotive/news-2109486",
+  "base_date": "2026-12-11"
+ },
  "tariff|KCE|2020-12-31": {
   "signal": "tariff",
   "signal_name": "ภาษีนำเข้า/สงครามการค้า",
@@ -438279,6 +438433,17 @@
   "r1": -8.04,
   "x1": -6.82,
   "base_date": "2026-12-09"
+ },
+ "tariff|KCE|2026-12-12": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "KCE",
+  "market": "SET",
+  "effect": "watch",
+  "date": "2026-12-12",
+  "news_title": "ฮุนไดจี้รัฐเร่งกระตุ้นดีมานด์ ปรับเกณฑ์โควตานำเข้าดูแลโรงงาน Tier 2",
+  "news_link": "https://www.prachachat.net/automotive/news-2109486",
+  "base_date": "2026-12-11"
  },
  "tariff|TSM|2020-12-31": {
   "signal": "tariff",
@@ -452294,6 +452459,17 @@
   "r1": 1.74,
   "x1": 1.41
  },
+ "tariff|TSM|2026-12-12": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "TSM",
+  "market": "US",
+  "effect": "watch",
+  "date": "2026-12-12",
+  "news_title": "ฮุนไดจี้รัฐเร่งกระตุ้นดีมานด์ ปรับเกณฑ์โควตานำเข้าดูแลโรงงาน Tier 2",
+  "news_link": "https://www.prachachat.net/automotive/news-2109486",
+  "base_date": "2026-12-11"
+ },
  "tariff|TU|2020-12-31": {
   "signal": "tariff",
   "signal_name": "ภาษีนำเข้า/สงครามการค้า",
@@ -466304,6 +466480,17 @@
   "r1": -0.69,
   "x1": 0.52,
   "base_date": "2026-12-09"
+ },
+ "tariff|TU|2026-12-12": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "TU",
+  "market": "SET",
+  "effect": "watch",
+  "date": "2026-12-12",
+  "news_title": "ฮุนไดจี้รัฐเร่งกระตุ้นดีมานด์ ปรับเกณฑ์โควตานำเข้าดูแลโรงงาน Tier 2",
+  "news_link": "https://www.prachachat.net/automotive/news-2109486",
+  "base_date": "2026-12-11"
  },
  "tech_rally|AMD|2021-02-25": {
   "signal": "tech_rally",
