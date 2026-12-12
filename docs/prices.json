@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T04:08:54Z",
+ "generated_at": "2026-12-12T14:32:48Z",
  "source": "Yahoo Finance",
  "errors": [],
  "prices": {
@@ -294,16 +294,16 @@
    "name": "ดอลลาร์/บาท"
   },
   {
-   "price": 3753.4,
-   "change_pct": 0.2,
+   "price": 3743.7,
+   "change_pct": -0.06,
    "currency": "USD",
    "asof": "2026-12-11T21:59:55Z",
    "key": "GOLD",
    "name": "ทองคำ"
   },
   {
-   "price": 76.95,
-   "change_pct": -6.06,
+   "price": 77.2,
+   "change_pct": -5.75,
    "currency": "USD",
    "asof": "2026-12-11T21:59:58Z",
    "key": "OIL",
