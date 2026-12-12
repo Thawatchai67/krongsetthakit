@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T14:32:50Z",
+ "generated_at": "2026-12-12T20:41:09Z",
  "since": "2020-10-02",
  "by_year": {
   "2020": {
@@ -40,8 +40,8 @@
  },
  "backfill": 26642,
  "overall": {
-  "total": 27228,
-  "news": 3288,
+  "total": 27252,
+  "news": 3291,
   "d1": {
    "evaluated": 21340,
    "hit_rate": 50.5,
@@ -254,8 +254,8 @@
    "name": "ภาษีนำเข้า/สงครามการค้า"
   },
   {
-   "total": 4900,
-   "news": 490,
+   "total": 4910,
+   "news": 491,
    "d1": {
     "evaluated": 4731,
     "hit_rate": 48.2,
@@ -275,8 +275,8 @@
    "name": "ขึ้นดอกเบี้ย"
   },
   {
-   "total": 4880,
-   "news": 488,
+   "total": 4890,
+   "news": 489,
    "d1": {
     "evaluated": 4880,
     "hit_rate": 53.4,
@@ -380,8 +380,8 @@
    "name": "บาทอ่อน"
   },
   {
-   "total": 8,
-   "news": 2,
+   "total": 12,
+   "news": 3,
    "d1": {
     "evaluated": 8,
     "hit_rate": 75.0,
