@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-12T20:40:33Z",
+  "generated_at": "2026-12-13T09:04:30Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -74,43 +74,6 @@
      "link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
      "source": "MarketWatch",
      "published": "2026-12-11T21:41:00Z"
-    }
-   ]
-  },
-  {
-   "id": "tariff",
-   "name": "ภาษีนำเข้า/สงครามการค้า",
-   "count": 2,
-   "impacts": [
-    {
-     "effect": "ต้องจับตา",
-     "sector": "ผู้ส่งออก/ห่วงโซ่อุปทานโลก",
-     "set": [
-      "DELTA",
-      "HANA",
-      "KCE",
-      "CPF",
-      "TU"
-     ],
-     "us": [
-      "AAPL",
-      "TSM"
-     ],
-     "why": "ภาษีและข้อจำกัดการค้ากระทบต้นทุนและความต้องการสินค้า"
-    }
-   ],
-   "evidence": [
-    {
-     "title": "ฮุนไดจี้รัฐเร่งกระตุ้นดีมานด์ ปรับเกณฑ์โควตานำเข้าดูแลโรงงาน Tier 2",
-     "link": "https://www.prachachat.net/automotive/news-2109486",
-     "source": "ประชาชาติธุรกิจ",
-     "published": "2026-12-12T01:29:00Z"
-    },
-    {
-     "title": "Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
-     "link": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
-     "source": "MarketWatch",
-     "published": "2026-12-10T23:32:00Z"
     }
    ]
   },
@@ -191,32 +154,47 @@
      "published": "2026-12-12T04:18:30Z"
     }
    ]
+  },
+  {
+   "id": "tariff",
+   "name": "ภาษีนำเข้า/สงครามการค้า",
+   "count": 1,
+   "impacts": [
+    {
+     "effect": "ต้องจับตา",
+     "sector": "ผู้ส่งออก/ห่วงโซ่อุปทานโลก",
+     "set": [
+      "DELTA",
+      "HANA",
+      "KCE",
+      "CPF",
+      "TU"
+     ],
+     "us": [
+      "AAPL",
+      "TSM"
+     ],
+     "why": "ภาษีและข้อจำกัดการค้ากระทบต้นทุนและความต้องการสินค้า"
+    }
+   ],
+   "evidence": [
+    {
+     "title": "ฮุนไดจี้รัฐเร่งกระตุ้นดีมานด์ ปรับเกณฑ์โควตานำเข้าดูแลโรงงาน Tier 2",
+     "link": "https://www.prachachat.net/automotive/news-2109486",
+     "source": "ประชาชาติธุรกิจ",
+     "published": "2026-12-12T01:29:00Z"
+    }
+   ]
   }
  ],
  "stories": [
   {
-   "id": "gold",
-   "name": "ราคาทองคำ",
-   "count": 46,
-   "new_24h": 3,
-   "latest": "2026-12-12T10:36:34Z",
-   "latest_title": "KBANK คาดกรอบเงินบาทสัปดาห์หน้า 33.60-34.30 จับตาทิศทางราคาทอง-เม็ดเงินต่างชาติ-ผลประชุม BoE-ECB-BOJ"
-  },
-  {
    "id": "oil-mideast",
    "name": "น้ำมันและตะวันออกกลาง",
-   "count": 52,
-   "new_24h": 2,
+   "count": 50,
+   "new_24h": 1,
    "latest": "2026-12-12T19:50:00Z",
    "latest_title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse."
-  },
-  {
-   "id": "thai-economy",
-   "name": "เศรษฐกิจไทย",
-   "count": 25,
-   "new_24h": 2,
-   "latest": "2026-12-12T10:14:09Z",
-   "latest_title": "ส.อ.ท. เร่ง Quick Big Wins ปี 70 ร่วมขับเคลื่อน Reinvent Thailand ผนึกกำลังรัฐ-เอกชน สร้างแต้มต่อเศรษฐกิจไทย"
   },
   {
    "id": "baht",
@@ -227,10 +205,26 @@
    "latest_title": "KBANK คาดกรอบเงินบาทสัปดาห์หน้า 33.60-34.30 จับตาทิศทางราคาทอง-เม็ดเงินต่างชาติ-ผลประชุม BoE-ECB-BOJ"
   },
   {
+   "id": "gold",
+   "name": "ราคาทองคำ",
+   "count": 46,
+   "new_24h": 1,
+   "latest": "2026-12-12T10:36:34Z",
+   "latest_title": "KBANK คาดกรอบเงินบาทสัปดาห์หน้า 33.60-34.30 จับตาทิศทางราคาทอง-เม็ดเงินต่างชาติ-ผลประชุม BoE-ECB-BOJ"
+  },
+  {
+   "id": "thai-economy",
+   "name": "เศรษฐกิจไทย",
+   "count": 25,
+   "new_24h": 1,
+   "latest": "2026-12-12T10:14:09Z",
+   "latest_title": "ส.อ.ท. เร่ง Quick Big Wins ปี 70 ร่วมขับเคลื่อน Reinvent Thailand ผนึกกำลังรัฐ-เอกชน สร้างแต้มต่อเศรษฐกิจไทย"
+  },
+  {
    "id": "trade-war",
    "name": "สงครามการค้า สหรัฐ-จีน",
-   "count": 24,
-   "new_24h": 1,
+   "count": 23,
+   "new_24h": 0,
    "latest": "2026-12-12T01:29:00Z",
    "latest_title": "ฮุนไดจี้รัฐเร่งกระตุ้นดีมานด์ ปรับเกณฑ์โควตานำเข้าดูแลโรงงาน Tier 2"
   },
@@ -238,7 +232,7 @@
    "id": "ai-chips",
    "name": "AI และชิป",
    "count": 68,
-   "new_24h": 1,
+   "new_24h": 0,
    "latest": "2026-12-11T22:27:00Z",
    "latest_title": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue."
   },
@@ -246,7 +240,7 @@
    "id": "fed",
    "name": "เฟดและดอกเบี้ยสหรัฐ",
    "count": 56,
-   "new_24h": 1,
+   "new_24h": 0,
    "latest": "2026-12-11T21:41:00Z",
    "latest_title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear"
   },
@@ -276,6 +270,102 @@
   }
  ],
  "items": [
+  {
+   "id": "de7b9da8d33d",
+   "title": "สมาคมธนาคารไทยหนุน 7 อุตสาหกรรม Reinvent Thailand ชง 21 นโยบาย Quick Big Win เข้า กรอ. 14 ธ.ค.",
+   "link": "https://www.infoquest.co.th/2026/692830",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-13T09:01:04Z",
+   "summary": "​นายผยง ศรีวณิช ประธานสมาคมธนาคารไทย เปิดเผยว่า สมาคมธนาคารไทยพร้อมสนับสนุน 7 อุตสาหกรรมเป้าหมายภายใต้แนวทาง Reinvent Thailand ให้เป็นเครื่องยนต์สำคัญในการสร้างการเติบโตทางเศรษฐกิจของประเทศในระยะถัดไป The post สมาคมธนาคารไทยหนุน 7 อุตสาหกร…",
+   "image": null,
+   "score": 5,
+   "categories": [
+    "bank_property"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "241f99c6b48c",
+   "title": "กลุ่มฮูตีเปิดปฏิบัติการทางทหาร 5 จุด ถล่มแหล่งพลังงาน-ท่าเรือ-ย่านการเงินซาอุฯ",
+   "link": "https://www.infoquest.co.th/2026/692822",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-13T08:06:46Z",
+   "summary": "กลุ่มฮูตีในเยเมนเปิดเผยในช่วงค่ำวันเสาร์ (12 ธ.ค.) ว่า ทางกลุ่มได้ดำเนินการปฏิบัติการทางทหาร 5 ครั้ง โดยมุ่งเป้าไปที่โครงสร้างพื้นฐานด้านพลังงาน ท่าเรือเจดดาห์ ย่านการเงิน และสถานที่ตั้งของกองกำลังพิท The post กลุ่มฮูตีเปิดปฏิบัติการทางทหา…",
+   "image": null,
+   "score": 4,
+   "categories": [
+    "oil_energy"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "8736acc000d6",
+   "title": "ทรัมป์เผย ปูตินเตรียมร่วมประชุมสุดยอดผู้นำ G20 ผ่านระบบ Zoom",
+   "link": "https://www.infoquest.co.th/2026/692813",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-13T06:43:10Z",
+   "summary": "ประธานาธิบดีโดนัลด์ ทรัมป์ ของสหรัฐฯ เปิดเผยเมื่อวันเสาร์ (12 ธ.ค.) ว่า ปธน.วลาดิเมียร์ ปูติน แห่งรัสเซีย จะเข้าร่วมการประชุมสุดยอดผู้นำกลุ่ม G20 ที่รัฐฟลอริดา ผ่านโปรแกรมซูม (Zoom) ในสัปดาห์หน้า The post ทรัมป์เผย ปูตินเตรียมร่วมประชุมสุด…",
+   "image": null,
+   "score": 4,
+   "categories": [
+    "trade_geo"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "0df602e7bd8e",
+   "title": "ท่องเที่ยวปลายปีได้แรงหนุนชุดไทย-ทรงวาด! สภาพัฒน์มองเศรษฐกิจปี 70 ยังไปต่อกรอบ 2.5% จับตาหนี้ธุรกิจเทค-ฟองสบู่ AI",
+   "link": "https://www.infoquest.co.th/2026/692814",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-13T06:39:40Z",
+   "summary": "นายดนุชา พิชยนันท์ เลขาธิการสภาพัฒนาการเศรษฐกิจและสังคมแห่งชาติ (สศช.) หรือสภาพัฒน์ กล่าวถึงแนวโน้มเศรษฐกิจไทยช่วงปลายปี 2569 ต่อเนื่องถึงปี 2570 ว่า ระยะนี้ยังต้องติดตามจำนวนนักท่องเที่ยวต่างชาติ The post ท่องเที่ยวปลายปีได้แรงหนุนชุดไทย-…",
+   "image": null,
+   "score": 7,
+   "categories": [
+    "economy",
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "3629c79350d7",
+   "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+   "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-12T22:45:00Z",
+   "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
+   "image": "https://images.mktw.net/im-75736016",
+   "score": 3,
+   "categories": [
+    "bank_property"
+   ],
+   "signals": [],
+   "stories": []
+  },
   {
    "id": "d2bd2e14ddf7",
    "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
@@ -1732,25 +1822,6 @@
    "stories": [
     "fed"
    ]
-  },
-  {
-   "id": "3629c79350d7",
-   "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-   "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-12-10T02:00:00Z",
-   "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
-   "image": "https://images.mktw.net/im-75736016",
-   "score": 3,
-   "categories": [
-    "bank_property"
-   ],
-   "signals": [],
-   "stories": []
   },
   {
    "id": "302fc979c565",
@@ -16536,93 +16607,6 @@
    ],
    "signals": [],
    "stories": []
-  },
-  {
-   "id": "0be8e59c9b4f",
-   "title": "ดาวโจนส์ดิ่งกว่า 300 จุด หุ้นโฮม ดีโปท์กดดันตลาด",
-   "link": "https://www.infoquest.co.th/2026/681352",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-17T15:04:02Z",
-   "summary": "ดัชนีดาวโจนส์ดิ่งลงกว่า 300 จุดในวันนี้ โดยได้รับผลกระทบจากการร่วงลงของหุ้นโฮม ดีโปท์ ณ เวลา 21.40 น.ตามเวลาไทย ดัชนีเฉลี่ยอุตสาหกรรมดาวโจนส์ [DJI.X] ลบ 336.54 จุด หรือ 0.65% สู่ระดับ 51,271.63 จุด The post ดาวโจนส์ดิ่งกว่า 300 จุด หุ้นโฮม…",
-   "image": null,
-   "score": 5,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "cef9b826fb96",
-   "title": "ราคาน้ำมันโลกดีดตัว ขานรับคาดการณ์สต็อกน้ำมันดิบสหรัฐลดลง",
-   "link": "https://www.infoquest.co.th/2026/681350",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-17T14:35:22Z",
-   "summary": "ราคาน้ำมันโลกดีดตัวขึ้นในวันนี้ โดยได้แรงหนุนจากการโจมตีเรือบรรทุกน้ำมันในช่องแคบฮอร์มุซที่ยังคงเกิดขึ้นอย่างต่อเนื่อง รวมทั้งการคาดการณ์เกี่ยวกับการลดลงของสต็อกน้ำมันดิบของสหรัฐ ณ เวลา 21.08 The post ราคาน้ำมันโลกดีดตัว ขานรับคาดการณ์สต็อ…",
-   "image": null,
-   "score": 9,
-   "categories": [
-    "oil_energy"
-   ],
-   "signals": [
-    "oil_up",
-    "oil_down"
-   ],
-   "stories": [
-    "oil-mideast"
-   ]
-  },
-  {
-   "id": "bc0068b74909",
-   "title": "‘ทรัมป์’ ลงนามแถลงการณ์ร่วมข้อตกลงภาษีสหรัฐ-ไทย",
-   "link": "https://www.prachachat.net/world/news-2098328",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-17T14:11:15Z",
-   "summary": "‘ทรัมป์’ และ ‘อนุทิน’ ลงนามแถลงการณ์ร่วมยืนยันเงื่อนไขข้อตกลงทางการค้าที่จะเกิดขึ้นในอนาคตในกรุงมะนิลา ทรัมป์กล่าวว่าประเทศไทยตกลงที่จะยกเลิกภาษีศุลกากรทั้งหมดสำหรับสินค้าส่งออกของสหรัฐรวมถึงขจัดอุปสรรคทางการค้าที่มิใช่ภาษีในส … อ่านข่าวต้…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/AP26321480612482-scaled.jpg",
-   "score": 8,
-   "categories": [
-    "trade_geo"
-   ],
-   "signals": [
-    "tariff"
-   ],
-   "stories": [
-    "trade-war"
-   ]
-  },
-  {
-   "id": "1f3e66d88bfe",
-   "title": "ทรัมป์เตือนอิหร่านถูกจัดหนักแน่ หากคิดโจมตีสหรัฐ",
-   "link": "https://www.infoquest.co.th/2026/681348",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-17T14:04:37Z",
-   "summary": "ประธานาธิบดีโดนัลด์ ทรัมป์ ผู้นำสหรัฐ ได้เดินทางถึงกรุงมะนิลา ประเทศฟิลิปปินส์แล้ว ซึ่งเป็นจุดหมายแรกของการเดินทางเยือนเอเชีย และได้ตอบคำถามจากสื่อมวลชนเกี่ยวกับประเด็นอิหร่านไปจนถึงกรณีธนาคารดอยช์แบง The post ทรัมป์เตือนอิหร่านถูกจัดหนักแ…",
-   "image": null,
-   "score": 5,
-   "categories": [
-    "trade_geo"
-   ],
-   "signals": [],
-   "stories": [
-    "oil-mideast"
-   ]
   }
  ]
 }
