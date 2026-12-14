@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-13T09:04:30Z",
+  "generated_at": "2026-12-14T00:49:40Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -23,7 +23,7 @@
   {
    "id": "rate_hike",
    "name": "ขึ้นดอกเบี้ย",
-   "count": 2,
+   "count": 1,
    "impacts": [
     {
      "effect": "ได้ประโยชน์",
@@ -68,12 +68,6 @@
      "link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
      "source": "MarketWatch",
      "published": "2026-12-12T19:50:00Z"
-    },
-    {
-     "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
-     "link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
-     "source": "MarketWatch",
-     "published": "2026-12-11T21:41:00Z"
     }
    ]
   },
@@ -189,10 +183,26 @@
  ],
  "stories": [
   {
+   "id": "fed",
+   "name": "เฟดและดอกเบี้ยสหรัฐ",
+   "count": 56,
+   "new_24h": 1,
+   "latest": "2026-12-13T23:15:12Z",
+   "latest_title": "ภาวะตลาดทองแดงนิวยอร์ก: ทองแดงปิดลบ 1.6% กังวลทิศทาง AI หวั่นเฟดขึ้นดบ.กระทบดีมานด์"
+  },
+  {
+   "id": "ai-chips",
+   "name": "AI และชิป",
+   "count": 68,
+   "new_24h": 1,
+   "latest": "2026-12-13T15:00:00Z",
+   "latest_title": "Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next big test is this week."
+  },
+  {
    "id": "oil-mideast",
    "name": "น้ำมันและตะวันออกกลาง",
    "count": 50,
-   "new_24h": 1,
+   "new_24h": 0,
    "latest": "2026-12-12T19:50:00Z",
    "latest_title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse."
   },
@@ -200,15 +210,15 @@
    "id": "baht",
    "name": "ทิศทางเงินบาท",
    "count": 20,
-   "new_24h": 1,
+   "new_24h": 0,
    "latest": "2026-12-12T10:36:34Z",
    "latest_title": "KBANK คาดกรอบเงินบาทสัปดาห์หน้า 33.60-34.30 จับตาทิศทางราคาทอง-เม็ดเงินต่างชาติ-ผลประชุม BoE-ECB-BOJ"
   },
   {
    "id": "gold",
    "name": "ราคาทองคำ",
-   "count": 46,
-   "new_24h": 1,
+   "count": 45,
+   "new_24h": 0,
    "latest": "2026-12-12T10:36:34Z",
    "latest_title": "KBANK คาดกรอบเงินบาทสัปดาห์หน้า 33.60-34.30 จับตาทิศทางราคาทอง-เม็ดเงินต่างชาติ-ผลประชุม BoE-ECB-BOJ"
   },
@@ -216,7 +226,7 @@
    "id": "thai-economy",
    "name": "เศรษฐกิจไทย",
    "count": 25,
-   "new_24h": 1,
+   "new_24h": 0,
    "latest": "2026-12-12T10:14:09Z",
    "latest_title": "ส.อ.ท. เร่ง Quick Big Wins ปี 70 ร่วมขับเคลื่อน Reinvent Thailand ผนึกกำลังรัฐ-เอกชน สร้างแต้มต่อเศรษฐกิจไทย"
   },
@@ -227,22 +237,6 @@
    "new_24h": 0,
    "latest": "2026-12-12T01:29:00Z",
    "latest_title": "ฮุนไดจี้รัฐเร่งกระตุ้นดีมานด์ ปรับเกณฑ์โควตานำเข้าดูแลโรงงาน Tier 2"
-  },
-  {
-   "id": "ai-chips",
-   "name": "AI และชิป",
-   "count": 68,
-   "new_24h": 0,
-   "latest": "2026-12-11T22:27:00Z",
-   "latest_title": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue."
-  },
-  {
-   "id": "fed",
-   "name": "เฟดและดอกเบี้ยสหรัฐ",
-   "count": 56,
-   "new_24h": 0,
-   "latest": "2026-12-11T21:41:00Z",
-   "latest_title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear"
   },
   {
    "id": "thai-market",
@@ -270,6 +264,167 @@
   }
  ],
  "items": [
+  {
+   "id": "7c8c55f1d2e0",
+   "title": "ภาวะตลาดหุ้นโตเกียว: นิกเกอิเปิดบวก 554.29 จุด ขานรับหุ้นกลุ่มเทคโนโลยีฟื้นตัว",
+   "link": "https://www.infoquest.co.th/2026/692853",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-14T00:40:51Z",
+   "summary": "ดัชนีนิกเกอิตลาดหุ้นโตเกียวเปิดบวกในวันนี้ (14 ธ.ค.) โดยได้แรงหนุนจากการฟื้นตัวของหุ้นกลุ่มเทคโนโลยี หลังจากที่หุ้นกลุ่มดังกล่าวร่วงลงอย่างหนักเมื่อวันศุกร์ (11 ธ.ค.) นอกจากนี้ การที่หุ้นกลุ่มเทคโนโลย The post ภาวะตลาดหุ้นโตเกียว: นิกเกอิเ…",
+   "image": null,
+   "score": 6,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "0cddf014915b",
+   "title": "รายงานการซื้อขายหุ้นผ่าน NVDR ประจำวันที่ 11 ธ.ค. 2569",
+   "link": "https://www.infoquest.co.th/2026/692874",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-14T00:40:41Z",
+   "summary": "สรุปภาพรวมการซื้อขายหุ้นผ่าน NVDR ประจำวันที่ 11 ธันวาคม 2569 พบว่ามีมูลค่าการขายสุทธิรวมทั้งหมด (SET+MAI) จำนวน 640.27 ล้านบาท โดยหุ้นที่มีมูลค่าซื้อขายสูงสุด 100 อันดับแรก ได้แก่ ชื่อหุ้น The post รายงานการซื้อขายหุ้นผ่าน NVDR ประจำวันที…",
+   "image": null,
+   "score": 5,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "8b06980477c5",
+   "title": "ทรัมป์จ่อลงนามข้อตกลงการค้ากับเวียดนาม-พบปะ “สี จิ้นผิง” ในการประชุม G20 ที่ไมอามี",
+   "link": "https://www.infoquest.co.th/2026/692851",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-13T23:53:24Z",
+   "summary": "ทำเนียบขาวเปิดเผยว่า ประธานาธิบดีโดนัลด์ ทรัมป์ ผู้นำสหรัฐฯ มีแนวโน้มที่จะลงนามในข้อตกลงการค้ากับเวียดนาม และพบปะกับบรรดาผู้นำโลก ซึ่งรวมถึงประธานาธิบดีสี จิ้นผิง ผู้นำจีน ในระหว่างการประชุมสุดยอดผู้น The post ทรัมป์จ่อลงนามข้อตกลงการค้ากั…",
+   "image": null,
+   "score": 6,
+   "categories": [
+    "trade_geo"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "d9fc3f3fe42d",
+   "title": "ภาวะตลาดทองแดงนิวยอร์ก: ทองแดงปิดลบ 1.6% กังวลทิศทาง AI หวั่นเฟดขึ้นดบ.กระทบดีมานด์",
+   "link": "https://www.infoquest.co.th/2026/692843",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-13T23:15:12Z",
+   "summary": "สัญญาทองแดงตลาดนิวยอร์กปิดลบในวันศุกร์ (11 ธ.ค.) เนื่องจากแรงเทขายเป็นวงกว้างของหุ้นกลุ่มเทคโนโลยีได้บั่นทอนความเชื่อมั่นของนักลงทุน และกระตุ้นให้เกิดการเทขายสินทรัพย์เสี่ยง ทั้งนี้ สัญญาทองแดงตลาด The post ภาวะตลาดทองแดงนิวยอร์ก: ทองแดงปิ…",
+   "image": null,
+   "score": 7,
+   "categories": [
+    "monetary",
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": [
+    "fed"
+   ]
+  },
+  {
+   "id": "3629c79350d7",
+   "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+   "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-13T17:00:00Z",
+   "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
+   "image": "https://images.mktw.net/im-75736016",
+   "score": 3,
+   "categories": [
+    "bank_property"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "9d6963ef2fa2",
+   "title": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
+   "link": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-13T15:56:00Z",
+   "summary": "Why are Federal Reserve officials suddenly talking and acting so aggressively after more than a year of stubbornly high U.S. inflation? In two words, spillover effects.",
+   "image": "https://images.mktw.net/im-86144657",
+   "score": 7,
+   "categories": [
+    "inflation",
+    "monetary"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "c003d38f0ebd",
+   "title": "Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next big test is this week.",
+   "link": "https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-13T15:00:00Z",
+   "summary": "Micron reports quarterly results on Thursday amid an ongoing memory-chip supply crunch.",
+   "image": "https://images.mktw.net/im-68787435",
+   "score": 11,
+   "categories": [
+    "earnings",
+    "tech_ai",
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": [
+    "ai-chips"
+   ]
+  },
+  {
+   "id": "f76bbfa3b29e",
+   "title": "Markets fear tighter Fed policy will choke economic growth. These gauges show it’s already happening.",
+   "link": "https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-13T14:00:00Z",
+   "summary": "Financial markets are flashing several warning signs about the U.S. economy’s resilience.",
+   "image": "https://images.mktw.net/im-41533031",
+   "score": 7,
+   "categories": [
+    "economy",
+    "monetary"
+   ],
+   "signals": [],
+   "stories": []
+  },
   {
    "id": "de7b9da8d33d",
    "title": "สมาคมธนาคารไทยหนุน 7 อุตสาหกรรม Reinvent Thailand ชง 21 นโยบาย Quick Big Win เข้า กรอ. 14 ธ.ค.",
@@ -343,25 +498,6 @@
    "categories": [
     "economy",
     "tech_ai"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "3629c79350d7",
-   "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-   "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-12-12T22:45:00Z",
-   "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
-   "image": "https://images.mktw.net/im-75736016",
-   "score": 3,
-   "categories": [
-    "bank_property"
    ],
    "signals": [],
    "stories": []
@@ -16465,145 +16601,6 @@
    "score": 4,
    "categories": [
     "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "ee2fec7f7b80",
-   "title": "These charts show investor fears run even deeper than the stock market’s decline suggests",
-   "link": "https://www.marketwatch.com/story/these-charts-show-investor-fears-run-even-deeper-than-the-stock-markets-decline-suggests-924e2647?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-17T19:22:00Z",
-   "summary": "The yen’s recent strengthening, particularly against the Australian dollar, suggests investors are unwinding risky bets.",
-   "image": "https://images.mktw.net/im-35307319",
-   "score": 3,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "86355c6274af",
-   "title": "“เจนเซน หวง” ประกาศพร้อมกลับมาเป็นซีอีโอ Nvidia!",
-   "link": "https://www.infoquest.co.th/2026/681367",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-17T18:23:09Z",
-   "summary": "เมื่อสัปดาห์ที่ผ่านมา เจนเซน หวง ได้ประกาศลาออกจากตำแหน่งประธานเจ้าหน้าที่บริหาร (ซีอีโอ) ของบริษัท Nvidia หลังจากดำรงตำแหน่งดังกล่าวมาเป็นเวลา 33 ปี การลาออกครั้งนี้เกิดขึ้นเพียงไม่กี่วันหลังจาก หวง The post “เจนเซน หวง” ประกาศพร้อมกลับมา…",
-   "image": null,
-   "score": 4,
-   "categories": [
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": [
-    "ai-chips"
-   ]
-  },
-  {
-   "id": "0a07b4fde71a",
-   "title": "‘ปลอดประสพ’ ชง 9 ข้อแก้พิษโลหะหนักแม่น้ำสาย-รวก จี้รัฐงัดมาตรการค้าบีบจีน-ประกาศเขตมลภาวะร้ายแรง",
-   "link": "https://www.prachachat.net/politics/news-2098374",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-17T16:51:11Z",
-   "summary": "อดีตรองนายกฯ ปลอดประสพ เตือนวิกฤตสารปนเปื้อนโลหะหนักในแม่น้ำสายและแม่น้ำรวก จ.เชียงราย รุนแรงกว่ากรณีห้วยคลิตี้นับสิบเท่า ค้านแนวคิดสร้างฝายดักตะกอนเหตุไม่ได้ผลทางวิศวกรรม พร้อมเสนอ 9 มาตรการเร่งด่วน แนะรัฐประกาศเป็นพื้นที่ประสบมลภาวะร้ายแ…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/916578795_1798830491413029_2767640762647878827_n-1.jpg",
-   "score": 3,
-   "categories": [
-    "trade_geo"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "6c9bd70d3956",
-   "title": "สหรัฐเผยราคานำเข้าพุ่งเกินคาดในเดือนต.ค.",
-   "link": "https://www.infoquest.co.th/2026/681360",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-17T16:28:07Z",
-   "summary": "กระทรวงแรงงานสหรัฐเปิดเผยว่า ราคานำเข้าพุ่งขึ้น 1.1% ในเดือนต.ค. เมื่อเทียบรายเดือน ขณะที่นักวิเคราะห์คาดว่าเพิ่มขึ้น 0.7% หลังจากเพิ่มขึ้น 1.1% ในเดือนก.ย. นอกจากนี้ กระทรวงแรงงานสหรัฐเปิดเผยว่า The post สหรัฐเผยราคานำเข้าพุ่งเกินคาดในเดื…",
-   "image": null,
-   "score": 4,
-   "categories": [
-    "economy"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "eb2bc74c7506",
-   "title": "สหรัฐเผยดัชนีความเชื่อมั่นผู้สร้างบ้านต่ำกว่าคาดในเดือนพ.ย.",
-   "link": "https://www.infoquest.co.th/2026/681358",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-17T16:10:22Z",
-   "summary": "สมาคมผู้สร้างบ้านแห่งชาติ (NAHB) ของสหรัฐเปิดเผยว่า ดัชนีความเชื่อมั่นผู้สร้างบ้านร่วงลง 4 จุด สู่ระดับ 25 ในเดือนพ.ย. ซึ่งเป็นระดับต่ำสุดในรอบ 14 ปี หรือต่ำสุดนับตั้งแต่เดือนเม.ย.2555 The post สหรัฐเผยดัชนีความเชื่อมั่นผู้สร้างบ้านต่ำกว่า…",
-   "image": null,
-   "score": 4,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "68c4fa53cd3c",
-   "title": "ราคาทองปรับตัวแคบ นลท.จับตารายงานประชุมเฟด",
-   "link": "https://www.infoquest.co.th/2026/681356",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-17T15:50:31Z",
-   "summary": "ราคาทองปรับตัวแคบในวันนี้ โดยถูกกดดันจากการแข็งค่าของดอลลาร์ และการคาดการณ์เกี่ยวกับการปรับขึ้นอัตราดอกเบี้ยของธนาคารกลางสหรัฐ (เฟด) ในเดือนธ.ค. ณ เวลา 22.33 น.ตามเวลาไทย ราคาทองสปอต [GOLD.X] บวก The post ราคาทองปรับตัวแคบ นลท.จับตารายงานป…",
-   "image": null,
-   "score": 11,
-   "categories": [
-    "monetary",
-    "gold"
-   ],
-   "signals": [],
-   "stories": [
-    "fed",
-    "gold"
-   ]
-  },
-  {
-   "id": "b8639cab678a",
-   "title": "สหรัฐเผยยอดค้าปลีก +0.2% เดือนต.ค. สอดคล้องคาดการณ์",
-   "link": "https://www.infoquest.co.th/2026/681354",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-17T15:32:36Z",
-   "summary": "กระทรวงพาณิชย์สหรัฐเปิดเผยว่า ยอดค้าปลีกเพิ่มขึ้น 0.2% ในเดือนต.ค. เมื่อเทียบรายเดือน สอดคล้องตัวเลขคาดการณ์ของนักวิเคราะห์ หลังจากเพิ่มขึ้น 0.8% ในเดือนก.ย. เมื่อเทียบรายปี ยอดค้าปลีกเพิ่มขึ้น 6.82% The post สหรัฐเผยยอดค้าปลีก +0.2% เดือน…",
-   "image": null,
-   "score": 4,
-   "categories": [
-    "economy"
    ],
    "signals": [],
    "stories": []
