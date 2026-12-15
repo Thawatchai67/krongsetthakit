@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T12:38:08Z",
+ "generated_at": "2026-12-15T18:53:46Z",
  "since": "2020-10-02",
  "by_year": {
   "2020": {
@@ -33,7 +33,7 @@
    "avg_edge": -0.1
   },
   "2026": {
-   "evaluated": 3050,
+   "evaluated": 3053,
    "hit_rate": 52.1,
    "avg_edge": 0.28
   }
@@ -48,12 +48,12 @@
    "avg_edge": 0.12
   },
   "d5": {
-   "evaluated": 21291,
+   "evaluated": 21294,
    "hit_rate": 50.1,
    "avg_edge": 0.08
   },
   "d20": {
-   "evaluated": 20907,
+   "evaluated": 20917,
    "hit_rate": 49.0,
    "avg_edge": 0.02
   }
@@ -70,9 +70,9 @@
    "avg_edge": 0.13
   },
   "AMD": {
-   "evaluated": 173,
-   "hit_rate": 54.9,
-   "avg_edge": 0.88
+   "evaluated": 174,
+   "hit_rate": 55.2,
+   "avg_edge": 0.9
   },
   "AURA": {
    "evaluated": 256,
@@ -165,8 +165,8 @@
    "avg_edge": -0.43
   },
   "NVDA": {
-   "evaluated": 1009,
-   "hit_rate": 49.5,
+   "evaluated": 1010,
+   "hit_rate": 49.4,
    "avg_edge": -0.02
   },
   "PTT": {
@@ -190,9 +190,9 @@
    "avg_edge": 0.18
   },
   "TSM": {
-   "evaluated": 173,
-   "hit_rate": 52.0,
-   "avg_edge": 0.49
+   "evaluated": 174,
+   "hit_rate": 51.7,
+   "avg_edge": 0.48
   },
   "TU": {
    "evaluated": 6,
@@ -225,9 +225,9 @@
     "avg_edge": 0.3
    },
    "d20": {
-    "evaluated": 5870,
+    "evaluated": 5875,
     "hit_rate": 52.1,
-    "avg_edge": 0.71
+    "avg_edge": 0.7
    },
    "id": "oil_up",
    "name": "น้ำมันขึ้น"
@@ -288,8 +288,8 @@
     "avg_edge": 0.16
    },
    "d20": {
-    "evaluated": 4810,
-    "hit_rate": 49.8,
+    "evaluated": 4815,
+    "hit_rate": 49.9,
     "avg_edge": -0.37
    },
    "id": "oil_down",
@@ -346,7 +346,7 @@
     "avg_edge": 0.29
    },
    "d5": {
-    "evaluated": 1038,
+    "evaluated": 1041,
     "hit_rate": 51.4,
     "avg_edge": 0.68
    },
