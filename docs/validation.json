@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T19:13:11Z",
+ "generated_at": "2026-12-15T12:38:10Z",
  "horizon_days": 5,
  "min_events": 30,
  "rules": [
@@ -46,12 +46,12 @@
    "status": "confirmed",
    "events": 404,
    "since": "2016-11-29",
-   "hit_after": 58.2,
-   "edge_after": 0.5,
-   "hit_week": 66.3,
+   "hit_after": 58.4,
+   "edge_after": 0.51,
+   "hit_week": 66.6,
    "ci": [
-    54.1,
-    62.1
+    54.3,
+    62.4
    ]
   },
   {
@@ -63,12 +63,12 @@
    "status": "unclear",
    "events": 404,
    "since": "2016-11-29",
-   "hit_after": 51.5,
-   "edge_after": 0.12,
+   "hit_after": 51.7,
+   "edge_after": 0.13,
    "hit_week": 53.2,
    "ci": [
-    47.4,
-    55.6
+    47.6,
+    55.8
    ]
   },
   {
@@ -183,7 +183,7 @@
    "events": 172,
    "since": "2017-03-15",
    "hit_after": 67.4,
-   "edge_after": 1.42,
+   "edge_after": 1.41,
    "hit_week": 70.9,
    "ci": [
     61.3,
