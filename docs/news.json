@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-16T06:30:43Z",
+  "generated_at": "2026-12-16T17:54:51Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -20,6 +20,63 @@
   "total_kept": 800
  },
  "signals": [
+  {
+   "id": "rate_hike",
+   "name": "ขึ้นดอกเบี้ย",
+   "count": 2,
+   "impacts": [
+    {
+     "effect": "ได้ประโยชน์",
+     "sector": "ธนาคาร",
+     "set": [
+      "KBANK",
+      "SCB",
+      "BBL"
+     ],
+     "us": [
+      "JPM",
+      "BAC"
+     ],
+     "why": "ส่วนต่างดอกเบี้ย (NIM) มักกว้างขึ้น"
+    },
+    {
+     "effect": "ถูกกดดัน",
+     "sector": "อสังหาริมทรัพย์",
+     "set": [
+      "LH",
+      "CPN"
+     ],
+     "us": [],
+     "why": "ต้นทุนการเงินสูงขึ้น"
+    },
+    {
+     "effect": "ถูกกดดัน",
+     "sector": "หุ้นเติบโต/เทคโนโลยี",
+     "set": [
+      "DELTA"
+     ],
+     "us": [
+      "NVDA",
+      "MSFT"
+     ],
+     "why": "อัตราคิดลดสูงขึ้นกดมูลค่าหุ้นเติบโต"
+    }
+   ],
+   "evidence": [
+    {
+     "title": "Fed rate hikes may not quickly bring down inflation — and could damage the economy instead",
+     "link": "https://www.marketwatch.com/story/fed-rate-hikes-may-not-quickly-bring-down-inflation-and-could-damage-the-economy-instead-6c5a892a?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published": "2026-12-16T16:42:00Z"
+    },
+    {
+     "title": "อังกฤษเผยเงินเฟ้อพ.ย. เพิ่มขึ้น 3.6% ทรงตัวจากเดือนต.ค. คาด BoE ขึ้นดอกเบี้ยพรุ่งนี้",
+     "link": "https://www.infoquest.co.th/2026/694339",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-16T16:26:24Z"
+    }
+   ]
+  },
   {
    "id": "oil_up",
    "name": "น้ำมันขึ้น",
@@ -56,16 +113,89 @@
    ],
    "evidence": [
     {
+     "title": "ราคาน้ำมันโลกพุ่งกว่า 2% รับเหตุโจมตีเรือบรรทุกน้ำมันในตะวันออกกลาง",
+     "link": "https://www.infoquest.co.th/2026/694329",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-16T14:19:27Z"
+    },
+    {
      "title": "ญี่ปุ่นขาดดุลการค้า 7.5 พันล้านดอลลาร์ในพ.ย. เหตุราคาน้ำมันพุ่งจากวิกฤตตะวันออกกลาง",
      "link": "https://www.infoquest.co.th/2026/694242",
      "source": "อินโฟเควสท์",
      "published": "2026-12-16T02:10:16Z"
+    }
+   ]
+  },
+  {
+   "id": "tech_rally",
+   "name": "หุ้นเทคโนโลยี/ชิปพุ่ง",
+   "count": 1,
+   "impacts": [
+    {
+     "effect": "ได้ประโยชน์",
+     "sector": "ชิป/อิเล็กทรอนิกส์",
+     "set": [
+      "DELTA",
+      "HANA",
+      "KCE"
+     ],
+     "us": [
+      "NVDA",
+      "TSM",
+      "AMD"
+     ],
+     "why": "ความต้องการชิปและอุปกรณ์อิเล็กทรอนิกส์ที่เกี่ยวข้องดี"
+    }
+   ],
+   "evidence": [
+    {
+     "title": "ดาวโจนส์เปิดบวก 54 จุด รับหุ้นชิปฟื้นตัว นำโดย Micron พุ่งรับดีล Apple",
+     "link": "https://www.infoquest.co.th/2026/694333",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-16T14:59:51Z"
+    }
+   ]
+  },
+  {
+   "id": "oil_down",
+   "name": "น้ำมันลง",
+   "count": 1,
+   "impacts": [
+    {
+     "effect": "ถูกกดดัน",
+     "sector": "พลังงาน/ปิโตรเลียม",
+     "set": [
+      "PTT",
+      "PTTEP",
+      "TOP",
+      "BCP"
+     ],
+     "us": [
+      "XOM",
+      "CVX",
+      "COP"
+     ],
+     "why": "ราคาน้ำมันต่ำลงกดรายได้ผู้ผลิต"
     },
     {
-     "title": "ราคาน้ำมันโลกดีดตัวจากระดับต่ำสุด 4 เดือน กังวลอิหร่านโจมตีเรือบรรทุกน้ำมัน",
-     "link": "https://www.infoquest.co.th/2026/693472",
+     "effect": "ได้ประโยชน์",
+     "sector": "สายการบิน/ขนส่ง",
+     "set": [
+      "AAV"
+     ],
+     "us": [
+      "DAL",
+      "UAL"
+     ],
+     "why": "ต้นทุนน้ำมันเครื่องบินลดลง"
+    }
+   ],
+   "evidence": [
+    {
+     "title": "ราคาน้ำมันโลกพุ่งกว่า 2% รับเหตุโจมตีเรือบรรทุกน้ำมันในตะวันออกกลาง",
+     "link": "https://www.infoquest.co.th/2026/694329",
      "source": "อินโฟเควสท์",
-     "published": "2026-12-14T14:41:54Z"
+     "published": "2026-12-16T14:19:27Z"
     }
    ]
   }
@@ -74,40 +204,40 @@
   {
    "id": "ai-chips",
    "name": "AI และชิป",
-   "count": 65,
-   "new_24h": 3,
-   "latest": "2026-12-16T01:35:00Z",
-   "latest_title": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’"
-  },
-  {
-   "id": "fed",
-   "name": "เฟดและดอกเบี้ยสหรัฐ",
-   "count": 53,
-   "new_24h": 2,
-   "latest": "2026-12-15T12:30:00Z",
-   "latest_title": "Gold and bitcoin buckled in 2026 as bond yields rose. Here is how the ‘store of value’ debate is shifting."
+   "count": 66,
+   "new_24h": 4,
+   "latest": "2026-12-16T17:16:00Z",
+   "latest_title": "Nvidia’s stock edges higher, but the company’s challenges are mounting"
   },
   {
    "id": "oil-mideast",
    "name": "น้ำมันและตะวันออกกลาง",
-   "count": 53,
-   "new_24h": 1,
-   "latest": "2026-12-16T02:10:16Z",
-   "latest_title": "ญี่ปุ่นขาดดุลการค้า 7.5 พันล้านดอลลาร์ในพ.ย. เหตุราคาน้ำมันพุ่งจากวิกฤตตะวันออกกลาง"
+   "count": 52,
+   "new_24h": 2,
+   "latest": "2026-12-16T14:19:27Z",
+   "latest_title": "ราคาน้ำมันโลกพุ่งกว่า 2% รับเหตุโจมตีเรือบรรทุกน้ำมันในตะวันออกกลาง"
+  },
+  {
+   "id": "fed",
+   "name": "เฟดและดอกเบี้ยสหรัฐ",
+   "count": 52,
+   "new_24h": 0,
+   "latest": "2026-12-15T12:30:00Z",
+   "latest_title": "Gold and bitcoin buckled in 2026 as bond yields rose. Here is how the ‘store of value’ debate is shifting."
   },
   {
    "id": "thai-market",
    "name": "ตลาดหุ้นไทย",
    "count": 44,
-   "new_24h": 1,
+   "new_24h": 0,
    "latest": "2026-12-15T10:41:33Z",
    "latest_title": "ตลท.เคาะหุ้นเข้าใหม่ SET50 ครึ่งปีแรก CBG-CENTEL-KCE-SPRC-IRPC"
   },
   {
    "id": "thai-economy",
    "name": "เศรษฐกิจไทย",
-   "count": 26,
-   "new_24h": 1,
+   "count": 25,
+   "new_24h": 0,
    "latest": "2026-12-15T10:41:22Z",
    "latest_title": "ครม. เคาะกรอบนำเข้าสินค้าเกษตร 4 รายการ ปี 69-71 คุมโควตา-ภาษี-ช่วงเวลานำเข้า ควบคู่ดูแลเกษตรกรไทย"
   },
@@ -115,7 +245,7 @@
    "id": "baht",
    "name": "ทิศทางเงินบาท",
    "count": 20,
-   "new_24h": 1,
+   "new_24h": 0,
    "latest": "2026-12-15T10:35:38Z",
    "latest_title": "ภาวะตลาดเงินบาท : ปิด 33.99 แข็งค่าจากช่วงเช้ารับราคาทองหนุน จับตาตัวเลขศก.สหรัฐคืนนี้"
   },
@@ -123,7 +253,7 @@
    "id": "gold",
    "name": "ราคาทองคำ",
    "count": 45,
-   "new_24h": 1,
+   "new_24h": 0,
    "latest": "2026-12-15T10:35:38Z",
    "latest_title": "ภาวะตลาดเงินบาท : ปิด 33.99 แข็งค่าจากช่วงเช้ารับราคาทองหนุน จับตาตัวเลขศก.สหรัฐคืนนี้"
   },
@@ -153,6 +283,314 @@
   }
  ],
  "items": [
+  {
+   "id": "65b3a19ad798",
+   "title": "4 รัฐสหรัฐฯ ฟ้องยักษ์ใหญ่ AI มะกัน-จีน จี้ระงับพัฒนาโมเดลเสี่ยงสูง-ตั้งผู้ตรวจสอบอิสระ",
+   "link": "https://www.infoquest.co.th/2026/694347",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-16T17:52:24Z",
+   "summary": "อัยการสูงสุดจากทั้งสองพรรคการเมืองใน 4 รัฐของสหรัฐอเมริกา ได้แก่ เคนทักกี, นิวเม็กซิโก, นิวแฮมป์เชอร์ และโรดไอแลนด์ ยื่นฟ้องบริษัทปัญญาประดิษฐ์ (AI) ยักษ์ใหญ่ของสหรัฐฯ และจีน ต่อศาลรัฐบาลกลางในรัฐโรดไ The post 4 รัฐสหรัฐฯ ฟ้องยักษ์ใหญ่ AI…",
+   "image": null,
+   "score": 5,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "c1ec1907178e",
+   "title": "Software stocks could stage a comeback next year — and these 6 were just named top picks",
+   "link": "https://www.marketwatch.com/story/software-stocks-could-stage-a-comeback-next-year-and-these-6-were-just-named-top-picks-6aa632b5?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-16T17:35:00Z",
+   "summary": "Oracle, Snowflake and Twilio are among the software companies that don’t get enough credit from investors, according to Mizuho analysts.",
+   "image": "https://images.mktw.net/im-04949274",
+   "score": 3,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "265060fa541b",
+   "title": "รัสเซีย-ยูเครนแลกเปลี่ยนเชลยศึกครบฝ่ายละ 1,002 ราย จ่อแลกเพิ่มอีกฝ่ายละ 700 รายสิ้นปีนี้",
+   "link": "https://www.infoquest.co.th/2026/694345",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-16T17:23:32Z",
+   "summary": "กระทรวงกลาโหมรัสเซียเปิดเผยเมื่อวานนี้ (16 ธ.ค.) ว่า รัสเซียและยูเครนแลกเปลี่ยนเชลยศึกเพิ่มอีกฝ่ายละ 502 ราย ทำให้การแลกเปลี่ยนเชลยศึกตลอด 2 วันเสร็จสิ้นลง รวมยอดฝ่ายละ 1,002 ราย สำนักข่าวซินหัวรายงาน The post รัสเซีย-ยูเครนแลกเปลี่ยนเชลยศ…",
+   "image": null,
+   "score": 4,
+   "categories": [
+    "trade_geo"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "4b5bd53c9e57",
+   "title": "Nvidia’s stock edges higher, but the company’s challenges are mounting",
+   "link": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-16T17:16:00Z",
+   "summary": "Reports of a new investigation by the New York attorney general and of additional extramarital relationships involving Jensen Huang add to an “already heavy” backdrop for Nvidia investors.",
+   "image": "https://images.mktw.net/im-63949548",
+   "score": 4,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": [
+    "ai-chips"
+   ]
+  },
+  {
+   "id": "f540864a6713",
+   "title": "อียู-อินเดีย ลงนามข้อตกลงการค้าเสรี ยกเลิก-ลดภาษีสินค้านำเข้ากว่า 96%",
+   "link": "https://www.infoquest.co.th/2026/694343",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-16T17:10:24Z",
+   "summary": "สำนักข่าวซินหัวรายงานว่า สหภาพยุโรป (EU) และอินเดียลงนามข้อตกลงการค้าเสรี (FTA) ที่กรุงบรัสเซลส์ เมื่อวันพุธ (16 ธ.ค.) ตามแถลงการณ์ร่วมหลังการประชุมผู้นำ EU-อินเดีย เออร์ซูลา ฟอน เดอร์ เลเยน The post อียู-อินเดีย ลงนามข้อตกลงการค้าเสรี ยกเ…",
+   "image": null,
+   "score": 7,
+   "categories": [
+    "trade_geo",
+    "economy"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "9a703a8bd340",
+   "title": "Micron’s stock pops as the company reveals an $8.5 billion chip deal with Apple",
+   "link": "https://www.marketwatch.com/story/microns-stock-zooms-higher-as-the-company-reveals-an-8-5-billion-chip-deal-with-apple-1fe7bc7a?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-16T16:54:00Z",
+   "summary": "The iPhone maker has said that rising memory-chip costs have weighed on profitability.",
+   "image": "https://images.mktw.net/im-33103418",
+   "score": 4,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "36de70605835",
+   "title": "Fed rate hikes may not quickly bring down inflation — and could damage the economy instead",
+   "link": "https://www.marketwatch.com/story/fed-rate-hikes-may-not-quickly-bring-down-inflation-and-could-damage-the-economy-instead-6c5a892a?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-16T16:42:00Z",
+   "summary": "The policy cannot act on the supply factors — military conflicts, trade wars, resource shortages — behind inflationary pressures.",
+   "image": "https://images.mktw.net/im-32829598",
+   "score": 13,
+   "categories": [
+    "monetary",
+    "inflation",
+    "economy"
+   ],
+   "signals": [
+    "rate_hike"
+   ],
+   "stories": []
+  },
+  {
+   "id": "c5af6ba6d6ea",
+   "title": "Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
+   "link": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-16T16:41:00Z",
+   "summary": "An analyst worries that IT teams could shift budget dollars away from Salesforce as they look to fund AI investments and meet growing cybersecurity needs.",
+   "image": "https://images.mktw.net/im-59621753",
+   "score": 4,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "8b2b1981793b",
+   "title": "อังกฤษเผยเงินเฟ้อพ.ย. เพิ่มขึ้น 3.6% ทรงตัวจากเดือนต.ค. คาด BoE ขึ้นดอกเบี้ยพรุ่งนี้",
+   "link": "https://www.infoquest.co.th/2026/694339",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-16T16:26:24Z",
+   "summary": "สำนักงานสถิติแห่งชาติอังกฤษ (ONS) เปิดเผยในวันนี้ (16 ธ.ค.) ว่า ดัชนีราคาผู้บริโภค (CPI) ซึ่งเป็นมาตรวัดเงินเฟ้อที่สำคัญของอังกฤษ เพิ่มขึ้น 3.6% ในเดือนพ.ย. เมื่อเทียบรายปี ทรงตัวไม่เปลี่ยนแปลงจากเดือ The post อังกฤษเผยเงินเฟ้อพ.ย. เพิ่มขึ…",
+   "image": null,
+   "score": 11,
+   "categories": [
+    "inflation",
+    "monetary"
+   ],
+   "signals": [
+    "rate_hike"
+   ],
+   "stories": []
+  },
+  {
+   "id": "2004010ffc3a",
+   "title": "Micron-Apple ขยายความร่วมมือทุ่ม 8.5 พันล้านดอลล์ ผลิตชิปหน่วยความจำในสหรัฐฯ",
+   "link": "https://www.infoquest.co.th/2026/694337",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-16T16:09:55Z",
+   "summary": "ไมครอน (Micron) และแอปเปิ้ล (Apple) ประกาศขยายความร่วมมือภายใต้ข้อตกลงมูลค่า 8.5 พันล้านดอลลาร์ เพื่อผลิตชิปหน่วยความจำในสหรัฐฯ ดีลนี้ถือเป็นความร่วมมือใหญ่ภายใต้การนำของ จอห์น เทอร์นัส The post Micron-Apple ขยายความร่วมมือทุ่ม 8.5 พันล้าน…",
+   "image": null,
+   "score": 4,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": [
+    "ai-chips"
+   ]
+  },
+  {
+   "id": "b6eb51e7d26d",
+   "title": "Google unveils new AI cybersecurity model that it says is so powerful you aren’t allowed to use it",
+   "link": "https://www.marketwatch.com/story/google-unveils-new-ai-cybersecurity-model-that-it-says-is-so-powerful-you-arent-allowed-to-use-it-614789e0?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-16T16:04:00Z",
+   "summary": "Google’s latest cybersecurity model is capable of finding software vulnerabilities much faster than its other Gemini offerings, the company says.",
+   "image": "https://images.mktw.net/im-40108785",
+   "score": 3,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "cad664e68e49",
+   "title": "PMI สหรัฐฯ เดือนธ.ค. โตช้าสุดรอบ 9 เดือน ผลผลิตโรงงานหดตัวครั้งแรกในรอบกว่าปีครึ่ง",
+   "link": "https://www.infoquest.co.th/2026/694335",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-16T15:42:52Z",
+   "summary": "ผลสำรวจที่เผยแพร่วันนี้ (16 ธ.ค.) ชี้ว่า กิจกรรมทางธุรกิจของสหรัฐฯ ในเดือนธ.ค. ชะลอตัวลงมาก โดยผลผลิตภาคโรงงานหดตัวเป็นครั้งแรกในรอบกว่า 1 ปีครึ่ง ขณะที่ราคาปัจจัยการผลิตขยับสูงขึ้น The post PMI สหรัฐฯ เดือนธ.ค. โตช้าสุดรอบ 9 เดือน ผลผลิตโ…",
+   "image": null,
+   "score": 4,
+   "categories": [
+    "economy"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "96b1a0cec324",
+   "title": "ดาวโจนส์เปิดบวก 54 จุด รับหุ้นชิปฟื้นตัว นำโดย Micron พุ่งรับดีล Apple",
+   "link": "https://www.infoquest.co.th/2026/694333",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-16T14:59:51Z",
+   "summary": "ดัชนีดาวโจนส์ตลาดหุ้นนิวยอร์กเปิดตลาดปรับตัวขึ้นในวันนี้ (16 ธ.ค.) ขณะที่ดัชนี S&P500 ดีดตัวขึ้นมาเพื่อประคองช่วงบวกของปี 2569 ไว้ให้ได้ โดยมีแรงซื้อกลับเข้ามาในหุ้นกลุ่มเซมิคอนดักเตอร์ นำโดย The post ดาวโจนส์เปิดบวก 54 จุด รับหุ้นชิปฟื้นต…",
+   "image": null,
+   "score": 12,
+   "categories": [
+    "tech_ai",
+    "stock_market"
+   ],
+   "signals": [
+    "tech_rally"
+   ],
+   "stories": [
+    "ai-chips"
+   ]
+  },
+  {
+   "id": "8b90b3c23e0b",
+   "title": "สหรัฐฯ เผยยอดค้าปลีกเดือนพ.ย. ทรงตัวตามคาด",
+   "link": "https://www.infoquest.co.th/2026/694331",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-16T14:40:41Z",
+   "summary": "กระทรวงพาณิชย์สหรัฐฯ เปิดเผยว่า ยอดค้าปลีกเดือนพ.ย. ทรงตัว (0.0%) เมื่อเทียบรายเดือน ตรงตามที่นักวิเคราะห์คาดการณ์ไว้ ต่อเนื่องจากเดือนต.ค. ที่เพิ่มขึ้น 0.3% หลังมีการปรับทบทวนตัวเลขขึ้นจากเดิม The post สหรัฐฯ เผยยอดค้าปลีกเดือนพ.ย. ทรงตัว…",
+   "image": null,
+   "score": 4,
+   "categories": [
+    "economy"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "6d499e764e49",
+   "title": "ราคาน้ำมันโลกพุ่งกว่า 2% รับเหตุโจมตีเรือบรรทุกน้ำมันในตะวันออกกลาง",
+   "link": "https://www.infoquest.co.th/2026/694329",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-16T14:19:27Z",
+   "summary": "ราคาน้ำมันดิบในตลาดโลกพุ่งขึ้นกว่า 2% ในวันนี้ (16 ธ.ค.) โดยได้แรงหนุนจากสต๊อกน้ำมันดิบสหรัฐฯ ที่ลดลงเกินคาด รวมถึงเหตุโจมตีเรือบรรทุกน้ำมันระลอกล่าสุดในภูมิภาคอ่าวเปอร์เซีย แม้ความกังวลเรื่องอุปสงค์ช The post ราคาน้ำมันโลกพุ่งกว่า 2% รับเ…",
+   "image": null,
+   "score": 11,
+   "categories": [
+    "oil_energy",
+    "trade_geo"
+   ],
+   "signals": [
+    "oil_up",
+    "oil_down"
+   ],
+   "stories": [
+    "oil-mideast"
+   ]
+  },
   {
    "id": "7f1e92419f93",
    "title": "ส.อ.ท. หนุนโครงการ “รถเก่าแลกใหม่ ช่วยไทยพลัส” ดันยอดขายรถปี 70 โตเพิ่ม 1 แสนคัน แนะปลดล็อกสินเชื่อเช่าซื้อ",
@@ -16184,313 +16622,6 @@
    "stories": [
     "thai-economy"
    ]
-  },
-  {
-   "id": "bfc2d62807b8",
-   "title": "‘อนุทิน-ปูติน’ เร่งผลักดัน FTA ไทย–ยูเรเซีย ขยายโอกาสการค้าลงทุน-พลังงาน",
-   "link": "https://www.prachachat.net/politics/news-2098815",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-19T00:07:43Z",
-   "summary": "นายกฯ หารือ ‘ผู้นำรัสเซีย’ ต่อยอดสัมพันธ์ไทย–รัสเซีย 130 ปี เร่งผลักดัน FTA ไทย–ยูเรเซีย เปิดตลาดสินค้าไทย ขยายโอกาสการค้า–ลงทุน พลังงานและการท่องเที่ยว นายอนุทิน ชาญวีรกูล นายกรัฐมนตรี และรัฐมนตรีว่าการกระทรวงมหาดไทย หารือทวิภาคีเต็มคณะก…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/477310.jpg",
-   "score": 8,
-   "categories": [
-    "oil_energy",
-    "trade_geo"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "f421dfb8969a",
-   "title": "What the ‘death cross’ in small-cap stocks means for the rest of the market",
-   "link": "https://www.marketwatch.com/story/what-the-death-cross-in-small-cap-stocks-means-for-the-rest-of-the-stock-market-edd8e86e?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-18T23:12:00Z",
-   "summary": "The negative chart pattern confirms weakness in the Russell 2000 and in overall market breadth.",
-   "image": "https://images.mktw.net/im-10621369",
-   "score": 3,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "e3d60ee5c4ac",
-   "title": "How copper’s plunge could hurt the AI buildout",
-   "link": "https://www.marketwatch.com/story/coppers-plunge-could-make-the-ai-data-center-buildout-more-painful-7057f41c?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-18T23:02:00Z",
-   "summary": "The world might not be able to mine enough copper to meet AI’s demand for years to come.",
-   "image": "https://images.mktw.net/im-00878096",
-   "score": 4,
-   "categories": [
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "a17b36fa3ba5",
-   "title": "The stock market is being rocked by the biggest shake-up in a generation as tech falls behind",
-   "link": "https://www.marketwatch.com/story/the-stock-market-is-being-rocked-by-the-biggest-shake-up-in-a-generation-as-tech-falls-behind-66c1f281?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-18T22:53:00Z",
-   "summary": "Tech stocks are looking cheap, while defensive sectors like consumer staples are screening as expensive.",
-   "image": "https://images.mktw.net/im-28661518",
-   "score": 4,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "221cf2a93b81",
-   "title": "สศช.เปิดปัจจัยเสี่ยงเศรษฐกิจไทย ปี’70 เตือนโลกโตแผ่ว-ภัยแล้ง-SMEs หนี้ท่วม",
-   "link": "https://www.prachachat.net/economic/news-2098208",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-18T22:31:09Z",
-   "summary": "หลังจากหลายฝ่ายจับตาการแถลงรายงานภาวะเศรษฐกิจไทย ไตรมาสที่ 3 ปี 2569 และแนวโน้มปี 2569 ของสภาพัฒนาการเศรษฐกิจและสังคมแห่งชาติ (สศช.) ว่าจะออกมาเติบโตมากขึ้นแค่ไหน จากที่มีการปรับตัวเลขดัชนีผลผลิตอุตสาหกรรม (MPI) ให้สะท้อนภาพปัจจุบันมากขึ้น…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/2-pok.jpg",
-   "score": 8,
-   "categories": [
-    "economy",
-    "bank_property"
-   ],
-   "signals": [],
-   "stories": [
-    "thai-economy"
-   ]
-  },
-  {
-   "id": "786ee29a69f4",
-   "title": "Nvidia’s booming demand is ‘hard to ignore,’ but these four questions loom over the stock",
-   "link": "https://www.marketwatch.com/story/what-wall-street-analysts-are-now-saying-after-nvidias-beat-and-raise-quarter-9311c85d?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-18T22:31:00Z",
-   "summary": "Nvidia investors face uncertainty around CEO succession, the AI ecosystem, export controls and China.",
-   "image": "https://images.mktw.net/im-19052338",
-   "score": 5,
-   "categories": [
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": [
-    "ai-chips"
-   ]
-  },
-  {
-   "id": "94f94d4c8fc7",
-   "title": "โจทย์ใหญ่เศรษฐกิจดิจิทัลสู่ ‘ความเปราะบาง’",
-   "link": "https://www.prachachat.net/tech/news-2098212",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-18T22:29:12Z",
-   "summary": "เศรษฐกิจโลกที่ก้าวเข้าสู่ยุคเทคโนโลยีดิจิทัล เป็นโครงสร้างพื้นฐานสำคัญของการดำเนินธุรกิจ ตั้งแต่ระบบการเงิน การสื่อสาร การผลิต การขนส่ง การค้าขาย ไปจนถึงการบริหารจัดการองค์กร ทุกอย่างเชื่อมโยงกันผ่านระบบดิจิทัลมากขึ้นอย่างที่ไม่เคยเป็นมาก่…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/Neon-Cybersecurity-Crisis-Scene.png",
-   "score": 5,
-   "categories": [
-    "economy"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "fbbc04a0dc98",
-   "title": "Has the stock market’s slump hit bottom yet? Here’s what these contrarian indicators say.",
-   "link": "https://www.marketwatch.com/story/has-the-stock-markets-correction-hit-bottom-yet-heres-what-these-contrarian-indicators-say-f9104879?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-18T21:58:00Z",
-   "summary": "Contrarian buy signals typically don’t come until sentiment has dropped further than they have so far",
-   "image": "https://images.mktw.net/im-72225928",
-   "score": 3,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "c2072979ee3e",
-   "title": "What’s next for the AI trade after Nvidia’s blowout results are met with a shrug",
-   "link": "https://www.marketwatch.com/story/whats-next-for-the-ai-trade-after-nvidias-blowout-results-are-met-with-a-shrug-853c7abe?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-18T21:19:00Z",
-   "summary": "Nvidia delivered a strong performance, but questions remain amid growing scrutiny of the company and macroeconomic factors",
-   "image": "https://images.mktw.net/im-22335674",
-   "score": 5,
-   "categories": [
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": [
-    "ai-chips"
-   ]
-  },
-  {
-   "id": "1caf8ffa292c",
-   "title": "Fed minutes show growing unease about the outlook for inflation",
-   "link": "https://www.marketwatch.com/story/fed-minutes-show-growing-unease-about-the-outlook-for-inflation-59e3c13d?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-18T19:38:00Z",
-   "summary": "The minutes of the Federal Reserve’s October policy meeting showed growing unease among officials about the outlook for inflation, even as they decided to hold interest rates steady.",
-   "image": "https://images.mktw.net/im-43212358",
-   "score": 8,
-   "categories": [
-    "monetary",
-    "inflation"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "dbea10a75a84",
-   "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
-   "source": "Federal Reserve",
-   "feed": "fed",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": true,
-   "published": "2026-11-18T19:00:00Z",
-   "summary": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
-   "image": null,
-   "score": 5,
-   "categories": [
-    "monetary"
-   ],
-   "signals": [],
-   "stories": [
-    "fed"
-   ]
-  },
-  {
-   "id": "9cf9faee4c41",
-   "title": "น้ำมันโลกดิ่งหนัก เบรนท์หลุด $91/WTI หลุด $83 หลังสต็อกน้ำมันสหรัฐเพิ่มมากกว่าคาด",
-   "link": "https://www.infoquest.co.th/2026/682099",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-18T17:46:15Z",
-   "summary": "ราคาน้ำมันดิบในตลาดโลกดิ่งลงอย่างหนักในวันนี้ ล่าสุด ราคาน้ำมันดิบเบรนท์หลุดระดับ 91 ดอลลาร์/บาร์เรล ส่วนราคาน้ำมันดิบเวสต์เท็กซัส (WTI) ร่วงหลุด 83 ดอลลาร์/บาร์เรล หลังสหรัฐเปิดเผยสต็อกน้ำมันเพิ่มขึ้ The post น้ำมันโลกดิ่งหนัก เบรนท์หลุด…",
-   "image": null,
-   "score": 8,
-   "categories": [
-    "oil_energy"
-   ],
-   "signals": [
-    "oil_down"
-   ],
-   "stories": [
-    "oil-mideast"
-   ]
-  },
-  {
-   "id": "946e8076e1e9",
-   "title": "EIA เผยสต็อกน้ำมันดิบสหรัฐเพิ่มขึ้นมากกว่าคาด",
-   "link": "https://www.infoquest.co.th/2026/682097",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-18T17:27:19Z",
-   "summary": "สำนักงานสารสนเทศด้านการพลังงานของรัฐบาลสหรัฐ (EIA) เปิดเผยว่า สต็อกน้ำมันดิบสหรัฐเพิ่มขึ้น 3.4 ล้านบาร์เรลในสัปดาห์ที่แล้ว ขณะที่นักวิเคราะห์คาดว่าเพิ่มขึ้นเพียง 400,000 บาร์เรล สต็อกน้ำมันดิบที่เมือง The post EIA เผยสต็อกน้ำมันดิบสหรัฐเพิ…",
-   "image": null,
-   "score": 7,
-   "categories": [
-    "oil_energy"
-   ],
-   "signals": [
-    "oil_up"
-   ],
-   "stories": [
-    "oil-mideast"
-   ]
-  },
-  {
-   "id": "06ee393ce388",
-   "title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex ร่วง 500 จุด ขายทำกำไรฉุดตลาด",
-   "link": "https://www.infoquest.co.th/2026/682095",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-18T16:58:53Z",
-   "summary": "ดัชนี Sensex ตลาดหุ้นอินเดีย ร่วงลง 500 จุด โดยถูกกดดันจากแรงขายทำกำไรของนักลงทุน รวมทั้งความวิตกเกี่ยวกับการปรับขึ้นอัตราดอกเบี้ยของธนาคารกลางสหรัฐ (เฟด) ดัชนี S&P BSE Sensex [BSE.X] ปิดตลาดที่ The post ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex ร…",
-   "image": null,
-   "score": 13,
-   "categories": [
-    "stock_market",
-    "earnings",
-    "monetary"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "50c6c84cc4c2",
-   "title": "ทองโลกดิ่งเหว! ทรุดกว่า 100 ดอลล์ หลุด $3,800 ต่ำสุดรอบกว่า 1 ปี",
-   "link": "https://www.infoquest.co.th/2026/682089",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-18T15:52:31Z",
-   "summary": "ราคาทองคำทรุดกว่า 100 ดอลลาร์ แตะระดับต่ำสุดในรอบกว่า 1 ปีในวันนี้ โดยได้รับผลกระทบจากการแข็งค่าของดอลลาร์ ขณะที่นักลงทุนคาดการณ์ว่า ธนาคารกลางสหรัฐ (เฟด) จะเดินหน้าปรับขึ้นอัตราดอกเบี้ย The post ทองโลกดิ่งเหว! ทรุดกว่า 100 ดอลล์ หลุด $3,8…",
-   "image": null,
-   "score": 5,
-   "categories": [
-    "monetary",
-    "gold"
-   ],
-   "signals": [],
-   "stories": []
   }
  ]
 }

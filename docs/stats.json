@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T13:31:18Z",
+ "generated_at": "2026-12-16T17:55:22Z",
  "since": "2020-10-02",
  "by_year": {
   "2020": {
@@ -33,29 +33,29 @@
    "avg_edge": -0.1
   },
   "2026": {
-   "evaluated": 3053,
-   "hit_rate": 52.1,
+   "evaluated": 3069,
+   "hit_rate": 52.0,
    "avg_edge": 0.28
   }
  },
  "backfill": 26642,
  "overall": {
-  "total": 27292,
-  "news": 3295,
+  "total": 27318,
+  "news": 3298,
   "d1": {
-   "evaluated": 21404,
+   "evaluated": 21421,
    "hit_rate": 50.5,
    "avg_edge": 0.12
   },
   "d5": {
-   "evaluated": 21294,
+   "evaluated": 21310,
    "hit_rate": 50.1,
    "avg_edge": 0.08
   },
   "d20": {
-   "evaluated": 20917,
+   "evaluated": 20926,
    "hit_rate": 49.0,
-   "avg_edge": 0.02
+   "avg_edge": 0.03
   }
  },
  "tickers": {
@@ -80,8 +80,8 @@
    "avg_edge": -0.56
   },
   "BAC": {
-   "evaluated": 836,
-   "hit_rate": 45.1,
+   "evaluated": 837,
+   "hit_rate": 45.0,
    "avg_edge": -0.32
   },
   "BBL": {
@@ -95,7 +95,7 @@
    "avg_edge": 0.31
   },
   "COP": {
-   "evaluated": 1086,
+   "evaluated": 1088,
    "hit_rate": 53.4,
    "avg_edge": 0.37
   },
@@ -110,12 +110,12 @@
    "avg_edge": -0.12
   },
   "CVX": {
-   "evaluated": 1086,
+   "evaluated": 1088,
    "hit_rate": 53.2,
    "avg_edge": 0.3
   },
   "DAL": {
-   "evaluated": 1086,
+   "evaluated": 1088,
    "hit_rate": 50.6,
    "avg_edge": 0.11
   },
@@ -125,9 +125,9 @@
    "avg_edge": -0.12
   },
   "GLD": {
-   "evaluated": 471,
-   "hit_rate": 47.6,
-   "avg_edge": -0.04
+   "evaluated": 472,
+   "hit_rate": 47.5,
+   "avg_edge": -0.05
   },
   "HANA": {
    "evaluated": 173,
@@ -135,8 +135,8 @@
    "avg_edge": 0.04
   },
   "JPM": {
-   "evaluated": 836,
-   "hit_rate": 44.3,
+   "evaluated": 837,
+   "hit_rate": 44.2,
    "avg_edge": -0.24
   },
   "KBANK": {
@@ -155,19 +155,19 @@
    "avg_edge": -0.13
   },
   "MSFT": {
-   "evaluated": 836,
-   "hit_rate": 47.5,
-   "avg_edge": -0.23
+   "evaluated": 837,
+   "hit_rate": 47.6,
+   "avg_edge": -0.22
   },
   "NEM": {
-   "evaluated": 471,
-   "hit_rate": 45.0,
-   "avg_edge": -0.43
+   "evaluated": 472,
+   "hit_rate": 44.9,
+   "avg_edge": -0.44
   },
   "NVDA": {
-   "evaluated": 1010,
-   "hit_rate": 49.4,
-   "avg_edge": -0.02
+   "evaluated": 1011,
+   "hit_rate": 49.5,
+   "avg_edge": -0.01
   },
   "PTT": {
    "evaluated": 1086,
@@ -200,12 +200,12 @@
    "avg_edge": 1.92
   },
   "UAL": {
-   "evaluated": 1086,
+   "evaluated": 1088,
    "hit_rate": 51.8,
    "avg_edge": 0.11
   },
   "XOM": {
-   "evaluated": 1086,
+   "evaluated": 1088,
    "hit_rate": 53.3,
    "avg_edge": 0.31
   }
@@ -215,14 +215,14 @@
    "total": 6020,
    "news": 602,
    "d1": {
-    "evaluated": 6010,
+    "evaluated": 6015,
     "hit_rate": 53.1,
     "avg_edge": 0.21
    },
    "d5": {
-    "evaluated": 5990,
+    "evaluated": 5995,
     "hit_rate": 52.8,
-    "avg_edge": 0.3
+    "avg_edge": 0.29
    },
    "d20": {
     "evaluated": 5875,
@@ -254,43 +254,43 @@
    "name": "ภาษีนำเข้า/สงครามการค้า"
   },
   {
-   "total": 4920,
-   "news": 492,
+   "total": 4930,
+   "news": 493,
    "d1": {
-    "evaluated": 4761,
+    "evaluated": 4765,
     "hit_rate": 48.2,
     "avg_edge": -0.03
    },
    "d5": {
-    "evaluated": 4711,
+    "evaluated": 4715,
     "hit_rate": 47.7,
     "avg_edge": -0.24
    },
    "d20": {
-    "evaluated": 4551,
+    "evaluated": 4555,
     "hit_rate": 46.8,
-    "avg_edge": -0.9
+    "avg_edge": -0.89
    },
    "id": "rate_hike",
    "name": "ขึ้นดอกเบี้ย"
   },
   {
-   "total": 4900,
-   "news": 490,
+   "total": 4910,
+   "news": 491,
    "d1": {
-    "evaluated": 4900,
+    "evaluated": 4905,
     "hit_rate": 53.4,
     "avg_edge": 0.22
    },
    "d5": {
-    "evaluated": 4870,
+    "evaluated": 4875,
     "hit_rate": 52.0,
-    "avg_edge": 0.16
+    "avg_edge": 0.17
    },
    "d20": {
-    "evaluated": 4815,
+    "evaluated": 4820,
     "hit_rate": 49.9,
-    "avg_edge": -0.37
+    "avg_edge": -0.36
    },
    "id": "oil_down",
    "name": "น้ำมันลง"
@@ -325,8 +325,8 @@
     "avg_edge": 0.08
    },
    "d5": {
-    "evaluated": 1198,
-    "hit_rate": 45.7,
+    "evaluated": 1200,
+    "hit_rate": 45.6,
     "avg_edge": -0.31
    },
    "d20": {
@@ -338,11 +338,11 @@
    "name": "ทองคำขึ้น"
   },
   {
-   "total": 1044,
-   "news": 174,
+   "total": 1050,
+   "news": 175,
    "d1": {
-    "evaluated": 1044,
-    "hit_rate": 49.5,
+    "evaluated": 1047,
+    "hit_rate": 49.6,
     "avg_edge": 0.29
    },
    "d5": {
