@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-16T17:54:51Z",
+  "generated_at": "2026-12-16T23:58:31Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -23,7 +23,7 @@
   {
    "id": "rate_hike",
    "name": "ขึ้นดอกเบี้ย",
-   "count": 2,
+   "count": 3,
    "impacts": [
     {
      "effect": "ได้ประโยชน์",
@@ -64,6 +64,12 @@
    ],
    "evidence": [
     {
+     "title": "ภาวะตลาดหุ้นยุโรป: หุ้นยุโรปปิดลบ 0.9% กังวลเศรษฐกิจชะลอตัว-ECB จ่อขึ้นดอกเบี้ย",
+     "link": "https://www.infoquest.co.th/2026/694369",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-16T23:45:25Z"
+    },
+    {
      "title": "Fed rate hikes may not quickly bring down inflation — and could damage the economy instead",
      "link": "https://www.marketwatch.com/story/fed-rate-hikes-may-not-quickly-bring-down-inflation-and-could-damage-the-economy-instead-6c5a892a?mod=mw_rss_topstories",
      "source": "MarketWatch",
@@ -80,7 +86,7 @@
   {
    "id": "oil_up",
    "name": "น้ำมันขึ้น",
-   "count": 2,
+   "count": 3,
    "impacts": [
     {
      "effect": "ได้ประโยชน์",
@@ -113,6 +119,12 @@
    ],
    "evidence": [
     {
+     "title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดพุ่ง $2.26 ขานรับสต็อกน้ำมันดิบร่วง-แนวโน้มอุปทานตอ.กลางชะงัก",
+     "link": "https://www.infoquest.co.th/2026/694317",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-16T23:44:31Z"
+    },
+    {
      "title": "ราคาน้ำมันโลกพุ่งกว่า 2% รับเหตุโจมตีเรือบรรทุกน้ำมันในตะวันออกกลาง",
      "link": "https://www.infoquest.co.th/2026/694329",
      "source": "อินโฟเควสท์",
@@ -127,39 +139,9 @@
    ]
   },
   {
-   "id": "tech_rally",
-   "name": "หุ้นเทคโนโลยี/ชิปพุ่ง",
-   "count": 1,
-   "impacts": [
-    {
-     "effect": "ได้ประโยชน์",
-     "sector": "ชิป/อิเล็กทรอนิกส์",
-     "set": [
-      "DELTA",
-      "HANA",
-      "KCE"
-     ],
-     "us": [
-      "NVDA",
-      "TSM",
-      "AMD"
-     ],
-     "why": "ความต้องการชิปและอุปกรณ์อิเล็กทรอนิกส์ที่เกี่ยวข้องดี"
-    }
-   ],
-   "evidence": [
-    {
-     "title": "ดาวโจนส์เปิดบวก 54 จุด รับหุ้นชิปฟื้นตัว นำโดย Micron พุ่งรับดีล Apple",
-     "link": "https://www.infoquest.co.th/2026/694333",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-16T14:59:51Z"
-    }
-   ]
-  },
-  {
    "id": "oil_down",
    "name": "น้ำมันลง",
-   "count": 1,
+   "count": 2,
    "impacts": [
     {
      "effect": "ถูกกดดัน",
@@ -192,10 +174,46 @@
    ],
    "evidence": [
     {
+     "title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดพุ่ง $2.26 ขานรับสต็อกน้ำมันดิบร่วง-แนวโน้มอุปทานตอ.กลางชะงัก",
+     "link": "https://www.infoquest.co.th/2026/694317",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-16T23:44:31Z"
+    },
+    {
      "title": "ราคาน้ำมันโลกพุ่งกว่า 2% รับเหตุโจมตีเรือบรรทุกน้ำมันในตะวันออกกลาง",
      "link": "https://www.infoquest.co.th/2026/694329",
      "source": "อินโฟเควสท์",
      "published": "2026-12-16T14:19:27Z"
+    }
+   ]
+  },
+  {
+   "id": "tech_rally",
+   "name": "หุ้นเทคโนโลยี/ชิปพุ่ง",
+   "count": 1,
+   "impacts": [
+    {
+     "effect": "ได้ประโยชน์",
+     "sector": "ชิป/อิเล็กทรอนิกส์",
+     "set": [
+      "DELTA",
+      "HANA",
+      "KCE"
+     ],
+     "us": [
+      "NVDA",
+      "TSM",
+      "AMD"
+     ],
+     "why": "ความต้องการชิปและอุปกรณ์อิเล็กทรอนิกส์ที่เกี่ยวข้องดี"
+    }
+   ],
+   "evidence": [
+    {
+     "title": "ดาวโจนส์เปิดบวก 54 จุด รับหุ้นชิปฟื้นตัว นำโดย Micron พุ่งรับดีล Apple",
+     "link": "https://www.infoquest.co.th/2026/694333",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-16T14:59:51Z"
     }
    ]
   }
@@ -204,31 +222,39 @@
   {
    "id": "ai-chips",
    "name": "AI และชิป",
-   "count": 66,
+   "count": 64,
    "new_24h": 4,
-   "latest": "2026-12-16T17:16:00Z",
+   "latest": "2026-12-16T22:46:00Z",
    "latest_title": "Nvidia’s stock edges higher, but the company’s challenges are mounting"
   },
   {
    "id": "oil-mideast",
    "name": "น้ำมันและตะวันออกกลาง",
-   "count": 52,
-   "new_24h": 2,
-   "latest": "2026-12-16T14:19:27Z",
-   "latest_title": "ราคาน้ำมันโลกพุ่งกว่า 2% รับเหตุโจมตีเรือบรรทุกน้ำมันในตะวันออกกลาง"
+   "count": 53,
+   "new_24h": 3,
+   "latest": "2026-12-16T23:44:31Z",
+   "latest_title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดพุ่ง $2.26 ขานรับสต็อกน้ำมันดิบร่วง-แนวโน้มอุปทานตอ.กลางชะงัก"
   },
   {
    "id": "fed",
    "name": "เฟดและดอกเบี้ยสหรัฐ",
    "count": 52,
-   "new_24h": 0,
-   "latest": "2026-12-15T12:30:00Z",
-   "latest_title": "Gold and bitcoin buckled in 2026 as bond yields rose. Here is how the ‘store of value’ debate is shifting."
+   "new_24h": 1,
+   "latest": "2026-12-16T23:57:09Z",
+   "latest_title": "ภาวะตลาดทองคำนิวยอร์ก: ทองปิดร่วง $99.30 เหตุดอลล์แข็ง-บอนด์ยีลด์พุ่ง กังวลเฟดรุกขึ้นดบ."
+  },
+  {
+   "id": "gold",
+   "name": "ราคาทองคำ",
+   "count": 46,
+   "new_24h": 1,
+   "latest": "2026-12-16T23:57:09Z",
+   "latest_title": "ภาวะตลาดทองคำนิวยอร์ก: ทองปิดร่วง $99.30 เหตุดอลล์แข็ง-บอนด์ยีลด์พุ่ง กังวลเฟดรุกขึ้นดบ."
   },
   {
    "id": "thai-market",
    "name": "ตลาดหุ้นไทย",
-   "count": 44,
+   "count": 43,
    "new_24h": 0,
    "latest": "2026-12-15T10:41:33Z",
    "latest_title": "ตลท.เคาะหุ้นเข้าใหม่ SET50 ครึ่งปีแรก CBG-CENTEL-KCE-SPRC-IRPC"
@@ -236,7 +262,7 @@
   {
    "id": "thai-economy",
    "name": "เศรษฐกิจไทย",
-   "count": 25,
+   "count": 24,
    "new_24h": 0,
    "latest": "2026-12-15T10:41:22Z",
    "latest_title": "ครม. เคาะกรอบนำเข้าสินค้าเกษตร 4 รายการ ปี 69-71 คุมโควตา-ภาษี-ช่วงเวลานำเข้า ควบคู่ดูแลเกษตรกรไทย"
@@ -244,15 +270,7 @@
   {
    "id": "baht",
    "name": "ทิศทางเงินบาท",
-   "count": 20,
-   "new_24h": 0,
-   "latest": "2026-12-15T10:35:38Z",
-   "latest_title": "ภาวะตลาดเงินบาท : ปิด 33.99 แข็งค่าจากช่วงเช้ารับราคาทองหนุน จับตาตัวเลขศก.สหรัฐคืนนี้"
-  },
-  {
-   "id": "gold",
-   "name": "ราคาทองคำ",
-   "count": 45,
+   "count": 19,
    "new_24h": 0,
    "latest": "2026-12-15T10:35:38Z",
    "latest_title": "ภาวะตลาดเงินบาท : ปิด 33.99 แข็งค่าจากช่วงเช้ารับราคาทองหนุน จับตาตัวเลขศก.สหรัฐคืนนี้"
@@ -283,6 +301,215 @@
   }
  ],
  "items": [
+  {
+   "id": "17b65126dc8f",
+   "title": "ภาวะตลาดทองคำนิวยอร์ก: ทองปิดร่วง $99.30 เหตุดอลล์แข็ง-บอนด์ยีลด์พุ่ง กังวลเฟดรุกขึ้นดบ.",
+   "link": "https://www.infoquest.co.th/2026/694319",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-16T23:57:09Z",
+   "summary": "สัญญาทองคำตลาดนิวยอร์กปิดร่วงลงในวันพุธ (16 ธ.ค.) โดยตลาดถูกกดดันจากการแข็งค่าของสกุลเงินดอลลาร์และอัตราผลตอบแทนพันธบัตรที่ปรับตัวสูงขึ้น นอกจากนี้ การที่เจ้าหน้าที่ของธนาคารกลางสหรัฐฯ (เฟด) The post ภาวะตลาดทองคำนิวยอร์ก: ทองปิดร่วง $99.3…",
+   "image": null,
+   "score": 11,
+   "categories": [
+    "monetary",
+    "gold"
+   ],
+   "signals": [],
+   "stories": [
+    "fed",
+    "gold"
+   ]
+  },
+  {
+   "id": "70c120e874ad",
+   "title": "ภาวะตลาดหุ้นลอนดอน: FTSE 100 ปิดลบ 1% แรงขายหุ้นธนาคาร-อุตสาหกรรมกดดันตลาด",
+   "link": "https://www.infoquest.co.th/2026/694379",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-16T23:54:10Z",
+   "summary": "ตลาดหุ้นลอนดอนปิดลดลงแตะระดับต่ำสุดในรอบ 3 สัปดาห์ในวันพุธ (16 ธ.ค.) โดยถูกกดดันจากแรงขายหุ้นกลุ่มธนาคารและกลุ่มอุตสาหกรรม แม้อัตราเงินเฟ้อที่ออกมาต่ำกว่าคาดจะช่วยลดการคาดการณ์เกี่ยวกับการปรับขึ้นอัตร The post ภาวะตลาดหุ้นลอนดอน: FTSE 100…",
+   "image": null,
+   "score": 11,
+   "categories": [
+    "stock_market",
+    "bank_property"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "119b9871b2c5",
+   "title": "ภาวะตลาดหุ้นยุโรป: หุ้นยุโรปปิดลบ 0.9% กังวลเศรษฐกิจชะลอตัว-ECB จ่อขึ้นดอกเบี้ย",
+   "link": "https://www.infoquest.co.th/2026/694369",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-16T23:45:25Z",
+   "summary": "ตลาดหุ้นยุโรปปิดลดลงติดต่อกันเป็นวันที่ 5 ในวันพุธ (16 ธ.ค.) โดยดัชนี STOXX 600 ร่วงลงแตะระดับต่ำสุดในรอบ 3 สัปดาห์ หลังข้อมูลเศรษฐกิจของยูโรโซนสะท้อนว่าภาคธุรกิจขยายตัวชะลอลง ส่งผลให้นักลงทุนกังวลมาก The post ภาวะตลาดหุ้นยุโรป: หุ้นยุโรปป…",
+   "image": null,
+   "score": 15,
+   "categories": [
+    "stock_market",
+    "economy",
+    "monetary"
+   ],
+   "signals": [
+    "rate_hike"
+   ],
+   "stories": []
+  },
+  {
+   "id": "e5376549a885",
+   "title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดพุ่ง $2.26 ขานรับสต็อกน้ำมันดิบร่วง-แนวโน้มอุปทานตอ.กลางชะงัก",
+   "link": "https://www.infoquest.co.th/2026/694317",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-16T23:44:31Z",
+   "summary": "สัญญาน้ำมันดิบเวสต์เท็กซัส (WTI) ตลาดนิวยอร์กปิดพุ่งขึ้นเกือบ 3% ในวันพุธ (16 ธ.ค.) หลังจากสำนักงานสารสนเทศด้านพลังงานของรัฐบาลสหรัฐฯ (EIA) ระบุว่า สต็อกน้ำมันดิบลดลงในสัปดาห์ที่แล้ว The post ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดพุ่ง $2.26 ขานรับ…",
+   "image": null,
+   "score": 13,
+   "categories": [
+    "oil_energy",
+    "trade_geo"
+   ],
+   "signals": [
+    "oil_up",
+    "oil_down"
+   ],
+   "stories": [
+    "oil-mideast"
+   ]
+  },
+  {
+   "id": "145cd81cb044",
+   "title": "ภาวะตลาดหุ้นนิวยอร์ก: ดาวโจนส์ปิดบวก 202.91 จุด รับแรงซื้อหุ้นกลุ่มเทคโนโลยี",
+   "link": "https://www.infoquest.co.th/2026/694315",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-16T23:27:37Z",
+   "summary": "ดัชนีดาวโจนส์ตลาดหุ้นนิวยอร์กปิดบวกในวันพุธ (16 ธ.ค.) ขณะที่ดัชนี S&P500 และ Nasdaq ปิดดีดตัวขึ้นกว่า 1% โดยได้ปัจจัยหนุนจากแรงซื้อหุ้นกลุ่มเทคโนโลยี ซึ่งรวมถึงหุ้นบริษัทผู้ผลิตชิป The post ภาวะตลาดหุ้นนิวยอร์ก: ดาวโจนส์ปิดบวก 202.91 จุด ร…",
+   "image": null,
+   "score": 7,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "c5af6ba6d6ea",
+   "title": "Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
+   "link": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-16T22:48:00Z",
+   "summary": "An analyst worries that IT teams could shift budget dollars away from Salesforce as they look to fund AI investments and meet growing cybersecurity needs.",
+   "image": "https://images.mktw.net/im-59621753",
+   "score": 4,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "4b5bd53c9e57",
+   "title": "Nvidia’s stock edges higher, but the company’s challenges are mounting",
+   "link": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-16T22:46:00Z",
+   "summary": "Reports of a new investigation by the New York attorney general and of additional extramarital relationships involving Jensen Huang add to an “already heavy” backdrop for Nvidia investors.",
+   "image": "https://images.mktw.net/im-63949548",
+   "score": 4,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": [
+    "ai-chips"
+   ]
+  },
+  {
+   "id": "86815d894677",
+   "title": "Micron’s earnings report is expected to show major growth — but Wall Street is jittery",
+   "link": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-16T21:54:00Z",
+   "summary": "Micron investors will be looking past this quarter for signs of durability extending beyond the near term.",
+   "image": "https://images.mktw.net/im-40268001",
+   "score": 6,
+   "categories": [
+    "earnings",
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "f2d0fa691a6f",
+   "title": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year",
+   "link": "https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-16T21:41:00Z",
+   "summary": "The S&P 500 is down around 5% so far this month",
+   "image": "https://images.mktw.net/im-97681715",
+   "score": 4,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "36891419f2dc",
+   "title": "These hardware stocks look like the safest bets in an ‘AI doomsday’ scenario, analyst says",
+   "link": "https://www.marketwatch.com/story/these-hardware-stocks-look-like-the-safest-bets-in-an-ai-doomsday-scenario-analyst-says-2f9760a1?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-16T21:13:00Z",
+   "summary": "Apple’s stock could stand out in the event of an extreme AI downturn, according to Bernstein, but Seagate shares could also prove resilient.",
+   "image": "https://images.mktw.net/im-78035020",
+   "score": 7,
+   "categories": [
+    "tech_ai",
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
   {
    "id": "65b3a19ad798",
    "title": "4 รัฐสหรัฐฯ ฟ้องยักษ์ใหญ่ AI มะกัน-จีน จี้ระงับพัฒนาโมเดลเสี่ยงสูง-ตั้งผู้ตรวจสอบอิสระ",
@@ -339,27 +566,6 @@
    ],
    "signals": [],
    "stories": []
-  },
-  {
-   "id": "4b5bd53c9e57",
-   "title": "Nvidia’s stock edges higher, but the company’s challenges are mounting",
-   "link": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-12-16T17:16:00Z",
-   "summary": "Reports of a new investigation by the New York attorney general and of additional extramarital relationships involving Jensen Huang add to an “already heavy” backdrop for Nvidia investors.",
-   "image": "https://images.mktw.net/im-63949548",
-   "score": 4,
-   "categories": [
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": [
-    "ai-chips"
-   ]
   },
   {
    "id": "f540864a6713",
@@ -421,25 +627,6 @@
    "signals": [
     "rate_hike"
    ],
-   "stories": []
-  },
-  {
-   "id": "c5af6ba6d6ea",
-   "title": "Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
-   "link": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-12-16T16:41:00Z",
-   "summary": "An analyst worries that IT teams could shift budget dollars away from Salesforce as they look to fund AI investments and meet growing cybersecurity needs.",
-   "image": "https://images.mktw.net/im-59621753",
-   "score": 4,
-   "categories": [
-    "tech_ai"
-   ],
-   "signals": [],
    "stories": []
   },
   {
@@ -16451,176 +16638,6 @@
    ],
    "stories": [
     "fed"
-   ]
-  },
-  {
-   "id": "dceb52fa1154",
-   "title": "ภาวะตลาดทองแดงนิวยอร์ก: ทองแดงปิดร่วง 5.30% หวั่นคุมเข้มสร้างดาต้าเซ็นเตอร์-ดีมานด์จีนอ่อนแอ",
-   "link": "https://www.infoquest.co.th/2026/682194",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-19T02:00:31Z",
-   "summary": "สัญญาทองแดงตลาดนิวยอร์กปิดร่วงหลุดระดับ 5.70 ดอลลาร์ต่อปอนด์ในวันพุธ (18 พ.ย.) แตะระดับต่ำสุดในรอบ 7 เดือน ท่ามกลางความกังวลว่าความเป็นไปได้ที่จะมีการคุมเข้มการก่อสร้างศูนย์ข้อมูลจะบั่นทอนแนวโน้มความต The post ภาวะตลาดทองแดงนิวยอร์ก: ทองแด…",
-   "image": null,
-   "score": 3,
-   "categories": [
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": [
-    "ai-chips"
-   ]
-  },
-  {
-   "id": "3aa6c061b534",
-   "title": "ภาวะตลาดหุ้นจีน: เซี่ยงไฮ้คอมโพสิตเปิดลบเล็กน้อย จับตาซัมมิต “สี-ทรัมป์-ปูติน”",
-   "link": "https://www.infoquest.co.th/2026/682189",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-19T01:53:12Z",
-   "summary": "ดัชนีเซี่ยงไฮ้คอมโพสิตตลาดหุ้นจีนเปิดลบเล็กน้อยในวันนี้ (19 พ.ย.) ขณะที่นักลงทุนจับตาการประชุมไตรภาคีระหว่างประธานาธิบดีสี จิ้นผิง ผู้นำจีน, ประธานาธิบดีโดนัลด์ ทรัมป์ ผู้นำสหรัฐฯ และประธานาธิบดีวลาดิ The post ภาวะตลาดหุ้นจีน: เซี่ยงไฮ้คอม…",
-   "image": null,
-   "score": 10,
-   "categories": [
-    "stock_market",
-    "trade_geo"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "7d38fb5d8b24",
-   "title": "BOI ชี้กฎคุมชิปสหรัฐฯ ใช้เท่าเทียม 4 ชาติอาเซียน ไม่เป็นอุปสรรคลงทุน",
-   "link": "https://www.prachachat.net/economic/news-2098861",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-19T01:50:21Z",
-   "summary": "เลขาฯบีโอไอ มั่นใจมาตรการสหรัฐฯ คุมส่งออกชิปขั้นสูงไม่กระทบการลงทุนไทย ชี้ใช้หลักเกณฑ์เดียวกับ 4 ประเทศอาเซียน ทั้งสิงคโปร์ มาเลเซีย อินโดนีเซีย และไทย มองข้อกำหนดรายงานข้อมูลเพิ่มเติมช่วยยกระดับความโปร่งใส ย้ำโครงการลงทุนผ่านการคัดกรองคุณ…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/915275.jpg",
-   "score": 5,
-   "categories": [
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": [
-    "ai-chips"
-   ]
-  },
-  {
-   "id": "3c389c1942f3",
-   "title": "ภาวะตลาดหุ้นไทย: แนวโน้มดัชนีเช้าแกว่งตัว ไร้ปัจจัยใหม่หนุน กังวลเฟดส่งสัญญาณขึ้นดอกเบี้ย-บาทอ่อน",
-   "link": "https://www.infoquest.co.th/2026/682160",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-19T01:49:14Z",
-   "summary": "นักวิเคราะห์ฯ คาดหุ้นไทยเช้านี้แกว่งตัวออกข้าง ไร้ปัจจัยหนุนใหม่ ขณะที่รายงานประชุมเฟดยังสะท้อนกังวลเงินเฟ้อและทิศทางดอกเบี้ยขาขึ้น โดยล่าสุดคณะกรรมการเฟดส่งสัญญาณโอกาสปรับขึ้นดอกเบี้ย 0.50% The post ภาวะตลาดหุ้นไทย: แนวโน้มดัชนีเช้าแกว่งต…",
-   "image": null,
-   "score": 20,
-   "categories": [
-    "monetary",
-    "stock_market",
-    "fx"
-   ],
-   "signals": [
-    "rate_hike",
-    "baht_weak"
-   ],
-   "stories": [
-    "fed",
-    "baht",
-    "thai-market"
-   ]
-  },
-  {
-   "id": "565d37477ede",
-   "title": "ภาวะตลาดหุ้นฮ่องกง: ฮั่งเส็งเปิดลบ 245.10 จุด ตามทิศทางดาวโจนส์",
-   "link": "https://www.infoquest.co.th/2026/682181",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-19T01:48:38Z",
-   "summary": "ดัชนีฮั่งเส็งตลาดหุ้นฮ่องกงเปิดลบในวันนี้ (19 พ.ย.) ตามทิศทางดัชนีดาวโจนส์ตลาดหุ้นนิวยอร์กที่ปิดร่วงลงกว่า 500 จุด หลังรายงานการประชุมของธนาคารกลางสหรัฐฯ (เฟด) บ่งชี้ว่า กรรมการเฟดได้แสดงความกังวลเกี่ The post ภาวะตลาดหุ้นฮ่องกง: ฮั่งเส็งเ…",
-   "image": null,
-   "score": 9,
-   "categories": [
-    "stock_market",
-    "monetary"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "e57d7b258a15",
-   "title": "โลกจับตา สีจิ้นผิง-ทรัมป์-ปูติน เปิดฉากเอเปก นัดประวัติศาสตร์ไตรภาคี",
-   "link": "https://www.prachachat.net/world/news-2098825",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-19T01:44:56Z",
-   "summary": "ช่วงค่ำของวันที่ 18 พ.ย. 2026 สี จิ้นผิง ประธานาธิบดีจีน พร้อมด้วยเผิง ลี่หยวน ภริยา ในฐานะเจ้าภาพการประชุมระดับผู้นำเขตเศรษฐกิจเอเปก (APEC) ให้การต้อนรับโดนัลด์ ทรัมป์ ประธานาธิบดีสหรัฐ วลาดิมีร์ ปูติน ผู้นำรัสเซีย ในโอกาสงานเลี้ยงต้อนรับ…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/AP26322454124065-scaled.jpg",
-   "score": 5,
-   "categories": [
-    "trade_geo"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "9830b4f3057c",
-   "title": "Palo Alto Networks’ stock gets a fresh AI-fueled boost from earnings",
-   "link": "https://www.marketwatch.com/story/palo-alto-networks-stock-soars-as-earnings-show-ai-has-upped-the-stakes-for-cybersecurity-308e34b8?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-19T01:02:00Z",
-   "summary": "The company boosts its outlook in the face of the “current threat environment and demand we see ahead of us.”",
-   "image": "https://images.mktw.net/im-839193",
-   "score": 6,
-   "categories": [
-    "earnings",
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "01658a1c92fa",
-   "title": "สมคิด เปิดแผลเศรษฐกิจไทย โตต่ำ-ขาดดุลคู่ เตือนอย่าปล่อยประเทศเป็น “แมวป่วย”",
-   "link": "https://www.prachachat.net/economic/news-2098793",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-19T00:21:48Z",
-   "summary": "‘สมคิด จาตุศรีพิทักษ์’ เตือนเศรษฐกิจไทยเผชิญปัญหาเชิงโครงสร้างสะสม เติบโตเฉลี่ยเพียง 2.5% สวนทางเวียดนามที่โต 7-8% พร้อมชี้ภาวะขาดดุลคู่ การลงทุนภาคเอกชนชะลอตัว และงบประมาณเพื่อพัฒนาประเทศเหลือเพียง 20% ย้ำไทยต้องเร่งปฏิรูปเศรษฐกิจ การเมื…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/912822320_4427622684142596_7234019079610494880_n.jpeg",
-   "score": 4,
-   "categories": [
-    "economy"
-   ],
-   "signals": [],
-   "stories": [
-    "thai-economy"
    ]
   }
  ]

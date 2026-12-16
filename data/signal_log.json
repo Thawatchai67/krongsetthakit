@@ -33151,6 +33151,17 @@
   "news_link": "https://www.infoquest.co.th/2026/694329",
   "base_date": "2026-12-15"
  },
+ "oil_down|AAV|2026-12-17": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "AAV",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-17",
+  "news_title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดพุ่ง $2.26 ขานรับสต็อกน้ำมันดิบร่วง-แนวโน้มอุปทานตอ.กลางชะงัก",
+  "news_link": "https://www.infoquest.co.th/2026/694317",
+  "base_date": "2026-12-15"
+ },
  "oil_down|BCP|2020-10-02": {
   "signal": "oil_down",
   "signal_name": "น้ำมันลง",
@@ -41945,6 +41956,17 @@
   "date": "2026-12-16",
   "news_title": "ราคาน้ำมันโลกพุ่งกว่า 2% รับเหตุโจมตีเรือบรรทุกน้ำมันในตะวันออกกลาง",
   "news_link": "https://www.infoquest.co.th/2026/694329",
+  "base_date": "2026-12-15"
+ },
+ "oil_down|BCP|2026-12-17": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "BCP",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-17",
+  "news_title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดพุ่ง $2.26 ขานรับสต็อกน้ำมันดิบร่วง-แนวโน้มอุปทานตอ.กลางชะงัก",
+  "news_link": "https://www.infoquest.co.th/2026/694317",
   "base_date": "2026-12-15"
  },
  "oil_down|COP|2020-10-02": {
@@ -50751,6 +50773,17 @@
   "x1": -0.8,
   "base_date": "2026-12-15"
  },
+ "oil_down|COP|2026-12-17": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "COP",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-17",
+  "news_title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดพุ่ง $2.26 ขานรับสต็อกน้ำมันดิบร่วง-แนวโน้มอุปทานตอ.กลางชะงัก",
+  "news_link": "https://www.infoquest.co.th/2026/694317",
+  "base_date": "2026-12-16"
+ },
  "oil_down|CVX|2020-10-02": {
   "signal": "oil_down",
   "signal_name": "น้ำมันลง",
@@ -59554,6 +59587,17 @@
   "r1": 0.42,
   "x1": -0.34,
   "base_date": "2026-12-15"
+ },
+ "oil_down|CVX|2026-12-17": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "CVX",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-17",
+  "news_title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดพุ่ง $2.26 ขานรับสต็อกน้ำมันดิบร่วง-แนวโน้มอุปทานตอ.กลางชะงัก",
+  "news_link": "https://www.infoquest.co.th/2026/694317",
+  "base_date": "2026-12-16"
  },
  "oil_down|DAL|2020-10-02": {
   "signal": "oil_down",
@@ -68359,6 +68403,17 @@
   "x1": -2.06,
   "base_date": "2026-12-15"
  },
+ "oil_down|DAL|2026-12-17": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "DAL",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-17",
+  "news_title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดพุ่ง $2.26 ขานรับสต็อกน้ำมันดิบร่วง-แนวโน้มอุปทานตอ.กลางชะงัก",
+  "news_link": "https://www.infoquest.co.th/2026/694317",
+  "base_date": "2026-12-16"
+ },
  "oil_down|PTTEP|2020-10-02": {
   "signal": "oil_down",
   "signal_name": "น้ำมันลง",
@@ -77153,6 +77208,17 @@
   "date": "2026-12-16",
   "news_title": "ราคาน้ำมันโลกพุ่งกว่า 2% รับเหตุโจมตีเรือบรรทุกน้ำมันในตะวันออกกลาง",
   "news_link": "https://www.infoquest.co.th/2026/694329",
+  "base_date": "2026-12-15"
+ },
+ "oil_down|PTTEP|2026-12-17": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "PTTEP",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-17",
+  "news_title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดพุ่ง $2.26 ขานรับสต็อกน้ำมันดิบร่วง-แนวโน้มอุปทานตอ.กลางชะงัก",
+  "news_link": "https://www.infoquest.co.th/2026/694317",
   "base_date": "2026-12-15"
  },
  "oil_down|PTT|2020-10-02": {
@@ -85951,6 +86017,17 @@
   "news_link": "https://www.infoquest.co.th/2026/694329",
   "base_date": "2026-12-15"
  },
+ "oil_down|PTT|2026-12-17": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "PTT",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-17",
+  "news_title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดพุ่ง $2.26 ขานรับสต็อกน้ำมันดิบร่วง-แนวโน้มอุปทานตอ.กลางชะงัก",
+  "news_link": "https://www.infoquest.co.th/2026/694317",
+  "base_date": "2026-12-15"
+ },
  "oil_down|TOP|2020-10-02": {
   "signal": "oil_down",
   "signal_name": "น้ำมันลง",
@@ -94745,6 +94822,17 @@
   "date": "2026-12-16",
   "news_title": "ราคาน้ำมันโลกพุ่งกว่า 2% รับเหตุโจมตีเรือบรรทุกน้ำมันในตะวันออกกลาง",
   "news_link": "https://www.infoquest.co.th/2026/694329",
+  "base_date": "2026-12-15"
+ },
+ "oil_down|TOP|2026-12-17": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "TOP",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-17",
+  "news_title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดพุ่ง $2.26 ขานรับสต็อกน้ำมันดิบร่วง-แนวโน้มอุปทานตอ.กลางชะงัก",
+  "news_link": "https://www.infoquest.co.th/2026/694317",
   "base_date": "2026-12-15"
  },
  "oil_down|UAL|2020-10-02": {
@@ -103551,6 +103639,17 @@
   "x1": -3.51,
   "base_date": "2026-12-15"
  },
+ "oil_down|UAL|2026-12-17": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "UAL",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-17",
+  "news_title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดพุ่ง $2.26 ขานรับสต็อกน้ำมันดิบร่วง-แนวโน้มอุปทานตอ.กลางชะงัก",
+  "news_link": "https://www.infoquest.co.th/2026/694317",
+  "base_date": "2026-12-16"
+ },
  "oil_down|XOM|2020-10-02": {
   "signal": "oil_down",
   "signal_name": "น้ำมันลง",
@@ -112354,6 +112453,17 @@
   "r1": 0.19,
   "x1": -0.57,
   "base_date": "2026-12-15"
+ },
+ "oil_down|XOM|2026-12-17": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "XOM",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-17",
+  "news_title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดพุ่ง $2.26 ขานรับสต็อกน้ำมันดิบร่วง-แนวโน้มอุปทานตอ.กลางชะงัก",
+  "news_link": "https://www.infoquest.co.th/2026/694317",
+  "base_date": "2026-12-16"
  },
  "oil_up|AAV|2020-10-06": {
   "signal": "oil_up",
@@ -123138,6 +123248,17 @@
   "news_link": "https://www.infoquest.co.th/2026/694242",
   "base_date": "2026-12-15"
  },
+ "oil_up|AAV|2026-12-17": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "AAV",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-17",
+  "news_title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดพุ่ง $2.26 ขานรับสต็อกน้ำมันดิบร่วง-แนวโน้มอุปทานตอ.กลางชะงัก",
+  "news_link": "https://www.infoquest.co.th/2026/694317",
+  "base_date": "2026-12-15"
+ },
  "oil_up|BCP|2020-10-06": {
   "signal": "oil_up",
   "signal_name": "น้ำมันขึ้น",
@@ -133919,6 +134040,17 @@
   "date": "2026-12-16",
   "news_title": "ญี่ปุ่นขาดดุลการค้า 7.5 พันล้านดอลลาร์ในพ.ย. เหตุราคาน้ำมันพุ่งจากวิกฤตตะวันออกกลาง",
   "news_link": "https://www.infoquest.co.th/2026/694242",
+  "base_date": "2026-12-15"
+ },
+ "oil_up|BCP|2026-12-17": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "BCP",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-17",
+  "news_title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดพุ่ง $2.26 ขานรับสต็อกน้ำมันดิบร่วง-แนวโน้มอุปทานตอ.กลางชะงัก",
+  "news_link": "https://www.infoquest.co.th/2026/694317",
   "base_date": "2026-12-15"
  },
  "oil_up|COP|2020-10-06": {
@@ -144710,6 +144842,17 @@
   "r1": -0.05,
   "x1": -0.8
  },
+ "oil_up|COP|2026-12-17": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "COP",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-17",
+  "news_title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดพุ่ง $2.26 ขานรับสต็อกน้ำมันดิบร่วง-แนวโน้มอุปทานตอ.กลางชะงัก",
+  "news_link": "https://www.infoquest.co.th/2026/694317",
+  "base_date": "2026-12-16"
+ },
  "oil_up|CVX|2020-10-06": {
   "signal": "oil_up",
   "signal_name": "น้ำมันขึ้น",
@@ -155498,6 +155641,17 @@
   "base_date": "2026-12-15",
   "r1": 0.42,
   "x1": -0.34
+ },
+ "oil_up|CVX|2026-12-17": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "CVX",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-17",
+  "news_title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดพุ่ง $2.26 ขานรับสต็อกน้ำมันดิบร่วง-แนวโน้มอุปทานตอ.กลางชะงัก",
+  "news_link": "https://www.infoquest.co.th/2026/694317",
+  "base_date": "2026-12-16"
  },
  "oil_up|DAL|2020-10-06": {
   "signal": "oil_up",
@@ -166288,6 +166442,17 @@
   "r1": -1.31,
   "x1": -2.06
  },
+ "oil_up|DAL|2026-12-17": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "DAL",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-17",
+  "news_title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดพุ่ง $2.26 ขานรับสต็อกน้ำมันดิบร่วง-แนวโน้มอุปทานตอ.กลางชะงัก",
+  "news_link": "https://www.infoquest.co.th/2026/694317",
+  "base_date": "2026-12-16"
+ },
  "oil_up|PTTEP|2020-10-06": {
   "signal": "oil_up",
   "signal_name": "น้ำมันขึ้น",
@@ -177069,6 +177234,17 @@
   "date": "2026-12-16",
   "news_title": "ญี่ปุ่นขาดดุลการค้า 7.5 พันล้านดอลลาร์ในพ.ย. เหตุราคาน้ำมันพุ่งจากวิกฤตตะวันออกกลาง",
   "news_link": "https://www.infoquest.co.th/2026/694242",
+  "base_date": "2026-12-15"
+ },
+ "oil_up|PTTEP|2026-12-17": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "PTTEP",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-17",
+  "news_title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดพุ่ง $2.26 ขานรับสต็อกน้ำมันดิบร่วง-แนวโน้มอุปทานตอ.กลางชะงัก",
+  "news_link": "https://www.infoquest.co.th/2026/694317",
   "base_date": "2026-12-15"
  },
  "oil_up|PTT|2020-10-06": {
@@ -187854,6 +188030,17 @@
   "news_link": "https://www.infoquest.co.th/2026/694242",
   "base_date": "2026-12-15"
  },
+ "oil_up|PTT|2026-12-17": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "PTT",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-17",
+  "news_title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดพุ่ง $2.26 ขานรับสต็อกน้ำมันดิบร่วง-แนวโน้มอุปทานตอ.กลางชะงัก",
+  "news_link": "https://www.infoquest.co.th/2026/694317",
+  "base_date": "2026-12-15"
+ },
  "oil_up|TOP|2020-10-06": {
   "signal": "oil_up",
   "signal_name": "น้ำมันขึ้น",
@@ -198635,6 +198822,17 @@
   "date": "2026-12-16",
   "news_title": "ญี่ปุ่นขาดดุลการค้า 7.5 พันล้านดอลลาร์ในพ.ย. เหตุราคาน้ำมันพุ่งจากวิกฤตตะวันออกกลาง",
   "news_link": "https://www.infoquest.co.th/2026/694242",
+  "base_date": "2026-12-15"
+ },
+ "oil_up|TOP|2026-12-17": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "TOP",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-17",
+  "news_title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดพุ่ง $2.26 ขานรับสต็อกน้ำมันดิบร่วง-แนวโน้มอุปทานตอ.กลางชะงัก",
+  "news_link": "https://www.infoquest.co.th/2026/694317",
   "base_date": "2026-12-15"
  },
  "oil_up|UAL|2020-10-06": {
@@ -209426,6 +209624,17 @@
   "r1": -2.75,
   "x1": -3.51
  },
+ "oil_up|UAL|2026-12-17": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "UAL",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-17",
+  "news_title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดพุ่ง $2.26 ขานรับสต็อกน้ำมันดิบร่วง-แนวโน้มอุปทานตอ.กลางชะงัก",
+  "news_link": "https://www.infoquest.co.th/2026/694317",
+  "base_date": "2026-12-16"
+ },
  "oil_up|XOM|2020-10-06": {
   "signal": "oil_up",
   "signal_name": "น้ำมันขึ้น",
@@ -220214,6 +220423,17 @@
   "base_date": "2026-12-15",
   "r1": 0.19,
   "x1": -0.57
+ },
+ "oil_up|XOM|2026-12-17": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "XOM",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-17",
+  "news_title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดพุ่ง $2.26 ขานรับสต็อกน้ำมันดิบร่วง-แนวโน้มอุปทานตอ.กลางชะงัก",
+  "news_link": "https://www.infoquest.co.th/2026/694317",
+  "base_date": "2026-12-16"
  },
  "rate_cut|BAC|2020-10-21": {
   "signal": "rate_cut",
@@ -291614,6 +291834,17 @@
   "x1": -0.3,
   "base_date": "2026-12-15"
  },
+ "rate_hike|BAC|2026-12-17": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "BAC",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-17",
+  "news_title": "ภาวะตลาดหุ้นยุโรป: หุ้นยุโรปปิดลบ 0.9% กังวลเศรษฐกิจชะลอตัว-ECB จ่อขึ้นดอกเบี้ย",
+  "news_link": "https://www.infoquest.co.th/2026/694369",
+  "base_date": "2026-12-16"
+ },
  "rate_hike|BBL|2020-10-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -300405,6 +300636,17 @@
   "date": "2026-12-16",
   "news_title": "Fed rate hikes may not quickly bring down inflation — and could damage the economy instead",
   "news_link": "https://www.marketwatch.com/story/fed-rate-hikes-may-not-quickly-bring-down-inflation-and-could-damage-the-economy-instead-6c5a892a?mod=mw_rss_topstories",
+  "base_date": "2026-12-15"
+ },
+ "rate_hike|BBL|2026-12-17": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "BBL",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-17",
+  "news_title": "ภาวะตลาดหุ้นยุโรป: หุ้นยุโรปปิดลบ 0.9% กังวลเศรษฐกิจชะลอตัว-ECB จ่อขึ้นดอกเบี้ย",
+  "news_link": "https://www.infoquest.co.th/2026/694369",
   "base_date": "2026-12-15"
  },
  "rate_hike|CPN|2020-10-05": {
@@ -309200,6 +309442,17 @@
   "news_link": "https://www.marketwatch.com/story/fed-rate-hikes-may-not-quickly-bring-down-inflation-and-could-damage-the-economy-instead-6c5a892a?mod=mw_rss_topstories",
   "base_date": "2026-12-15"
  },
+ "rate_hike|CPN|2026-12-17": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "CPN",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-17",
+  "news_title": "ภาวะตลาดหุ้นยุโรป: หุ้นยุโรปปิดลบ 0.9% กังวลเศรษฐกิจชะลอตัว-ECB จ่อขึ้นดอกเบี้ย",
+  "news_link": "https://www.infoquest.co.th/2026/694369",
+  "base_date": "2026-12-15"
+ },
  "rate_hike|DELTA|2020-10-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -317991,6 +318244,17 @@
   "date": "2026-12-16",
   "news_title": "Fed rate hikes may not quickly bring down inflation — and could damage the economy instead",
   "news_link": "https://www.marketwatch.com/story/fed-rate-hikes-may-not-quickly-bring-down-inflation-and-could-damage-the-economy-instead-6c5a892a?mod=mw_rss_topstories",
+  "base_date": "2026-12-15"
+ },
+ "rate_hike|DELTA|2026-12-17": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "DELTA",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-17",
+  "news_title": "ภาวะตลาดหุ้นยุโรป: หุ้นยุโรปปิดลบ 0.9% กังวลเศรษฐกิจชะลอตัว-ECB จ่อขึ้นดอกเบี้ย",
+  "news_link": "https://www.infoquest.co.th/2026/694369",
   "base_date": "2026-12-15"
  },
  "rate_hike|JPM|2020-10-05": {
@@ -326792,6 +327056,17 @@
   "x1": -0.78,
   "base_date": "2026-12-15"
  },
+ "rate_hike|JPM|2026-12-17": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "JPM",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-17",
+  "news_title": "ภาวะตลาดหุ้นยุโรป: หุ้นยุโรปปิดลบ 0.9% กังวลเศรษฐกิจชะลอตัว-ECB จ่อขึ้นดอกเบี้ย",
+  "news_link": "https://www.infoquest.co.th/2026/694369",
+  "base_date": "2026-12-16"
+ },
  "rate_hike|KBANK|2020-10-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -335585,6 +335860,17 @@
   "news_link": "https://www.marketwatch.com/story/fed-rate-hikes-may-not-quickly-bring-down-inflation-and-could-damage-the-economy-instead-6c5a892a?mod=mw_rss_topstories",
   "base_date": "2026-12-15"
  },
+ "rate_hike|KBANK|2026-12-17": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "KBANK",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-17",
+  "news_title": "ภาวะตลาดหุ้นยุโรป: หุ้นยุโรปปิดลบ 0.9% กังวลเศรษฐกิจชะลอตัว-ECB จ่อขึ้นดอกเบี้ย",
+  "news_link": "https://www.infoquest.co.th/2026/694369",
+  "base_date": "2026-12-15"
+ },
  "rate_hike|LH|2020-10-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -344376,6 +344662,17 @@
   "date": "2026-12-16",
   "news_title": "Fed rate hikes may not quickly bring down inflation — and could damage the economy instead",
   "news_link": "https://www.marketwatch.com/story/fed-rate-hikes-may-not-quickly-bring-down-inflation-and-could-damage-the-economy-instead-6c5a892a?mod=mw_rss_topstories",
+  "base_date": "2026-12-15"
+ },
+ "rate_hike|LH|2026-12-17": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "LH",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-17",
+  "news_title": "ภาวะตลาดหุ้นยุโรป: หุ้นยุโรปปิดลบ 0.9% กังวลเศรษฐกิจชะลอตัว-ECB จ่อขึ้นดอกเบี้ย",
+  "news_link": "https://www.infoquest.co.th/2026/694369",
   "base_date": "2026-12-15"
  },
  "rate_hike|MSFT|2020-10-05": {
@@ -353177,6 +353474,17 @@
   "x1": 0.07,
   "base_date": "2026-12-15"
  },
+ "rate_hike|MSFT|2026-12-17": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "MSFT",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-17",
+  "news_title": "ภาวะตลาดหุ้นยุโรป: หุ้นยุโรปปิดลบ 0.9% กังวลเศรษฐกิจชะลอตัว-ECB จ่อขึ้นดอกเบี้ย",
+  "news_link": "https://www.infoquest.co.th/2026/694369",
+  "base_date": "2026-12-16"
+ },
  "rate_hike|NVDA|2020-10-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -361976,6 +362284,17 @@
   "x1": -0.02,
   "base_date": "2026-12-15"
  },
+ "rate_hike|NVDA|2026-12-17": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "NVDA",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-17",
+  "news_title": "ภาวะตลาดหุ้นยุโรป: หุ้นยุโรปปิดลบ 0.9% กังวลเศรษฐกิจชะลอตัว-ECB จ่อขึ้นดอกเบี้ย",
+  "news_link": "https://www.infoquest.co.th/2026/694369",
+  "base_date": "2026-12-16"
+ },
  "rate_hike|SCB|2020-10-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -369654,6 +369973,17 @@
   "date": "2026-12-16",
   "news_title": "Fed rate hikes may not quickly bring down inflation — and could damage the economy instead",
   "news_link": "https://www.marketwatch.com/story/fed-rate-hikes-may-not-quickly-bring-down-inflation-and-could-damage-the-economy-instead-6c5a892a?mod=mw_rss_topstories",
+  "base_date": "2026-12-15"
+ },
+ "rate_hike|SCB|2026-12-17": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "SCB",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-17",
+  "news_title": "ภาวะตลาดหุ้นยุโรป: หุ้นยุโรปปิดลบ 0.9% กังวลเศรษฐกิจชะลอตัว-ECB จ่อขึ้นดอกเบี้ย",
+  "news_link": "https://www.infoquest.co.th/2026/694369",
   "base_date": "2026-12-15"
  },
  "tariff|AAPL|2020-12-31": {

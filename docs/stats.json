@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T17:55:22Z",
+ "generated_at": "2026-12-16T23:59:05Z",
  "since": "2020-10-02",
  "by_year": {
   "2020": {
@@ -40,8 +40,8 @@
  },
  "backfill": 26642,
  "overall": {
-  "total": 27318,
-  "news": 3298,
+  "total": 27348,
+  "news": 3300,
   "d1": {
    "evaluated": 21421,
    "hit_rate": 50.5,
@@ -212,8 +212,8 @@
  },
  "signals": [
   {
-   "total": 6020,
-   "news": 602,
+   "total": 6030,
+   "news": 603,
    "d1": {
     "evaluated": 6015,
     "hit_rate": 53.1,
@@ -254,8 +254,8 @@
    "name": "ภาษีนำเข้า/สงครามการค้า"
   },
   {
-   "total": 4930,
-   "news": 493,
+   "total": 4940,
+   "news": 494,
    "d1": {
     "evaluated": 4765,
     "hit_rate": 48.2,
@@ -275,8 +275,8 @@
    "name": "ขึ้นดอกเบี้ย"
   },
   {
-   "total": 4910,
-   "news": 491,
+   "total": 4920,
+   "news": 492,
    "d1": {
     "evaluated": 4905,
     "hit_rate": 53.4,
