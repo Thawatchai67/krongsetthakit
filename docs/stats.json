@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T18:53:46Z",
+ "generated_at": "2026-12-16T06:31:13Z",
  "since": "2020-10-02",
  "by_year": {
   "2020": {
@@ -40,8 +40,8 @@
  },
  "backfill": 26642,
  "overall": {
-  "total": 27282,
-  "news": 3294,
+  "total": 27292,
+  "news": 3295,
   "d1": {
    "evaluated": 21404,
    "hit_rate": 50.5,
@@ -212,8 +212,8 @@
  },
  "signals": [
   {
-   "total": 6010,
-   "news": 601,
+   "total": 6020,
+   "news": 602,
    "d1": {
     "evaluated": 6010,
     "hit_rate": 53.1,

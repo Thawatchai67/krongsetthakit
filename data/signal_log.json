@@ -122983,6 +122983,17 @@
   "x1": 6.4,
   "base_date": "2026-12-11"
  },
+ "oil_up|AAV|2026-12-16": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "AAV",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-16",
+  "news_title": "ญี่ปุ่นขาดดุลการค้า 7.5 พันล้านดอลลาร์ในพ.ย. เหตุราคาน้ำมันพุ่งจากวิกฤตตะวันออกกลาง",
+  "news_link": "https://www.infoquest.co.th/2026/694242",
+  "base_date": "2026-12-15"
+ },
  "oil_up|BCP|2020-10-06": {
   "signal": "oil_up",
   "signal_name": "น้ำมันขึ้น",
@@ -133754,6 +133765,17 @@
   "r1": 0.77,
   "x1": 0.15,
   "base_date": "2026-12-11"
+ },
+ "oil_up|BCP|2026-12-16": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "BCP",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-16",
+  "news_title": "ญี่ปุ่นขาดดุลการค้า 7.5 พันล้านดอลลาร์ในพ.ย. เหตุราคาน้ำมันพุ่งจากวิกฤตตะวันออกกลาง",
+  "news_link": "https://www.infoquest.co.th/2026/694242",
+  "base_date": "2026-12-15"
  },
  "oil_up|COP|2020-10-06": {
   "signal": "oil_up",
@@ -144529,6 +144551,17 @@
   "x1": -1.9,
   "base_date": "2026-12-11"
  },
+ "oil_up|COP|2026-12-16": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "COP",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-16",
+  "news_title": "ญี่ปุ่นขาดดุลการค้า 7.5 พันล้านดอลลาร์ในพ.ย. เหตุราคาน้ำมันพุ่งจากวิกฤตตะวันออกกลาง",
+  "news_link": "https://www.infoquest.co.th/2026/694242",
+  "base_date": "2026-12-15"
+ },
  "oil_up|CVX|2020-10-06": {
   "signal": "oil_up",
   "signal_name": "น้ำมันขึ้น",
@@ -155302,6 +155335,17 @@
   "r1": -0.28,
   "x1": -0.83,
   "base_date": "2026-12-11"
+ },
+ "oil_up|CVX|2026-12-16": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "CVX",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-16",
+  "news_title": "ญี่ปุ่นขาดดุลการค้า 7.5 พันล้านดอลลาร์ในพ.ย. เหตุราคาน้ำมันพุ่งจากวิกฤตตะวันออกกลาง",
+  "news_link": "https://www.infoquest.co.th/2026/694242",
+  "base_date": "2026-12-15"
  },
  "oil_up|DAL|2020-10-06": {
   "signal": "oil_up",
@@ -166077,6 +166121,17 @@
   "x1": -3.14,
   "base_date": "2026-12-11"
  },
+ "oil_up|DAL|2026-12-16": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "DAL",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-16",
+  "news_title": "ญี่ปุ่นขาดดุลการค้า 7.5 พันล้านดอลลาร์ในพ.ย. เหตุราคาน้ำมันพุ่งจากวิกฤตตะวันออกกลาง",
+  "news_link": "https://www.infoquest.co.th/2026/694242",
+  "base_date": "2026-12-15"
+ },
  "oil_up|PTTEP|2020-10-06": {
   "signal": "oil_up",
   "signal_name": "น้ำมันขึ้น",
@@ -176848,6 +176903,17 @@
   "r1": -0.35,
   "x1": -0.97,
   "base_date": "2026-12-11"
+ },
+ "oil_up|PTTEP|2026-12-16": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "PTTEP",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-16",
+  "news_title": "ญี่ปุ่นขาดดุลการค้า 7.5 พันล้านดอลลาร์ในพ.ย. เหตุราคาน้ำมันพุ่งจากวิกฤตตะวันออกกลาง",
+  "news_link": "https://www.infoquest.co.th/2026/694242",
+  "base_date": "2026-12-15"
  },
  "oil_up|PTT|2020-10-06": {
   "signal": "oil_up",
@@ -187621,6 +187687,17 @@
   "x1": -0.35,
   "base_date": "2026-12-11"
  },
+ "oil_up|PTT|2026-12-16": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "PTT",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-16",
+  "news_title": "ญี่ปุ่นขาดดุลการค้า 7.5 พันล้านดอลลาร์ในพ.ย. เหตุราคาน้ำมันพุ่งจากวิกฤตตะวันออกกลาง",
+  "news_link": "https://www.infoquest.co.th/2026/694242",
+  "base_date": "2026-12-15"
+ },
  "oil_up|TOP|2020-10-06": {
   "signal": "oil_up",
   "signal_name": "น้ำมันขึ้น",
@@ -198392,6 +198469,17 @@
   "r1": 1.91,
   "x1": 1.3,
   "base_date": "2026-12-11"
+ },
+ "oil_up|TOP|2026-12-16": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "TOP",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-16",
+  "news_title": "ญี่ปุ่นขาดดุลการค้า 7.5 พันล้านดอลลาร์ในพ.ย. เหตุราคาน้ำมันพุ่งจากวิกฤตตะวันออกกลาง",
+  "news_link": "https://www.infoquest.co.th/2026/694242",
+  "base_date": "2026-12-15"
  },
  "oil_up|UAL|2020-10-06": {
   "signal": "oil_up",
@@ -209167,6 +209255,17 @@
   "x1": -2.16,
   "base_date": "2026-12-11"
  },
+ "oil_up|UAL|2026-12-16": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "UAL",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-16",
+  "news_title": "ญี่ปุ่นขาดดุลการค้า 7.5 พันล้านดอลลาร์ในพ.ย. เหตุราคาน้ำมันพุ่งจากวิกฤตตะวันออกกลาง",
+  "news_link": "https://www.infoquest.co.th/2026/694242",
+  "base_date": "2026-12-15"
+ },
  "oil_up|XOM|2020-10-06": {
   "signal": "oil_up",
   "signal_name": "น้ำมันขึ้น",
@@ -219940,6 +220039,17 @@
   "r1": -0.43,
   "x1": -0.98,
   "base_date": "2026-12-11"
+ },
+ "oil_up|XOM|2026-12-16": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "XOM",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-16",
+  "news_title": "ญี่ปุ่นขาดดุลการค้า 7.5 พันล้านดอลลาร์ในพ.ย. เหตุราคาน้ำมันพุ่งจากวิกฤตตะวันออกกลาง",
+  "news_link": "https://www.infoquest.co.th/2026/694242",
+  "base_date": "2026-12-15"
  },
  "rate_cut|BAC|2020-10-21": {
   "signal": "rate_cut",

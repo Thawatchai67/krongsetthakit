@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-15T12:37:34Z",
+  "generated_at": "2026-12-16T06:30:43Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -21,64 +21,9 @@
  },
  "signals": [
   {
-   "id": "oil_down",
-   "name": "น้ำมันลง",
-   "count": 3,
-   "impacts": [
-    {
-     "effect": "ถูกกดดัน",
-     "sector": "พลังงาน/ปิโตรเลียม",
-     "set": [
-      "PTT",
-      "PTTEP",
-      "TOP",
-      "BCP"
-     ],
-     "us": [
-      "XOM",
-      "CVX",
-      "COP"
-     ],
-     "why": "ราคาน้ำมันต่ำลงกดรายได้ผู้ผลิต"
-    },
-    {
-     "effect": "ได้ประโยชน์",
-     "sector": "สายการบิน/ขนส่ง",
-     "set": [
-      "AAV"
-     ],
-     "us": [
-      "DAL",
-      "UAL"
-     ],
-     "why": "ต้นทุนน้ำมันเครื่องบินลดลง"
-    }
-   ],
-   "evidence": [
-    {
-     "title": "เปิด 23 หุ้นรับโอกาสปลายปี! ดักวินโดวเดรสซิ่ง-เงินกองทุนภาษี ชู BGRIM-CPALL",
-     "link": "https://www.prachachat.net/finance/news-2110661",
-     "source": "ประชาชาติธุรกิจ",
-     "published": "2026-12-14T02:59:00Z"
-    },
-    {
-     "title": "ทองโลกยืนเหนือ 3,700 เหรียญ สัปดาห์นี้จับตาแบงก์ชาติหลายแห่งปรับดอกเบี้ย",
-     "link": "https://www.prachachat.net/finance/news-2110659",
-     "source": "ประชาชาติธุรกิจ",
-     "published": "2026-12-14T02:49:25Z"
-    },
-    {
-     "title": "ราคาน้ำมันดิบปรับลดต่ำสุดในรอบ 4 เดือน หลังความตึงเครียดตะวันออกกลางมีแนวโน้มคลี่คลาย",
-     "link": "https://www.prachachat.net/economic/news-2110654",
-     "source": "ประชาชาติธุรกิจ",
-     "published": "2026-12-14T02:45:15Z"
-    }
-   ]
-  },
-  {
    "id": "oil_up",
    "name": "น้ำมันขึ้น",
-   "count": 1,
+   "count": 2,
    "impacts": [
     {
      "effect": "ได้ประโยชน์",
@@ -111,89 +56,44 @@
    ],
    "evidence": [
     {
+     "title": "ญี่ปุ่นขาดดุลการค้า 7.5 พันล้านดอลลาร์ในพ.ย. เหตุราคาน้ำมันพุ่งจากวิกฤตตะวันออกกลาง",
+     "link": "https://www.infoquest.co.th/2026/694242",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-16T02:10:16Z"
+    },
+    {
      "title": "ราคาน้ำมันโลกดีดตัวจากระดับต่ำสุด 4 เดือน กังวลอิหร่านโจมตีเรือบรรทุกน้ำมัน",
      "link": "https://www.infoquest.co.th/2026/693472",
      "source": "อินโฟเควสท์",
      "published": "2026-12-14T14:41:54Z"
     }
    ]
-  },
-  {
-   "id": "rate_hike",
-   "name": "ขึ้นดอกเบี้ย",
-   "count": 1,
-   "impacts": [
-    {
-     "effect": "ได้ประโยชน์",
-     "sector": "ธนาคาร",
-     "set": [
-      "KBANK",
-      "SCB",
-      "BBL"
-     ],
-     "us": [
-      "JPM",
-      "BAC"
-     ],
-     "why": "ส่วนต่างดอกเบี้ย (NIM) มักกว้างขึ้น"
-    },
-    {
-     "effect": "ถูกกดดัน",
-     "sector": "อสังหาริมทรัพย์",
-     "set": [
-      "LH",
-      "CPN"
-     ],
-     "us": [],
-     "why": "ต้นทุนการเงินสูงขึ้น"
-    },
-    {
-     "effect": "ถูกกดดัน",
-     "sector": "หุ้นเติบโต/เทคโนโลยี",
-     "set": [
-      "DELTA"
-     ],
-     "us": [
-      "NVDA",
-      "MSFT"
-     ],
-     "why": "อัตราคิดลดสูงขึ้นกดมูลค่าหุ้นเติบโต"
-    }
-   ],
-   "evidence": [
-    {
-     "title": "แรงกระแทกดอกเบี้ยสหรัฐ",
-     "link": "https://www.prachachat.net/finance/news-2110132",
-     "source": "ประชาชาติธุรกิจ",
-     "published": "2026-12-14T02:23:37Z"
-    }
-   ]
   }
  ],
  "stories": [
   {
+   "id": "ai-chips",
+   "name": "AI และชิป",
+   "count": 65,
+   "new_24h": 3,
+   "latest": "2026-12-16T01:35:00Z",
+   "latest_title": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’"
+  },
+  {
    "id": "fed",
    "name": "เฟดและดอกเบี้ยสหรัฐ",
-   "count": 56,
+   "count": 53,
    "new_24h": 2,
    "latest": "2026-12-15T12:30:00Z",
    "latest_title": "Gold and bitcoin buckled in 2026 as bond yields rose. Here is how the ‘store of value’ debate is shifting."
   },
   {
-   "id": "ai-chips",
-   "name": "AI และชิป",
-   "count": 65,
-   "new_24h": 2,
-   "latest": "2026-12-15T12:24:27Z",
-   "latest_title": "Nvidia เฉลยแล้ว! ชื่อบริษัทออกเสียงอย่างไร หลังคนดังยังเรียกชื่อผิด"
-  },
-  {
    "id": "oil-mideast",
    "name": "น้ำมันและตะวันออกกลาง",
    "count": 53,
-   "new_24h": 2,
-   "latest": "2026-12-14T14:41:54Z",
-   "latest_title": "ราคาน้ำมันโลกดีดตัวจากระดับต่ำสุด 4 เดือน กังวลอิหร่านโจมตีเรือบรรทุกน้ำมัน"
+   "new_24h": 1,
+   "latest": "2026-12-16T02:10:16Z",
+   "latest_title": "ญี่ปุ่นขาดดุลการค้า 7.5 พันล้านดอลลาร์ในพ.ย. เหตุราคาน้ำมันพุ่งจากวิกฤตตะวันออกกลาง"
   },
   {
    "id": "thai-market",
@@ -253,6 +153,128 @@
   }
  ],
  "items": [
+  {
+   "id": "7f1e92419f93",
+   "title": "ส.อ.ท. หนุนโครงการ “รถเก่าแลกใหม่ ช่วยไทยพลัส” ดันยอดขายรถปี 70 โตเพิ่ม 1 แสนคัน แนะปลดล็อกสินเชื่อเช่าซื้อ",
+   "link": "https://www.infoquest.co.th/2026/694266",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-16T05:48:39Z",
+   "summary": "นางพิมพ์ใจ ลี้อิสสระนุกูล ประธานสภาอุตสาหกรรมแห่งประเทศไทย (ส.อ.ท.) เปิดเผยว่า ส.อ.ท. พร้อมสนับสนุนโครงการ “รถเก่าแลกใหม่ ช่วยไทยพลัส” ของภาครัฐ ซึ่งเป็นกลไกสำคัญในการกระตุ้นกำลังซื้อ The post ส.อ.ท. หนุนโครงการ “รถเก่าแลกใหม่ ช่วยไทยพลัส”…",
+   "image": null,
+   "score": 3,
+   "categories": [
+    "bank_property"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "00d34a9eb5c2",
+   "title": "แคนาดาแนะประชาชนสำรองเงินสด หวั่นภัยไซเบอร์จาก AI สร้างความปั่นป่วน",
+   "link": "https://www.infoquest.co.th/2026/694259",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-16T03:53:52Z",
+   "summary": "แคนาดากำลังเร่งกระตุ้นให้ประชาชนเก็บเงินสดสำรองไว้ที่บ้าน และเตรียมพร้อมรับมือกับความเสี่ยงที่ระบบธนาคาร การสื่อสาร รวมถึงบริการจำเป็นอื่น ๆ อาจหยุดชะงัก ท่ามกลางสถานการณ์ที่ปัญญาประดิษฐ์ (AI) The post แคนาดาแนะประชาชนสำรองเงินสด หวั่นภัยไ…",
+   "image": null,
+   "score": 6,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "b82978ebd754",
+   "title": "ผู้นำ G20 ปิดฉากประชุมสุดยอด เรียกร้องนานาชาติเลี่ยงจำกัดส่งออก หนุนร่วมมือใช้ AI ปลอดภัย",
+   "link": "https://www.infoquest.co.th/2026/694250",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-16T03:31:22Z",
+   "summary": "ผู้นำกลุ่มประเทศเศรษฐกิจขนาดใหญ่ G20 แถลงเมื่อวันอังคาร (15 ธ.ค.) ว่า การเติบโตทางเศรษฐกิจของโลกจำเป็นต้องอาศัยห่วงโซ่มูลค่าหลักสำหรับแร่ธาตุสำคัญและสินค้าจำเป็นอื่น ๆ ให้สามารถดำเนินไปได้อย่างราบรื่น The post ผู้นำ G20 ปิดฉากประชุมสุดยอด…",
+   "image": null,
+   "score": 7,
+   "categories": [
+    "economy",
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "6f7f7d6a4699",
+   "title": "ญี่ปุ่นขาดดุลการค้า 7.5 พันล้านดอลลาร์ในพ.ย. เหตุราคาน้ำมันพุ่งจากวิกฤตตะวันออกกลาง",
+   "link": "https://www.infoquest.co.th/2026/694242",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-16T02:10:16Z",
+   "summary": "กระทรวงการคลังญี่ปุ่นเปิดเผยในวันนี้ (16 ธ.ค.) ว่า ญี่ปุ่นขาดดุลการค้าในเดือนพฤศจิกายนอยู่ที่ 1.22 ล้านล้านเยน (7.5 พันล้านดอลลาร์สหรัฐ) เนื่องจากราคาน้ำมันดิบที่ทรงตัวอยู่ในระดับสูงจากความวุ่นวายที่ย The post ญี่ปุ่นขาดดุลการค้า 7.5 พันล้…",
+   "image": null,
+   "score": 11,
+   "categories": [
+    "trade_geo",
+    "oil_energy"
+   ],
+   "signals": [
+    "oil_up"
+   ],
+   "stories": [
+    "oil-mideast"
+   ]
+  },
+  {
+   "id": "11cb9947be53",
+   "title": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’",
+   "link": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-16T01:35:00Z",
+   "summary": "Analysts recommend patience as Nvidia’s stock gets swept up in a tug-of-war between risks and business fundamentals.",
+   "image": "https://images.mktw.net/im-88850361",
+   "score": 4,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": [
+    "ai-chips"
+   ]
+  },
+  {
+   "id": "bd0975990b5d",
+   "title": "Trump talks up fusion’s ‘tremendous potential’ a day after Trump Media shareholders OK fusion-company merger",
+   "link": "https://www.marketwatch.com/story/trump-talks-up-nuclear-fusions-tremendous-potential-a-day-after-trump-media-shareholders-ok-fusion-company-merger-0d5f6af8?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-15T21:24:00Z",
+   "summary": "In a discussion with the president, Energy Secretary Chris Wright said the fusion industry is “going to be huge.”",
+   "image": "https://images.mktw.net/im-19965937",
+   "score": 3,
+   "categories": [
+    "trade_geo"
+   ],
+   "signals": [],
+   "stories": []
+  },
   {
    "id": "2e9b457b7a45",
    "title": "Stocks are in correction. A recession signal is close.",
@@ -16469,136 +16491,6 @@
    ],
    "signals": [],
    "stories": []
-  },
-  {
-   "id": "cf64d583bf22",
-   "title": "ดอลลาร์ทำนิวไฮ 19 เดือน หลังยอดค้าปลีกพุ่ง หนุนเฟดขึ้นดอกเบี้ยเดือนธ.ค.",
-   "link": "https://www.infoquest.co.th/2026/682087",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-18T15:32:45Z",
-   "summary": "ดอลลาร์ดีดตัวแตะระดับสูงสุดในรอบ 19 เดือน หลังข้อมูลเศรษฐกิจของสหรัฐ และความเห็นของเจ้าหน้าที่ธนาคารกลางสหรัฐ (เฟด) ตอกย้ำคาดการณ์ที่ว่าฟดจะปรับขึ้นอัตราดอกเบี้ยในเดือนธ.ค. ณ เวลา 22.15 น.ตามเวลาไทย The post ดอลลาร์ทำนิวไฮ 19 เดือน หลังยอด…",
-   "image": null,
-   "score": 13,
-   "categories": [
-    "monetary",
-    "economy"
-   ],
-   "signals": [
-    "rate_hike"
-   ],
-   "stories": [
-    "fed"
-   ]
-  },
-  {
-   "id": "56551dc62774",
-   "title": "ดาวโจนส์ดิ่งกว่า 400 จุด กังวลเฟดขึ้นดอกเบี้ยแรง",
-   "link": "https://www.infoquest.co.th/2026/682085",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-18T15:04:00Z",
-   "summary": "ดัชนีดาวโจนส์ดิ่งลงกว่า 400 จุด ท่ามกลางความกังวลเกี่ยวกับเงินเฟ้อ และการปรับขึ้นอัตราดอกเบี้ยของธนาคารกลางสหรัฐ (เฟด) สวนทาง Nasdaq ที่ปรับตัวขึ้นในวันนี้ ณ เวลา 21.55 น.ตามเวลาไทย The post ดาวโจนส์ดิ่งกว่า 400 จุด กังวลเฟดขึ้นดอกเบี้ยแรง…",
-   "image": null,
-   "score": 12,
-   "categories": [
-    "monetary",
-    "stock_market"
-   ],
-   "signals": [
-    "rate_hike"
-   ],
-   "stories": [
-    "fed"
-   ]
-  },
-  {
-   "id": "1ff8b07d98c9",
-   "title": "“วอลเลอร์” เผย เฟดอาจต้องช็อกนักลงทุน ด้วยการขึ้นดบ. 0.50% ในเดือนธ.ค.",
-   "link": "https://www.infoquest.co.th/2026/682082",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-18T14:32:42Z",
-   "summary": "นายคริสโตเฟอร์ วอลเลอร์ สมาชิกคณะกรรมการผู้ว่าการธนาคารกลางสหรัฐ (เฟด) และเป็นสมาชิกถาวรของคณะกรรมการกำหนดนโยบายการเงินของเฟด (FOMC) กล่าวในวันนี้ว่า เฟดจำเป็นต้องดำเนินมาตรการอย่างเข้มงวดเพื่อควบคุมเ The post “วอลเลอร์” เผย เฟดอาจต้องช็อก…",
-   "image": null,
-   "score": 6,
-   "categories": [
-    "monetary"
-   ],
-   "signals": [],
-   "stories": [
-    "fed"
-   ]
-  },
-  {
-   "id": "3784d852db5a",
-   "title": "CNN วิเคราะห์: “สี จิ้นผิง” ต้อนรับ “ทรัมป์” ถึงสนามบิน สำคัญไฉน?",
-   "link": "https://www.infoquest.co.th/2026/682080",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-18T13:34:24Z",
-   "summary": "สำนักข่าว CNN รายงานว่า ประธานาธิบดีสี จิ้นผิง ผู้นำจีน สร้างปรากฏการณ์ใหม่ด้วยการเดินทางไปต้อนรับประธานาธิบดีโดนัลด์ ทรัมป์ ผู้นำสหรัฐ ด้วยตนเองที่ท่าอากาศยานนานาชาติของเมืองเซินเจิ้น มณฑลกวางตุ้ง The post CNN วิเคราะห์: “สี จิ้นผิง” ต้อน…",
-   "image": null,
-   "score": 4,
-   "categories": [
-    "trade_geo"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "473be4d46d6a",
-   "title": "ดับฝันไทย ฮับดาต้าเซ็นเตอร์? เจาะเกณฑ์ “มะกัน” เข้ม “ซื้อ-เช่าใช้” ชิปขั้นสูง",
-   "link": "https://www.prachachat.net/tech/news-2098766",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-18T11:47:18Z",
-   "summary": "สำนักงานอุตสาหกรรมและความมั่นคง (BIS) กระทรวงพาณิชย์สหรัฐอเมริกา ได้เผยแพร่กฎระเบียบชั่วคราว (Interim Final Rule) เพิ่มมาตรการคุมเข้มการส่งออกและใช้ชิปขั้นสูงในประเทศที่มีความเสี่ยงเป็นทางผ่านให้ เทคจีนฯ ใช้เข้าถึง เทคโนโลยีปัญญาประดิษฐ์ (…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/file_00000000e6a48211a16c2c1aa19743cb.png",
-   "score": 7,
-   "categories": [
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": [
-    "ai-chips"
-   ]
-  },
-  {
-   "id": "760c18968c13",
-   "title": "เรือด่วนเจ้าพระยา ปรับลดอัตราค่าโดยสาร 1 บาท เริ่ม 20 พ.ย. เป็นต้นไป หลังดีเซลปรับลง",
-   "link": "https://www.infoquest.co.th/2026/682061",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-18T11:17:06Z",
-   "summary": "เรือด่วนเจ้าพระยา ประกาศปรับลดอัตราค่าโดยสารเรือทุกประเภทลง 1 บาท เนื่องจากราคาน้ำมันดีเซลปรับตัวลดลง เหลือ 40.84 บาท/ลิตร เริ่มวันศุกร์ที่ 20 พฤศจิกายน 2569 เป็นต้นไป นาวาตรีเจริญพร เจริญธรรม The post เรือด่วนเจ้าพระยา ปรับลดอัตราค่าโดยสา…",
-   "image": null,
-   "score": 3,
-   "categories": [],
-   "signals": [
-    "oil_down"
-   ],
-   "stories": [
-    "oil-mideast"
-   ]
   }
  ]
 }
