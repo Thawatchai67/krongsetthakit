@@ -50684,7 +50684,9 @@
   "r1": 0.34,
   "x1": 2.2,
   "r5": 0.64,
-  "x5": 5.08
+  "x5": 5.08,
+  "r20": -5.47,
+  "x20": -3.49
  },
  "oil_down|COP|2026-11-20": {
   "signal": "oil_down",
@@ -50794,7 +50796,9 @@
   "date": "2026-12-17",
   "news_title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดพุ่ง $2.26 ขานรับสต็อกน้ำมันดิบร่วง-แนวโน้มอุปทานตอ.กลางชะงัก",
   "news_link": "https://www.infoquest.co.th/2026/694317",
-  "base_date": "2026-12-16"
+  "base_date": "2026-12-16",
+  "r1": 2.84,
+  "x1": -0.09
  },
  "oil_down|CVX|2020-10-02": {
   "signal": "oil_down",
@@ -59499,7 +59503,9 @@
   "r1": 0.21,
   "x1": 2.07,
   "r5": 2.07,
-  "x5": 6.5
+  "x5": 6.5,
+  "r20": -4.48,
+  "x20": -2.5
  },
  "oil_down|CVX|2026-11-20": {
   "signal": "oil_down",
@@ -59609,7 +59615,9 @@
   "date": "2026-12-17",
   "news_title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดพุ่ง $2.26 ขานรับสต็อกน้ำมันดิบร่วง-แนวโน้มอุปทานตอ.กลางชะงัก",
   "news_link": "https://www.infoquest.co.th/2026/694317",
-  "base_date": "2026-12-16"
+  "base_date": "2026-12-16",
+  "r1": 2.0,
+  "x1": -0.93
  },
  "oil_down|DAL|2020-10-02": {
   "signal": "oil_down",
@@ -68314,7 +68322,9 @@
   "r1": -1.27,
   "x1": 0.59,
   "r5": -5.37,
-  "x5": -0.93
+  "x5": -0.93,
+  "r20": -5.78,
+  "x20": -3.8
  },
  "oil_down|DAL|2026-11-20": {
   "signal": "oil_down",
@@ -68424,7 +68434,9 @@
   "date": "2026-12-17",
   "news_title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดพุ่ง $2.26 ขานรับสต็อกน้ำมันดิบร่วง-แนวโน้มอุปทานตอ.กลางชะงัก",
   "news_link": "https://www.infoquest.co.th/2026/694317",
-  "base_date": "2026-12-16"
+  "base_date": "2026-12-16",
+  "r1": 0.72,
+  "x1": -2.21
  },
  "oil_down|PTTEP|2020-10-02": {
   "signal": "oil_down",
@@ -103568,7 +103580,9 @@
   "r1": -1.27,
   "x1": 0.59,
   "r5": -5.46,
-  "x5": -1.03
+  "x5": -1.03,
+  "r20": -2.22,
+  "x20": -0.24
  },
  "oil_down|UAL|2026-11-20": {
   "signal": "oil_down",
@@ -103678,7 +103692,9 @@
   "date": "2026-12-17",
   "news_title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดพุ่ง $2.26 ขานรับสต็อกน้ำมันดิบร่วง-แนวโน้มอุปทานตอ.กลางชะงัก",
   "news_link": "https://www.infoquest.co.th/2026/694317",
-  "base_date": "2026-12-16"
+  "base_date": "2026-12-16",
+  "r1": 0.47,
+  "x1": -2.46
  },
  "oil_down|XOM|2020-10-02": {
   "signal": "oil_down",
@@ -112383,7 +112399,9 @@
   "r1": -1.03,
   "x1": 0.83,
   "r5": -1.0,
-  "x5": 3.44
+  "x5": 3.44,
+  "r20": -6.62,
+  "x20": -4.64
  },
  "oil_down|XOM|2026-11-20": {
   "signal": "oil_down",
@@ -112493,7 +112511,9 @@
   "date": "2026-12-17",
   "news_title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดพุ่ง $2.26 ขานรับสต็อกน้ำมันดิบร่วง-แนวโน้มอุปทานตอ.กลางชะงัก",
   "news_link": "https://www.infoquest.co.th/2026/694317",
-  "base_date": "2026-12-16"
+  "base_date": "2026-12-16",
+  "r1": 2.08,
+  "x1": -0.85
  },
  "oil_up|AAV|2020-10-06": {
   "signal": "oil_up",
@@ -144691,7 +144711,9 @@
   "r1": 0.34,
   "x1": 2.2,
   "r5": 0.64,
-  "x5": 5.08
+  "x5": 5.08,
+  "r20": -5.47,
+  "x20": -3.49
  },
  "oil_up|COP|2026-11-23": {
   "signal": "oil_up",
@@ -144893,7 +144915,9 @@
   "date": "2026-12-17",
   "news_title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดพุ่ง $2.26 ขานรับสต็อกน้ำมันดิบร่วง-แนวโน้มอุปทานตอ.กลางชะงัก",
   "news_link": "https://www.infoquest.co.th/2026/694317",
-  "base_date": "2026-12-16"
+  "base_date": "2026-12-16",
+  "r1": 2.84,
+  "x1": -0.09
  },
  "oil_up|CVX|2020-10-06": {
   "signal": "oil_up",
@@ -155491,7 +155515,9 @@
   "r1": 0.21,
   "x1": 2.07,
   "r5": 2.07,
-  "x5": 6.5
+  "x5": 6.5,
+  "r20": -4.48,
+  "x20": -2.5
  },
  "oil_up|CVX|2026-11-23": {
   "signal": "oil_up",
@@ -155693,7 +155719,9 @@
   "date": "2026-12-17",
   "news_title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดพุ่ง $2.26 ขานรับสต็อกน้ำมันดิบร่วง-แนวโน้มอุปทานตอ.กลางชะงัก",
   "news_link": "https://www.infoquest.co.th/2026/694317",
-  "base_date": "2026-12-16"
+  "base_date": "2026-12-16",
+  "r1": 2.0,
+  "x1": -0.93
  },
  "oil_up|DAL|2020-10-06": {
   "signal": "oil_up",
@@ -166291,7 +166319,9 @@
   "r1": -1.27,
   "x1": 0.59,
   "r5": -5.37,
-  "x5": -0.93
+  "x5": -0.93,
+  "r20": -5.78,
+  "x20": -3.8
  },
  "oil_up|DAL|2026-11-23": {
   "signal": "oil_up",
@@ -166493,7 +166523,9 @@
   "date": "2026-12-17",
   "news_title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดพุ่ง $2.26 ขานรับสต็อกน้ำมันดิบร่วง-แนวโน้มอุปทานตอ.กลางชะงัก",
   "news_link": "https://www.infoquest.co.th/2026/694317",
-  "base_date": "2026-12-16"
+  "base_date": "2026-12-16",
+  "r1": 0.72,
+  "x1": -2.21
  },
  "oil_up|PTTEP|2020-10-06": {
   "signal": "oil_up",
@@ -209491,7 +209523,9 @@
   "r1": -1.27,
   "x1": 0.59,
   "r5": -5.46,
-  "x5": -1.03
+  "x5": -1.03,
+  "r20": -2.22,
+  "x20": -0.24
  },
  "oil_up|UAL|2026-11-23": {
   "signal": "oil_up",
@@ -209693,7 +209727,9 @@
   "date": "2026-12-17",
   "news_title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดพุ่ง $2.26 ขานรับสต็อกน้ำมันดิบร่วง-แนวโน้มอุปทานตอ.กลางชะงัก",
   "news_link": "https://www.infoquest.co.th/2026/694317",
-  "base_date": "2026-12-16"
+  "base_date": "2026-12-16",
+  "r1": 0.47,
+  "x1": -2.46
  },
  "oil_up|XOM|2020-10-06": {
   "signal": "oil_up",
@@ -220291,7 +220327,9 @@
   "r1": -1.03,
   "x1": 0.83,
   "r5": -1.0,
-  "x5": 3.44
+  "x5": 3.44,
+  "r20": -6.62,
+  "x20": -4.64
  },
  "oil_up|XOM|2026-11-23": {
   "signal": "oil_up",
@@ -220493,7 +220531,9 @@
   "date": "2026-12-17",
   "news_title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดพุ่ง $2.26 ขานรับสต็อกน้ำมันดิบร่วง-แนวโน้มอุปทานตอ.กลางชะงัก",
   "news_link": "https://www.infoquest.co.th/2026/694317",
-  "base_date": "2026-12-16"
+  "base_date": "2026-12-16",
+  "r1": 2.08,
+  "x1": -0.85
  },
  "rate_cut|BAC|2020-10-21": {
   "signal": "rate_cut",
@@ -291602,7 +291642,9 @@
   "r1": -0.88,
   "x1": 0.98,
   "r5": -2.91,
-  "x5": 1.52
+  "x5": 1.52,
+  "r20": -5.96,
+  "x20": -3.98
  },
  "rate_hike|BAC|2026-11-20": {
   "signal": "rate_hike",
@@ -291840,7 +291882,9 @@
   "news_link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
   "base_date": "2026-12-10",
   "r1": 0.28,
-  "x1": -0.06
+  "x1": -0.06,
+  "r5": 1.49,
+  "x5": -0.38
  },
  "rate_hike|BAC|2026-12-12": {
   "signal": "rate_hike",
@@ -291903,7 +291947,9 @@
   "date": "2026-12-17",
   "news_title": "ภาวะตลาดหุ้นยุโรป: หุ้นยุโรปปิดลบ 0.9% กังวลเศรษฐกิจชะลอตัว-ECB จ่อขึ้นดอกเบี้ย",
   "news_link": "https://www.infoquest.co.th/2026/694369",
-  "base_date": "2026-12-16"
+  "base_date": "2026-12-16",
+  "r1": 2.71,
+  "x1": -0.22
  },
  "rate_hike|BBL|2020-10-05": {
   "signal": "rate_hike",
@@ -326836,7 +326882,9 @@
   "r1": -1.11,
   "x1": 0.75,
   "r5": -4.14,
-  "x5": 0.3
+  "x5": 0.3,
+  "r20": -7.15,
+  "x20": -5.16
  },
  "rate_hike|JPM|2026-11-20": {
   "signal": "rate_hike",
@@ -327074,7 +327122,9 @@
   "news_link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
   "base_date": "2026-12-10",
   "r1": -0.17,
-  "x1": -0.5
+  "x1": -0.5,
+  "r5": -0.74,
+  "x5": -2.61
  },
  "rate_hike|JPM|2026-12-12": {
   "signal": "rate_hike",
@@ -327137,7 +327187,9 @@
   "date": "2026-12-17",
   "news_title": "ภาวะตลาดหุ้นยุโรป: หุ้นยุโรปปิดลบ 0.9% กังวลเศรษฐกิจชะลอตัว-ECB จ่อขึ้นดอกเบี้ย",
   "news_link": "https://www.infoquest.co.th/2026/694369",
-  "base_date": "2026-12-16"
+  "base_date": "2026-12-16",
+  "r1": 3.06,
+  "x1": 0.13
  },
  "rate_hike|KBANK|2020-10-05": {
   "signal": "rate_hike",
@@ -353262,7 +353314,9 @@
   "r1": -1.42,
   "x1": 0.44,
   "r5": -5.68,
-  "x5": -1.24
+  "x5": -1.24,
+  "r20": -13.23,
+  "x20": -11.25
  },
  "rate_hike|MSFT|2026-11-20": {
   "signal": "rate_hike",
@@ -353500,7 +353554,9 @@
   "news_link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
   "base_date": "2026-12-10",
   "r1": -0.12,
-  "x1": -0.46
+  "x1": -0.46,
+  "r5": -0.13,
+  "x5": -2.0
  },
  "rate_hike|MSFT|2026-12-12": {
   "signal": "rate_hike",
@@ -353563,7 +353619,9 @@
   "date": "2026-12-17",
   "news_title": "ภาวะตลาดหุ้นยุโรป: หุ้นยุโรปปิดลบ 0.9% กังวลเศรษฐกิจชะลอตัว-ECB จ่อขึ้นดอกเบี้ย",
   "news_link": "https://www.infoquest.co.th/2026/694369",
-  "base_date": "2026-12-16"
+  "base_date": "2026-12-16",
+  "r1": 4.44,
+  "x1": 1.51
  },
  "rate_hike|NVDA|2020-10-05": {
   "signal": "rate_hike",
@@ -362072,7 +362130,9 @@
   "r1": -2.43,
   "x1": -0.57,
   "r5": -5.8,
-  "x5": -1.36
+  "x5": -1.36,
+  "r20": -9.34,
+  "x20": -7.36
  },
  "rate_hike|NVDA|2026-11-20": {
   "signal": "rate_hike",
@@ -362310,7 +362370,9 @@
   "news_link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
   "base_date": "2026-12-10",
   "r1": 2.15,
-  "x1": 1.82
+  "x1": 1.82,
+  "r5": 8.99,
+  "x5": 7.12
  },
  "rate_hike|NVDA|2026-12-12": {
   "signal": "rate_hike",
@@ -362373,7 +362435,9 @@
   "date": "2026-12-17",
   "news_title": "ภาวะตลาดหุ้นยุโรป: หุ้นยุโรปปิดลบ 0.9% กังวลเศรษฐกิจชะลอตัว-ECB จ่อขึ้นดอกเบี้ย",
   "news_link": "https://www.infoquest.co.th/2026/694369",
-  "base_date": "2026-12-16"
+  "base_date": "2026-12-16",
+  "r1": 11.02,
+  "x1": 8.08
  },
  "rate_hike|SCB|2020-10-05": {
   "signal": "rate_hike",
@@ -384094,7 +384158,9 @@
   "news_link": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
   "base_date": "2026-12-10",
   "r1": -0.45,
-  "x1": -0.79
+  "x1": -0.79,
+  "r5": -3.44,
+  "x5": -5.31
  },
  "tariff|AAPL|2026-12-12": {
   "signal": "tariff",
@@ -454277,7 +454343,9 @@
   "news_link": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
   "base_date": "2026-12-10",
   "r1": 1.74,
-  "x1": 1.41
+  "x1": 1.41,
+  "r5": 9.39,
+  "x5": 7.52
  },
  "tariff|TSM|2026-12-12": {
   "signal": "tariff",
