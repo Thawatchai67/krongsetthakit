@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T02:02:13Z",
+ "generated_at": "2026-12-17T05:42:32Z",
  "since": "2020-10-02",
  "by_year": {
   "2020": {
@@ -33,7 +33,7 @@
    "avg_edge": -0.1
   },
   "2026": {
-   "evaluated": 3069,
+   "evaluated": 3072,
    "hit_rate": 52.0,
    "avg_edge": 0.28
   }
@@ -43,17 +43,17 @@
   "total": 27348,
   "news": 3300,
   "d1": {
-   "evaluated": 21421,
+   "evaluated": 21456,
    "hit_rate": 50.5,
    "avg_edge": 0.12
   },
   "d5": {
-   "evaluated": 21310,
+   "evaluated": 21313,
    "hit_rate": 50.1,
    "avg_edge": 0.08
   },
   "d20": {
-   "evaluated": 20926,
+   "evaluated": 20936,
    "hit_rate": 49.0,
    "avg_edge": 0.03
   }
@@ -120,8 +120,8 @@
    "avg_edge": 0.11
   },
   "DELTA": {
-   "evaluated": 1015,
-   "hit_rate": 53.4,
+   "evaluated": 1016,
+   "hit_rate": 53.3,
    "avg_edge": -0.12
   },
   "GLD": {
@@ -130,9 +130,9 @@
    "avg_edge": -0.05
   },
   "HANA": {
-   "evaluated": 173,
-   "hit_rate": 45.7,
-   "avg_edge": 0.04
+   "evaluated": 174,
+   "hit_rate": 45.4,
+   "avg_edge": 0.03
   },
   "JPM": {
    "evaluated": 837,
@@ -145,8 +145,8 @@
    "avg_edge": -0.1
   },
   "KCE": {
-   "evaluated": 173,
-   "hit_rate": 45.7,
+   "evaluated": 174,
+   "hit_rate": 46.0,
    "avg_edge": 0.71
   },
   "LH": {
@@ -215,8 +215,8 @@
    "total": 6030,
    "news": 603,
    "d1": {
-    "evaluated": 6015,
-    "hit_rate": 53.1,
+    "evaluated": 6025,
+    "hit_rate": 53.2,
     "avg_edge": 0.21
    },
    "d5": {
@@ -225,7 +225,7 @@
     "avg_edge": 0.29
    },
    "d20": {
-    "evaluated": 5875,
+    "evaluated": 5880,
     "hit_rate": 52.1,
     "avg_edge": 0.7
    },
@@ -257,8 +257,8 @@
    "total": 4940,
    "news": 494,
    "d1": {
-    "evaluated": 4765,
-    "hit_rate": 48.2,
+    "evaluated": 4777,
+    "hit_rate": 48.3,
     "avg_edge": -0.03
    },
    "d5": {
@@ -278,9 +278,9 @@
    "total": 4920,
    "news": 492,
    "d1": {
-    "evaluated": 4905,
-    "hit_rate": 53.4,
-    "avg_edge": 0.22
+    "evaluated": 4915,
+    "hit_rate": 53.3,
+    "avg_edge": 0.21
    },
    "d5": {
     "evaluated": 4875,
@@ -288,7 +288,7 @@
     "avg_edge": 0.17
    },
    "d20": {
-    "evaluated": 4820,
+    "evaluated": 4825,
     "hit_rate": 49.9,
     "avg_edge": -0.36
    },
@@ -341,13 +341,13 @@
    "total": 1050,
    "news": 175,
    "d1": {
-    "evaluated": 1047,
-    "hit_rate": 49.6,
-    "avg_edge": 0.29
+    "evaluated": 1050,
+    "hit_rate": 49.7,
+    "avg_edge": 0.3
    },
    "d5": {
-    "evaluated": 1041,
-    "hit_rate": 51.4,
+    "evaluated": 1044,
+    "hit_rate": 51.3,
     "avg_edge": 0.68
    },
    "d20": {
