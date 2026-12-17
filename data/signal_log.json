@@ -7393,6 +7393,17 @@
   "r1": 0.0,
   "x1": 0.61
  },
+ "gold_up|AURA|2026-12-18": {
+  "signal": "gold_up",
+  "signal_name": "ทองคำขึ้น",
+  "ticker": "AURA",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-18",
+  "news_title": "ราคาทองพุ่งทะลุ $3,700 รับอานิสงส์ดอลลาร์อ่อนค่า",
+  "news_link": "https://www.infoquest.co.th/2026/695001",
+  "base_date": "2026-12-17"
+ },
  "gold_up|GLD|2020-12-29": {
   "signal": "gold_up",
   "signal_name": "ทองคำขึ้น",
@@ -15874,6 +15885,17 @@
   "r5": -5.92,
   "x5": -1.62
  },
+ "gold_up|GLD|2026-12-18": {
+  "signal": "gold_up",
+  "signal_name": "ทองคำขึ้น",
+  "ticker": "GLD",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-18",
+  "news_title": "ราคาทองพุ่งทะลุ $3,700 รับอานิสงส์ดอลลาร์อ่อนค่า",
+  "news_link": "https://www.infoquest.co.th/2026/695001",
+  "base_date": "2026-12-17"
+ },
  "gold_up|NEM|2020-12-29": {
   "signal": "gold_up",
   "signal_name": "ทองคำขึ้น",
@@ -24354,6 +24376,17 @@
   "x1": -3.08,
   "r5": -10.48,
   "x5": -6.18
+ },
+ "gold_up|NEM|2026-12-18": {
+  "signal": "gold_up",
+  "signal_name": "ทองคำขึ้น",
+  "ticker": "NEM",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-18",
+  "news_title": "ราคาทองพุ่งทะลุ $3,700 รับอานิสงส์ดอลลาร์อ่อนค่า",
+  "news_link": "https://www.infoquest.co.th/2026/695001",
+  "base_date": "2026-12-17"
  },
  "oil_down|AAV|2020-10-02": {
   "signal": "oil_down",
@@ -123315,6 +123348,17 @@
   "r1": -4.84,
   "x1": -4.63
  },
+ "oil_up|AAV|2026-12-18": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "AAV",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-18",
+  "news_title": "ราคาน้ำมันโลกพุ่งกว่า 3% เหตุอิหร่านเพิ่มการโจมตีเรือบรรทุกน้ำมัน",
+  "news_link": "https://www.infoquest.co.th/2026/694997",
+  "base_date": "2026-12-17"
+ },
  "oil_up|BCP|2020-10-06": {
   "signal": "oil_up",
   "signal_name": "น้ำมันขึ้น",
@@ -134114,6 +134158,17 @@
   "base_date": "2026-12-15",
   "r1": 2.05,
   "x1": 2.26
+ },
+ "oil_up|BCP|2026-12-18": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "BCP",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-18",
+  "news_title": "ราคาน้ำมันโลกพุ่งกว่า 3% เหตุอิหร่านเพิ่มการโจมตีเรือบรรทุกน้ำมัน",
+  "news_link": "https://www.infoquest.co.th/2026/694997",
+  "base_date": "2026-12-17"
  },
  "oil_up|COP|2020-10-06": {
   "signal": "oil_up",
@@ -144919,6 +144974,17 @@
   "r1": 2.84,
   "x1": -0.09
  },
+ "oil_up|COP|2026-12-18": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "COP",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-18",
+  "news_title": "ราคาน้ำมันโลกพุ่งกว่า 3% เหตุอิหร่านเพิ่มการโจมตีเรือบรรทุกน้ำมัน",
+  "news_link": "https://www.infoquest.co.th/2026/694997",
+  "base_date": "2026-12-17"
+ },
  "oil_up|CVX|2020-10-06": {
   "signal": "oil_up",
   "signal_name": "น้ำมันขึ้น",
@@ -155722,6 +155788,17 @@
   "base_date": "2026-12-16",
   "r1": 2.0,
   "x1": -0.93
+ },
+ "oil_up|CVX|2026-12-18": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "CVX",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-18",
+  "news_title": "ราคาน้ำมันโลกพุ่งกว่า 3% เหตุอิหร่านเพิ่มการโจมตีเรือบรรทุกน้ำมัน",
+  "news_link": "https://www.infoquest.co.th/2026/694997",
+  "base_date": "2026-12-17"
  },
  "oil_up|DAL|2020-10-06": {
   "signal": "oil_up",
@@ -166527,6 +166604,17 @@
   "r1": 0.72,
   "x1": -2.21
  },
+ "oil_up|DAL|2026-12-18": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "DAL",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-18",
+  "news_title": "ราคาน้ำมันโลกพุ่งกว่า 3% เหตุอิหร่านเพิ่มการโจมตีเรือบรรทุกน้ำมัน",
+  "news_link": "https://www.infoquest.co.th/2026/694997",
+  "base_date": "2026-12-17"
+ },
  "oil_up|PTTEP|2020-10-06": {
   "signal": "oil_up",
   "signal_name": "น้ำมันขึ้น",
@@ -177326,6 +177414,17 @@
   "base_date": "2026-12-15",
   "r1": 0.36,
   "x1": 0.56
+ },
+ "oil_up|PTTEP|2026-12-18": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "PTTEP",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-18",
+  "news_title": "ราคาน้ำมันโลกพุ่งกว่า 3% เหตุอิหร่านเพิ่มการโจมตีเรือบรรทุกน้ำมัน",
+  "news_link": "https://www.infoquest.co.th/2026/694997",
+  "base_date": "2026-12-17"
  },
  "oil_up|PTT|2020-10-06": {
   "signal": "oil_up",
@@ -188127,6 +188226,17 @@
   "r1": 0.0,
   "x1": 0.2
  },
+ "oil_up|PTT|2026-12-18": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "PTT",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-18",
+  "news_title": "ราคาน้ำมันโลกพุ่งกว่า 3% เหตุอิหร่านเพิ่มการโจมตีเรือบรรทุกน้ำมัน",
+  "news_link": "https://www.infoquest.co.th/2026/694997",
+  "base_date": "2026-12-17"
+ },
  "oil_up|TOP|2020-10-06": {
   "signal": "oil_up",
   "signal_name": "น้ำมันขึ้น",
@@ -198926,6 +199036,17 @@
   "base_date": "2026-12-15",
   "r1": 1.43,
   "x1": 1.63
+ },
+ "oil_up|TOP|2026-12-18": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "TOP",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-18",
+  "news_title": "ราคาน้ำมันโลกพุ่งกว่า 3% เหตุอิหร่านเพิ่มการโจมตีเรือบรรทุกน้ำมัน",
+  "news_link": "https://www.infoquest.co.th/2026/694997",
+  "base_date": "2026-12-17"
  },
  "oil_up|UAL|2020-10-06": {
   "signal": "oil_up",
@@ -209731,6 +209852,17 @@
   "r1": 0.47,
   "x1": -2.46
  },
+ "oil_up|UAL|2026-12-18": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "UAL",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-18",
+  "news_title": "ราคาน้ำมันโลกพุ่งกว่า 3% เหตุอิหร่านเพิ่มการโจมตีเรือบรรทุกน้ำมัน",
+  "news_link": "https://www.infoquest.co.th/2026/694997",
+  "base_date": "2026-12-17"
+ },
  "oil_up|XOM|2020-10-06": {
   "signal": "oil_up",
   "signal_name": "น้ำมันขึ้น",
@@ -220534,6 +220666,17 @@
   "base_date": "2026-12-16",
   "r1": 2.08,
   "x1": -0.85
+ },
+ "oil_up|XOM|2026-12-18": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "XOM",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-18",
+  "news_title": "ราคาน้ำมันโลกพุ่งกว่า 3% เหตุอิหร่านเพิ่มการโจมตีเรือบรรทุกน้ำมัน",
+  "news_link": "https://www.infoquest.co.th/2026/694997",
+  "base_date": "2026-12-17"
  },
  "rate_cut|BAC|2020-10-21": {
   "signal": "rate_cut",
@@ -384175,6 +384318,19 @@
   "r1": -1.56,
   "x1": -1.12
  },
+ "tariff|AAPL|2026-12-17": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "AAPL",
+  "market": "US",
+  "effect": "watch",
+  "date": "2026-12-17",
+  "news_title": "AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
+  "news_link": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
+  "r1": 0.94,
+  "x1": -2.03,
+  "base_date": "2026-12-16"
+ },
  "tariff|CPF|2020-12-31": {
   "signal": "tariff",
   "signal_name": "ภาษีนำเข้า/สงครามการค้า",
@@ -398210,6 +398366,19 @@
   "base_date": "2026-12-11",
   "r1": 0.77,
   "x1": 0.15
+ },
+ "tariff|CPF|2026-12-17": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "CPF",
+  "market": "SET",
+  "effect": "watch",
+  "date": "2026-12-17",
+  "news_title": "AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
+  "news_link": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
+  "r1": -0.51,
+  "x1": 0.3,
+  "base_date": "2026-12-15"
  },
  "tariff|DELTA|2020-12-31": {
   "signal": "tariff",
@@ -412247,6 +412416,19 @@
   "r1": 2.07,
   "x1": 1.46
  },
+ "tariff|DELTA|2026-12-17": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "DELTA",
+  "market": "SET",
+  "effect": "watch",
+  "date": "2026-12-17",
+  "news_title": "AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
+  "news_link": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
+  "r1": 4.73,
+  "x1": 5.55,
+  "base_date": "2026-12-15"
+ },
  "tariff|HANA|2020-12-31": {
   "signal": "tariff",
   "signal_name": "ภาษีนำเข้า/สงครามการค้า",
@@ -426283,6 +426465,19 @@
   "r1": 6.97,
   "x1": 6.35
  },
+ "tariff|HANA|2026-12-17": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "HANA",
+  "market": "SET",
+  "effect": "watch",
+  "date": "2026-12-17",
+  "news_title": "AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
+  "news_link": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
+  "r1": 3.05,
+  "x1": 3.87,
+  "base_date": "2026-12-15"
+ },
  "tariff|KCE|2020-12-31": {
   "signal": "tariff",
   "signal_name": "ภาษีนำเข้า/สงครามการค้า",
@@ -440318,6 +440513,19 @@
   "base_date": "2026-12-11",
   "r1": 8.25,
   "x1": 7.64
+ },
+ "tariff|KCE|2026-12-17": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "KCE",
+  "market": "SET",
+  "effect": "watch",
+  "date": "2026-12-17",
+  "news_title": "AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
+  "news_link": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
+  "r1": 1.33,
+  "x1": 2.15,
+  "base_date": "2026-12-15"
  },
  "tariff|TSM|2020-12-31": {
   "signal": "tariff",
@@ -454360,6 +454568,19 @@
   "r1": -1.37,
   "x1": -0.93
  },
+ "tariff|TSM|2026-12-17": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "TSM",
+  "market": "US",
+  "effect": "watch",
+  "date": "2026-12-17",
+  "news_title": "AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
+  "news_link": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
+  "r1": 6.54,
+  "x1": 3.56,
+  "base_date": "2026-12-16"
+ },
  "tariff|TU|2020-12-31": {
   "signal": "tariff",
   "signal_name": "ภาษีนำเข้า/สงครามการค้า",
@@ -468395,6 +468616,19 @@
   "base_date": "2026-12-11",
   "r1": 0.7,
   "x1": 0.09
+ },
+ "tariff|TU|2026-12-17": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "TU",
+  "market": "SET",
+  "effect": "watch",
+  "date": "2026-12-17",
+  "news_title": "AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
+  "news_link": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
+  "r1": -1.44,
+  "x1": -0.62,
+  "base_date": "2026-12-15"
  },
  "tech_rally|AMD|2021-02-25": {
   "signal": "tech_rally",

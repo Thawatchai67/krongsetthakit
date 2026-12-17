@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T18:10:26Z",
+ "generated_at": "2026-12-17T18:22:48Z",
  "since": "2020-10-02",
  "by_year": {
   "2020": {
@@ -40,8 +40,8 @@
  },
  "backfill": 26642,
  "overall": {
-  "total": 27348,
-  "news": 3300,
+  "total": 27368,
+  "news": 3303,
   "d1": {
    "evaluated": 21470,
    "hit_rate": 50.5,
@@ -212,8 +212,8 @@
  },
  "signals": [
   {
-   "total": 6030,
-   "news": 603,
+   "total": 6040,
+   "news": 604,
    "d1": {
     "evaluated": 6030,
     "hit_rate": 53.2,
@@ -233,8 +233,8 @@
    "name": "น้ำมันขึ้น"
   },
   {
-   "total": 5474,
-   "news": 782,
+   "total": 5481,
+   "news": 783,
    "d1": {
     "evaluated": 0,
     "hit_rate": null,
@@ -317,8 +317,8 @@
    "name": "ลดดอกเบี้ย"
   },
   {
-   "total": 1416,
-   "news": 472,
+   "total": 1419,
+   "news": 473,
    "d1": {
     "evaluated": 1201,
     "hit_rate": 51.0,

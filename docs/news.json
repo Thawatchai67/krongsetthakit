@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-17T12:53:03Z",
+  "generated_at": "2026-12-17T18:22:15Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -23,7 +23,7 @@
   {
    "id": "oil_up",
    "name": "น้ำมันขึ้น",
-   "count": 4,
+   "count": 5,
    "impacts": [
     {
      "effect": "ได้ประโยชน์",
@@ -56,6 +56,12 @@
    ],
    "evidence": [
     {
+     "title": "ราคาน้ำมันโลกพุ่งกว่า 3% เหตุอิหร่านเพิ่มการโจมตีเรือบรรทุกน้ำมัน",
+     "link": "https://www.infoquest.co.th/2026/694997",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-17T17:20:20Z"
+    },
+    {
      "title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex เปิดลบ 129.75 จุด วิตกราคาน้ำมันพุ่ง กลบข่าวข้อตกลงการค้าเสรีกับ EU",
      "link": "https://www.infoquest.co.th/2026/694649",
      "source": "อินโฟเควสท์",
@@ -66,12 +72,6 @@
      "link": "https://www.infoquest.co.th/2026/694317",
      "source": "อินโฟเควสท์",
      "published": "2026-12-16T23:44:31Z"
-    },
-    {
-     "title": "ราคาน้ำมันโลกพุ่งกว่า 2% รับเหตุโจมตีเรือบรรทุกน้ำมันในตะวันออกกลาง",
-     "link": "https://www.infoquest.co.th/2026/694329",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-16T14:19:27Z"
     }
    ]
   },
@@ -194,6 +194,64 @@
    ]
   },
   {
+   "id": "gold_up",
+   "name": "ทองคำขึ้น",
+   "count": 1,
+   "impacts": [
+    {
+     "effect": "ได้ประโยชน์",
+     "sector": "ธุรกิจทอง/เหมืองทอง",
+     "set": [
+      "AURA"
+     ],
+     "us": [
+      "NEM",
+      "GLD"
+     ],
+     "why": "ราคาทองสูงขึ้นหนุนรายได้และมูลค่าสินทรัพย์ (GLD เป็นกองทุน ETF ทองคำ)"
+    }
+   ],
+   "evidence": [
+    {
+     "title": "ราคาทองพุ่งทะลุ $3,700 รับอานิสงส์ดอลลาร์อ่อนค่า",
+     "link": "https://www.infoquest.co.th/2026/695001",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-17T18:06:12Z"
+    }
+   ]
+  },
+  {
+   "id": "tariff",
+   "name": "ภาษีนำเข้า/สงครามการค้า",
+   "count": 1,
+   "impacts": [
+    {
+     "effect": "ต้องจับตา",
+     "sector": "ผู้ส่งออก/ห่วงโซ่อุปทานโลก",
+     "set": [
+      "DELTA",
+      "HANA",
+      "KCE",
+      "CPF",
+      "TU"
+     ],
+     "us": [
+      "AAPL",
+      "TSM"
+     ],
+     "why": "ภาษีและข้อจำกัดการค้ากระทบต้นทุนและความต้องการสินค้า"
+    }
+   ],
+   "evidence": [
+    {
+     "title": "AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
+     "link": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published": "2026-12-17T15:57:00Z"
+    }
+   ]
+  },
+  {
    "id": "tech_rally",
    "name": "หุ้นเทคโนโลยี/ชิปพุ่ง",
    "count": 1,
@@ -228,31 +286,39 @@
   {
    "id": "ai-chips",
    "name": "AI และชิป",
-   "count": 65,
+   "count": 67,
    "new_24h": 6,
-   "latest": "2026-12-17T12:15:00Z",
-   "latest_title": "The two months that could shape Jensen Huang’s future at Nvidia. Here’s why Lutnick’s testimony matters."
-  },
-  {
-   "id": "oil-mideast",
-   "name": "น้ำมันและตะวันออกกลาง",
-   "count": 53,
-   "new_24h": 3,
-   "latest": "2026-12-17T04:41:06Z",
-   "latest_title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex เปิดลบ 129.75 จุด วิตกราคาน้ำมันพุ่ง กลบข่าวข้อตกลงการค้าเสรีกับ EU"
+   "latest": "2026-12-17T17:47:00Z",
+   "latest_title": "Lutnick hit with bipartisan backlash as he defends his handling of Nvidia’s advanced chips at Senate hearing"
   },
   {
    "id": "gold",
    "name": "ราคาทองคำ",
    "count": 46,
-   "new_24h": 2,
-   "latest": "2026-12-17T11:12:28Z",
-   "latest_title": "ภาวะตลาดอนุพันธ์:อ่อนตัวเผชิญแรงขาย AOT แต่ได้ DELTA ประคองดัชนี ดอลลาร์แข็งค่าหนักสุดกดดันราคาทอง"
+   "new_24h": 3,
+   "latest": "2026-12-17T18:06:12Z",
+   "latest_title": "ราคาทองพุ่งทะลุ $3,700 รับอานิสงส์ดอลลาร์อ่อนค่า"
+  },
+  {
+   "id": "oil-mideast",
+   "name": "น้ำมันและตะวันออกกลาง",
+   "count": 54,
+   "new_24h": 3,
+   "latest": "2026-12-17T17:20:20Z",
+   "latest_title": "ราคาน้ำมันโลกพุ่งกว่า 3% เหตุอิหร่านเพิ่มการโจมตีเรือบรรทุกน้ำมัน"
+  },
+  {
+   "id": "trade-war",
+   "name": "สงครามการค้า สหรัฐ-จีน",
+   "count": 23,
+   "new_24h": 1,
+   "latest": "2026-12-17T15:57:00Z",
+   "latest_title": "AI boom is driving up the cost of critical U.S. imports at the fastest pace on record"
   },
   {
    "id": "baht",
    "name": "ทิศทางเงินบาท",
-   "count": 19,
+   "count": 17,
    "new_24h": 1,
    "latest": "2026-12-17T10:51:09Z",
    "latest_title": "ภาวะตลาดเงินบาท: ปิด 34.06 อ่อนค่าสุดรอบ 3 สัปดาห์ รับดอลลาร์แข็งค่า-เงินไหลออก"
@@ -260,7 +326,7 @@
   {
    "id": "fed",
    "name": "เฟดและดอกเบี้ยสหรัฐ",
-   "count": 51,
+   "count": 50,
    "new_24h": 1,
    "latest": "2026-12-16T23:57:09Z",
    "latest_title": "ภาวะตลาดทองคำนิวยอร์ก: ทองปิดร่วง $99.30 เหตุดอลล์แข็ง-บอนด์ยีลด์พุ่ง กังวลเฟดรุกขึ้นดบ."
@@ -268,7 +334,7 @@
   {
    "id": "thai-market",
    "name": "ตลาดหุ้นไทย",
-   "count": 41,
+   "count": 40,
    "new_24h": 0,
    "latest": "2026-12-15T10:41:33Z",
    "latest_title": "ตลท.เคาะหุ้นเข้าใหม่ SET50 ครึ่งปีแรก CBG-CENTEL-KCE-SPRC-IRPC"
@@ -276,7 +342,7 @@
   {
    "id": "thai-economy",
    "name": "เศรษฐกิจไทย",
-   "count": 23,
+   "count": 22,
    "new_24h": 0,
    "latest": "2026-12-15T10:41:22Z",
    "latest_title": "ครม. เคาะกรอบนำเข้าสินค้าเกษตร 4 รายการ ปี 69-71 คุมโควตา-ภาษี-ช่วงเวลานำเข้า ควบคู่ดูแลเกษตรกรไทย"
@@ -290,14 +356,6 @@
    "latest_title": "ทองโลกยืนเหนือ 3,700 เหรียญ สัปดาห์นี้จับตาแบงก์ชาติหลายแห่งปรับดอกเบี้ย"
   },
   {
-   "id": "trade-war",
-   "name": "สงครามการค้า สหรัฐ-จีน",
-   "count": 22,
-   "new_24h": 0,
-   "latest": "2026-12-12T01:29:00Z",
-   "latest_title": "ฮุนไดจี้รัฐเร่งกระตุ้นดีมานด์ ปรับเกณฑ์โควตานำเข้าดูแลโรงงาน Tier 2"
-  },
-  {
    "id": "thai-us-china",
    "name": "ไทยกับสหรัฐ-จีน",
    "count": 1,
@@ -307,6 +365,255 @@
   }
  ],
  "items": [
+  {
+   "id": "c4448af4b8f7",
+   "title": "ราคาทองพุ่งทะลุ $3,700 รับอานิสงส์ดอลลาร์อ่อนค่า",
+   "link": "https://www.infoquest.co.th/2026/695001",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-17T18:06:12Z",
+   "summary": "ราคาทองพุ่งขึ้นทะลุ 3,700 ดอลลาร์ในวันนี้ โดยได้ปัจจัยหนุนจากการอ่อนค่าของดอลลาร์ ซึ่งช่วยให้ราคาทองฟื้นตัวขึ้นจากระดับต่ำสุดในรอบ 2 สัปดาห์ที่ทำไว้ในการซื้อขายวานนี้ อย่างไรก็ดี การปรับตัวขึ้นของราคา The post ราคาทองพุ่งทะลุ $3,700 รับอาน…",
+   "image": null,
+   "score": 9,
+   "categories": [
+    "gold",
+    "fx"
+   ],
+   "signals": [
+    "gold_up"
+   ],
+   "stories": [
+    "gold"
+   ]
+  },
+  {
+   "id": "ab4ecc79afed",
+   "title": "Lutnick hit with bipartisan backlash as he defends his handling of Nvidia’s advanced chips at Senate hearing",
+   "link": "https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-17T17:47:00Z",
+   "summary": "Commerce secretary says an indictment is coming “very soon” for former Megaspeed executive Alice Huang.",
+   "image": "https://images.mktw.net/im-04145161",
+   "score": 4,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": [
+    "ai-chips"
+   ]
+  },
+  {
+   "id": "102727a9deca",
+   "title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex ปิดแทบไม่ขยับ ซื้อขายผันผวน",
+   "link": "https://www.infoquest.co.th/2026/694999",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-17T17:30:37Z",
+   "summary": "ดัชนี Sensex ตลาดหุ้นอินเดียปรับตัวขึ้นเล็กน้อย ท่ามกลางการซื้อขายที่ผันผวน โดยดัชนีฟื้นตัวขึ้น หลังจากดิ่งลงกว่า 600 จุดในการซื้อขายระหว่างวัน ดัชนี S&P BSE Sensex [BSE.X] ปิดตลาดที่ 83,586.55 The post ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex ปิ…",
+   "image": null,
+   "score": 6,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "dbbb3330d40b",
+   "title": "ราคาน้ำมันโลกพุ่งกว่า 3% เหตุอิหร่านเพิ่มการโจมตีเรือบรรทุกน้ำมัน",
+   "link": "https://www.infoquest.co.th/2026/694997",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-17T17:20:20Z",
+   "summary": "ราคาน้ำมันโลกพุ่งขึ้นกว่า 3% จากการที่อิหร่านเพิ่มการโจมตีเรือบรรทุกน้ำมันในช่องแคบฮอร์มุซในช่วง 24 ชั่วโมงที่ผ่านมา ทำให้นักลงทุนเกิดความกังวลเกี่ยวกับปริมาณน้ำมันในตลาด ณ เวลา 23.37 น.ตามเวลาไทย The post ราคาน้ำมันโลกพุ่งกว่า 3% เหตุอิหร…",
+   "image": null,
+   "score": 7,
+   "categories": [
+    "oil_energy"
+   ],
+   "signals": [
+    "oil_up"
+   ],
+   "stories": [
+    "oil-mideast"
+   ]
+  },
+  {
+   "id": "41dcf1aa0827",
+   "title": "Why AMD and Broadcom are among Wells Fargo’s top chip stocks for next year — but Micron isn’t",
+   "link": "https://www.marketwatch.com/story/why-amd-and-broadcom-are-among-wells-fargos-top-chip-stocks-for-next-year-but-micron-isnt-d9cadfe7?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-17T16:28:00Z",
+   "summary": "Broadcom has an opportunity to reverse its severe underperformance, according to an analyst.",
+   "image": "https://images.mktw.net/im-15499879",
+   "score": 6,
+   "categories": [
+    "tech_ai",
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "efd22eaeaff8",
+   "title": "สหรัฐเผยดัชนีการทำสัญญาขายบ้านที่รอปิดการขายต่ำกว่าคาดในเดือนพ.ย.",
+   "link": "https://www.infoquest.co.th/2026/694993",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-17T15:57:30Z",
+   "summary": "สมาคมนายหน้าอสังหาริมทรัพย์แห่งชาติของสหรัฐ (NAR) เปิดเผยว่า ดัชนีการทำสัญญาขายบ้านที่รอปิดการขาย (pending home sales) ดิ่งลง 18.8% สู่ระดับ 62.7 ในเดือนพ.ย. เมื่อเทียบรายปี ซึ่งเป็นระดับต่ำสุดเป็นประ The post สหรัฐเผยดัชนีการทำสัญญาขายบ้า…",
+   "image": null,
+   "score": 5,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "e638d2fd48b0",
+   "title": "AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
+   "link": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-17T15:57:00Z",
+   "summary": "The roots of the current inflation surge trace back to the Trump administration tariffs in 2025 and a spike in oil prices last spring after the start of the war with Iran. Now a historic investment boom in artificial intelligence is making…",
+   "image": "https://images.mktw.net/im-97855972",
+   "score": 12,
+   "categories": [
+    "economy",
+    "tech_ai",
+    "trade_geo"
+   ],
+   "signals": [
+    "tariff"
+   ],
+   "stories": [
+    "trade-war"
+   ]
+  },
+  {
+   "id": "8a4652cd885b",
+   "title": "Nvidia’s stock heads for its biggest gain since the day of Jensen Huang’s return",
+   "link": "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-17T15:35:00Z",
+   "summary": "Shares of Nvidia climbed on reports of a new Anthropic chip deal along with general semiconductor enthusiasm.",
+   "image": "https://images.mktw.net/im-84526264",
+   "score": 5,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": [
+    "ai-chips"
+   ]
+  },
+  {
+   "id": "7b90188bdf99",
+   "title": "ดาวโจนส์/S&P 500/Nasdaq พร้อมใจพุ่ง รับอานิสงส์แรงซื้อเก็งกำไร",
+   "link": "https://www.infoquest.co.th/2026/694991",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-17T15:30:08Z",
+   "summary": "ดัชนีดาวโจนส์, ดัชนี S&P 500 และ Nasdaq ต่างพุ่งขึ้นติดต่อกันเป็นวันที่ 2 ขณะที่นักลงทุนพากันเข้าซื้อเก็งกำไรหุ้นที่ปรับตัวลงก่อนหน้านี้ ซึ่งทำให้ดัชนี S&P 500 แทบจะลบล้างช่วงบวกที่ทำไว้ตั้งแต The post ดาวโจนส์/S&P 500/Nasdaq พร้อมใจพุ่ง ร…",
+   "image": null,
+   "score": 10,
+   "categories": [
+    "stock_market",
+    "earnings"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "d3d42aa9b761",
+   "title": "ปอนด์อ่อนค่า หลัง BoE ประกาศคงดอกเบี้ย สวนทางคาดการณ์",
+   "link": "https://www.infoquest.co.th/2026/694988",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-17T14:46:16Z",
+   "summary": "ปอนด์อ่อนค่าเทียบดอลลาร์และยูโร หลังธนาคารกลางอังกฤษ (BoE) ประกาศคงอัตราดอกเบี้ยในการประชุมวันนี้ สวนทางคาดการณ์ของตลาด ณ เวลา 21.28 น.ตามเวลาไทย ปอนด์อ่อนค่า 0.18% สู่ระดับ 1.273 ดอลลาร์ และร่วงลง The post ปอนด์อ่อนค่า หลัง BoE ประกาศคงดอ…",
+   "image": null,
+   "score": 6,
+   "categories": [
+    "monetary"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "6401c7be9e13",
+   "title": "สหรัฐเผยตัวเลขผู้ขอสวัสดิการว่างงานต่ำสุดรอบกว่า 57 ปี",
+   "link": "https://www.infoquest.co.th/2026/694986",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-17T14:21:57Z",
+   "summary": "กระทรวงแรงงานสหรัฐเปิดเผยตัวเลขผู้ยื่นขอสวัสดิการว่างงานครั้งแรก ลดลง 14,000 ราย สู่ระดับ 181,000 รายในสัปดาห์ที่แล้ว ซึ่งเป็นระดับต่ำสุดในรอบกว่า 57 ปี และต่ำกว่าตัวเลขคาดการณ์ของนักวิเคราะห์ที่ระดับ The post สหรัฐเผยตัวเลขผู้ขอสวัสดิการว…",
+   "image": null,
+   "score": 4,
+   "categories": [
+    "economy"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "441c4fc8db81",
+   "title": "ECB ประกาศขึ้นอัตราดอกเบี้ย 0.25% ตามคาด",
+   "link": "https://www.infoquest.co.th/2026/694984",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-17T14:00:47Z",
+   "summary": "ธนาคารกลางยุโรป (ECB) มีมติขึ้นอัตราดอกเบี้ยนโยบาย 0.25% ในการประชุมวันนี้ ตามการคาดการณ์ของตลาด การประกาศขึ้นอัตราดอกเบี้ยในวันนี้ ส่งผลให้อัตราดอกเบี้ยเงินฝากอยู่ที่ระดับ 2.75% ขณะที่อัตราดอกเบี้ยเง The post ECB ประกาศขึ้นอัตราดอกเบี้ย 0…",
+   "image": null,
+   "score": 6,
+   "categories": [
+    "monetary"
+   ],
+   "signals": [],
+   "stories": []
+  },
   {
    "id": "31a9f388fae3",
    "title": "💥*BoE หักปากกาเซียน! ประกาศคงดบ.วันนี้ สวนทางคาดการณ์ขึ้นดบ.",
@@ -16383,255 +16690,6 @@
    "score": 4,
    "categories": [
     "economy"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "01d8a225250a",
-   "title": "Anthropic จุดพลุ Nasdaq พุ่ง สวนทางดาวโจนส์ร่วง กังวลเฟดขึ้นดอกเบี้ย",
-   "link": "https://www.infoquest.co.th/2026/682812",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-19T15:37:18Z",
-   "summary": "ดัชนีดาวโจนส์ดิ่งลงกว่า 200 จุดในวันนี้ ท่ามกลางความกังวลเกี่ยวกับเงินเฟ้อ และการปรับขึ้นอัตราดอกเบี้ยของธนาคารกลางสหรัฐ (เฟด) สวนทางดัชนี S&P 500 และ Nasdaq ที่ดีดตัวขึ้น หลังจากบริษัท Anthropic The post Anthropic จุดพลุ Nasdaq พุ่ง สวนทา…",
-   "image": null,
-   "score": 15,
-   "categories": [
-    "monetary",
-    "stock_market"
-   ],
-   "signals": [
-    "rate_hike"
-   ],
-   "stories": [
-    "fed"
-   ]
-  },
-  {
-   "id": "d8da37459351",
-   "title": "ชาวดอยหนาว! ทองโลกดิ่งต่อเนื่อง หลุด $3,700 ต่ำสุด 14 เดือน",
-   "link": "https://www.infoquest.co.th/2026/682809",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-19T15:13:08Z",
-   "summary": "ราคาทองคำโลกยังคงปรับตัวลงอย่างต่อเนื่องในวันนี้ โดยหลุดระดับ 3,700 ดอลลาร์ แตะระดับต่ำสุดในรอบ 14 เดือน ท่ามกลางความกังวลที่ว่าธนาคารกลางสหรัฐ (เฟด) จะเดินหน้าปรับขึ้นอัตราดอกเบี้ย The post ชาวดอยหนาว! ทองโลกดิ่งต่อเนื่อง หลุด $3,700 ต่ำส…",
-   "image": null,
-   "score": 5,
-   "categories": [
-    "monetary",
-    "gold"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "a010d5262691",
-   "title": "ทรัมป์เผยดีลอาเซียน 5.7 แสนล้าน-ไทยเล็งซื้อจรวด HIMARS รายแรก",
-   "link": "https://www.prachachat.net/world/news-2099404",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-19T14:42:47Z",
-   "summary": "แถลงการณ์ทำเนียบขาวแจ้งว่า ประธานาธิบดีโดนัลด์ ทรัมป์ ผู้นำสหรัฐประกาศข้อตกลงทางการค้าและการลงทุนเชิงกลยุทธ์มูลค่ากว่า 17,000 ล้านดอลลาร์สหรัฐ (ราว 5.7 แสนล้านบาท) สำหรับบริษัทสหรัฐกับหลายชาติในภูมิภาคเอเชียตะวันออกเฉียงใต้ หลังเข้าร่วมการ…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/Trump_Anutin.jpg",
-   "score": 5,
-   "categories": [
-    "trade_geo"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "6b7a918af706",
-   "title": "“ทรัมป์” ย้ำ 3 ชาติมหาอำนาจมีความรับผิดชอบต่อสันติภาพโลก",
-   "link": "https://www.infoquest.co.th/2026/682805",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-19T13:25:40Z",
-   "summary": "ประธานาธิบดีโดนัลด์ ทรัมป์ ผู้นำสหรัฐฯ กล่าวในวันนี้ว่า สหรัฐฯ จีน และรัสเซีย ในฐานะประเทศที่มีอาวุธนิวเคลียร์ ต่างมีความรับผิดชอบเป็นพิเศษ และมีความสำคัญอย่างยิ่งในการรักษาสันติภาพและเสถียรภาพของโลก The post “ทรัมป์” ย้ำ 3 ชาติมหาอำนาจมีค…",
-   "image": null,
-   "score": 4,
-   "categories": [
-    "trade_geo"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "c5533f7ee338",
-   "title": "เงินบาทแตะระดับ 34.02 บาท/ดอลลาร์ อ่อนสุดในรอบ 19 เดือน",
-   "link": "https://www.prachachat.net/finance/news-2099338",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-19T12:24:13Z",
-   "summary": "ศูนย์วิจัยกสิกรไทย ชี้เงินบาททำสถิติอ่อนค่าสุดในรอบ 19 เดือนที่ 34.02 บาท/ดอลลาร์ ก่อนจะพลิกแข็งค่ามาปิดตลาดที่ระดับ 33.88 บาท/ดอลลาร์ รายงานจากศูนย์วิจัยกสิกรไทย เปิดเผยว่า วันนี้ (19 พ.ย.) เงินบาทอ่อนค่าผ่านแนว 34.00 บาท/ดอลลาร์ ในช่วงแร…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/money-1-1.jpg",
-   "score": 7,
-   "categories": [
-    "fx"
-   ],
-   "signals": [
-    "baht_weak"
-   ],
-   "stories": [
-    "baht"
-   ]
-  },
-  {
-   "id": "6caf31a737a5",
-   "title": "ภาวะตลาดอนุพันธ์: บ่ายฟื้นรับ Sentiment บวกจาก Anthropic หนุนแรงซื้อกลุ่มชิ้นส่วนฯ",
-   "link": "https://www.infoquest.co.th/2026/682781",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-19T11:09:34Z",
-   "summary": "นายจรณเวท ศักดิ์ศรี ผู้ช่วยกรรมการผู้จัดการ สายตราสารทุน บล.พาย กล่าวว่า การซื้อขาย SET50 Index Futures วันนี้ปรับตัวลง โดยปัจจัยกดดันตลาดหุ้นหลักๆมาจากความกังวลทิศทางดอกเบี้ยของสหรัฐที่ปรับตัวขึ้น The post ภาวะตลาดอนุพันธ์: บ่ายฟื้นรับ Se…",
-   "image": null,
-   "score": 3,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "d06bc1b68c15",
-   "title": "ทำเนียบขาวเผย “ทรัมป์” ปิดดีลอาเซียนทะลุ $1.7 หมื่นล้าน ไทยจ่อซื้อจรวด HIMARS คืบหน้าเจรจายกเว้นภาษีสินค้า 99%",
-   "link": "https://www.infoquest.co.th/2026/682780",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-19T11:06:57Z",
-   "summary": "ทำเนียบขาวเปิดเผยว่า ประธานาธิบดีโดนัลด์ ทรัมป์ ได้ประกาศข้อตกลงเชิงพาณิชย์และการลงทุนเชิงยุทธศาสตร์สำหรับบริษัทอเมริกันในภูมิภาคเอเชียตะวันออกเฉียงใต้ คิดเป็นมูลค่ารวมกว่า 1.7 หมื่นล้านดอลลาร์สหรัฐ The post ทำเนียบขาวเผย “ทรัมป์” ปิดดีลอา…",
-   "image": null,
-   "score": 4,
-   "categories": [
-    "trade_geo"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "5c14366ddacd",
-   "title": "ภาวะตลาดเงินบาท: ปิด 33.87/89 กลับมาแข็งค่าจากช่วงเช้าตามราคาทองฟื้น",
-   "link": "https://www.infoquest.co.th/2026/682750",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-19T10:39:11Z",
-   "summary": "เงินบาท [USDTHB.X] ปิดตลาดเย็นนี้ อยู่ที่ระดับ 33.87/89 บาท/ดอลลาร์ แข็งค่าจากช่วงเช้าที่เปิดตลาดที่ระดับ 33.96 บาท/ดอลลาร์ นักบริหารเงินจากธนาคารกรุงเทพ ระบุว่า ระหว่างวันเงินบาทเคลื่อนไหวในกรอบ The post ภาวะตลาดเงินบาท: ปิด 33.87/89 กลับ…",
-   "image": null,
-   "score": 8,
-   "categories": [
-    "fx",
-    "gold"
-   ],
-   "signals": [],
-   "stories": [
-    "baht",
-    "gold"
-   ]
-  },
-  {
-   "id": "fea2587f01d6",
-   "title": "สรุปปริมาณการซื้อขายรายกลุ่ม ต่างชาติขายสุทธิ 2,495.23 ลบ.(SET)",
-   "link": "https://www.infoquest.co.th/2026/682768",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-19T10:24:51Z",
-   "summary": "เว็บไซต์ตลาดหลักทรัพย์แห่งประเทศไทย รายงานสรุปการซื้อขายหลักทรัพย์ โดยแบ่งตามประเภทนักลงทุน ประจำวันที่ 19 พฤศจิกายน 2569 ดังนี้ กลุ่ม มูลค่าซื้อ (ลบ.) % มูลค่าขาย (ลบ.) % สุทธิ (ลบ.) สถาบันในประเทศ The post สรุปปริมาณการซื้อขายรายกลุ่ม ต่…",
-   "image": null,
-   "score": 3,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "6a84d44029cf",
-   "title": "ม.หอการค้าฯ แนะเปิดดีล ART เท่าที่เผยได้ ชั่งผลได้-เสียรอบด้าน เตรียมแผนเยียวยาเกษตร-ธุรกิจ",
-   "link": "https://www.infoquest.co.th/2026/682710",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-19T10:20:06Z",
-   "summary": "นายธนวรรธน์ พลวิชัย อธิการบดี และประธานที่ปรึกษาศูนย์พยากรณ์เศรษฐกิจและธุรกิจ มหาวิทยาลัยหอการค้าไทย กล่าวถึงกรณีที่ไทยและสหรัฐฯ บรรลุความตกลงการค้าต่างตอบแทน (Agreement on Reciprocal Trade : ART) The post ม.หอการค้าฯ แนะเปิดดีล ART เท่าที…",
-   "image": null,
-   "score": 5,
-   "categories": [
-    "trade_geo"
-   ],
-   "signals": [],
-   "stories": [
-    "thai-economy"
-   ]
-  },
-  {
-   "id": "93c2d6b56295",
-   "title": "ภาวะตลาดหุ้นไทย:ปิดบวก 0.63 จุด พลิกฟื้นช่วงบ่าย รับแรงซื้อกลุ่มโรงไฟฟ้า-นิคมฯ-ชิ้นส่วนฯ หนุน",
-   "link": "https://www.infoquest.co.th/2026/682722",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-19T10:10:32Z",
-   "summary": "SET ปิดที่ 1,472.64 จุด เพิ่มขึ้น 0.63 จุด (+0.04%) มูลค่าซื้อขาย 64,920.17 ล้านบาท นักวิเคราะห์ฯ เผยตลาดหุ้นไทยวันนี้พลิกฟื้นในภาคบ่าย หลังเผชิญแรงกดดันจากความกังวลเฟดเร่งขึ้นดอกเบี้ยช่วงเช้า The post ภาวะตลาดหุ้นไทย:ปิดบวก 0.63 จุด พลิกฟ…",
-   "image": null,
-   "score": 10,
-   "categories": [
-    "stock_market",
-    "monetary"
-   ],
-   "signals": [
-    "rate_hike"
-   ],
-   "stories": [
-    "thai-market"
-   ]
-  },
-  {
-   "id": "c9e9bbbda8cb",
-   "title": "The real beneficiary of the AI tech revolution fueled by Anthropic may surprise you",
-   "link": "https://www.marketwatch.com/story/the-real-beneficiary-of-the-ai-tech-revolution-fueled-by-anthropic-may-surprise-you-6fa098b2?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-19T10:04:00Z",
-   "summary": "India has a huge tech-savvy population and its relative backwardness in many sectors of the economy like health care, education and agriculture, may prove a real advantage in terms of the productivity gains it cam nake.",
-   "image": "https://images.mktw.net/im-71200898",
-   "score": 4,
-   "categories": [
-    "tech_ai"
    ],
    "signals": [],
    "stories": []
