@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-17T18:22:15Z",
+  "generated_at": "2026-12-17T22:45:38Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -194,33 +194,6 @@
    ]
   },
   {
-   "id": "gold_up",
-   "name": "ทองคำขึ้น",
-   "count": 1,
-   "impacts": [
-    {
-     "effect": "ได้ประโยชน์",
-     "sector": "ธุรกิจทอง/เหมืองทอง",
-     "set": [
-      "AURA"
-     ],
-     "us": [
-      "NEM",
-      "GLD"
-     ],
-     "why": "ราคาทองสูงขึ้นหนุนรายได้และมูลค่าสินทรัพย์ (GLD เป็นกองทุน ETF ทองคำ)"
-    }
-   ],
-   "evidence": [
-    {
-     "title": "ราคาทองพุ่งทะลุ $3,700 รับอานิสงส์ดอลลาร์อ่อนค่า",
-     "link": "https://www.infoquest.co.th/2026/695001",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-17T18:06:12Z"
-    }
-   ]
-  },
-  {
    "id": "tariff",
    "name": "ภาษีนำเข้า/สงครามการค้า",
    "count": 1,
@@ -244,10 +217,37 @@
    ],
    "evidence": [
     {
-     "title": "AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
+     "title": "The AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
      "link": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
      "source": "MarketWatch",
-     "published": "2026-12-17T15:57:00Z"
+     "published": "2026-12-17T20:34:00Z"
+    }
+   ]
+  },
+  {
+   "id": "gold_up",
+   "name": "ทองคำขึ้น",
+   "count": 1,
+   "impacts": [
+    {
+     "effect": "ได้ประโยชน์",
+     "sector": "ธุรกิจทอง/เหมืองทอง",
+     "set": [
+      "AURA"
+     ],
+     "us": [
+      "NEM",
+      "GLD"
+     ],
+     "why": "ราคาทองสูงขึ้นหนุนรายได้และมูลค่าสินทรัพย์ (GLD เป็นกองทุน ETF ทองคำ)"
+    }
+   ],
+   "evidence": [
+    {
+     "title": "ราคาทองพุ่งทะลุ $3,700 รับอานิสงส์ดอลลาร์อ่อนค่า",
+     "link": "https://www.infoquest.co.th/2026/695001",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-17T18:06:12Z"
     }
    ]
   },
@@ -288,8 +288,8 @@
    "name": "AI และชิป",
    "count": 67,
    "new_24h": 6,
-   "latest": "2026-12-17T17:47:00Z",
-   "latest_title": "Lutnick hit with bipartisan backlash as he defends his handling of Nvidia’s advanced chips at Senate hearing"
+   "latest": "2026-12-17T21:44:00Z",
+   "latest_title": "Nvidia’s stock books its biggest gain since the day of Jensen Huang’s return as CEO"
   },
   {
    "id": "gold",
@@ -308,12 +308,20 @@
    "latest_title": "ราคาน้ำมันโลกพุ่งกว่า 3% เหตุอิหร่านเพิ่มการโจมตีเรือบรรทุกน้ำมัน"
   },
   {
+   "id": "fed",
+   "name": "เฟดและดอกเบี้ยสหรัฐ",
+   "count": 51,
+   "new_24h": 2,
+   "latest": "2026-12-17T20:30:00Z",
+   "latest_title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy"
+  },
+  {
    "id": "trade-war",
    "name": "สงครามการค้า สหรัฐ-จีน",
    "count": 23,
    "new_24h": 1,
-   "latest": "2026-12-17T15:57:00Z",
-   "latest_title": "AI boom is driving up the cost of critical U.S. imports at the fastest pace on record"
+   "latest": "2026-12-17T20:34:00Z",
+   "latest_title": "The AI boom is driving up the cost of critical U.S. imports at the fastest pace on record"
   },
   {
    "id": "baht",
@@ -322,14 +330,6 @@
    "new_24h": 1,
    "latest": "2026-12-17T10:51:09Z",
    "latest_title": "ภาวะตลาดเงินบาท: ปิด 34.06 อ่อนค่าสุดรอบ 3 สัปดาห์ รับดอลลาร์แข็งค่า-เงินไหลออก"
-  },
-  {
-   "id": "fed",
-   "name": "เฟดและดอกเบี้ยสหรัฐ",
-   "count": 50,
-   "new_24h": 1,
-   "latest": "2026-12-16T23:57:09Z",
-   "latest_title": "ภาวะตลาดทองคำนิวยอร์ก: ทองปิดร่วง $99.30 เหตุดอลล์แข็ง-บอนด์ยีลด์พุ่ง กังวลเฟดรุกขึ้นดบ."
   },
   {
    "id": "thai-market",
@@ -366,6 +366,114 @@
  ],
  "items": [
   {
+   "id": "c74017536a03",
+   "title": "Nike’s earnings test Wall Street’s patience with a turnaround that’s taking years to manifest",
+   "link": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-17T22:27:00Z",
+   "summary": "Revenue drops again, with particular weakness in Greater China.",
+   "image": "https://images.mktw.net/im-09152203",
+   "score": 7,
+   "categories": [
+    "earnings",
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "8a4652cd885b",
+   "title": "Nvidia’s stock books its biggest gain since the day of Jensen Huang’s return as CEO",
+   "link": "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-17T21:44:00Z",
+   "summary": "Shares of Nvidia climbed on reports of a new Anthropic chip deal along with general semiconductor enthusiasm.",
+   "image": "https://images.mktw.net/im-84526264",
+   "score": 5,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": [
+    "ai-chips"
+   ]
+  },
+  {
+   "id": "e638d2fd48b0",
+   "title": "The AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
+   "link": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-17T20:34:00Z",
+   "summary": "The roots of the current inflation surge trace back to the Trump administration tariffs in 2025 and a spike in oil prices last spring after the start of the war with Iran. Now a historic investment boom in artificial intelligence is making…",
+   "image": "https://images.mktw.net/im-97855972",
+   "score": 12,
+   "categories": [
+    "economy",
+    "tech_ai",
+    "trade_geo"
+   ],
+   "signals": [
+    "tariff"
+   ],
+   "stories": [
+    "trade-war"
+   ]
+  },
+  {
+   "id": "b4314e635f40",
+   "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+   "source": "Federal Reserve",
+   "feed": "fed",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": true,
+   "published": "2026-12-17T20:30:00Z",
+   "summary": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+   "image": null,
+   "score": 5,
+   "categories": [
+    "economy"
+   ],
+   "signals": [],
+   "stories": [
+    "fed"
+   ]
+  },
+  {
+   "id": "ab4ecc79afed",
+   "title": "Lutnick hit with bipartisan backlash as he defends his handling of Nvidia’s advanced chips at Senate hearing",
+   "link": "https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-17T20:06:00Z",
+   "summary": "Commerce secretary says an indictment is coming “very soon” for former Megaspeed executive Alice Huang.",
+   "image": "https://images.mktw.net/im-04145161",
+   "score": 4,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": [
+    "ai-chips"
+   ]
+  },
+  {
    "id": "c4448af4b8f7",
    "title": "ราคาทองพุ่งทะลุ $3,700 รับอานิสงส์ดอลลาร์อ่อนค่า",
    "link": "https://www.infoquest.co.th/2026/695001",
@@ -387,27 +495,6 @@
    ],
    "stories": [
     "gold"
-   ]
-  },
-  {
-   "id": "ab4ecc79afed",
-   "title": "Lutnick hit with bipartisan backlash as he defends his handling of Nvidia’s advanced chips at Senate hearing",
-   "link": "https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-12-17T17:47:00Z",
-   "summary": "Commerce secretary says an indictment is coming “very soon” for former Megaspeed executive Alice Huang.",
-   "image": "https://images.mktw.net/im-04145161",
-   "score": 4,
-   "categories": [
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": [
-    "ai-chips"
    ]
   },
   {
@@ -490,52 +577,6 @@
    ],
    "signals": [],
    "stories": []
-  },
-  {
-   "id": "e638d2fd48b0",
-   "title": "AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
-   "link": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-12-17T15:57:00Z",
-   "summary": "The roots of the current inflation surge trace back to the Trump administration tariffs in 2025 and a spike in oil prices last spring after the start of the war with Iran. Now a historic investment boom in artificial intelligence is making…",
-   "image": "https://images.mktw.net/im-97855972",
-   "score": 12,
-   "categories": [
-    "economy",
-    "tech_ai",
-    "trade_geo"
-   ],
-   "signals": [
-    "tariff"
-   ],
-   "stories": [
-    "trade-war"
-   ]
-  },
-  {
-   "id": "8a4652cd885b",
-   "title": "Nvidia’s stock heads for its biggest gain since the day of Jensen Huang’s return",
-   "link": "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-12-17T15:35:00Z",
-   "summary": "Shares of Nvidia climbed on reports of a new Anthropic chip deal along with general semiconductor enthusiasm.",
-   "image": "https://images.mktw.net/im-84526264",
-   "score": 5,
-   "categories": [
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": [
-    "ai-chips"
-   ]
   },
   {
    "id": "7b90188bdf99",
@@ -16652,44 +16693,6 @@
    "categories": [
     "stock_market",
     "fx"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "e784bbf374c0",
-   "title": "บอนด์ยีลด์ดีดตัว นักลงทุนจับตาตัวเลขเศรษฐกิจสหรัฐ",
-   "link": "https://www.infoquest.co.th/2026/682818",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-19T16:35:07Z",
-   "summary": "อัตราผลตอบแทนพันธบัตรรัฐบาลสหรัฐดีดตัวขึ้นในวันนี้ ขณะที่นักลงทุนจับตาตัวเลขเศรษฐกิจสหรัฐ ณ เวลา 23.26 น.ตามเวลาไทย อัตราผลตอบแทนพันธบัตรรัฐบาลอายุ 10 ปี อยู่ที่ระดับ 5.074% ส่วนอัตราผลตอบแทนพันธบัตรร The post บอนด์ยีลด์ดีดตัว นักลงทุนจับต…",
-   "image": null,
-   "score": 5,
-   "categories": [
-    "economy"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "16e370918f44",
-   "title": "สหรัฐเผยตัวเลขผู้ขอสวัสดิการว่างงานสูงกว่าคาด",
-   "link": "https://www.infoquest.co.th/2026/682816",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-19T16:14:44Z",
-   "summary": "กระทรวงแรงงานสหรัฐเปิดเผยตัวเลขผู้ยื่นขอสวัสดิการว่างงานครั้งแรก เพิ่มขึ้น 1,000 ราย สู่ระดับ 203,000 รายในสัปดาห์ที่แล้ว และสูงกว่าตัวเลขคาดการณ์ของนักวิเคราะห์ที่ระดับ 198,000 ราย The post สหรัฐเผยตัวเลขผู้ขอสวัสดิการว่างงานสูงกว่าคาด ap…",
-   "image": null,
-   "score": 4,
-   "categories": [
-    "economy"
    ],
    "signals": [],
    "stories": []

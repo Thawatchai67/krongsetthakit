@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T18:22:47Z",
+ "generated_at": "2026-12-17T22:46:08Z",
  "source": "Yahoo Finance",
  "errors": [],
  "prices": {
@@ -36,26 +36,26 @@
    "symbol": "BCP.BK"
   },
   "XOM": {
-   "price": 149.92,
-   "change_pct": 2.06,
+   "price": 150.13,
+   "change_pct": 2.2,
    "currency": "USD",
-   "asof": "2026-12-17T18:22:17Z",
+   "asof": "2026-12-17T21:02:51Z",
    "market": "US",
    "symbol": "XOM"
   },
   "CVX": {
-   "price": 196.67,
-   "change_pct": 2.0,
+   "price": 196.74,
+   "change_pct": 2.04,
    "currency": "USD",
-   "asof": "2026-12-17T18:22:25Z",
+   "asof": "2026-12-17T21:02:48Z",
    "market": "US",
    "symbol": "CVX"
   },
   "COP": {
-   "price": 127.03,
-   "change_pct": 2.82,
+   "price": 127.07,
+   "change_pct": 2.86,
    "currency": "USD",
-   "asof": "2026-12-17T18:22:25Z",
+   "asof": "2026-12-17T21:00:02Z",
    "market": "US",
    "symbol": "COP"
   },
@@ -68,24 +68,24 @@
    "symbol": "AAV.BK"
   },
   "DAL": {
-   "price": 79.92,
-   "change_pct": 0.65,
+   "price": 80.11,
+   "change_pct": 0.89,
    "currency": "USD",
-   "asof": "2026-12-17T18:22:19Z",
+   "asof": "2026-12-17T21:00:02Z",
    "market": "US",
    "symbol": "DAL"
   },
   "UAL": {
-   "price": 105.17,
-   "change_pct": 0.41,
+   "price": 105.2,
+   "change_pct": 0.43,
    "currency": "USD",
-   "asof": "2026-12-17T18:21:07Z",
+   "asof": "2026-12-17T21:00:01Z",
    "market": "US",
    "symbol": "UAL"
   },
   "LH": {
    "price": 3.62,
-   "change_pct": -1.63,
+   "change_pct": 0.0,
    "currency": "THB",
    "asof": "2026-12-17T09:37:25Z",
    "market": "SET",
@@ -108,24 +108,24 @@
    "symbol": "DELTA.BK"
   },
   "NVDA": {
-   "price": 137.55,
-   "change_pct": 11.58,
+   "price": 137.77,
+   "change_pct": 11.75,
    "currency": "USD",
-   "asof": "2026-12-17T18:22:31Z",
+   "asof": "2026-12-17T21:00:00Z",
    "market": "US",
    "symbol": "NVDA"
   },
   "MSFT": {
-   "price": 441.06,
-   "change_pct": 4.45,
+   "price": 439.2,
+   "change_pct": 4.0,
    "currency": "USD",
-   "asof": "2026-12-17T18:22:31Z",
+   "asof": "2026-12-17T21:00:01Z",
    "market": "US",
    "symbol": "MSFT"
   },
   "KBANK": {
    "price": 243.0,
-   "change_pct": -2.02,
+   "change_pct": 0.0,
    "currency": "THB",
    "asof": "2026-12-17T09:37:25Z",
    "market": "SET",
@@ -148,18 +148,18 @@
    "symbol": "BBL.BK"
   },
   "JPM": {
-   "price": 301.12,
-   "change_pct": 3.12,
+   "price": 300.9,
+   "change_pct": 3.04,
    "currency": "USD",
-   "asof": "2026-12-17T18:22:30Z",
+   "asof": "2026-12-17T21:00:02Z",
    "market": "US",
    "symbol": "JPM"
   },
   "BAC": {
-   "price": 46.09,
-   "change_pct": 2.91,
+   "price": 46.11,
+   "change_pct": 2.97,
    "currency": "USD",
-   "asof": "2026-12-17T18:22:32Z",
+   "asof": "2026-12-17T21:00:02Z",
    "market": "US",
    "symbol": "BAC"
   },
@@ -172,18 +172,18 @@
    "symbol": "AURA.BK"
   },
   "NEM": {
-   "price": 104.41,
-   "change_pct": 1.5,
+   "price": 104.71,
+   "change_pct": 1.8,
    "currency": "USD",
-   "asof": "2026-12-17T18:22:22Z",
+   "asof": "2026-12-17T21:00:02Z",
    "market": "US",
    "symbol": "NEM"
   },
   "GLD": {
-   "price": 340.04,
-   "change_pct": 1.48,
+   "price": 339.19,
+   "change_pct": 1.22,
    "currency": "USD",
-   "asof": "2026-12-17T18:22:29Z",
+   "asof": "2026-12-17T21:00:00Z",
    "market": "US",
    "symbol": "GLD"
   },
@@ -220,26 +220,26 @@
    "symbol": "KCE.BK"
   },
   "AAPL": {
-   "price": 329.65,
-   "change_pct": 0.94,
+   "price": 328.73,
+   "change_pct": 0.66,
    "currency": "USD",
-   "asof": "2026-12-17T18:22:38Z",
+   "asof": "2026-12-17T21:00:01Z",
    "market": "US",
    "symbol": "AAPL"
   },
   "TSM": {
-   "price": 355.19,
-   "change_pct": 6.54,
+   "price": 357.07,
+   "change_pct": 7.1,
    "currency": "USD",
-   "asof": "2026-12-17T18:22:40Z",
+   "asof": "2026-12-17T21:00:02Z",
    "market": "US",
    "symbol": "TSM"
   },
   "AMD": {
-   "price": 499.78,
-   "change_pct": 9.97,
+   "price": 507.18,
+   "change_pct": 11.6,
    "currency": "USD",
-   "asof": "2026-12-17T18:22:41Z",
+   "asof": "2026-12-17T21:00:01Z",
    "market": "US",
    "symbol": "AMD"
   },
@@ -252,10 +252,10 @@
    "symbol": "TDEX.BK"
   },
   "^GSPC": {
-   "price": 7181.33,
-   "change_pct": 2.97,
+   "price": 7196.6,
+   "change_pct": 3.19,
    "currency": "USD",
-   "asof": "2026-12-17T18:22:41Z",
+   "asof": "2026-12-17T22:04:54Z",
    "market": "US",
    "symbol": "^GSPC"
   }
@@ -270,58 +270,58 @@
    "name": "SET"
   },
   {
-   "price": 7181.28,
-   "change_pct": 2.97,
+   "price": 7196.6,
+   "change_pct": 3.19,
    "currency": "USD",
-   "asof": "2026-12-17T18:22:42Z",
+   "asof": "2026-12-17T22:04:54Z",
    "key": "SPX",
    "name": "S&P 500"
   },
   {
-   "price": 24356.47,
-   "change_pct": 3.87,
+   "price": 24420.18,
+   "change_pct": 4.14,
    "currency": "USD",
-   "asof": "2026-12-17T18:22:40Z",
+   "asof": "2026-12-17T22:15:59Z",
    "key": "NDX",
    "name": "Nasdaq"
   },
   {
-   "price": 34.03,
-   "change_pct": 0.21,
+   "price": 34.05,
+   "change_pct": 0.27,
    "currency": "THB",
-   "asof": "2026-12-17T18:22:41Z",
+   "asof": "2026-12-17T22:45:58Z",
    "key": "USDTHB",
    "name": "ดอลลาร์/บาท"
   },
   {
-   "price": 3732.5,
-   "change_pct": 2.58,
+   "price": 3714.2,
+   "change_pct": 2.07,
    "currency": "USD",
-   "asof": "2026-12-17T18:12:45Z",
+   "asof": "2026-12-17T21:59:59Z",
    "key": "GOLD",
    "name": "ทองคำ"
   },
   {
-   "price": 80.76,
-   "change_pct": 3.09,
+   "price": 80.64,
+   "change_pct": 2.94,
    "currency": "USD",
-   "asof": "2026-12-17T18:12:42Z",
+   "asof": "2026-12-17T21:59:58Z",
    "key": "OIL",
    "name": "น้ำมัน WTI"
   },
   {
-   "price": 4.98,
-   "change_pct": 1.72,
+   "price": 4.97,
+   "change_pct": 1.55,
    "currency": "USD",
-   "asof": "2026-12-17T18:07:35Z",
+   "asof": "2026-12-17T19:59:55Z",
    "key": "US10Y",
    "name": "บอนด์สหรัฐ 10 ปี"
   },
   {
-   "price": 20.61,
-   "change_pct": -13.29,
+   "price": 20.38,
+   "change_pct": -14.26,
    "currency": "USD",
-   "asof": "2026-12-17T18:07:31Z",
+   "asof": "2026-12-17T21:15:01Z",
    "key": "VIX",
    "name": "VIX ดัชนีความกลัว"
   }

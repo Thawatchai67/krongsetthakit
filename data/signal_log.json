@@ -384331,6 +384331,17 @@
   "x1": -2.03,
   "base_date": "2026-12-16"
  },
+ "tariff|AAPL|2026-12-18": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "AAPL",
+  "market": "US",
+  "effect": "watch",
+  "date": "2026-12-18",
+  "news_title": "The AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
+  "news_link": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
+  "base_date": "2026-12-17"
+ },
  "tariff|CPF|2020-12-31": {
   "signal": "tariff",
   "signal_name": "ภาษีนำเข้า/สงครามการค้า",
@@ -398379,6 +398390,17 @@
   "r1": -0.51,
   "x1": 0.3,
   "base_date": "2026-12-15"
+ },
+ "tariff|CPF|2026-12-18": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "CPF",
+  "market": "SET",
+  "effect": "watch",
+  "date": "2026-12-18",
+  "news_title": "The AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
+  "news_link": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
+  "base_date": "2026-12-17"
  },
  "tariff|DELTA|2020-12-31": {
   "signal": "tariff",
@@ -412429,6 +412451,17 @@
   "x1": 5.55,
   "base_date": "2026-12-15"
  },
+ "tariff|DELTA|2026-12-18": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "DELTA",
+  "market": "SET",
+  "effect": "watch",
+  "date": "2026-12-18",
+  "news_title": "The AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
+  "news_link": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
+  "base_date": "2026-12-17"
+ },
  "tariff|HANA|2020-12-31": {
   "signal": "tariff",
   "signal_name": "ภาษีนำเข้า/สงครามการค้า",
@@ -426478,6 +426511,17 @@
   "x1": 3.87,
   "base_date": "2026-12-15"
  },
+ "tariff|HANA|2026-12-18": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "HANA",
+  "market": "SET",
+  "effect": "watch",
+  "date": "2026-12-18",
+  "news_title": "The AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
+  "news_link": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
+  "base_date": "2026-12-17"
+ },
  "tariff|KCE|2020-12-31": {
   "signal": "tariff",
   "signal_name": "ภาษีนำเข้า/สงครามการค้า",
@@ -440526,6 +440570,17 @@
   "r1": 1.33,
   "x1": 2.15,
   "base_date": "2026-12-15"
+ },
+ "tariff|KCE|2026-12-18": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "KCE",
+  "market": "SET",
+  "effect": "watch",
+  "date": "2026-12-18",
+  "news_title": "The AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
+  "news_link": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
+  "base_date": "2026-12-17"
  },
  "tariff|TSM|2020-12-31": {
   "signal": "tariff",
@@ -454581,6 +454636,17 @@
   "x1": 3.56,
   "base_date": "2026-12-16"
  },
+ "tariff|TSM|2026-12-18": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "TSM",
+  "market": "US",
+  "effect": "watch",
+  "date": "2026-12-18",
+  "news_title": "The AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
+  "news_link": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
+  "base_date": "2026-12-17"
+ },
  "tariff|TU|2020-12-31": {
   "signal": "tariff",
   "signal_name": "ภาษีนำเข้า/สงครามการค้า",
@@ -468629,6 +468695,17 @@
   "r1": -1.44,
   "x1": -0.62,
   "base_date": "2026-12-15"
+ },
+ "tariff|TU|2026-12-18": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "TU",
+  "market": "SET",
+  "effect": "watch",
+  "date": "2026-12-18",
+  "news_title": "The AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
+  "news_link": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
+  "base_date": "2026-12-17"
  },
  "tech_rally|AMD|2021-02-25": {
   "signal": "tech_rally",

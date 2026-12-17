@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T18:22:48Z",
+ "generated_at": "2026-12-17T22:46:09Z",
  "since": "2020-10-02",
  "by_year": {
   "2020": {
@@ -40,8 +40,8 @@
  },
  "backfill": 26642,
  "overall": {
-  "total": 27368,
-  "news": 3303,
+  "total": 27375,
+  "news": 3304,
   "d1": {
    "evaluated": 21470,
    "hit_rate": 50.5,
@@ -233,8 +233,8 @@
    "name": "น้ำมันขึ้น"
   },
   {
-   "total": 5481,
-   "news": 783,
+   "total": 5488,
+   "news": 784,
    "d1": {
     "evaluated": 0,
     "hit_rate": null,
