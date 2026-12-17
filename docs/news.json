@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-17T05:42:01Z",
+  "generated_at": "2026-12-17T12:53:03Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -229,9 +229,9 @@
    "id": "ai-chips",
    "name": "AI และชิป",
    "count": 65,
-   "new_24h": 5,
-   "latest": "2026-12-17T04:50:46Z",
-   "latest_title": "ตลาดหุ้นเอเชียปิดเช้าบวกส่วนใหญ่ หุ้นเทคฯ ฟื้นรับข่าวทรัมป์เปิดทางจีนเข้าถึงชิปสหรัฐฯ"
+   "new_24h": 6,
+   "latest": "2026-12-17T12:15:00Z",
+   "latest_title": "The two months that could shape Jensen Huang’s future at Nvidia. Here’s why Lutnick’s testimony matters."
   },
   {
    "id": "oil-mideast",
@@ -242,17 +242,25 @@
    "latest_title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex เปิดลบ 129.75 จุด วิตกราคาน้ำมันพุ่ง กลบข่าวข้อตกลงการค้าเสรีกับ EU"
   },
   {
+   "id": "gold",
+   "name": "ราคาทองคำ",
+   "count": 46,
+   "new_24h": 2,
+   "latest": "2026-12-17T11:12:28Z",
+   "latest_title": "ภาวะตลาดอนุพันธ์:อ่อนตัวเผชิญแรงขาย AOT แต่ได้ DELTA ประคองดัชนี ดอลลาร์แข็งค่าหนักสุดกดดันราคาทอง"
+  },
+  {
+   "id": "baht",
+   "name": "ทิศทางเงินบาท",
+   "count": 19,
+   "new_24h": 1,
+   "latest": "2026-12-17T10:51:09Z",
+   "latest_title": "ภาวะตลาดเงินบาท: ปิด 34.06 อ่อนค่าสุดรอบ 3 สัปดาห์ รับดอลลาร์แข็งค่า-เงินไหลออก"
+  },
+  {
    "id": "fed",
    "name": "เฟดและดอกเบี้ยสหรัฐ",
    "count": 51,
-   "new_24h": 1,
-   "latest": "2026-12-16T23:57:09Z",
-   "latest_title": "ภาวะตลาดทองคำนิวยอร์ก: ทองปิดร่วง $99.30 เหตุดอลล์แข็ง-บอนด์ยีลด์พุ่ง กังวลเฟดรุกขึ้นดบ."
-  },
-  {
-   "id": "gold",
-   "name": "ราคาทองคำ",
-   "count": 45,
    "new_24h": 1,
    "latest": "2026-12-16T23:57:09Z",
    "latest_title": "ภาวะตลาดทองคำนิวยอร์ก: ทองปิดร่วง $99.30 เหตุดอลล์แข็ง-บอนด์ยีลด์พุ่ง กังวลเฟดรุกขึ้นดบ."
@@ -268,23 +276,15 @@
   {
    "id": "thai-economy",
    "name": "เศรษฐกิจไทย",
-   "count": 24,
+   "count": 23,
    "new_24h": 0,
    "latest": "2026-12-15T10:41:22Z",
    "latest_title": "ครม. เคาะกรอบนำเข้าสินค้าเกษตร 4 รายการ ปี 69-71 คุมโควตา-ภาษี-ช่วงเวลานำเข้า ควบคู่ดูแลเกษตรกรไทย"
   },
   {
-   "id": "baht",
-   "name": "ทิศทางเงินบาท",
-   "count": 18,
-   "new_24h": 0,
-   "latest": "2026-12-15T10:35:38Z",
-   "latest_title": "ภาวะตลาดเงินบาท : ปิด 33.99 แข็งค่าจากช่วงเช้ารับราคาทองหนุน จับตาตัวเลขศก.สหรัฐคืนนี้"
-  },
-  {
    "id": "bot",
    "name": "แบงก์ชาติและดอกเบี้ยไทย",
-   "count": 14,
+   "count": 12,
    "new_24h": 0,
    "latest": "2026-12-14T02:49:25Z",
    "latest_title": "ทองโลกยืนเหนือ 3,700 เหรียญ สัปดาห์นี้จับตาแบงก์ชาติหลายแห่งปรับดอกเบี้ย"
@@ -307,6 +307,129 @@
   }
  ],
  "items": [
+  {
+   "id": "31a9f388fae3",
+   "title": "💥*BoE หักปากกาเซียน! ประกาศคงดบ.วันนี้ สวนทางคาดการณ์ขึ้นดบ.",
+   "link": "https://www.infoquest.co.th/2026/694976",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-17T12:45:50Z",
+   "summary": "คณะกรรมการนโยบายการเงิน (MPC) ของธนาคารกลางอังกฤษ (BoE) มีมติ 5-4 ในการคงอัตราดอกเบี้ยนโยบายที่ระดับ 4.00% ในการประชุมวันนี้ สวนทางนักวิเคราะห์ที่คาดว่า BoE จะปรับขึ้นอัตราดอกเบี้ย 0.25% สู่ระดับ The post 💥*BoE หักปากกาเซียน! ประกาศคงดบ.วั…",
+   "image": null,
+   "score": 3,
+   "categories": [
+    "monetary"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "339103b8e61d",
+   "title": "The two months that could shape Jensen Huang’s future at Nvidia. Here’s why Lutnick’s testimony matters.",
+   "link": "https://www.marketwatch.com/story/the-two-months-that-could-shape-jensen-huangs-future-at-nvidia-heres-why-lutnicks-testimony-matters-edbdfa92?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-17T12:15:00Z",
+   "summary": "What did Washington tell Nvidia before it cut off a chip customer in Singapore? Plus, why Wall Street is jittery about Micron’s earnings and the retirement mistake costing Americans more than a billion a year.",
+   "image": "https://images.mktw.net/im-87743155",
+   "score": 7,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": [
+    "ai-chips"
+   ]
+  },
+  {
+   "id": "0f0af65b4f3d",
+   "title": "Bond investors aren’t getting paid enough for deficit risks and the AI debt market is ‘shaky,’ warns the founder of a $21 billion hedge fund",
+   "link": "https://www.marketwatch.com/story/bond-investors-arent-getting-paid-enough-for-deficit-risks-and-the-ai-debt-market-is-shaky-warns-the-founder-of-a-21-billion-hedge-fund-4b7120b9?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-17T11:26:00Z",
+   "summary": "Investors in bonds are getting far too little compensation for the risks they’re taking given ballooning deficits and sticky inflation, the founder of a $21 billion hedge-fund manager says.",
+   "image": "https://images.mktw.net/im-70723665",
+   "score": 4,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "5244b7c4241c",
+   "title": "ภาวะตลาดอนุพันธ์:อ่อนตัวเผชิญแรงขาย AOT แต่ได้ DELTA ประคองดัชนี ดอลลาร์แข็งค่าหนักสุดกดดันราคาทอง",
+   "link": "https://www.infoquest.co.th/2026/694911",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-17T11:12:28Z",
+   "summary": "นายภมร สุวรรณสาครกุล, IAA ผู้อำนวยการฝ่ายวิเคราะห์หลักทรัพย์ บล.กรุงไทย เอ็กซ์สปริง กล่าวว่า การซื้อขาย SET50 Index Futures วันนี้เคลื่อนไหวอ่อนตัว แม้ตลาดหุ้นเอเชียส่วนใหญ่ปรับขึ้นแรง The post ภาวะตลาดอนุพันธ์:อ่อนตัวเผชิญแรงขาย AOT แต่ได…",
+   "image": null,
+   "score": 11,
+   "categories": [
+    "stock_market",
+    "gold",
+    "fx"
+   ],
+   "signals": [],
+   "stories": [
+    "gold"
+   ]
+  },
+  {
+   "id": "9a2e4dbff1d9",
+   "title": "ภาวะตลาดเงินบาท: ปิด 34.06 อ่อนค่าสุดรอบ 3 สัปดาห์ รับดอลลาร์แข็งค่า-เงินไหลออก",
+   "link": "https://www.infoquest.co.th/2026/694944",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-17T10:51:09Z",
+   "summary": "เงินบาท [USDTHB.X] ปิดตลาดเย็นนี้ อยู่ที่ระดับ 34.06 บาท/ดอลลาร์ อ่อนค่าจากช่วงเช้าที่เปิดตลาดที่ระดับ 33.99 บาท/ดอลลาร์ นักบริหารเงินจากธนาคารกรุงศรีอยุธยา ระบุว่า ระหว่างวันเงินบาทเคลื่อนไหวในกรอบ The post ภาวะตลาดเงินบาท: ปิด 34.06 อ่อน…",
+   "image": null,
+   "score": 6,
+   "categories": [
+    "fx"
+   ],
+   "signals": [],
+   "stories": [
+    "baht"
+   ]
+  },
+  {
+   "id": "1dd89d2cbb27",
+   "title": "The stock market is pricing in almost double the recession risk that Wall Street economists see",
+   "link": "https://www.marketwatch.com/story/the-stock-market-is-pricing-in-almost-double-the-recession-risk-that-wall-street-economists-see-f448220a?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-17T09:51:00Z",
+   "summary": "JPMorgan strategists led by Nikolaos Panigirtzoglou say the decline in bank and other cyclical stocks have raised questions about how much recession risk markets are currently pricing in.",
+   "image": "https://images.mktw.net/im-99927231",
+   "score": 9,
+   "categories": [
+    "stock_market",
+    "economy"
+   ],
+   "signals": [],
+   "stories": []
+  },
   {
    "id": "4e8a84739e8e",
    "title": "BIG LOT: เช้านี้ TRUE มูลค่าสูงสุด 13.51 ลบ.ราคาเฉลี่ย 12.88 บ./หุ้น",
@@ -16509,131 +16632,6 @@
    "score": 4,
    "categories": [
     "tech_ai"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "f5527e913ba3",
-   "title": "SAWAD โชว์ 9 เดือนกำไรโต 18.96% โค้งท้ายของปีเน้นขยายพอร์ตคุณภาพ",
-   "link": "https://www.prachachat.net/uncategorized/news-2099194",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-19T09:09:07Z",
-   "summary": "บริษัท ศรีสวัสดิ์ คอร์ปอเรชั่น จำกัด (มหาชน) หรือ SAWAD เปิดเผยผลการดำเนินงานไตรมาส 3/2569 มีรายได้รวม 5,065 ล้านบาท และกำไรสุทธิ 1,587 ล้านบาท ขณะที่ผลประกอบการ 9 เดือนแรกมีรายได้รวม 14,775 ล้านบาท และกำไรสุทธิ 4,592 ล้านบาท เพิ่มขึ้นร้อย…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/%E0%B8%99%E0%B8%B2%E0%B8%87%E0%B8%AA%E0%B8%B2%E0%B8%A7%E0%B8%98%E0%B8%B4%E0%B8%94%E0%B8%B2-%E0%B9%81%E0%B8%81%E0%B9%89%E0%B8%A7%E0%B8%9A%E0%B8%B8%E0%B8%95%E0%B8%95%E0%B8%B2-%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%AD%E0%B8%B3%E0%B8%99%E0%B8%A7%E0%B8%A2%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9D%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%81%E0%B8%A5%E0%B8%A2%E0%B8%B8%E0%B8%971-scaled.jpg",
-   "score": 5,
-   "categories": [
-    "earnings"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "7e398fd30158",
-   "title": "ผู้ว่าฯ ธปท. ชี้เศรษฐกิจมหภาคยังมีความท้าทาย แนะภาคธุรกิจเร่งปรับตัวรับเอไอ",
-   "link": "https://www.prachachat.net/finance/news-2099163",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-19T08:22:05Z",
-   "summary": "ผู้ว่าฯ ธปท. ชี้เศรษฐกิจมหภาคยังมีความท้าทาย แนะภาคธุรกิจเร่งปรับตัวรับเอไอ เพิ่ม Productivity-ขีดความสามารถการแข่งขัน ขาดแรงงาน นายวิทัย รัตนากร ผู้ว่าการธนาคารแห่งประเทศไทย (ธปท.) กล่าวเปิดงานมหกรรมการเงินกรุงเทพส่งท้ายปี ครั้งที่ 9 Mone…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/Cover-140.jpg",
-   "score": 10,
-   "categories": [
-    "monetary",
-    "economy"
-   ],
-   "signals": [],
-   "stories": [
-    "bot"
-   ]
-  },
-  {
-   "id": "4ea0514095c2",
-   "title": "แบงก์ชาติคงจีดีพีปีนี้โต 2.4% พร้อมจับตาสหรัฐคุมการส่งออกชิปชั้นสูง",
-   "link": "https://www.prachachat.net/finance/news-2099159",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-19T08:16:49Z",
-   "summary": "แบงก์ชาติคงจีดีพีปีนี้โต 2.4% ด้านจีดีพีไตรมาส 3 โตต่ำกว่าคาด พร้อมจับตาสหรัฐคุมการส่งออกชิปชั้นสูง ขณะที่อัตราดอกเบี้ยเน้นประคองเศรษฐกิจ แต่ยังปรับได้ตามความจำเป็น นายวิทัย รัตนากร ผู้ว่าการธนาคารแห่งประเทศไทย (ธปท.) เปิดเผยว่า จากการประก…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/Cover-139.jpg",
-   "score": 13,
-   "categories": [
-    "economy",
-    "tech_ai",
-    "monetary"
-   ],
-   "signals": [],
-   "stories": [
-    "bot",
-    "ai-chips"
-   ]
-  },
-  {
-   "id": "8339386117d4",
-   "title": "หอการค้าไทยชี้ ART หนุนเศรษฐกิจ-ส่งออก จี้รัฐบาลแจงดีลหมูสหรัฐ หวั่นกระทบเกษตรกร",
-   "link": "https://www.prachachat.net/economic/news-2099129",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-19T07:37:56Z",
-   "summary": "“ธนวรรธน์” ประเมินเศรษฐกิจไทยปี 2569 มีโอกาสโต 2.5-3% จับตาดีล ART ไทย–สหรัฐฯ หนุนส่งออกและการลงทุน Data Center–EV แต่เตือนรัฐบาลเร่งเปิดรายละเอียดสินค้าเกษตรที่ยอมเปิดตลาด โดยเฉพาะเนื้อสุกรและเครื่องในหมู หวั่นกระทบผู้เลี้ยงในประเทศ เสนอป…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/Thai%E2%80%93US-Trade-Diplomacy-Briefing.png",
-   "score": 10,
-   "categories": [
-    "economy",
-    "trade_geo"
-   ],
-   "signals": [],
-   "stories": [
-    "thai-economy"
-   ]
-  },
-  {
-   "id": "99e65ca55fdd",
-   "title": "บี.กริม เพาเวอร์ จัดงาน CG Day 2026 ก้าวสู่อนาคตอย่างมั่นใจ: กำกับดูแล AI ด้วยธรรมาภิบาล",
-   "link": "https://www.prachachat.net/sd/sdplus-hr/news-2099113",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-19T07:19:51Z",
-   "summary": "บี.กริม เพาเวอร์ จัดงานเปิดงานส่งเสริมการกำกับดูแลกิจการที่ดี ประจำปี 2569 หรือ CG Day 2026 แนวคิด “ก้าวสู่อนาคตอย่างมั่นใจ: กำกับดูแล AI ด้วยธรรมาภิบาล ขับเคลื่อนธุรกิจอย่างโอบอ้อมอารี” ชูหลักธรรมาภิบาลที่ตั้งอยู่บนพื้นฐานของความซื่อสัตย์…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/%E0%B8%9B%E0%B8%81-%E0%B8%9A%E0%B8%B5-1.jpg",
-   "score": 4,
-   "categories": [
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "e2df1d75d457",
-   "title": "ออมสิน อัปสกิล SMEs–วิสาหกิจชุมชน ปีที่ 6 ชู 15 สุดยอด “GSB Change Maker 2026”",
-   "link": "https://www.prachachat.net/biz-movement/news-2099062",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-19T06:27:43Z",
-   "summary": "นายทรงพล ชีวะปัญญาโรจน์ ผู้อำนวยการธนาคารออมสิน เป็นประธานในพิธีประกาศผลและมอบรางวัล “สุดยอด GSB Change Maker 2026” แก่ผู้ประกอบการที่มีผลงานพัฒนาธุรกิจโดดเด่น จำนวน 15 ราย แบ่งเป็นผู้ประกอบการประเภท SMEs จำนวน 10 ราย และวิสาหกิจชุมชน จำนว…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/S__92176580_0-scaled.jpg",
-   "score": 5,
-   "categories": [
-    "bank_property"
    ],
    "signals": [],
    "stories": []
