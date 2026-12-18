@@ -7391,7 +7391,9 @@
   "news_link": "https://www.prachachat.net/finance/news-2109233",
   "base_date": "2026-12-09",
   "r1": 0.0,
-  "x1": 0.61
+  "x1": 0.61,
+  "r5": 1.21,
+  "x5": 2.32
  },
  "gold_up|AURA|2026-12-18": {
   "signal": "gold_up",
@@ -7402,7 +7404,9 @@
   "date": "2026-12-18",
   "news_title": "ราคาทองพุ่งทะลุ $3,700 รับอานิสงส์ดอลลาร์อ่อนค่า",
   "news_link": "https://www.infoquest.co.th/2026/695001",
-  "base_date": "2026-12-17"
+  "base_date": "2026-12-17",
+  "r1": 1.21,
+  "x1": 0.59
  },
  "gold_up|GLD|2020-12-29": {
   "signal": "gold_up",
@@ -33074,7 +33078,9 @@
   "x1": -1.07,
   "base_date": "2026-11-17",
   "r5": -2.74,
-  "x5": -2.04
+  "x5": -2.04,
+  "r20": -21.92,
+  "x20": -19.33
  },
  "oil_down|AAV|2026-11-19": {
   "signal": "oil_down",
@@ -33147,7 +33153,9 @@
   "news_link": "https://www.infoquest.co.th/2026/692106",
   "base_date": "2026-12-09",
   "r1": 1.75,
-  "x1": 2.36
+  "x1": 2.36,
+  "r5": 0.0,
+  "x5": 1.11
  },
  "oil_down|AAV|2026-12-12": {
   "signal": "oil_down",
@@ -41887,7 +41895,9 @@
   "x1": -1.29,
   "base_date": "2026-11-17",
   "r5": -1.81,
-  "x5": -1.12
+  "x5": -1.12,
+  "r20": -9.07,
+  "x20": -6.48
  },
  "oil_down|BCP|2026-11-19": {
   "signal": "oil_down",
@@ -41960,7 +41970,9 @@
   "news_link": "https://www.infoquest.co.th/2026/692106",
   "base_date": "2026-12-09",
   "r1": -1.49,
-  "x1": -0.88
+  "x1": -0.88,
+  "r5": -0.5,
+  "x5": 0.61
  },
  "oil_down|BCP|2026-12-12": {
   "signal": "oil_down",
@@ -77157,7 +77169,9 @@
   "x1": 0.65,
   "base_date": "2026-11-17",
   "r5": -1.05,
-  "x5": -0.36
+  "x5": -0.36,
+  "r20": -2.11,
+  "x20": 0.48
  },
  "oil_down|PTTEP|2026-11-19": {
   "signal": "oil_down",
@@ -77230,7 +77244,9 @@
   "news_link": "https://www.infoquest.co.th/2026/692106",
   "base_date": "2026-12-09",
   "r1": -1.04,
-  "x1": -0.44
+  "x1": -0.44,
+  "r5": -3.12,
+  "x5": -2.01
  },
  "oil_down|PTTEP|2026-12-12": {
   "signal": "oil_down",
@@ -85970,7 +85986,9 @@
   "x1": 0.84,
   "base_date": "2026-11-17",
   "r5": 0.81,
-  "x5": 1.5
+  "x5": 1.5,
+  "r20": 0.81,
+  "x20": 3.39
  },
  "oil_down|PTT|2026-11-19": {
   "signal": "oil_down",
@@ -86043,7 +86061,9 @@
   "news_link": "https://www.infoquest.co.th/2026/692106",
   "base_date": "2026-12-09",
   "r1": -0.52,
-  "x1": 0.09
+  "x1": 0.09,
+  "r5": -2.34,
+  "x5": -1.23
  },
  "oil_down|PTT|2026-12-12": {
   "signal": "oil_down",
@@ -94783,7 +94803,9 @@
   "x1": 0.3,
   "base_date": "2026-11-17",
   "r5": -3.48,
-  "x5": -2.78
+  "x5": -2.78,
+  "r20": -6.52,
+  "x20": -3.93
  },
  "oil_down|TOP|2026-11-19": {
   "signal": "oil_down",
@@ -94856,7 +94878,9 @@
   "news_link": "https://www.infoquest.co.th/2026/692106",
   "base_date": "2026-12-09",
   "r1": -4.76,
-  "x1": -4.16
+  "x1": -4.16,
+  "r5": -6.93,
+  "x5": -5.82
  },
  "oil_down|TOP|2026-12-12": {
   "signal": "oil_down",
@@ -123307,7 +123331,9 @@
   "news_link": "https://www.infoquest.co.th/2026/692106",
   "base_date": "2026-12-09",
   "r1": 1.75,
-  "x1": 2.36
+  "x1": 2.36,
+  "r5": 0.0,
+  "x5": 1.11
  },
  "oil_up|AAV|2026-12-14": {
   "signal": "oil_up",
@@ -123357,7 +123383,9 @@
   "date": "2026-12-18",
   "news_title": "ราคาน้ำมันโลกพุ่งกว่า 3% เหตุอิหร่านเพิ่มการโจมตีเรือบรรทุกน้ำมัน",
   "news_link": "https://www.infoquest.co.th/2026/694997",
-  "base_date": "2026-12-17"
+  "base_date": "2026-12-17",
+  "r1": -1.72,
+  "x1": -2.34
  },
  "oil_up|BCP|2020-10-06": {
   "signal": "oil_up",
@@ -134118,7 +134146,9 @@
   "news_link": "https://www.infoquest.co.th/2026/692106",
   "base_date": "2026-12-09",
   "r1": -1.49,
-  "x1": -0.88
+  "x1": -0.88,
+  "r5": -0.5,
+  "x5": 0.61
  },
  "oil_up|BCP|2026-12-14": {
   "signal": "oil_up",
@@ -134168,7 +134198,9 @@
   "date": "2026-12-18",
   "news_title": "ราคาน้ำมันโลกพุ่งกว่า 3% เหตุอิหร่านเพิ่มการโจมตีเรือบรรทุกน้ำมัน",
   "news_link": "https://www.infoquest.co.th/2026/694997",
-  "base_date": "2026-12-17"
+  "base_date": "2026-12-17",
+  "r1": -0.5,
+  "x1": -1.11
  },
  "oil_up|COP|2020-10-06": {
   "signal": "oil_up",
@@ -177374,7 +177406,9 @@
   "news_link": "https://www.infoquest.co.th/2026/692106",
   "base_date": "2026-12-09",
   "r1": -1.04,
-  "x1": -0.44
+  "x1": -0.44,
+  "r5": -3.12,
+  "x5": -2.01
  },
  "oil_up|PTTEP|2026-12-14": {
   "signal": "oil_up",
@@ -177424,7 +177458,9 @@
   "date": "2026-12-18",
   "news_title": "ราคาน้ำมันโลกพุ่งกว่า 3% เหตุอิหร่านเพิ่มการโจมตีเรือบรรทุกน้ำมัน",
   "news_link": "https://www.infoquest.co.th/2026/694997",
-  "base_date": "2026-12-17"
+  "base_date": "2026-12-17",
+  "r1": 0.36,
+  "x1": -0.26
  },
  "oil_up|PTT|2020-10-06": {
   "signal": "oil_up",
@@ -188185,7 +188221,9 @@
   "news_link": "https://www.infoquest.co.th/2026/692106",
   "base_date": "2026-12-09",
   "r1": -0.52,
-  "x1": 0.09
+  "x1": 0.09,
+  "r5": -2.34,
+  "x5": -1.23
  },
  "oil_up|PTT|2026-12-14": {
   "signal": "oil_up",
@@ -188235,7 +188273,9 @@
   "date": "2026-12-18",
   "news_title": "ราคาน้ำมันโลกพุ่งกว่า 3% เหตุอิหร่านเพิ่มการโจมตีเรือบรรทุกน้ำมัน",
   "news_link": "https://www.infoquest.co.th/2026/694997",
-  "base_date": "2026-12-17"
+  "base_date": "2026-12-17",
+  "r1": 0.54,
+  "x1": -0.08
  },
  "oil_up|TOP|2020-10-06": {
   "signal": "oil_up",
@@ -198996,7 +199036,9 @@
   "news_link": "https://www.infoquest.co.th/2026/692106",
   "base_date": "2026-12-09",
   "r1": -4.76,
-  "x1": -4.16
+  "x1": -4.16,
+  "r5": -6.93,
+  "x5": -5.82
  },
  "oil_up|TOP|2026-12-14": {
   "signal": "oil_up",
@@ -199046,7 +199088,9 @@
   "date": "2026-12-18",
   "news_title": "ราคาน้ำมันโลกพุ่งกว่า 3% เหตุอิหร่านเพิ่มการโจมตีเรือบรรทุกน้ำมัน",
   "news_link": "https://www.infoquest.co.th/2026/694997",
-  "base_date": "2026-12-17"
+  "base_date": "2026-12-17",
+  "r1": 1.42,
+  "x1": 0.8
  },
  "oil_up|UAL|2020-10-06": {
   "signal": "oil_up",
@@ -300584,7 +300628,9 @@
   "r1": -1.09,
   "x1": -0.79,
   "r5": -1.36,
-  "x5": -0.67
+  "x5": -0.67,
+  "r20": -2.72,
+  "x20": -0.14
  },
  "rate_hike|BBL|2026-11-19": {
   "signal": "rate_hike",
@@ -300822,7 +300868,9 @@
   "news_link": "https://www.prachachat.net/finance/news-2109233",
   "base_date": "2026-12-09",
   "r1": -0.28,
-  "x1": 0.33
+  "x1": 0.33,
+  "r5": -0.83,
+  "x5": 0.28
  },
  "rate_hike|BBL|2026-12-11": {
   "signal": "rate_hike",
@@ -300835,7 +300883,9 @@
   "news_link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
   "base_date": "2026-12-09",
   "r1": -0.28,
-  "x1": 0.33
+  "x1": 0.33,
+  "r5": -0.83,
+  "x5": 0.28
  },
  "rate_hike|BBL|2026-12-12": {
   "signal": "rate_hike",
@@ -309392,7 +309442,9 @@
   "r1": -0.75,
   "x1": -0.46,
   "r5": -2.64,
-  "x5": -1.94
+  "x5": -1.94,
+  "r20": -2.64,
+  "x20": -0.05
  },
  "rate_hike|CPN|2026-11-19": {
   "signal": "rate_hike",
@@ -309630,7 +309682,9 @@
   "news_link": "https://www.prachachat.net/finance/news-2109233",
   "base_date": "2026-12-09",
   "r1": -0.38,
-  "x1": 0.22
+  "x1": 0.22,
+  "r5": -1.15,
+  "x5": -0.04
  },
  "rate_hike|CPN|2026-12-11": {
   "signal": "rate_hike",
@@ -309643,7 +309697,9 @@
   "news_link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
   "base_date": "2026-12-09",
   "r1": -0.38,
-  "x1": 0.22
+  "x1": 0.22,
+  "r5": -1.15,
+  "x5": -0.04
  },
  "rate_hike|CPN|2026-12-12": {
   "signal": "rate_hike",
@@ -318200,7 +318256,9 @@
   "r1": 0.85,
   "x1": 1.14,
   "r5": 3.1,
-  "x5": 3.8
+  "x5": 3.8,
+  "r20": -1.97,
+  "x20": 0.62
  },
  "rate_hike|DELTA|2026-11-19": {
   "signal": "rate_hike",
@@ -318438,7 +318496,9 @@
   "news_link": "https://www.prachachat.net/finance/news-2109233",
   "base_date": "2026-12-09",
   "r1": -3.99,
-  "x1": -3.38
+  "x1": -3.38,
+  "r5": -0.85,
+  "x5": 0.26
  },
  "rate_hike|DELTA|2026-12-11": {
   "signal": "rate_hike",
@@ -318451,7 +318511,9 @@
   "news_link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
   "base_date": "2026-12-09",
   "r1": -3.99,
-  "x1": -3.38
+  "x1": -3.38,
+  "r5": -0.85,
+  "x5": 0.26
  },
  "rate_hike|DELTA|2026-12-12": {
   "signal": "rate_hike",
@@ -335824,7 +335886,9 @@
   "r1": -1.57,
   "x1": -1.27,
   "r5": -1.57,
-  "x5": -0.87
+  "x5": -0.87,
+  "r20": -4.71,
+  "x20": -2.12
  },
  "rate_hike|KBANK|2026-11-19": {
   "signal": "rate_hike",
@@ -336062,7 +336126,9 @@
   "news_link": "https://www.prachachat.net/finance/news-2109233",
   "base_date": "2026-12-09",
   "r1": -0.79,
-  "x1": -0.19
+  "x1": -0.19,
+  "r5": -3.57,
+  "x5": -2.46
  },
  "rate_hike|KBANK|2026-12-11": {
   "signal": "rate_hike",
@@ -336075,7 +336141,9 @@
   "news_link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
   "base_date": "2026-12-09",
   "r1": -0.79,
-  "x1": -0.19
+  "x1": -0.19,
+  "r5": -3.57,
+  "x5": -2.46
  },
  "rate_hike|KBANK|2026-12-12": {
   "signal": "rate_hike",
@@ -344632,7 +344700,9 @@
   "r1": -1.11,
   "x1": -0.81,
   "r5": -2.78,
-  "x5": -2.08
+  "x5": -2.08,
+  "r20": 0.56,
+  "x20": 3.14
  },
  "rate_hike|LH|2026-11-19": {
   "signal": "rate_hike",
@@ -344870,7 +344940,9 @@
   "news_link": "https://www.prachachat.net/finance/news-2109233",
   "base_date": "2026-12-09",
   "r1": -0.54,
-  "x1": 0.06
+  "x1": 0.06,
+  "r5": -1.63,
+  "x5": -0.52
  },
  "rate_hike|LH|2026-12-11": {
   "signal": "rate_hike",
@@ -344883,7 +344955,9 @@
   "news_link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
   "base_date": "2026-12-09",
   "r1": -0.54,
-  "x1": 0.06
+  "x1": 0.06,
+  "r5": -1.63,
+  "x5": -0.52
  },
  "rate_hike|LH|2026-12-12": {
   "signal": "rate_hike",
@@ -369959,7 +370033,9 @@
   "r1": -0.32,
   "x1": -0.03,
   "r5": 0.0,
-  "x5": 0.7
+  "x5": 0.7,
+  "r20": -1.95,
+  "x20": 0.64
  },
  "rate_hike|SCB|2026-11-19": {
   "signal": "rate_hike",
@@ -370197,7 +370273,9 @@
   "news_link": "https://www.prachachat.net/finance/news-2109233",
   "base_date": "2026-12-09",
   "r1": -0.65,
-  "x1": -0.04
+  "x1": -0.04,
+  "r5": -2.27,
+  "x5": -1.15
  },
  "rate_hike|SCB|2026-12-11": {
   "signal": "rate_hike",
@@ -370210,7 +370288,9 @@
   "news_link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
   "base_date": "2026-12-09",
   "r1": -0.65,
-  "x1": -0.04
+  "x1": -0.04,
+  "r5": -2.27,
+  "x5": -1.15
  },
  "rate_hike|SCB|2026-12-12": {
   "signal": "rate_hike",
@@ -398245,7 +398325,9 @@
   "r1": -1.5,
   "x1": -1.21,
   "r5": -2.76,
-  "x5": -2.06
+  "x5": -2.06,
+  "r20": -3.26,
+  "x20": -0.67
  },
  "tariff|CPF|2026-11-20": {
   "signal": "tariff",
@@ -398363,7 +398445,9 @@
   "news_link": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
   "r1": 0.0,
   "x1": 1.21,
-  "base_date": "2026-12-09"
+  "base_date": "2026-12-09",
+  "r5": -1.28,
+  "x5": -0.17
  },
  "tariff|CPF|2026-12-12": {
   "signal": "tariff",
@@ -398400,7 +398484,9 @@
   "date": "2026-12-18",
   "news_title": "The AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
   "news_link": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
-  "base_date": "2026-12-17"
+  "base_date": "2026-12-17",
+  "r1": -0.52,
+  "x1": -1.13
  },
  "tariff|DELTA|2020-12-31": {
   "signal": "tariff",
@@ -412305,7 +412391,9 @@
   "r1": 0.85,
   "x1": 1.14,
   "r5": 3.1,
-  "x5": 3.8
+  "x5": 3.8,
+  "r20": -1.97,
+  "x20": 0.62
  },
  "tariff|DELTA|2026-11-20": {
   "signal": "tariff",
@@ -412423,7 +412511,9 @@
   "news_link": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
   "r1": -3.7,
   "x1": -2.49,
-  "base_date": "2026-12-09"
+  "base_date": "2026-12-09",
+  "r5": -0.85,
+  "x5": 0.26
  },
  "tariff|DELTA|2026-12-12": {
   "signal": "tariff",
@@ -412460,7 +412550,9 @@
   "date": "2026-12-18",
   "news_title": "The AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
   "news_link": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
-  "base_date": "2026-12-17"
+  "base_date": "2026-12-17",
+  "r1": -1.69,
+  "x1": -2.31
  },
  "tariff|HANA|2020-12-31": {
   "signal": "tariff",
@@ -426365,7 +426457,9 @@
   "r1": 6.21,
   "x1": 6.51,
   "r5": 9.89,
-  "x5": 10.58
+  "x5": 10.58,
+  "r20": 2.53,
+  "x20": 5.12
  },
  "tariff|HANA|2026-11-20": {
   "signal": "tariff",
@@ -426483,7 +426577,9 @@
   "news_link": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
   "r1": -8.43,
   "x1": -7.22,
-  "base_date": "2026-12-09"
+  "base_date": "2026-12-09",
+  "r5": 1.59,
+  "x5": 2.71
  },
  "tariff|HANA|2026-12-12": {
   "signal": "tariff",
@@ -426520,7 +426616,9 @@
   "date": "2026-12-18",
   "news_title": "The AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
   "news_link": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
-  "base_date": "2026-12-17"
+  "base_date": "2026-12-17",
+  "r1": 1.59,
+  "x1": 0.98
  },
  "tariff|KCE|2020-12-31": {
   "signal": "tariff",
@@ -440425,7 +440523,9 @@
   "r1": 3.29,
   "x1": 3.58,
   "r5": 3.76,
-  "x5": 4.45
+  "x5": 4.45,
+  "r20": 7.51,
+  "x20": 10.1
  },
  "tariff|KCE|2026-11-20": {
   "signal": "tariff",
@@ -440543,7 +440643,9 @@
   "news_link": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
   "r1": -8.04,
   "x1": -6.82,
-  "base_date": "2026-12-09"
+  "base_date": "2026-12-09",
+  "r5": 2.23,
+  "x5": 3.34
  },
  "tariff|KCE|2026-12-12": {
   "signal": "tariff",
@@ -440580,7 +440682,9 @@
   "date": "2026-12-18",
   "news_title": "The AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
   "news_link": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
-  "base_date": "2026-12-17"
+  "base_date": "2026-12-17",
+  "r1": 0.44,
+  "x1": -0.18
  },
  "tariff|TSM|2020-12-31": {
   "signal": "tariff",
@@ -468550,7 +468654,9 @@
   "r1": -1.53,
   "x1": -1.23,
   "r5": 0.38,
-  "x5": 1.08
+  "x5": 1.08,
+  "r20": 6.11,
+  "x20": 8.69
  },
  "tariff|TU|2026-11-20": {
   "signal": "tariff",
@@ -468668,7 +468774,9 @@
   "news_link": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
   "r1": -0.69,
   "x1": 0.52,
-  "base_date": "2026-12-09"
+  "base_date": "2026-12-09",
+  "r5": -3.47,
+  "x5": -2.36
  },
  "tariff|TU|2026-12-12": {
   "signal": "tariff",
@@ -468705,7 +468813,9 @@
   "date": "2026-12-18",
   "news_title": "The AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
   "news_link": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
-  "base_date": "2026-12-17"
+  "base_date": "2026-12-17",
+  "r1": 1.46,
+  "x1": 0.84
  },
  "tech_rally|AMD|2021-02-25": {
   "signal": "tech_rally",

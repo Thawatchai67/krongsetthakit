@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-18T02:12:41Z",
+  "generated_at": "2026-12-18T09:27:53Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -286,10 +286,10 @@
   {
    "id": "ai-chips",
    "name": "AI และชิป",
-   "count": 65,
-   "new_24h": 5,
-   "latest": "2026-12-17T21:44:00Z",
-   "latest_title": "Nvidia’s stock books its biggest gain since the day of Jensen Huang’s return as CEO"
+   "count": 66,
+   "new_24h": 4,
+   "latest": "2026-12-18T09:27:45Z",
+   "latest_title": "Qualcomm ยืนยันแผนลดพนักงานทั่วโลก เซ่นตลาดชิปสมาร์ตโฟนซบเซา"
   },
   {
    "id": "gold",
@@ -298,14 +298,6 @@
    "new_24h": 2,
    "latest": "2026-12-17T18:06:12Z",
    "latest_title": "ราคาทองพุ่งทะลุ $3,700 รับอานิสงส์ดอลลาร์อ่อนค่า"
-  },
-  {
-   "id": "oil-mideast",
-   "name": "น้ำมันและตะวันออกกลาง",
-   "count": 54,
-   "new_24h": 2,
-   "latest": "2026-12-17T17:20:20Z",
-   "latest_title": "ราคาน้ำมันโลกพุ่งกว่า 3% เหตุอิหร่านเพิ่มการโจมตีเรือบรรทุกน้ำมัน"
   },
   {
    "id": "thai-market",
@@ -326,10 +318,18 @@
   {
    "id": "fed",
    "name": "เฟดและดอกเบี้ยสหรัฐ",
-   "count": 51,
+   "count": 50,
    "new_24h": 1,
    "latest": "2026-12-17T20:30:00Z",
    "latest_title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy"
+  },
+  {
+   "id": "oil-mideast",
+   "name": "น้ำมันและตะวันออกกลาง",
+   "count": 53,
+   "new_24h": 1,
+   "latest": "2026-12-17T17:20:20Z",
+   "latest_title": "ราคาน้ำมันโลกพุ่งกว่า 3% เหตุอิหร่านเพิ่มการโจมตีเรือบรรทุกน้ำมัน"
   },
   {
    "id": "baht",
@@ -365,6 +365,125 @@
   }
  ],
  "items": [
+  {
+   "id": "bed937bd1412",
+   "title": "Qualcomm ยืนยันแผนลดพนักงานทั่วโลก เซ่นตลาดชิปสมาร์ตโฟนซบเซา",
+   "link": "https://www.infoquest.co.th/2026/695498",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-18T09:27:45Z",
+   "summary": "ควอลคอมม์ (Qualcomm) ผู้ผลิตชิปสมาร์ตโฟนรายใหญ่ของโลก เปิดเผยแผนปรับลดพนักงานทั่วโลกในเอกสารที่ยื่นต่อตลาดหลักทรัพย์ลอนดอน (LSE) วันนี้ (18 ธ.ค.) ซึ่งเป็นส่วนหนึ่งของการเปิดเผยข้อมูลเกี่ยวกับการเข้าซื The post Qualcomm ยืนยันแผนลดพนักงานทั…",
+   "image": null,
+   "score": 4,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": [
+    "ai-chips"
+   ]
+  },
+  {
+   "id": "7b9d8ada0fb8",
+   "title": "ตลาดหุ้นยุโรปทรงตัว รับ ECB ขึ้นดบ.ตามคาด หุ้นเฮลท์แคร์หนุนตลาด",
+   "link": "https://www.infoquest.co.th/2026/695495",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-18T09:25:55Z",
+   "summary": "ตลาดหุ้นยุโรปเปิดตลาดทรงตัวในวันนี้ (18 ธ.ค.) หลังบวกแรงในวันก่อนหน้า ขณะที่นักลงทุนประเมินผลการตัดสินใจด้านอัตราดอกเบี้ยล่าสุดของธนาคารกลางยุโรป (ECB) โดยการซื้อขายได้รับแรงหนุนจากหุ้นกลุ่มเฮลท์แคร์ The post ตลาดหุ้นยุโรปทรงตัว รับ ECB ขึ…",
+   "image": null,
+   "score": 9,
+   "categories": [
+    "stock_market",
+    "monetary"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "e05418793376",
+   "title": "อัตราดอกเบี้ยเงินฝากของธนาคารพาณิชย์ ประจำวันที่ 18 ธันวาคม 2569",
+   "link": "https://www.infoquest.co.th/2026/695514",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-18T09:20:21Z",
+   "summary": "ธนาคาร ออมทรัพย์ ประจำ 3 เดือน ประจำ 6 เดือน ประจำ 12 เดือน ประจำ 24 เดือน ธนาคารพาณิชย์จดทะเบียนในประเทศ กรุงเทพ 0.2500 0.6500 0.6500 0.7500 0.9000 กรุงไทย 0.2500 0.6000 0.6500 0.7500 0.9000 The post อัตราดอกเบี้ยเงินฝากของธนาคารพาณิชย์ ป…",
+   "image": null,
+   "score": 8,
+   "categories": [
+    "monetary",
+    "bank_property"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "0cab2a485ffe",
+   "title": "Why Micron’s stock is dropping after earnings — and weighing down the broader AI trade",
+   "link": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-18T09:07:00Z",
+   "summary": "Micron’s earnings report failed to quell Wall Street’s fears that the memory boom is peaking.",
+   "image": "https://images.mktw.net/im-41304049",
+   "score": 8,
+   "categories": [
+    "earnings",
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "56e00d5072f0",
+   "title": "ภาวะตลาดหุ้นฮ่องกง: ฮั่งเส็งปิดบวก 133.97 จุด ตามทิศทางหุ้นเอเชีย",
+   "link": "https://www.infoquest.co.th/2026/695473",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-18T08:43:54Z",
+   "summary": "ดัชนีฮั่งเส็งตลาดหุ้นฮ่องกงปิดบวกในวันนี้ (18 ธ.ค.) นำโดยหุ้นกลุ่มการเงิน โดยบรรยากาศการซื้อขายในภาพรวมเป็นไปตามทิศทางตลาดหุ้นเอเชียที่ดีดตัวขึ้นเป็นส่วนใหญ่ หลังจากตลาดวอลล์สตรีทปิดพุ่งขึ้นอย่างแข็งแ The post ภาวะตลาดหุ้นฮ่องกง: ฮั่งเส็งป…",
+   "image": null,
+   "score": 6,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "c74017536a03",
+   "title": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
+   "link": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-18T02:46:00Z",
+   "summary": "Revenue drops again, with particular weakness in Greater China.",
+   "image": "https://images.mktw.net/im-09152203",
+   "score": 4,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
   {
    "id": "7fe39aa14b6d",
    "title": "คองเกรสโหวตคว่ำวีโต้ “ทรัมป์” ดันกม.เปิดเอกสารคดี “เอปสตีน” ด้าน DOJ จ่อสู้ชั้นศาล",
@@ -497,26 +616,6 @@
    "image": null,
    "score": 6,
    "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "c74017536a03",
-   "title": "Nike’s earnings test Wall Street’s patience with a turnaround that’s taking years to manifest",
-   "link": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-12-18T01:08:00Z",
-   "summary": "Revenue drops again, with particular weakness in Greater China.",
-   "image": "https://images.mktw.net/im-09152203",
-   "score": 7,
-   "categories": [
-    "earnings",
     "stock_market"
    ],
    "signals": [],
@@ -16589,105 +16688,6 @@
    "categories": [
     "stock_market",
     "tech_ai"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "857900301020",
-   "title": "ภาวะตลาดทองแดงนิวยอร์ก: ทองแดงปิดร่วง 0.62% เหตุดอลล์แข็ง-หวั่นเฟดขึ้นดบ.",
-   "link": "https://www.infoquest.co.th/2026/682894",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-20T01:54:29Z",
-   "summary": "สัญญาทองแดงตลาดนิวยอร์กปิดลบในวันพฤหัสบดี (19 พ.ย.) เนื่องจากดอลลาร์แข็งค่าขึ้นจากการคาดการณ์ว่า ธนาคารกลางสหรัฐฯ (เฟด) จะปรับขึ้นอัตราดอกเบี้ยในการประชุมเดือนหน้า ทั้งนี้ สัญญาทองแดงตลาด COMEX The post ภาวะตลาดทองแดงนิวยอร์ก: ทองแดงปิดร่ว…",
-   "image": null,
-   "score": 7,
-   "categories": [
-    "monetary"
-   ],
-   "signals": [],
-   "stories": [
-    "fed"
-   ]
-  },
-  {
-   "id": "09785152a4bb",
-   "title": "นายกฯ พบผู้บริหาร BYD-Tencent ต่อยอดความร่วมมือ EV-ดิจิทัล-AI มุ่งสร้างงาน ยกระดับอุตสาหกรรมไทย",
-   "link": "https://www.infoquest.co.th/2026/682881",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-20T01:42:17Z",
-   "summary": "นายกฯ เยือนเซินเจิ้น พบผู้บริหาร BYD และ Tencent ต่อยอดลงทุน-นวัตกรรม ผลักดันการพัฒนาอุตสาหกรรมยานยนต์ไฟฟ้า เศรษฐกิจดิจิทัล และปัญญาประดิษฐ์ (AI) พร้อมส่งเสริมการถ่ายทอดองค์ความรู้ The post นายกฯ พบผู้บริหาร BYD-Tencent ต่อยอดความร่วมมือ E…",
-   "image": null,
-   "score": 6,
-   "categories": [
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "3b92d79635aa",
-   "title": "ราคาน้ำมันวันนี้ 20 พ.ย. 69 ดีเซล 39.99 บาท แก๊สโซฮอล์ 95 อยู่ที่ 38.14 บาท",
-   "link": "https://www.prachachat.net/finance/news-2099434",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-20T01:32:13Z",
-   "summary": "อัพเดตราคาน้ำมันวันนี้ 20 พฤศจิกายน 2569 บางจากประกาศราคาขายปลีกน้ำมันเบนซิน แก๊สโซฮอล์ และดีเซล ไม่มีการเปลี่ยนแปลงจากวันก่อนหน้า โดยน้ำมันดีเซลราคา 39.99 บาทต่อลิตร ขณะที่แก๊สโซฮอล์ 95 อยู่ที่ 38.14 บาทต่อลิตร วันที่ 20 พฤศจิกายน 2569 ผู…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/10/Oil-1.png",
-   "score": 4,
-   "categories": [
-    "oil_energy"
-   ],
-   "signals": [],
-   "stories": [
-    "oil-mideast"
-   ]
-  },
-  {
-   "id": "0f941c283388",
-   "title": "ปฏิทินหุ้น ประจำวันที่ 20 พ.ย. 2569",
-   "link": "https://www.infoquest.co.th/2026/682890",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-20T01:20:33Z",
-   "summary": "ปฏิทินหลักทรัพย์รวบรวมจากข่าวที่บริษัทจดทะเบียนแจ้งตลาดหลักทรัพย์ฯ จนถึงวันที่ 19 พฤศจิกายน 2569 วันที่ ชื่อหุ้น เครื่องหมาย/กิจกรรม รายละเอียด พฤศจิกายน 2569 20 พ.ย. AIMIRT XD หุ้นละ 0.2050 บาท (รอบ The post ปฏิทินหุ้น ประจำวันที่ 20 พ.ย.…",
-   "image": null,
-   "score": 4,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "648b1fe6eb32",
-   "title": "These were the only stocks that rose amid the stock market’s wipeout Thursday",
-   "link": "https://www.marketwatch.com/story/these-were-the-only-stocks-that-rose-amid-the-stock-markets-wipeout-thursday-1eaf32ba?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-19T23:11:00Z",
-   "summary": "All 11 sectors of the S&P 500 declined — 10 of them by more than 1% — but cybersecurity stocks bucked the weakness.",
-   "image": "https://images.mktw.net/im-70376549",
-   "score": 6,
-   "categories": [
-    "stock_market"
    ],
    "signals": [],
    "stories": []

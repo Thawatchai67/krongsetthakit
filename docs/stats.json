@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T03:02:49Z",
+ "generated_at": "2026-12-18T09:28:21Z",
  "since": "2020-10-02",
  "by_year": {
   "2020": {
@@ -33,7 +33,7 @@
    "avg_edge": -0.1
   },
   "2026": {
-   "evaluated": 3076,
+   "evaluated": 3099,
    "hit_rate": 52.0,
    "avg_edge": 0.27
   }
@@ -43,17 +43,17 @@
   "total": 27375,
   "news": 3304,
   "d1": {
-   "evaluated": 21470,
+   "evaluated": 21476,
    "hit_rate": 50.5,
    "avg_edge": 0.12
   },
   "d5": {
-   "evaluated": 21317,
+   "evaluated": 21340,
    "hit_rate": 50.1,
    "avg_edge": 0.08
   },
   "d20": {
-   "evaluated": 20950,
+   "evaluated": 20961,
    "hit_rate": 49.0,
    "avg_edge": 0.03
   }
@@ -65,7 +65,7 @@
    "avg_edge": null
   },
   "AAV": {
-   "evaluated": 1092,
+   "evaluated": 1094,
    "hit_rate": 50.5,
    "avg_edge": 0.13
   },
@@ -75,9 +75,9 @@
    "avg_edge": 0.9
   },
   "AURA": {
-   "evaluated": 256,
-   "hit_rate": 43.4,
-   "avg_edge": -0.56
+   "evaluated": 257,
+   "hit_rate": 43.6,
+   "avg_edge": -0.55
   },
   "BAC": {
    "evaluated": 838,
@@ -85,12 +85,12 @@
    "avg_edge": -0.32
   },
   "BBL": {
-   "evaluated": 836,
-   "hit_rate": 48.1,
+   "evaluated": 838,
+   "hit_rate": 48.2,
    "avg_edge": 0.03
   },
   "BCP": {
-   "evaluated": 1086,
+   "evaluated": 1088,
    "hit_rate": 53.2,
    "avg_edge": 0.31
   },
@@ -105,8 +105,8 @@
    "avg_edge": 0.86
   },
   "CPN": {
-   "evaluated": 836,
-   "hit_rate": 47.8,
+   "evaluated": 838,
+   "hit_rate": 48.0,
    "avg_edge": -0.12
   },
   "CVX": {
@@ -120,8 +120,8 @@
    "avg_edge": 0.11
   },
   "DELTA": {
-   "evaluated": 1016,
-   "hit_rate": 53.3,
+   "evaluated": 1018,
+   "hit_rate": 53.2,
    "avg_edge": -0.12
   },
   "GLD": {
@@ -140,9 +140,9 @@
    "avg_edge": -0.25
   },
   "KBANK": {
-   "evaluated": 836,
-   "hit_rate": 46.9,
-   "avg_edge": -0.1
+   "evaluated": 838,
+   "hit_rate": 46.8,
+   "avg_edge": -0.11
   },
   "KCE": {
    "evaluated": 174,
@@ -150,8 +150,8 @@
    "avg_edge": 0.71
   },
   "LH": {
-   "evaluated": 836,
-   "hit_rate": 46.2,
+   "evaluated": 838,
+   "hit_rate": 46.3,
    "avg_edge": -0.13
   },
   "MSFT": {
@@ -170,24 +170,24 @@
    "avg_edge": -0.02
   },
   "PTT": {
-   "evaluated": 1086,
+   "evaluated": 1088,
    "hit_rate": 52.7,
-   "avg_edge": 0.15
+   "avg_edge": 0.14
   },
   "PTTEP": {
-   "evaluated": 1086,
+   "evaluated": 1088,
    "hit_rate": 53.9,
    "avg_edge": 0.4
   },
   "SCB": {
-   "evaluated": 647,
-   "hit_rate": 47.3,
+   "evaluated": 649,
+   "hit_rate": 47.1,
    "avg_edge": 0.25
   },
   "TOP": {
-   "evaluated": 1086,
+   "evaluated": 1088,
    "hit_rate": 51.6,
-   "avg_edge": 0.18
+   "avg_edge": 0.17
   },
   "TSM": {
    "evaluated": 174,
@@ -215,12 +215,12 @@
    "total": 6040,
    "news": 604,
    "d1": {
-    "evaluated": 6030,
-    "hit_rate": 53.2,
+    "evaluated": 6035,
+    "hit_rate": 53.1,
     "avg_edge": 0.21
    },
    "d5": {
-    "evaluated": 5995,
+    "evaluated": 6000,
     "hit_rate": 52.8,
     "avg_edge": 0.29
    },
@@ -262,13 +262,13 @@
     "avg_edge": -0.03
    },
    "d5": {
-    "evaluated": 4719,
+    "evaluated": 4731,
     "hit_rate": 47.7,
     "avg_edge": -0.24
    },
    "d20": {
-    "evaluated": 4559,
-    "hit_rate": 46.8,
+    "evaluated": 4565,
+    "hit_rate": 46.7,
     "avg_edge": -0.89
    },
    "id": "rate_hike",
@@ -283,12 +283,12 @@
     "avg_edge": 0.21
    },
    "d5": {
-    "evaluated": 4875,
+    "evaluated": 4880,
     "hit_rate": 52.0,
     "avg_edge": 0.17
    },
    "d20": {
-    "evaluated": 4830,
+    "evaluated": 4835,
     "hit_rate": 49.9,
     "avg_edge": -0.36
    },
@@ -320,12 +320,12 @@
    "total": 1419,
    "news": 473,
    "d1": {
-    "evaluated": 1201,
-    "hit_rate": 51.0,
+    "evaluated": 1202,
+    "hit_rate": 51.1,
     "avg_edge": 0.08
    },
    "d5": {
-    "evaluated": 1200,
+    "evaluated": 1201,
     "hit_rate": 45.6,
     "avg_edge": -0.31
    },
