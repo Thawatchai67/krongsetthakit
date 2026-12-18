@@ -7393,7 +7393,7 @@
   "r1": 0.0,
   "x1": 0.61,
   "r5": 1.21,
-  "x5": 2.32
+  "x5": 2.42
  },
  "gold_up|AURA|2026-12-18": {
   "signal": "gold_up",
@@ -7406,7 +7406,7 @@
   "news_link": "https://www.infoquest.co.th/2026/695001",
   "base_date": "2026-12-17",
   "r1": 1.21,
-  "x1": 0.59
+  "x1": 0.7
  },
  "gold_up|GLD|2020-12-29": {
   "signal": "gold_up",
@@ -33079,8 +33079,8 @@
   "base_date": "2026-11-17",
   "r5": -2.74,
   "x5": -2.04,
-  "r20": -21.92,
-  "x20": -19.33
+  "r20": -23.29,
+  "x20": -20.6
  },
  "oil_down|AAV|2026-11-19": {
   "signal": "oil_down",
@@ -33154,8 +33154,8 @@
   "base_date": "2026-12-09",
   "r1": 1.75,
   "x1": 2.36,
-  "r5": 0.0,
-  "x5": 1.11
+  "r5": -1.75,
+  "x5": -0.54
  },
  "oil_down|AAV|2026-12-12": {
   "signal": "oil_down",
@@ -41896,8 +41896,8 @@
   "base_date": "2026-11-17",
   "r5": -1.81,
   "x5": -1.12,
-  "r20": -9.07,
-  "x20": -6.48
+  "r20": -8.62,
+  "x20": -5.93
  },
  "oil_down|BCP|2026-11-19": {
   "signal": "oil_down",
@@ -41971,8 +41971,8 @@
   "base_date": "2026-12-09",
   "r1": -1.49,
   "x1": -0.88,
-  "r5": -0.5,
-  "x5": 0.61
+  "r5": 0.0,
+  "x5": 1.21
  },
  "oil_down|BCP|2026-12-12": {
   "signal": "oil_down",
@@ -77170,8 +77170,8 @@
   "base_date": "2026-11-17",
   "r5": -1.05,
   "x5": -0.36,
-  "r20": -2.11,
-  "x20": 0.48
+  "r20": -2.46,
+  "x20": 0.23
  },
  "oil_down|PTTEP|2026-11-19": {
   "signal": "oil_down",
@@ -77245,8 +77245,8 @@
   "base_date": "2026-12-09",
   "r1": -1.04,
   "x1": -0.44,
-  "r5": -3.12,
-  "x5": -2.01
+  "r5": -3.47,
+  "x5": -2.26
  },
  "oil_down|PTTEP|2026-12-12": {
   "signal": "oil_down",
@@ -85987,8 +85987,8 @@
   "base_date": "2026-11-17",
   "r5": 0.81,
   "x5": 1.5,
-  "r20": 0.81,
-  "x20": 3.39
+  "r20": 1.08,
+  "x20": 3.76
  },
  "oil_down|PTT|2026-11-19": {
   "signal": "oil_down",
@@ -86062,8 +86062,8 @@
   "base_date": "2026-12-09",
   "r1": -0.52,
   "x1": 0.09,
-  "r5": -2.34,
-  "x5": -1.23
+  "r5": -2.08,
+  "x5": -0.87
  },
  "oil_down|PTT|2026-12-12": {
   "signal": "oil_down",
@@ -94805,7 +94805,7 @@
   "r5": -3.48,
   "x5": -2.78,
   "r20": -6.52,
-  "x20": -3.93
+  "x20": -3.84
  },
  "oil_down|TOP|2026-11-19": {
   "signal": "oil_down",
@@ -94880,7 +94880,7 @@
   "r1": -4.76,
   "x1": -4.16,
   "r5": -6.93,
-  "x5": -5.82
+  "x5": -5.71
  },
  "oil_down|TOP|2026-12-12": {
   "signal": "oil_down",
@@ -123332,8 +123332,8 @@
   "base_date": "2026-12-09",
   "r1": 1.75,
   "x1": 2.36,
-  "r5": 0.0,
-  "x5": 1.11
+  "r5": -1.75,
+  "x5": -0.54
  },
  "oil_up|AAV|2026-12-14": {
   "signal": "oil_up",
@@ -123384,8 +123384,8 @@
   "news_title": "ราคาน้ำมันโลกพุ่งกว่า 3% เหตุอิหร่านเพิ่มการโจมตีเรือบรรทุกน้ำมัน",
   "news_link": "https://www.infoquest.co.th/2026/694997",
   "base_date": "2026-12-17",
-  "r1": -1.72,
-  "x1": -2.34
+  "r1": -3.45,
+  "x1": -3.96
  },
  "oil_up|BCP|2020-10-06": {
   "signal": "oil_up",
@@ -134147,8 +134147,8 @@
   "base_date": "2026-12-09",
   "r1": -1.49,
   "x1": -0.88,
-  "r5": -0.5,
-  "x5": 0.61
+  "r5": 0.0,
+  "x5": 1.21
  },
  "oil_up|BCP|2026-12-14": {
   "signal": "oil_up",
@@ -134199,8 +134199,8 @@
   "news_title": "ราคาน้ำมันโลกพุ่งกว่า 3% เหตุอิหร่านเพิ่มการโจมตีเรือบรรทุกน้ำมัน",
   "news_link": "https://www.infoquest.co.th/2026/694997",
   "base_date": "2026-12-17",
-  "r1": -0.5,
-  "x1": -1.11
+  "r1": 0.0,
+  "x1": -0.51
  },
  "oil_up|COP|2020-10-06": {
   "signal": "oil_up",
@@ -177407,8 +177407,8 @@
   "base_date": "2026-12-09",
   "r1": -1.04,
   "x1": -0.44,
-  "r5": -3.12,
-  "x5": -2.01
+  "r5": -3.47,
+  "x5": -2.26
  },
  "oil_up|PTTEP|2026-12-14": {
   "signal": "oil_up",
@@ -177459,8 +177459,8 @@
   "news_title": "ราคาน้ำมันโลกพุ่งกว่า 3% เหตุอิหร่านเพิ่มการโจมตีเรือบรรทุกน้ำมัน",
   "news_link": "https://www.infoquest.co.th/2026/694997",
   "base_date": "2026-12-17",
-  "r1": 0.36,
-  "x1": -0.26
+  "r1": 0.0,
+  "x1": -0.51
  },
  "oil_up|PTT|2020-10-06": {
   "signal": "oil_up",
@@ -188222,8 +188222,8 @@
   "base_date": "2026-12-09",
   "r1": -0.52,
   "x1": 0.09,
-  "r5": -2.34,
-  "x5": -1.23
+  "r5": -2.08,
+  "x5": -0.87
  },
  "oil_up|PTT|2026-12-14": {
   "signal": "oil_up",
@@ -188274,8 +188274,8 @@
   "news_title": "ราคาน้ำมันโลกพุ่งกว่า 3% เหตุอิหร่านเพิ่มการโจมตีเรือบรรทุกน้ำมัน",
   "news_link": "https://www.infoquest.co.th/2026/694997",
   "base_date": "2026-12-17",
-  "r1": 0.54,
-  "x1": -0.08
+  "r1": 0.8,
+  "x1": 0.29
  },
  "oil_up|TOP|2020-10-06": {
   "signal": "oil_up",
@@ -199038,7 +199038,7 @@
   "r1": -4.76,
   "x1": -4.16,
   "r5": -6.93,
-  "x5": -5.82
+  "x5": -5.71
  },
  "oil_up|TOP|2026-12-14": {
   "signal": "oil_up",
@@ -199090,7 +199090,7 @@
   "news_link": "https://www.infoquest.co.th/2026/694997",
   "base_date": "2026-12-17",
   "r1": 1.42,
-  "x1": 0.8
+  "x1": 0.9
  },
  "oil_up|UAL|2020-10-06": {
   "signal": "oil_up",
@@ -300629,8 +300629,8 @@
   "x1": -0.79,
   "r5": -1.36,
   "x5": -0.67,
-  "r20": -2.72,
-  "x20": -0.14
+  "r20": -3.27,
+  "x20": -0.58
  },
  "rate_hike|BBL|2026-11-19": {
   "signal": "rate_hike",
@@ -300869,8 +300869,8 @@
   "base_date": "2026-12-09",
   "r1": -0.28,
   "x1": 0.33,
-  "r5": -0.83,
-  "x5": 0.28
+  "r5": -1.39,
+  "x5": -0.18
  },
  "rate_hike|BBL|2026-12-11": {
   "signal": "rate_hike",
@@ -300884,8 +300884,8 @@
   "base_date": "2026-12-09",
   "r1": -0.28,
   "x1": 0.33,
-  "r5": -0.83,
-  "x5": 0.28
+  "r5": -1.39,
+  "x5": -0.18
  },
  "rate_hike|BBL|2026-12-12": {
   "signal": "rate_hike",
@@ -309443,8 +309443,8 @@
   "x1": -0.46,
   "r5": -2.64,
   "x5": -1.94,
-  "r20": -2.64,
-  "x20": -0.05
+  "r20": -3.4,
+  "x20": -0.71
  },
  "rate_hike|CPN|2026-11-19": {
   "signal": "rate_hike",
@@ -309683,8 +309683,8 @@
   "base_date": "2026-12-09",
   "r1": -0.38,
   "x1": 0.22,
-  "r5": -1.15,
-  "x5": -0.04
+  "r5": -1.92,
+  "x5": -0.7
  },
  "rate_hike|CPN|2026-12-11": {
   "signal": "rate_hike",
@@ -309698,8 +309698,8 @@
   "base_date": "2026-12-09",
   "r1": -0.38,
   "x1": 0.22,
-  "r5": -1.15,
-  "x5": -0.04
+  "r5": -1.92,
+  "x5": -0.7
  },
  "rate_hike|CPN|2026-12-12": {
   "signal": "rate_hike",
@@ -318257,8 +318257,8 @@
   "x1": 1.14,
   "r5": 3.1,
   "x5": 3.8,
-  "r20": -1.97,
-  "x20": 0.62
+  "r20": -2.25,
+  "x20": 0.43
  },
  "rate_hike|DELTA|2026-11-19": {
   "signal": "rate_hike",
@@ -318497,8 +318497,8 @@
   "base_date": "2026-12-09",
   "r1": -3.99,
   "x1": -3.38,
-  "r5": -0.85,
-  "x5": 0.26
+  "r5": -1.14,
+  "x5": 0.07
  },
  "rate_hike|DELTA|2026-12-11": {
   "signal": "rate_hike",
@@ -318512,8 +318512,8 @@
   "base_date": "2026-12-09",
   "r1": -3.99,
   "x1": -3.38,
-  "r5": -0.85,
-  "x5": 0.26
+  "r5": -1.14,
+  "x5": 0.07
  },
  "rate_hike|DELTA|2026-12-12": {
   "signal": "rate_hike",
@@ -335888,7 +335888,7 @@
   "r5": -1.57,
   "x5": -0.87,
   "r20": -4.71,
-  "x20": -2.12
+  "x20": -2.02
  },
  "rate_hike|KBANK|2026-11-19": {
   "signal": "rate_hike",
@@ -336128,7 +336128,7 @@
   "r1": -0.79,
   "x1": -0.19,
   "r5": -3.57,
-  "x5": -2.46
+  "x5": -2.36
  },
  "rate_hike|KBANK|2026-12-11": {
   "signal": "rate_hike",
@@ -336143,7 +336143,7 @@
   "r1": -0.79,
   "x1": -0.19,
   "r5": -3.57,
-  "x5": -2.46
+  "x5": -2.36
  },
  "rate_hike|KBANK|2026-12-12": {
   "signal": "rate_hike",
@@ -344702,7 +344702,7 @@
   "r5": -2.78,
   "x5": -2.08,
   "r20": 0.56,
-  "x20": 3.14
+  "x20": 3.24
  },
  "rate_hike|LH|2026-11-19": {
   "signal": "rate_hike",
@@ -344942,7 +344942,7 @@
   "r1": -0.54,
   "x1": 0.06,
   "r5": -1.63,
-  "x5": -0.52
+  "x5": -0.42
  },
  "rate_hike|LH|2026-12-11": {
   "signal": "rate_hike",
@@ -344957,7 +344957,7 @@
   "r1": -0.54,
   "x1": 0.06,
   "r5": -1.63,
-  "x5": -0.52
+  "x5": -0.42
  },
  "rate_hike|LH|2026-12-12": {
   "signal": "rate_hike",
@@ -370035,7 +370035,7 @@
   "r5": 0.0,
   "x5": 0.7,
   "r20": -1.95,
-  "x20": 0.64
+  "x20": 0.74
  },
  "rate_hike|SCB|2026-11-19": {
   "signal": "rate_hike",
@@ -370275,7 +370275,7 @@
   "r1": -0.65,
   "x1": -0.04,
   "r5": -2.27,
-  "x5": -1.15
+  "x5": -1.05
  },
  "rate_hike|SCB|2026-12-11": {
   "signal": "rate_hike",
@@ -370290,7 +370290,7 @@
   "r1": -0.65,
   "x1": -0.04,
   "r5": -2.27,
-  "x5": -1.15
+  "x5": -1.05
  },
  "rate_hike|SCB|2026-12-12": {
   "signal": "rate_hike",
@@ -398326,8 +398326,8 @@
   "x1": -1.21,
   "r5": -2.76,
   "x5": -2.06,
-  "r20": -3.26,
-  "x20": -0.67
+  "r20": -4.01,
+  "x20": -1.32
  },
  "tariff|CPF|2026-11-20": {
   "signal": "tariff",
@@ -398446,8 +398446,8 @@
   "r1": 0.0,
   "x1": 1.21,
   "base_date": "2026-12-09",
-  "r5": -1.28,
-  "x5": -0.17
+  "r5": -2.05,
+  "x5": -0.83
  },
  "tariff|CPF|2026-12-12": {
   "signal": "tariff",
@@ -398485,8 +398485,8 @@
   "news_title": "The AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
   "news_link": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
   "base_date": "2026-12-17",
-  "r1": -0.52,
-  "x1": -1.13
+  "r1": -1.29,
+  "x1": -1.8
  },
  "tariff|DELTA|2020-12-31": {
   "signal": "tariff",
@@ -412392,8 +412392,8 @@
   "x1": 1.14,
   "r5": 3.1,
   "x5": 3.8,
-  "r20": -1.97,
-  "x20": 0.62
+  "r20": -2.25,
+  "x20": 0.43
  },
  "tariff|DELTA|2026-11-20": {
   "signal": "tariff",
@@ -412512,8 +412512,8 @@
   "r1": -3.7,
   "x1": -2.49,
   "base_date": "2026-12-09",
-  "r5": -0.85,
-  "x5": 0.26
+  "r5": -1.14,
+  "x5": 0.07
  },
  "tariff|DELTA|2026-12-12": {
   "signal": "tariff",
@@ -412551,8 +412551,8 @@
   "news_title": "The AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
   "news_link": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
   "base_date": "2026-12-17",
-  "r1": -1.69,
-  "x1": -2.31
+  "r1": -1.98,
+  "x1": -2.49
  },
  "tariff|HANA|2020-12-31": {
   "signal": "tariff",
@@ -426458,8 +426458,8 @@
   "x1": 6.51,
   "r5": 9.89,
   "x5": 10.58,
-  "r20": 2.53,
-  "x20": 5.12
+  "r20": 3.68,
+  "x20": 6.36
  },
  "tariff|HANA|2026-11-20": {
   "signal": "tariff",
@@ -426578,8 +426578,8 @@
   "r1": -8.43,
   "x1": -7.22,
   "base_date": "2026-12-09",
-  "r5": 1.59,
-  "x5": 2.71
+  "r5": 2.73,
+  "x5": 3.95
  },
  "tariff|HANA|2026-12-12": {
   "signal": "tariff",
@@ -426617,8 +426617,8 @@
   "news_title": "The AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
   "news_link": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
   "base_date": "2026-12-17",
-  "r1": 1.59,
-  "x1": 0.98
+  "r1": 2.73,
+  "x1": 2.22
  },
  "tariff|KCE|2020-12-31": {
   "signal": "tariff",
@@ -440524,8 +440524,8 @@
   "x1": 3.58,
   "r5": 3.76,
   "x5": 4.45,
-  "r20": 7.51,
-  "x20": 10.1
+  "r20": 7.98,
+  "x20": 10.67
  },
  "tariff|KCE|2026-11-20": {
   "signal": "tariff",
@@ -440644,8 +440644,8 @@
   "r1": -8.04,
   "x1": -6.82,
   "base_date": "2026-12-09",
-  "r5": 2.23,
-  "x5": 3.34
+  "r5": 2.68,
+  "x5": 3.89
  },
  "tariff|KCE|2026-12-12": {
   "signal": "tariff",
@@ -440683,8 +440683,8 @@
   "news_title": "The AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
   "news_link": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
   "base_date": "2026-12-17",
-  "r1": 0.44,
-  "x1": -0.18
+  "r1": 0.88,
+  "x1": 0.36
  },
  "tariff|TSM|2020-12-31": {
   "signal": "tariff",
@@ -468655,8 +468655,8 @@
   "x1": -1.23,
   "r5": 0.38,
   "x5": 1.08,
-  "r20": 6.11,
-  "x20": 8.69
+  "r20": 6.87,
+  "x20": 9.56
  },
  "tariff|TU|2026-11-20": {
   "signal": "tariff",
@@ -468775,8 +468775,8 @@
   "r1": -0.69,
   "x1": 0.52,
   "base_date": "2026-12-09",
-  "r5": -3.47,
-  "x5": -2.36
+  "r5": -2.78,
+  "x5": -1.57
  },
  "tariff|TU|2026-12-12": {
   "signal": "tariff",
@@ -468814,8 +468814,8 @@
   "news_title": "The AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
   "news_link": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
   "base_date": "2026-12-17",
-  "r1": 1.46,
-  "x1": 0.84
+  "r1": 2.19,
+  "x1": 1.68
  },
  "tech_rally|AMD|2021-02-25": {
   "signal": "tech_rally",

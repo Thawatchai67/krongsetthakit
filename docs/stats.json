@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T09:28:21Z",
+ "generated_at": "2026-12-18T10:23:50Z",
  "since": "2020-10-02",
  "by_year": {
   "2020": {
@@ -34,7 +34,7 @@
   },
   "2026": {
    "evaluated": 3099,
-   "hit_rate": 52.0,
+   "hit_rate": 51.9,
    "avg_edge": 0.27
   }
  },
@@ -86,8 +86,8 @@
   },
   "BBL": {
    "evaluated": 838,
-   "hit_rate": 48.2,
-   "avg_edge": 0.03
+   "hit_rate": 48.0,
+   "avg_edge": 0.02
   },
   "BCP": {
    "evaluated": 1088,
@@ -216,7 +216,7 @@
    "news": 604,
    "d1": {
     "evaluated": 6035,
-    "hit_rate": 53.1,
+    "hit_rate": 53.2,
     "avg_edge": 0.21
    },
    "d5": {
