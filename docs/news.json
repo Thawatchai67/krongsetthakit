@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-18T16:12:23Z",
+  "generated_at": "2026-12-18T21:06:33Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -20,69 +20,6 @@
   "total_kept": 800
  },
  "signals": [
-  {
-   "id": "rate_hike",
-   "name": "ขึ้นดอกเบี้ย",
-   "count": 4,
-   "impacts": [
-    {
-     "effect": "ได้ประโยชน์",
-     "sector": "ธนาคาร",
-     "set": [
-      "KBANK",
-      "SCB",
-      "BBL"
-     ],
-     "us": [
-      "JPM",
-      "BAC"
-     ],
-     "why": "ส่วนต่างดอกเบี้ย (NIM) มักกว้างขึ้น"
-    },
-    {
-     "effect": "ถูกกดดัน",
-     "sector": "อสังหาริมทรัพย์",
-     "set": [
-      "LH",
-      "CPN"
-     ],
-     "us": [],
-     "why": "ต้นทุนการเงินสูงขึ้น"
-    },
-    {
-     "effect": "ถูกกดดัน",
-     "sector": "หุ้นเติบโต/เทคโนโลยี",
-     "set": [
-      "DELTA"
-     ],
-     "us": [
-      "NVDA",
-      "MSFT"
-     ],
-     "why": "อัตราคิดลดสูงขึ้นกดมูลค่าหุ้นเติบโต"
-    }
-   ],
-   "evidence": [
-    {
-     "title": "ราคาทองโลกร่วงหลุด $3,700 ดอลล์แข็ง, เก็งเฟดขึ้นดอกเบี้ยกดดันตลาด",
-     "link": "https://www.infoquest.co.th/2026/695627",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-18T14:06:47Z"
-    },
-    {
-     "title": "ภาวะตลาดหุ้นยุโรป: หุ้นยุโรปปิดลบ 0.9% กังวลเศรษฐกิจชะลอตัว-ECB จ่อขึ้นดอกเบี้ย",
-     "link": "https://www.infoquest.co.th/2026/694369",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-16T23:45:25Z"
-    },
-    {
-     "title": "Fed rate hikes may not quickly bring down inflation — and could damage the economy instead",
-     "link": "https://www.marketwatch.com/story/fed-rate-hikes-may-not-quickly-bring-down-inflation-and-could-damage-the-economy-instead-6c5a892a?mod=mw_rss_topstories",
-     "source": "MarketWatch",
-     "published": "2026-12-16T16:42:00Z"
-    }
-   ]
-  },
   {
    "id": "oil_down",
    "name": "น้ำมันลง",
@@ -194,6 +131,63 @@
    ]
   },
   {
+   "id": "rate_hike",
+   "name": "ขึ้นดอกเบี้ย",
+   "count": 2,
+   "impacts": [
+    {
+     "effect": "ได้ประโยชน์",
+     "sector": "ธนาคาร",
+     "set": [
+      "KBANK",
+      "SCB",
+      "BBL"
+     ],
+     "us": [
+      "JPM",
+      "BAC"
+     ],
+     "why": "ส่วนต่างดอกเบี้ย (NIM) มักกว้างขึ้น"
+    },
+    {
+     "effect": "ถูกกดดัน",
+     "sector": "อสังหาริมทรัพย์",
+     "set": [
+      "LH",
+      "CPN"
+     ],
+     "us": [],
+     "why": "ต้นทุนการเงินสูงขึ้น"
+    },
+    {
+     "effect": "ถูกกดดัน",
+     "sector": "หุ้นเติบโต/เทคโนโลยี",
+     "set": [
+      "DELTA"
+     ],
+     "us": [
+      "NVDA",
+      "MSFT"
+     ],
+     "why": "อัตราคิดลดสูงขึ้นกดมูลค่าหุ้นเติบโต"
+    }
+   ],
+   "evidence": [
+    {
+     "title": "ราคาทองโลกร่วงหลุด $3,700 ดอลล์แข็ง, เก็งเฟดขึ้นดอกเบี้ยกดดันตลาด",
+     "link": "https://www.infoquest.co.th/2026/695627",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-18T14:06:47Z"
+    },
+    {
+     "title": "ภาวะตลาดหุ้นยุโรป: หุ้นยุโรปปิดลบ 0.9% กังวลเศรษฐกิจชะลอตัว-ECB จ่อขึ้นดอกเบี้ย",
+     "link": "https://www.infoquest.co.th/2026/694369",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-16T23:45:25Z"
+    }
+   ]
+  },
+  {
    "id": "tariff",
    "name": "ภาษีนำเข้า/สงครามการค้า",
    "count": 1,
@@ -254,36 +248,44 @@
  ],
  "stories": [
   {
+   "id": "oil-mideast",
+   "name": "น้ำมันและตะวันออกกลาง",
+   "count": 55,
+   "new_24h": 2,
+   "latest": "2026-12-18T17:06:47Z",
+   "latest_title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex ปิดบวก ราคาน้ำมันกดดันตลาด"
+  },
+  {
    "id": "ai-chips",
    "name": "AI และชิป",
-   "count": 66,
-   "new_24h": 3,
+   "count": 65,
+   "new_24h": 2,
    "latest": "2026-12-18T09:27:45Z",
    "latest_title": "Qualcomm ยืนยันแผนลดพนักงานทั่วโลก เซ่นตลาดชิปสมาร์ตโฟนซบเซา"
+  },
+  {
+   "id": "bot",
+   "name": "แบงก์ชาติและดอกเบี้ยไทย",
+   "count": 13,
+   "new_24h": 1,
+   "latest": "2026-12-18T18:43:31Z",
+   "latest_title": "แบงก์ชาติรัสเซียประกาศคงดอกเบี้ยที่ระดับ 14%"
   },
   {
    "id": "fed",
    "name": "เฟดและดอกเบี้ยสหรัฐ",
    "count": 50,
-   "new_24h": 2,
+   "new_24h": 1,
    "latest": "2026-12-18T14:06:47Z",
    "latest_title": "ราคาทองโลกร่วงหลุด $3,700 ดอลล์แข็ง, เก็งเฟดขึ้นดอกเบี้ยกดดันตลาด"
   },
   {
    "id": "gold",
    "name": "ราคาทองคำ",
-   "count": 47,
-   "new_24h": 2,
+   "count": 46,
+   "new_24h": 1,
    "latest": "2026-12-18T14:06:47Z",
    "latest_title": "ราคาทองโลกร่วงหลุด $3,700 ดอลล์แข็ง, เก็งเฟดขึ้นดอกเบี้ยกดดันตลาด"
-  },
-  {
-   "id": "oil-mideast",
-   "name": "น้ำมันและตะวันออกกลาง",
-   "count": 54,
-   "new_24h": 2,
-   "latest": "2026-12-18T13:23:09Z",
-   "latest_title": "ราคาน้ำมันโลกร่วง แต่มีแนวโน้มพุ่งกว่า 5% สัปดาห์นี้ กังวลอิหร่านโจมตีเรือบรรทุกน้ำมัน"
   },
   {
    "id": "thai-market",
@@ -296,8 +298,8 @@
   {
    "id": "trade-war",
    "name": "สงครามการค้า สหรัฐ-จีน",
-   "count": 22,
-   "new_24h": 1,
+   "count": 20,
+   "new_24h": 0,
    "latest": "2026-12-17T20:34:00Z",
    "latest_title": "The AI boom is driving up the cost of critical U.S. imports at the fastest pace on record"
   },
@@ -312,18 +314,10 @@
   {
    "id": "thai-economy",
    "name": "เศรษฐกิจไทย",
-   "count": 21,
+   "count": 20,
    "new_24h": 0,
    "latest": "2026-12-15T10:41:22Z",
    "latest_title": "ครม. เคาะกรอบนำเข้าสินค้าเกษตร 4 รายการ ปี 69-71 คุมโควตา-ภาษี-ช่วงเวลานำเข้า ควบคู่ดูแลเกษตรกรไทย"
-  },
-  {
-   "id": "bot",
-   "name": "แบงก์ชาติและดอกเบี้ยไทย",
-   "count": 12,
-   "new_24h": 0,
-   "latest": "2026-12-14T02:49:25Z",
-   "latest_title": "ทองโลกยืนเหนือ 3,700 เหรียญ สัปดาห์นี้จับตาแบงก์ชาติหลายแห่งปรับดอกเบี้ย"
   },
   {
    "id": "thai-us-china",
@@ -335,6 +329,125 @@
   }
  ],
  "items": [
+  {
+   "id": "b2c71e1346b8",
+   "title": "Perella Weinberg’s stock plunge exposes Wall Street’s increasing run-on-the-rainmaker risk",
+   "link": "https://www.marketwatch.com/story/perella-weinbergs-stock-plunge-exposes-wall-streets-increasing-run-on-the-rainmaker-risk-60603b74?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-18T20:47:00Z",
+   "summary": "You’ve heard of a run on a bank. But one of the biggest threats to Wall Street firms in 2026 has been a run on the rainmaker.",
+   "image": "https://images.mktw.net/im-57267185",
+   "score": 4,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "2c2d0251d2c7",
+   "title": "แบงก์ชาติรัสเซียประกาศคงดอกเบี้ยที่ระดับ 14%",
+   "link": "https://www.infoquest.co.th/2026/695643",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-18T18:43:31Z",
+   "summary": "ธนาคารกลางรัสเซียเปิดเผยในวันนี้ (18 ธ.ค.) ว่า ธนาคารกลางมีมติคงอัตราดอกเบี้ยนโยบายที่ระดับ 14% นางเอลวีรา นาบิอุลลินา ผู้ว่าการธนาคารกลางรัสเซีย กล่าวว่า “อัตราเงินเฟ้อเร่งตัวขึ้นในช่วงไม่กี่เดือนที่ The post แบงก์ชาติรัสเซียประกาศคงดอกเบ…",
+   "image": null,
+   "score": 7,
+   "categories": [
+    "monetary"
+   ],
+   "signals": [],
+   "stories": [
+    "bot"
+   ]
+  },
+  {
+   "id": "f49b2b6b19a5",
+   "title": "We traveled to Italy on a Social Security budget — and saved hundreds using AI",
+   "link": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-18T18:14:00Z",
+   "summary": "Artificial intelligence helped us hammer out accommodations, transportation, activities, tours and restaurants",
+   "image": "https://images.mktw.net/im-65199147",
+   "score": 3,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "12af098c2616",
+   "title": "Here’s the setup for tech stocks to rally through the end of the year",
+   "link": "https://www.marketwatch.com/story/heres-the-setup-for-tech-stocks-to-rally-through-the-end-of-the-year-910e2cf6?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-18T17:44:00Z",
+   "summary": "Also in Weekend Reads: IRA rules, tumbling bitcoin and gold, and advice from the Moneyist.",
+   "image": "https://images.mktw.net/im-12789021",
+   "score": 4,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "f9b18ad83c81",
+   "title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex ปิดบวก ราคาน้ำมันกดดันตลาด",
+   "link": "https://www.infoquest.co.th/2026/695639",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-18T17:06:47Z",
+   "summary": "ดัชนี Sensex ตลาดหุ้นอินเดีย ปรับตัวขึ้นเล็กน้อยในวันนี้ ท่ามกลางการซื้อขายที่ผันผวน ขณะที่การพุ่งขึ้นของราคาน้ำมันเป็นปัจจัยกดดันตลาด ดัชนี S&P BSE Sensex [BSE.X] ปิดตลาดที่ 83,654.40 บวก 67.85 The post ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex ป…",
+   "image": null,
+   "score": 10,
+   "categories": [
+    "stock_market",
+    "oil_energy"
+   ],
+   "signals": [],
+   "stories": [
+    "oil-mideast"
+   ]
+  },
+  {
+   "id": "09c877c3191c",
+   "title": "ดอลลาร์แข็งค่า จ่อทำสถิติช่วงขาขึ้นยาวนานที่สุดรอบกว่า 3 ปี",
+   "link": "https://www.infoquest.co.th/2026/695636",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-18T16:50:58Z",
+   "summary": "ดอลลาร์แข็งค่าเทียบสุกลเงินหลักในวันนี้ และมีแนวโน้มทำสถิติช่วงขาขึ้นยาวนานที่สุดในรอบกว่า 3 ปี ณ เวลา 23.26 น.ตามเวลาไทย ดัชนีดอลลาร์ ซึ่งเป็นดัชนีวัดความเคลื่อนไหวของดอลลาร์เมื่อเทียบกับสกุลเงินหลัก The post ดอลลาร์แข็งค่า จ่อทำสถิติช่วง…",
+   "image": null,
+   "score": 6,
+   "categories": [
+    "fx"
+   ],
+   "signals": [],
+   "stories": []
+  },
   {
    "id": "87885bc9792e",
    "title": "🚀ดาวโจนส์/S&P 500/Nasdaq กอดคอพุ่งวันที่ 3 ก่อน “ซานต้า แรลลี่” สัปดาห์หน้า",
@@ -16530,133 +16643,6 @@
    ],
    "stories": [
     "trade-war"
-   ]
-  },
-  {
-   "id": "c76bb018842d",
-   "title": "6 ค่ายรถญี่ปุ่นปักหมุดลงทุนไทย 1.34 แสนล้าน รับภาษีใหม่ BEV-REEV นำเข้า 35%",
-   "link": "https://www.prachachat.net/economic/news-2099919",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-20T09:41:54Z",
-   "summary": "“เอกนิติ” นำทีมถก 6 ค่ายรถญี่ปุ่น โตโยต้า ฮอนด้า อีซูซุ มิตซูบิชิ มาสด้า และนิสสัน ขานรับทิศทางภาษีสรรพสามิตรถยนต์ใหม่ ประกาศแผนลงทุนไทยกว่า 1.34 แสนล้านบาทใน 5 ปี ดันฐานผลิตรถไฮบริด-รถกระบะไฟฟ้า-ไฮโดรเจน ย้ำ BEV-REEV นำเข้าสำเร็จรูปที่ไม่…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/S__62832669_0.jpg",
-   "score": 4,
-   "categories": [
-    "economy"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "e20d6e20dc27",
-   "title": "ชาวไร่มันสำปะหลัง-อ้อยค้านเปิดเสรีเอทานอลสหรัฐ หวั่นกระทบราคา จี้รัฐดัน E20",
-   "link": "https://www.prachachat.net/economic/news-2099905",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-20T09:38:20Z",
-   "summary": "สมาคมชาวไร่มันสำปะหลังและสถาบันชาวไร่อ้อยภาคอีสาน ค้านเปิดเสรีนำเข้าเอทานอลเชื้อเพลิงจากสหรัฐ ภายใต้ดีล ART หวั่นแย่งตลาดเอทานอลไทย กระทบการรับซื้อผลผลิตและรายได้เกษตรกร ชี้กำลังผลิตในประเทศยังเพียงพอ จี้รัฐบาลคงภาษีนำเข้า เปิดเผยเงื่อนไขเ…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/08/Cover-40.jpg",
-   "score": 4,
-   "categories": [],
-   "signals": [
-    "tariff"
-   ],
-   "stories": [
-    "trade-war"
-   ]
-  },
-  {
-   "id": "43817238beac",
-   "title": "YLG เตือนทองคำเสี่ยงร่วงต่อ แนะขายช่วงรีบาวนด์ รอซื้อคืนแนวรับ 3,500 ดอลลาร์",
-   "link": "https://www.prachachat.net/finance/news-2099899",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-20T09:29:28Z",
-   "summary": "YLG ประเมินทองคำระยะสั้นยังเสี่ยงปรับตัวลงต่อ หลังร่วงทำจุดต่ำสุด 3,514 ดอลลาร์ จากแรงขายหุ้น AI และความกังวลเฟดขึ้นดอกเบี้ย แนะจับตาแนวต้าน 3,700–3,758 ดอลลาร์ หากฟื้นไม่ผ่านทยอยลดสถานะ พร้อมรอซื้อคืนบริเวณ 3,500 ดอลลาร์ นางสาวฐิภา นววัฒน…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2025/09/YLG.jpg",
-   "score": 10,
-   "categories": [
-    "gold",
-    "monetary"
-   ],
-   "signals": [
-    "rate_hike"
-   ],
-   "stories": [
-    "gold"
-   ]
-  },
-  {
-   "id": "f914d4f2debc",
-   "title": "กกร.จ่อถกเลขาฯ OECD 23 พ.ย. ชง 5 ข้อเสนอปฏิรูปเศรษฐกิจไทย-ปราบคอร์รัปชั่น",
-   "link": "https://www.prachachat.net/economic/news-2099889",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-20T09:25:22Z",
-   "summary": "กกร.เตรียมหารือเลขาธิการ OECD วันที่ 23 พฤศจิกายนนี้ เสนอ 5 ประเด็นสำคัญ ดัน Reinvent Thailand เพิ่มผลิตภาพเศรษฐกิจ รื้อกฎระเบียบซ้ำซ้อน ลดขั้นตอนขอใบอนุญาต ยกระดับมาตรการต้านคอร์รัปชั่น พร้อมขยายความร่วมมือผ่าน BIAC และจัดทำ OECD Playbook…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/Cover-89.jpg",
-   "score": 4,
-   "categories": [
-    "economy"
-   ],
-   "signals": [],
-   "stories": [
-    "thai-economy"
-   ]
-  },
-  {
-   "id": "c8aaa1d2d04e",
-   "title": "พาณิชย์ยัน ART ยังไม่ลดภาษีสหรัฐทันที ไม่รับหมูสารเร่งเนื้อแดง",
-   "link": "https://www.prachachat.net/economic/news-2099875",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-20T09:19:34Z",
-   "summary": "ปลัดพาณิชย์แจงปม ART ไทย-สหรัฐ ย้ำลงนาม Joint Statement ยังไม่ใช่ความตกลงฉบับสมบูรณ์ ไทยไม่ลดภาษีนำเข้าทันที และไม่ลดภาษีสินค้าสหรัฐ ทุกรายการ ยันไม่รับหมูใช้สารเร่งเนื้อแดง ด้านกรมเจรจาฯ เผยสินค้าเกษตรบางรายการมีเวลาปรับตัว พร้อมเร่งสหรัฐ…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/Cover1-42.jpg",
-   "score": 4,
-   "categories": [],
-   "signals": [
-    "tariff"
-   ],
-   "stories": [
-    "trade-war"
-   ]
-  },
-  {
-   "id": "a3b61f58c9aa",
-   "title": "สหรัฐ คุมเข้มชิป AI เขย่า “ดีมานด์” ดาต้าเซ็นเตอร์ต่างชาติในไทย",
-   "link": "https://www.prachachat.net/hilight-prachachat/news-2099750",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-20T09:18:36Z",
-   "summary": "ยักษ์ดาต้าเซ็นเตอร์สิงคโปร์ ชี้ มาตรการสหรัฐ คุมเข้มส่งออกชิปขั้นสูงมาไทย และ 3 ประเทศอาเซียนสกัดจีนเข้าถึง AI กระทบฝั่งลูกค้าที่เช่าใช้ดาต้าเซ็นเตอร์ ขณะที่รายงานเผยผู้เช่ากว่า 70% เป็นจีน ขณะที่ BOI มองบวก คัดกรอง “ของดี” เข้าประเทศ ชี้…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/Global-Flags-Over-Construction-Site.png",
-   "score": 7,
-   "categories": [
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": [
-    "ai-chips"
    ]
   }
  ]
