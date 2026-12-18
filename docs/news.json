@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-17T22:45:38Z",
+  "generated_at": "2026-12-18T02:12:41Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -23,7 +23,7 @@
   {
    "id": "oil_up",
    "name": "น้ำมันขึ้น",
-   "count": 5,
+   "count": 4,
    "impacts": [
     {
      "effect": "ได้ประโยชน์",
@@ -286,8 +286,8 @@
   {
    "id": "ai-chips",
    "name": "AI และชิป",
-   "count": 67,
-   "new_24h": 6,
+   "count": 65,
+   "new_24h": 5,
    "latest": "2026-12-17T21:44:00Z",
    "latest_title": "Nvidia’s stock books its biggest gain since the day of Jensen Huang’s return as CEO"
   },
@@ -295,7 +295,7 @@
    "id": "gold",
    "name": "ราคาทองคำ",
    "count": 46,
-   "new_24h": 3,
+   "new_24h": 2,
    "latest": "2026-12-17T18:06:12Z",
    "latest_title": "ราคาทองพุ่งทะลุ $3,700 รับอานิสงส์ดอลลาร์อ่อนค่า"
   },
@@ -303,25 +303,33 @@
    "id": "oil-mideast",
    "name": "น้ำมันและตะวันออกกลาง",
    "count": 54,
-   "new_24h": 3,
+   "new_24h": 2,
    "latest": "2026-12-17T17:20:20Z",
    "latest_title": "ราคาน้ำมันโลกพุ่งกว่า 3% เหตุอิหร่านเพิ่มการโจมตีเรือบรรทุกน้ำมัน"
+  },
+  {
+   "id": "thai-market",
+   "name": "ตลาดหุ้นไทย",
+   "count": 41,
+   "new_24h": 1,
+   "latest": "2026-12-18T02:09:45Z",
+   "latest_title": "ภาวะตลาดหุ้นไทย:แนวโน้มดัชนีเช้าบวกตามตปท.หลังคลายกังวล AI Capex-น้ำมันฟื้น-ต่ออายุ Uptick"
+  },
+  {
+   "id": "trade-war",
+   "name": "สงครามการค้า สหรัฐ-จีน",
+   "count": 22,
+   "new_24h": 1,
+   "latest": "2026-12-17T20:34:00Z",
+   "latest_title": "The AI boom is driving up the cost of critical U.S. imports at the fastest pace on record"
   },
   {
    "id": "fed",
    "name": "เฟดและดอกเบี้ยสหรัฐ",
    "count": 51,
-   "new_24h": 2,
+   "new_24h": 1,
    "latest": "2026-12-17T20:30:00Z",
    "latest_title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy"
-  },
-  {
-   "id": "trade-war",
-   "name": "สงครามการค้า สหรัฐ-จีน",
-   "count": 23,
-   "new_24h": 1,
-   "latest": "2026-12-17T20:34:00Z",
-   "latest_title": "The AI boom is driving up the cost of critical U.S. imports at the fastest pace on record"
   },
   {
    "id": "baht",
@@ -330,14 +338,6 @@
    "new_24h": 1,
    "latest": "2026-12-17T10:51:09Z",
    "latest_title": "ภาวะตลาดเงินบาท: ปิด 34.06 อ่อนค่าสุดรอบ 3 สัปดาห์ รับดอลลาร์แข็งค่า-เงินไหลออก"
-  },
-  {
-   "id": "thai-market",
-   "name": "ตลาดหุ้นไทย",
-   "count": 40,
-   "new_24h": 0,
-   "latest": "2026-12-15T10:41:33Z",
-   "latest_title": "ตลท.เคาะหุ้นเข้าใหม่ SET50 ครึ่งปีแรก CBG-CENTEL-KCE-SPRC-IRPC"
   },
   {
    "id": "thai-economy",
@@ -366,6 +366,143 @@
  ],
  "items": [
   {
+   "id": "7fe39aa14b6d",
+   "title": "คองเกรสโหวตคว่ำวีโต้ “ทรัมป์” ดันกม.เปิดเอกสารคดี “เอปสตีน” ด้าน DOJ จ่อสู้ชั้นศาล",
+   "link": "https://www.infoquest.co.th/2026/695072",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-18T02:12:37Z",
+   "summary": "สภาคองเกรสสหรัฐฯ ลงมติเมื่อวันพฤหัสบดี (17 ธ.ค.) ด้วยคะแนนเสียงท่วมท้น ลบล้างการใช้อำนาจยับยั้ง (veto) ของประธานาธิบดีโดนัลด์ ทรัมป์ ผู้นำสหรัฐฯ ด้วยคะแนนเสียง 415 ต่อ 5 ในสภาผู้แทนราษฎร และ 98 ต่อ 1 The post คองเกรสโหวตคว่ำวีโต้ “ทรัมป์”…",
+   "image": null,
+   "score": 4,
+   "categories": [
+    "trade_geo"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "f5cbdfa433ea",
+   "title": "ภาวะตลาดหุ้นไทย:แนวโน้มดัชนีเช้าบวกตามตปท.หลังคลายกังวล AI Capex-น้ำมันฟื้น-ต่ออายุ Uptick",
+   "link": "https://www.infoquest.co.th/2026/695090",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-18T02:09:45Z",
+   "summary": "นักวิเคราะห์ฯคาดตลาดหุ้นไทยวันนี้แกว่งตัวขึ้นตามตลาดหุ้นต่างประเทศ รับปัจจัยหนุนตลาดคลายกังวลประเด็น AI Capex หลังบริษัทเทคโนโลยีขนาดใหญ่มีความร่วมมือและเดินหน้าลงทุน ประกอบกับความร่วมมือของสหรัฐและจี The post ภาวะตลาดหุ้นไทย:แนวโน้มดัชนีเ…",
+   "image": null,
+   "score": 13,
+   "categories": [
+    "stock_market",
+    "tech_ai",
+    "oil_energy"
+   ],
+   "signals": [],
+   "stories": [
+    "thai-market"
+   ]
+  },
+  {
+   "id": "297257edf65b",
+   "title": "ภาวะตลาดทองแดงนิวยอร์ก: ทองแดงปิดบวก 3.55% รับความหวังลงทุน AI หนุนอุปสงค์",
+   "link": "https://www.infoquest.co.th/2026/695079",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-18T02:06:56Z",
+   "summary": "สัญญาทองแดงตลาดนิวยอร์กปิดบวกในวันพฤหัสบดี (17 ธ.ค.) ฟื้นตัวจากระดับต่ำสุดในรอบ 1 ปี โดยได้แรงหนุนจากหุ้นกลุ่มเทคโนโลยีที่ปรับตัวขึ้นจากความหวังการลงทุนด้านปัญญาประดิษฐ์ (AI) แม้ตลาดยังกังวลเกี่ยวกับแ The post ภาวะตลาดทองแดงนิวยอร์ก: ทองแด…",
+   "image": null,
+   "score": 6,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "2016b5760681",
+   "title": "ตลาดหุ้นเอเชียเปิดบวกส่วนใหญ่ หลังวอลล์สตรีทพุ่งรับแรงซื้อหุ้นกลุ่มเทคฯ",
+   "link": "https://www.infoquest.co.th/2026/695034",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-18T02:03:22Z",
+   "summary": "ตลาดหุ้นเอเชียเปิดบวกเป็นส่วนใหญ่ในวันนี้ (18 ธ.ค.) โดยปรับตัวตามตลาดหุ้นวอลล์สตรีทที่ปิดพุ่งขึ้นอย่างแข็งแกร่งในวันพฤหัสบดี (17 ธ.ค.) เนื่องจากนักลงทุนกลับเข้าซื้อหุ้นกลุ่มเทคโนโลยีและหุ้นกลุ่มชิป The post ตลาดหุ้นเอเชียเปิดบวกส่วนใหญ่ หล…",
+   "image": null,
+   "score": 7,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "54950fb1ade2",
+   "title": "4 หน่วยงานเศรษฐกิจเห็นชอบกรอบงบรายจ่ายปี 71 วงเงิน 3.915 ล้านลบ. ลดขาดดุลเหลือ 3.02% ของจีดีพี",
+   "link": "https://www.infoquest.co.th/2026/695053",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-18T01:52:46Z",
+   "summary": "นายเอกนิติ นิติทัณฑ์ประภาศ รองนายกรัฐมนตรีและรมว.คลัง เปิดเผยว่า รัฐบาลได้ประชุมร่วมกับ 4 หน่วยงานเศรษฐกิจ ได้แก่ กระทรวงการคลัง สำนักงบประมาณ สภาพัฒนาการเศรษฐกิจและสังคมแห่งชาติ (สศช.) The post 4 หน่วยงานเศรษฐกิจเห็นชอบกรอบงบรายจ่ายปี 71…",
+   "image": null,
+   "score": 5,
+   "categories": [
+    "economy"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "075c839a2486",
+   "title": "ภาวะตลาดหุ้นจีน: เซี่ยงไฮ้คอมโพสิตเปิดบวก 9.91 จุด ตามทิศทางหุ้นเอเชียส่วนใหญ่เปิดบวก",
+   "link": "https://www.infoquest.co.th/2026/695047",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-18T01:49:05Z",
+   "summary": "ดัชนีเซี่ยงไฮ้คอมโพสิตตลาดหุ้นจีนเปิดบวกในวันนี้ (18 ธ.ค.) ตามทิศทางตลาดหุ้นเอเชียส่วนใหญ่ที่เปิดบวกเช้านี้ หลังได้แรงหนุนจากดัชนีดาวโจนส์ตลาดหุ้นนิวยอร์กที่ปิดพุ่งขึ้นกว่า 2% เมื่อวานนี้ (17 ธ.ค.) The post ภาวะตลาดหุ้นจีน: เซี่ยงไฮ้คอมโพส…",
+   "image": null,
+   "score": 6,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "d981f18555ab",
+   "title": "ภาวะตลาดหุ้นฮ่องกง: ฮั่งเส็งเปิดบวก 170.94 จุด ตามทิศทางดาวโจนส์",
+   "link": "https://www.infoquest.co.th/2026/695050",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-18T01:43:42Z",
+   "summary": "ดัชนีฮั่งเส็งตลาดหุ้นฮ่องกงเปิดบวกในวันนี้ (18 ธ.ค.) ตามทิศทางดัชนีดาวโจนส์ตลาดหุ้นนิวยอร์กที่ปิดพุ่งขึ้นกว่า 2% เมื่อวานนี้ (17 ธ.ค.) ขณะที่ดัชนี S&P500 และ Nasdaq ต่างก็ปิดพุ่งขึ้นอย่างแข็งแกร่ง The post ภาวะตลาดหุ้นฮ่องกง: ฮั่งเส็งเปิดบ…",
+   "image": null,
+   "score": 6,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
    "id": "c74017536a03",
    "title": "Nike’s earnings test Wall Street’s patience with a turnaround that’s taking years to manifest",
    "link": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
@@ -374,12 +511,51 @@
    "region": "GLOBAL",
    "lang": "en",
    "central_bank": false,
-   "published": "2026-12-17T22:27:00Z",
+   "published": "2026-12-18T01:08:00Z",
    "summary": "Revenue drops again, with particular weakness in Greater China.",
    "image": "https://images.mktw.net/im-09152203",
    "score": 7,
    "categories": [
     "earnings",
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "292c04c96395",
+   "title": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
+   "link": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-18T01:07:00Z",
+   "summary": "Micron’s outlook topped expectations by a narrow margin on Thursday, and this chart shows how the element of surprise has faded for the memory-chip-giant.",
+   "image": "https://images.mktw.net/im-51502756",
+   "score": 4,
+   "categories": [
+    "earnings"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "0e01969ae076",
+   "title": "Chip stocks just entered a new bull market. Here’s what history says could happen next.",
+   "link": "https://www.marketwatch.com/story/chip-stocks-just-entered-a-new-bull-market-heres-what-history-says-could-happen-next-b4544248?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-17T23:11:00Z",
+   "summary": "A major semiconductor index has seen muted performance, on average, in the weeks and months after exiting a bear market, while averaging more notable gains within a year.",
+   "image": "https://images.mktw.net/im-20434440",
+   "score": 7,
+   "categories": [
+    "tech_ai",
     "stock_market"
    ],
    "signals": [],
@@ -16512,187 +16688,6 @@
    "score": 6,
    "categories": [
     "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "3e40d072b184",
-   "title": "Intuit’s downbeat outlook deepens Wall Street’s anxiety about software companies",
-   "link": "https://www.marketwatch.com/story/intuits-downbeat-outlook-deepens-wall-streets-anxiety-about-software-companies-15b878e5?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-19T22:53:00Z",
-   "summary": "TurboTax maker Intuit gives investors a fresh reason to worry about legacy software companies.",
-   "image": "https://images.mktw.net/im-05993865",
-   "score": 3,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "669b5a14cdf6",
-   "title": "Anthropic’s stock surges in its debut — and the rest of the market dives anyway",
-   "link": "https://www.marketwatch.com/story/anthropics-stock-surges-in-its-debut-and-the-rest-of-the-market-dives-anyway-19671218?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-19T22:12:00Z",
-   "summary": "All four major U.S. stock indexes are now on pace for their worst week since President Trump’s “liberation day” tariffs of April 2025",
-   "image": "https://images.mktw.net/im-38322651",
-   "score": 4,
-   "categories": [
-    "trade_geo"
-   ],
-   "signals": [
-    "tariff"
-   ],
-   "stories": [
-    "trade-war"
-   ]
-  },
-  {
-   "id": "8a54b85e84cb",
-   "title": "Markets are sending troubling signals about the state of the economy",
-   "link": "https://www.marketwatch.com/story/markets-are-sending-troubling-signals-about-the-state-of-the-economy-8043f20e?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-19T21:57:00Z",
-   "summary": "A number of recession trades have started to emerge, even as economic data has largely held up.",
-   "image": "https://images.mktw.net/im-84547419",
-   "score": 5,
-   "categories": [
-    "economy"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "c74256fff44a",
-   "title": "Nvidia’s stock falls further. It has lost $669 billion in six trading days.",
-   "link": "https://www.marketwatch.com/story/nvidias-stock-falls-further-it-has-lost-611-billion-in-six-trading-days-434af231?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-19T21:45:00Z",
-   "summary": "There are only 20 companies in the world with a market capitalization of $669 billion or higher",
-   "image": "https://images.mktw.net/im-79410579",
-   "score": 3,
-   "categories": [
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": [
-    "ai-chips"
-   ]
-  },
-  {
-   "id": "a566f1d619ba",
-   "title": "Why Micron, Broadcom and other AI stocks gave up their gains Thursday",
-   "link": "https://www.marketwatch.com/story/why-micron-intel-and-other-ai-stocks-are-getting-a-lift-on-thursday-cf6f59f8?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-19T21:27:00Z",
-   "summary": "The Anthropic enthusiasm has faded while China concerns have intensified.",
-   "image": "https://images.mktw.net/im-63116555",
-   "score": 6,
-   "categories": [
-    "tech_ai",
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": [
-    "ai-chips"
-   ]
-  },
-  {
-   "id": "b3f470b81c37",
-   "title": "The surprising reason the U.S. economy is speeding up — and might have more room to run",
-   "link": "https://www.marketwatch.com/story/the-surprising-reason-the-u-s-economy-is-speeding-up-and-might-have-more-room-to-run-9016c8db?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-19T19:13:00Z",
-   "summary": "The main engine of U.S. growth is in overdrive.",
-   "image": "https://images.mktw.net/im-25062036",
-   "score": 3,
-   "categories": [
-    "economy"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "7d0cdccd27b6",
-   "title": "*IPO พลิกชีวิต! พนักงาน Anthropic “รวยไม่ไหวแล้ว!” หลังหุ้นเข้าตลาด",
-   "link": "https://www.infoquest.co.th/2026/682824",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-19T19:07:35Z",
-   "summary": "บริษัท แอนโทรปิก (Anthropic) เริ่มทำการซื้อขายหุ้นในตลาดหุ้น Nasdaq ในวันนี้เป็นวันแรก โดยเปิดตลาดที่ระดับ 111.50 ดอลลาร์ต่อหุ้น พุ่งขึ้นถึง 34% เมื่อเทียบกับราคาที่มีการเสนอขายต่อสาธารณชนเป็นครั้งแรก The post *IPO พลิกชีวิต! พนักงาน Anthr…",
-   "image": null,
-   "score": 5,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "184df63b6b20",
-   "title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex พุ่งเกือบ 1,000 จุด แรงซื้อต่างชาติหนุนตลาด",
-   "link": "https://www.infoquest.co.th/2026/682822",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-19T17:35:22Z",
-   "summary": "ดัชนี Sensex ตลาดหุ้นอินเดีย พุ่งขึ้นเดือบ 1,000 จุดในวันนี้ โดยได้แรงหนุนจากการปรับตัวลงของราคาน้ำมัน และแรงซื้อจากนักลงทุนต่างชาติ ดัชนี S&P BSE Sensex [BSE.X] ปิดตลาดที่ 83,021.75 บวก 989.94 The post ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex พุ…",
-   "image": null,
-   "score": 7,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "a6a6bac2866d",
-   "title": "ดอลลาร์อ่อนค่า นักลงทุนชะลอซื้อขาย จับตาหุ้น Anthropic",
-   "link": "https://www.infoquest.co.th/2026/682820",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-19T17:28:31Z",
-   "summary": "ดอลลาร์อ่อนค่า หลังจากดีดตัวขึ้นติดต่อกัน 7 วัน ขณะที่นักลงทุนชะลอการซื้อขายในวันนี้ เพื่อรอดูการเข้าซื้อขายในตลาดหุ้นเป็นครั้งแรกของบริษัท Anthropic ซึ่งถูกมองว่าเป็นบททดสอบสำคัญที่สะท้อนถึงความต้อง The post ดอลลาร์อ่อนค่า นักลงทุนชะลอซื้…",
-   "image": null,
-   "score": 9,
-   "categories": [
-    "stock_market",
-    "fx"
    ],
    "signals": [],
    "stories": []
