@@ -15898,7 +15898,9 @@
   "date": "2026-12-18",
   "news_title": "ราคาทองพุ่งทะลุ $3,700 รับอานิสงส์ดอลลาร์อ่อนค่า",
   "news_link": "https://www.infoquest.co.th/2026/695001",
-  "base_date": "2026-12-17"
+  "base_date": "2026-12-17",
+  "r1": -1.69,
+  "x1": -3.01
  },
  "gold_up|NEM|2020-12-29": {
   "signal": "gold_up",
@@ -24390,7 +24392,9 @@
   "date": "2026-12-18",
   "news_title": "ราคาทองพุ่งทะลุ $3,700 รับอานิสงส์ดอลลาร์อ่อนค่า",
   "news_link": "https://www.infoquest.co.th/2026/695001",
-  "base_date": "2026-12-17"
+  "base_date": "2026-12-17",
+  "r1": 0.38,
+  "x1": -0.95
  },
  "oil_down|AAV|2020-10-02": {
   "signal": "oil_down",
@@ -33209,6 +33213,19 @@
   "r1": -4.84,
   "x1": -4.63
  },
+ "oil_down|AAV|2026-12-18": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "AAV",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-18",
+  "news_title": "ราคาน้ำมันโลกร่วง แต่มีแนวโน้มพุ่งกว่า 5% สัปดาห์นี้ กังวลอิหร่านโจมตีเรือบรรทุกน้ำมัน",
+  "news_link": "https://www.infoquest.co.th/2026/695623",
+  "r1": -3.45,
+  "x1": -3.96,
+  "base_date": "2026-12-17"
+ },
  "oil_down|BCP|2020-10-02": {
   "signal": "oil_down",
   "signal_name": "น้ำมันลง",
@@ -42026,6 +42043,19 @@
   "r1": 2.05,
   "x1": 2.26
  },
+ "oil_down|BCP|2026-12-18": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "BCP",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-18",
+  "news_title": "ราคาน้ำมันโลกร่วง แต่มีแนวโน้มพุ่งกว่า 5% สัปดาห์นี้ กังวลอิหร่านโจมตีเรือบรรทุกน้ำมัน",
+  "news_link": "https://www.infoquest.co.th/2026/695623",
+  "r1": 0.0,
+  "x1": -0.51,
+  "base_date": "2026-12-17"
+ },
  "oil_down|COP|2020-10-02": {
   "signal": "oil_down",
   "signal_name": "น้ำมันลง",
@@ -50746,7 +50776,9 @@
   "x1": 4.31,
   "base_date": "2026-11-19",
   "r5": 1.34,
-  "x5": -0.35
+  "x5": -0.35,
+  "r20": -4.24,
+  "x20": -5.87
  },
  "oil_down|COP|2026-11-24": {
   "signal": "oil_down",
@@ -50804,7 +50836,9 @@
   "news_link": "https://www.prachachat.net/economic/news-2110327",
   "base_date": "2026-12-11",
   "r1": -1.75,
-  "x1": -1.32
+  "x1": -1.32,
+  "r5": 0.69,
+  "x5": -2.5
  },
  "oil_down|COP|2026-12-14": {
   "signal": "oil_down",
@@ -50817,7 +50851,9 @@
   "news_link": "https://www.prachachat.net/finance/news-2110661",
   "r1": -2.41,
   "x1": -1.26,
-  "base_date": "2026-12-11"
+  "base_date": "2026-12-11",
+  "r5": 0.69,
+  "x5": -2.5
  },
  "oil_down|COP|2026-12-16": {
   "signal": "oil_down",
@@ -50844,6 +50880,19 @@
   "base_date": "2026-12-16",
   "r1": 2.84,
   "x1": -0.09
+ },
+ "oil_down|COP|2026-12-18": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "COP",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-18",
+  "news_title": "ราคาน้ำมันโลกร่วง แต่มีแนวโน้มพุ่งกว่า 5% สัปดาห์นี้ กังวลอิหร่านโจมตีเรือบรรทุกน้ำมัน",
+  "news_link": "https://www.infoquest.co.th/2026/695623",
+  "r1": 1.72,
+  "x1": 0.4,
+  "base_date": "2026-12-17"
  },
  "oil_down|CVX|2020-10-02": {
   "signal": "oil_down",
@@ -59565,7 +59614,9 @@
   "x1": 4.38,
   "base_date": "2026-11-19",
   "r5": 2.88,
-  "x5": 1.19
+  "x5": 1.19,
+  "r20": -3.3,
+  "x20": -4.92
  },
  "oil_down|CVX|2026-11-24": {
   "signal": "oil_down",
@@ -59623,7 +59674,9 @@
   "news_link": "https://www.prachachat.net/economic/news-2110327",
   "base_date": "2026-12-11",
   "r1": -0.64,
-  "x1": -0.21
+  "x1": -0.21,
+  "r5": 0.61,
+  "x5": -2.59
  },
  "oil_down|CVX|2026-12-14": {
   "signal": "oil_down",
@@ -59636,7 +59689,9 @@
   "news_link": "https://www.prachachat.net/finance/news-2110661",
   "r1": -0.8,
   "x1": 0.35,
-  "base_date": "2026-12-11"
+  "base_date": "2026-12-11",
+  "r5": 0.61,
+  "x5": -2.59
  },
  "oil_down|CVX|2026-12-16": {
   "signal": "oil_down",
@@ -59663,6 +59718,19 @@
   "base_date": "2026-12-16",
   "r1": 2.0,
   "x1": -0.93
+ },
+ "oil_down|CVX|2026-12-18": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "CVX",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-18",
+  "news_title": "ราคาน้ำมันโลกร่วง แต่มีแนวโน้มพุ่งกว่า 5% สัปดาห์นี้ กังวลอิหร่านโจมตีเรือบรรทุกน้ำมัน",
+  "news_link": "https://www.infoquest.co.th/2026/695623",
+  "r1": 1.49,
+  "x1": 0.17,
+  "base_date": "2026-12-17"
  },
  "oil_down|DAL|2020-10-02": {
   "signal": "oil_down",
@@ -68384,7 +68452,9 @@
   "x1": -0.16,
   "base_date": "2026-11-19",
   "r5": 1.98,
-  "x5": 0.29
+  "x5": 0.29,
+  "r20": -2.15,
+  "x20": -3.77
  },
  "oil_down|DAL|2026-11-24": {
   "signal": "oil_down",
@@ -68442,7 +68512,9 @@
   "news_link": "https://www.prachachat.net/economic/news-2110327",
   "base_date": "2026-12-11",
   "r1": -3.95,
-  "x1": -3.52
+  "x1": -3.52,
+  "r5": -4.91,
+  "x5": -8.11
  },
  "oil_down|DAL|2026-12-14": {
   "signal": "oil_down",
@@ -68455,7 +68527,9 @@
   "news_link": "https://www.prachachat.net/finance/news-2110661",
   "r1": -4.51,
   "x1": -3.36,
-  "base_date": "2026-12-11"
+  "base_date": "2026-12-11",
+  "r5": -4.91,
+  "x5": -8.11
  },
  "oil_down|DAL|2026-12-16": {
   "signal": "oil_down",
@@ -68482,6 +68556,19 @@
   "base_date": "2026-12-16",
   "r1": 0.72,
   "x1": -2.21
+ },
+ "oil_down|DAL|2026-12-18": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "DAL",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-18",
+  "news_title": "ราคาน้ำมันโลกร่วง แต่มีแนวโน้มพุ่งกว่า 5% สัปดาห์นี้ กังวลอิหร่านโจมตีเรือบรรทุกน้ำมัน",
+  "news_link": "https://www.infoquest.co.th/2026/695623",
+  "r1": 1.59,
+  "x1": 0.26,
+  "base_date": "2026-12-17"
  },
  "oil_down|PTTEP|2020-10-02": {
   "signal": "oil_down",
@@ -77300,6 +77387,19 @@
   "r1": 0.36,
   "x1": 0.56
  },
+ "oil_down|PTTEP|2026-12-18": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "PTTEP",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-18",
+  "news_title": "ราคาน้ำมันโลกร่วง แต่มีแนวโน้มพุ่งกว่า 5% สัปดาห์นี้ กังวลอิหร่านโจมตีเรือบรรทุกน้ำมัน",
+  "news_link": "https://www.infoquest.co.th/2026/695623",
+  "r1": 0.0,
+  "x1": -0.51,
+  "base_date": "2026-12-17"
+ },
  "oil_down|PTT|2020-10-02": {
   "signal": "oil_down",
   "signal_name": "น้ำมันลง",
@@ -86116,6 +86216,19 @@
   "base_date": "2026-12-15",
   "r1": 0.0,
   "x1": 0.2
+ },
+ "oil_down|PTT|2026-12-18": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "PTT",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-18",
+  "news_title": "ราคาน้ำมันโลกร่วง แต่มีแนวโน้มพุ่งกว่า 5% สัปดาห์นี้ กังวลอิหร่านโจมตีเรือบรรทุกน้ำมัน",
+  "news_link": "https://www.infoquest.co.th/2026/695623",
+  "r1": 0.8,
+  "x1": 0.29,
+  "base_date": "2026-12-17"
  },
  "oil_down|TOP|2020-10-02": {
   "signal": "oil_down",
@@ -94934,6 +95047,19 @@
   "r1": 1.43,
   "x1": 1.63
  },
+ "oil_down|TOP|2026-12-18": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "TOP",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-18",
+  "news_title": "ราคาน้ำมันโลกร่วง แต่มีแนวโน้มพุ่งกว่า 5% สัปดาห์นี้ กังวลอิหร่านโจมตีเรือบรรทุกน้ำมัน",
+  "news_link": "https://www.infoquest.co.th/2026/695623",
+  "r1": 1.42,
+  "x1": 0.9,
+  "base_date": "2026-12-17"
+ },
  "oil_down|UAL|2020-10-02": {
   "signal": "oil_down",
   "signal_name": "น้ำมันลง",
@@ -103654,7 +103780,9 @@
   "x1": -0.97,
   "base_date": "2026-11-19",
   "r5": 2.43,
-  "x5": 0.73
+  "x5": 0.73,
+  "r20": 0.79,
+  "x20": -0.83
  },
  "oil_down|UAL|2026-11-24": {
   "signal": "oil_down",
@@ -103712,7 +103840,9 @@
   "news_link": "https://www.prachachat.net/economic/news-2110327",
   "base_date": "2026-12-11",
   "r1": -3.41,
-  "x1": -2.98
+  "x1": -2.98,
+  "r5": -6.03,
+  "x5": -9.23
  },
  "oil_down|UAL|2026-12-14": {
   "signal": "oil_down",
@@ -103725,7 +103855,9 @@
   "news_link": "https://www.prachachat.net/finance/news-2110661",
   "r1": -3.84,
   "x1": -2.69,
-  "base_date": "2026-12-11"
+  "base_date": "2026-12-11",
+  "r5": -6.03,
+  "x5": -9.23
  },
  "oil_down|UAL|2026-12-16": {
   "signal": "oil_down",
@@ -103752,6 +103884,19 @@
   "base_date": "2026-12-16",
   "r1": 0.47,
   "x1": -2.46
+ },
+ "oil_down|UAL|2026-12-18": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "UAL",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-18",
+  "news_title": "ราคาน้ำมันโลกร่วง แต่มีแนวโน้มพุ่งกว่า 5% สัปดาห์นี้ กังวลอิหร่านโจมตีเรือบรรทุกน้ำมัน",
+  "news_link": "https://www.infoquest.co.th/2026/695623",
+  "r1": 1.1,
+  "x1": -0.22,
+  "base_date": "2026-12-17"
  },
  "oil_down|XOM|2020-10-02": {
   "signal": "oil_down",
@@ -112473,7 +112618,9 @@
   "x1": 4.01,
   "base_date": "2026-11-19",
   "r5": 0.79,
-  "x5": -0.91
+  "x5": -0.91,
+  "r20": -3.56,
+  "x20": -5.18
  },
  "oil_down|XOM|2026-11-24": {
   "signal": "oil_down",
@@ -112531,7 +112678,9 @@
   "news_link": "https://www.prachachat.net/economic/news-2110327",
   "base_date": "2026-12-11",
   "r1": -0.54,
-  "x1": -0.11
+  "x1": -0.11,
+  "r5": 0.49,
+  "x5": -2.71
  },
  "oil_down|XOM|2026-12-14": {
   "signal": "oil_down",
@@ -112544,7 +112693,9 @@
   "news_link": "https://www.prachachat.net/finance/news-2110661",
   "r1": -0.86,
   "x1": 0.3,
-  "base_date": "2026-12-11"
+  "base_date": "2026-12-11",
+  "r5": 0.49,
+  "x5": -2.71
  },
  "oil_down|XOM|2026-12-16": {
   "signal": "oil_down",
@@ -112571,6 +112722,19 @@
   "base_date": "2026-12-16",
   "r1": 2.08,
   "x1": -0.85
+ },
+ "oil_down|XOM|2026-12-18": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "XOM",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-18",
+  "news_title": "ราคาน้ำมันโลกร่วง แต่มีแนวโน้มพุ่งกว่า 5% สัปดาห์นี้ กังวลอิหร่านโจมตีเรือบรรทุกน้ำมัน",
+  "news_link": "https://www.infoquest.co.th/2026/695623",
+  "r1": 2.1,
+  "x1": 0.77,
+  "base_date": "2026-12-17"
  },
  "oil_up|AAV|2020-10-06": {
   "signal": "oil_up",
@@ -144978,7 +145142,9 @@
   "news_link": "https://www.infoquest.co.th/2026/693472",
   "r1": -1.35,
   "x1": -1.9,
-  "base_date": "2026-12-11"
+  "base_date": "2026-12-11",
+  "r5": 0.69,
+  "x5": -2.5
  },
  "oil_up|COP|2026-12-16": {
   "signal": "oil_up",
@@ -145015,7 +145181,9 @@
   "date": "2026-12-18",
   "news_title": "ราคาน้ำมันโลกพุ่งกว่า 3% เหตุอิหร่านเพิ่มการโจมตีเรือบรรทุกน้ำมัน",
   "news_link": "https://www.infoquest.co.th/2026/694997",
-  "base_date": "2026-12-17"
+  "base_date": "2026-12-17",
+  "r1": 1.72,
+  "x1": 0.4
  },
  "oil_up|CVX|2020-10-06": {
   "signal": "oil_up",
@@ -155793,7 +155961,9 @@
   "news_link": "https://www.infoquest.co.th/2026/693472",
   "r1": -0.28,
   "x1": -0.83,
-  "base_date": "2026-12-11"
+  "base_date": "2026-12-11",
+  "r5": 0.61,
+  "x5": -2.59
  },
  "oil_up|CVX|2026-12-16": {
   "signal": "oil_up",
@@ -155830,7 +156000,9 @@
   "date": "2026-12-18",
   "news_title": "ราคาน้ำมันโลกพุ่งกว่า 3% เหตุอิหร่านเพิ่มการโจมตีเรือบรรทุกน้ำมัน",
   "news_link": "https://www.infoquest.co.th/2026/694997",
-  "base_date": "2026-12-17"
+  "base_date": "2026-12-17",
+  "r1": 1.49,
+  "x1": 0.17
  },
  "oil_up|DAL|2020-10-06": {
   "signal": "oil_up",
@@ -166608,7 +166780,9 @@
   "news_link": "https://www.infoquest.co.th/2026/693472",
   "r1": -2.59,
   "x1": -3.14,
-  "base_date": "2026-12-11"
+  "base_date": "2026-12-11",
+  "r5": -4.91,
+  "x5": -8.11
  },
  "oil_up|DAL|2026-12-16": {
   "signal": "oil_up",
@@ -166645,7 +166819,9 @@
   "date": "2026-12-18",
   "news_title": "ราคาน้ำมันโลกพุ่งกว่า 3% เหตุอิหร่านเพิ่มการโจมตีเรือบรรทุกน้ำมัน",
   "news_link": "https://www.infoquest.co.th/2026/694997",
-  "base_date": "2026-12-17"
+  "base_date": "2026-12-17",
+  "r1": 1.59,
+  "x1": 0.26
  },
  "oil_up|PTTEP|2020-10-06": {
   "signal": "oil_up",
@@ -209868,7 +210044,9 @@
   "news_link": "https://www.infoquest.co.th/2026/693472",
   "r1": -1.61,
   "x1": -2.16,
-  "base_date": "2026-12-11"
+  "base_date": "2026-12-11",
+  "r5": -6.03,
+  "x5": -9.23
  },
  "oil_up|UAL|2026-12-16": {
   "signal": "oil_up",
@@ -209905,7 +210083,9 @@
   "date": "2026-12-18",
   "news_title": "ราคาน้ำมันโลกพุ่งกว่า 3% เหตุอิหร่านเพิ่มการโจมตีเรือบรรทุกน้ำมัน",
   "news_link": "https://www.infoquest.co.th/2026/694997",
-  "base_date": "2026-12-17"
+  "base_date": "2026-12-17",
+  "r1": 1.1,
+  "x1": -0.22
  },
  "oil_up|XOM|2020-10-06": {
   "signal": "oil_up",
@@ -220683,7 +220863,9 @@
   "news_link": "https://www.infoquest.co.th/2026/693472",
   "r1": -0.43,
   "x1": -0.98,
-  "base_date": "2026-12-11"
+  "base_date": "2026-12-11",
+  "r5": 0.49,
+  "x5": -2.71
  },
  "oil_up|XOM|2026-12-16": {
   "signal": "oil_up",
@@ -220720,7 +220902,9 @@
   "date": "2026-12-18",
   "news_title": "ราคาน้ำมันโลกพุ่งกว่า 3% เหตุอิหร่านเพิ่มการโจมตีเรือบรรทุกน้ำมัน",
   "news_link": "https://www.infoquest.co.th/2026/694997",
-  "base_date": "2026-12-17"
+  "base_date": "2026-12-17",
+  "r1": 2.1,
+  "x1": 0.77
  },
  "rate_cut|BAC|2020-10-21": {
   "signal": "rate_cut",
@@ -291846,7 +292030,9 @@
   "r1": -2.23,
   "x1": 0.83,
   "r5": 1.03,
-  "x5": -0.67
+  "x5": -0.67,
+  "r20": -3.8,
+  "x20": -5.42
  },
  "rate_hike|BAC|2026-11-21": {
   "signal": "rate_hike",
@@ -292084,7 +292270,9 @@
   "news_link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
   "base_date": "2026-12-11",
   "r1": -1.82,
-  "x1": -1.39
+  "x1": -1.39,
+  "r5": 3.08,
+  "x5": -0.12
  },
  "rate_hike|BAC|2026-12-13": {
   "signal": "rate_hike",
@@ -292097,7 +292285,9 @@
   "news_link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
   "base_date": "2026-12-11",
   "r1": -1.82,
-  "x1": -1.39
+  "x1": -1.39,
+  "r5": 3.08,
+  "x5": -0.12
  },
  "rate_hike|BAC|2026-12-14": {
   "signal": "rate_hike",
@@ -292110,7 +292300,9 @@
   "news_link": "https://www.prachachat.net/finance/news-2110132",
   "r1": -2.36,
   "x1": -1.21,
-  "base_date": "2026-12-11"
+  "base_date": "2026-12-11",
+  "r5": 3.08,
+  "x5": -0.12
  },
  "rate_hike|BAC|2026-12-16": {
   "signal": "rate_hike",
@@ -292137,6 +292329,19 @@
   "base_date": "2026-12-16",
   "r1": 2.71,
   "x1": -0.22
+ },
+ "rate_hike|BAC|2026-12-18": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "BAC",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-18",
+  "news_title": "ราคาทองโลกร่วงหลุด $3,700 ดอลล์แข็ง, เก็งเฟดขึ้นดอกเบี้ยกดดันตลาด",
+  "news_link": "https://www.infoquest.co.th/2026/695627",
+  "r1": 1.33,
+  "x1": 0.01,
+  "base_date": "2026-12-17"
  },
  "rate_hike|BBL|2020-10-05": {
   "signal": "rate_hike",
@@ -300952,6 +301157,19 @@
   "r1": 0.0,
   "x1": 0.2
  },
+ "rate_hike|BBL|2026-12-18": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "BBL",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-18",
+  "news_title": "ราคาทองโลกร่วงหลุด $3,700 ดอลล์แข็ง, เก็งเฟดขึ้นดอกเบี้ยกดดันตลาด",
+  "news_link": "https://www.infoquest.co.th/2026/695627",
+  "r1": 0.0,
+  "x1": -0.51,
+  "base_date": "2026-12-17"
+ },
  "rate_hike|CPN|2020-10-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -309765,6 +309983,19 @@
   "base_date": "2026-12-15",
   "r1": -0.77,
   "x1": -0.57
+ },
+ "rate_hike|CPN|2026-12-18": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "CPN",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-18",
+  "news_title": "ราคาทองโลกร่วงหลุด $3,700 ดอลล์แข็ง, เก็งเฟดขึ้นดอกเบี้ยกดดันตลาด",
+  "news_link": "https://www.infoquest.co.th/2026/695627",
+  "r1": 0.0,
+  "x1": -0.51,
+  "base_date": "2026-12-17"
  },
  "rate_hike|DELTA|2020-10-05": {
   "signal": "rate_hike",
@@ -318580,6 +318811,19 @@
   "r1": 3.85,
   "x1": 4.05
  },
+ "rate_hike|DELTA|2026-12-18": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "DELTA",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-18",
+  "news_title": "ราคาทองโลกร่วงหลุด $3,700 ดอลล์แข็ง, เก็งเฟดขึ้นดอกเบี้ยกดดันตลาด",
+  "news_link": "https://www.infoquest.co.th/2026/695627",
+  "r1": -1.98,
+  "x1": -2.49,
+  "base_date": "2026-12-17"
+ },
  "rate_hike|JPM|2020-10-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -327104,7 +327348,9 @@
   "r1": -2.73,
   "x1": 0.33,
   "r5": 0.86,
-  "x5": -0.84
+  "x5": -0.84,
+  "r20": -4.68,
+  "x20": -6.3
  },
  "rate_hike|JPM|2026-11-21": {
   "signal": "rate_hike",
@@ -327342,7 +327588,9 @@
   "news_link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
   "base_date": "2026-12-11",
   "r1": -2.28,
-  "x1": -1.84
+  "x1": -1.84,
+  "r5": 0.77,
+  "x5": -2.42
  },
  "rate_hike|JPM|2026-12-13": {
   "signal": "rate_hike",
@@ -327355,7 +327603,9 @@
   "news_link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
   "base_date": "2026-12-11",
   "r1": -2.28,
-  "x1": -1.84
+  "x1": -1.84,
+  "r5": 0.77,
+  "x5": -2.42
  },
  "rate_hike|JPM|2026-12-14": {
   "signal": "rate_hike",
@@ -327368,7 +327618,9 @@
   "news_link": "https://www.prachachat.net/finance/news-2110132",
   "r1": -2.91,
   "x1": -1.75,
-  "base_date": "2026-12-11"
+  "base_date": "2026-12-11",
+  "r5": 0.77,
+  "x5": -2.42
  },
  "rate_hike|JPM|2026-12-16": {
   "signal": "rate_hike",
@@ -327395,6 +327647,19 @@
   "base_date": "2026-12-16",
   "r1": 3.06,
   "x1": 0.13
+ },
+ "rate_hike|JPM|2026-12-18": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "JPM",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-18",
+  "news_title": "ราคาทองโลกร่วงหลุด $3,700 ดอลล์แข็ง, เก็งเฟดขึ้นดอกเบี้ยกดดันตลาด",
+  "news_link": "https://www.infoquest.co.th/2026/695627",
+  "r1": 1.44,
+  "x1": 0.12,
+  "base_date": "2026-12-17"
  },
  "rate_hike|KBANK|2020-10-05": {
   "signal": "rate_hike",
@@ -336210,6 +336475,19 @@
   "r1": 0.0,
   "x1": 0.2
  },
+ "rate_hike|KBANK|2026-12-18": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "KBANK",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-18",
+  "news_title": "ราคาทองโลกร่วงหลุด $3,700 ดอลล์แข็ง, เก็งเฟดขึ้นดอกเบี้ยกดดันตลาด",
+  "news_link": "https://www.infoquest.co.th/2026/695627",
+  "r1": 0.0,
+  "x1": -0.51,
+  "base_date": "2026-12-17"
+ },
  "rate_hike|LH|2020-10-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -345024,6 +345302,19 @@
   "r1": -0.55,
   "x1": -0.35
  },
+ "rate_hike|LH|2026-12-18": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "LH",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-18",
+  "news_title": "ราคาทองโลกร่วงหลุด $3,700 ดอลล์แข็ง, เก็งเฟดขึ้นดอกเบี้ยกดดันตลาด",
+  "news_link": "https://www.infoquest.co.th/2026/695627",
+  "r1": 0.0,
+  "x1": -0.51,
+  "base_date": "2026-12-17"
+ },
  "rate_hike|MSFT|2020-10-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -353548,7 +353839,9 @@
   "r1": -2.37,
   "x1": 0.69,
   "r5": -1.09,
-  "x5": -2.79
+  "x5": -2.79,
+  "r20": -9.54,
+  "x20": -11.16
  },
  "rate_hike|MSFT|2026-11-21": {
   "signal": "rate_hike",
@@ -353786,7 +354079,9 @@
   "news_link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
   "base_date": "2026-12-11",
   "r1": -1.72,
-  "x1": -1.28
+  "x1": -1.28,
+  "r5": 2.47,
+  "x5": -0.73
  },
  "rate_hike|MSFT|2026-12-13": {
   "signal": "rate_hike",
@@ -353799,7 +354094,9 @@
   "news_link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
   "base_date": "2026-12-11",
   "r1": -1.72,
-  "x1": -1.28
+  "x1": -1.28,
+  "r5": 2.47,
+  "x5": -0.73
  },
  "rate_hike|MSFT|2026-12-14": {
   "signal": "rate_hike",
@@ -353812,7 +354109,9 @@
   "news_link": "https://www.prachachat.net/finance/news-2110132",
   "r1": -2.66,
   "x1": -1.51,
-  "base_date": "2026-12-11"
+  "base_date": "2026-12-11",
+  "r5": 2.47,
+  "x5": -0.73
  },
  "rate_hike|MSFT|2026-12-16": {
   "signal": "rate_hike",
@@ -353839,6 +354138,19 @@
   "base_date": "2026-12-16",
   "r1": 4.44,
   "x1": 1.51
+ },
+ "rate_hike|MSFT|2026-12-18": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "MSFT",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-18",
+  "news_title": "ราคาทองโลกร่วงหลุด $3,700 ดอลล์แข็ง, เก็งเฟดขึ้นดอกเบี้ยกดดันตลาด",
+  "news_link": "https://www.infoquest.co.th/2026/695627",
+  "r1": 2.63,
+  "x1": 1.31,
+  "base_date": "2026-12-17"
  },
  "rate_hike|NVDA|2020-10-05": {
   "signal": "rate_hike",
@@ -362364,7 +362676,9 @@
   "r1": -12.07,
   "x1": -9.0,
   "r5": 3.09,
-  "x5": 1.39
+  "x5": 1.39,
+  "r20": -5.55,
+  "x20": -7.17
  },
  "rate_hike|NVDA|2026-11-21": {
   "signal": "rate_hike",
@@ -362602,7 +362916,9 @@
   "news_link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
   "base_date": "2026-12-11",
   "r1": -1.08,
-  "x1": -0.64
+  "x1": -0.64,
+  "r5": 8.11,
+  "x5": 4.91
  },
  "rate_hike|NVDA|2026-12-13": {
   "signal": "rate_hike",
@@ -362615,7 +362931,9 @@
   "news_link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
   "base_date": "2026-12-11",
   "r1": -1.08,
-  "x1": -0.64
+  "x1": -0.64,
+  "r5": 8.11,
+  "x5": 4.91
  },
  "rate_hike|NVDA|2026-12-14": {
   "signal": "rate_hike",
@@ -362628,7 +362946,9 @@
   "news_link": "https://www.prachachat.net/finance/news-2110132",
   "r1": -3.07,
   "x1": -1.91,
-  "base_date": "2026-12-11"
+  "base_date": "2026-12-11",
+  "r5": 8.11,
+  "x5": 4.91
  },
  "rate_hike|NVDA|2026-12-16": {
   "signal": "rate_hike",
@@ -362655,6 +362975,19 @@
   "base_date": "2026-12-16",
   "r1": 11.02,
   "x1": 8.08
+ },
+ "rate_hike|NVDA|2026-12-18": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "NVDA",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-18",
+  "news_title": "ราคาทองโลกร่วงหลุด $3,700 ดอลล์แข็ง, เก็งเฟดขึ้นดอกเบี้ยกดดันตลาด",
+  "news_link": "https://www.infoquest.co.th/2026/695627",
+  "r1": 0.08,
+  "x1": -1.25,
+  "base_date": "2026-12-17"
  },
  "rate_hike|SCB|2020-10-05": {
   "signal": "rate_hike",
@@ -370356,6 +370689,19 @@
   "base_date": "2026-12-15",
   "r1": 0.33,
   "x1": 0.53
+ },
+ "rate_hike|SCB|2026-12-18": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "SCB",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-18",
+  "news_title": "ราคาทองโลกร่วงหลุด $3,700 ดอลล์แข็ง, เก็งเฟดขึ้นดอกเบี้ยกดดันตลาด",
+  "news_link": "https://www.infoquest.co.th/2026/695627",
+  "r1": 0.33,
+  "x1": -0.18,
+  "base_date": "2026-12-17"
  },
  "tariff|AAPL|2020-12-31": {
   "signal": "tariff",
@@ -384278,7 +384624,9 @@
   "r1": -1.36,
   "x1": 1.71,
   "r5": 2.67,
-  "x5": 0.98
+  "x5": 0.98,
+  "r20": -3.68,
+  "x20": -5.3
  },
  "tariff|AAPL|2026-11-21": {
   "signal": "tariff",
@@ -384396,7 +384744,9 @@
   "news_link": "https://www.prachachat.net/automotive/news-2109486",
   "base_date": "2026-12-11",
   "r1": -1.56,
-  "x1": -1.12
+  "x1": -1.12,
+  "r5": -0.67,
+  "x5": -3.87
  },
  "tariff|AAPL|2026-12-17": {
   "signal": "tariff",
@@ -384420,7 +384770,9 @@
   "date": "2026-12-18",
   "news_title": "The AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
   "news_link": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
-  "base_date": "2026-12-17"
+  "base_date": "2026-12-17",
+  "r1": 2.33,
+  "x1": 1.0
  },
  "tariff|CPF|2020-12-31": {
   "signal": "tariff",
@@ -454607,7 +454959,9 @@
   "r1": -9.29,
   "x1": -6.22,
   "r5": 0.36,
-  "x5": -1.34
+  "x5": -1.34,
+  "r20": 0.66,
+  "x20": -0.96
  },
  "tariff|TSM|2026-11-21": {
   "signal": "tariff",
@@ -454725,7 +455079,9 @@
   "news_link": "https://www.prachachat.net/automotive/news-2109486",
   "base_date": "2026-12-11",
   "r1": -1.37,
-  "x1": -0.93
+  "x1": -0.93,
+  "r5": 7.08,
+  "x5": 3.88
  },
  "tariff|TSM|2026-12-17": {
   "signal": "tariff",
@@ -454749,7 +455105,9 @@
   "date": "2026-12-18",
   "news_title": "The AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
   "news_link": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
-  "base_date": "2026-12-17"
+  "base_date": "2026-12-17",
+  "r1": -0.75,
+  "x1": -2.07
  },
  "tariff|TU|2020-12-31": {
   "signal": "tariff",

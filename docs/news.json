@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-18T09:27:53Z",
+  "generated_at": "2026-12-18T16:12:23Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -21,9 +21,127 @@
  },
  "signals": [
   {
+   "id": "rate_hike",
+   "name": "ขึ้นดอกเบี้ย",
+   "count": 4,
+   "impacts": [
+    {
+     "effect": "ได้ประโยชน์",
+     "sector": "ธนาคาร",
+     "set": [
+      "KBANK",
+      "SCB",
+      "BBL"
+     ],
+     "us": [
+      "JPM",
+      "BAC"
+     ],
+     "why": "ส่วนต่างดอกเบี้ย (NIM) มักกว้างขึ้น"
+    },
+    {
+     "effect": "ถูกกดดัน",
+     "sector": "อสังหาริมทรัพย์",
+     "set": [
+      "LH",
+      "CPN"
+     ],
+     "us": [],
+     "why": "ต้นทุนการเงินสูงขึ้น"
+    },
+    {
+     "effect": "ถูกกดดัน",
+     "sector": "หุ้นเติบโต/เทคโนโลยี",
+     "set": [
+      "DELTA"
+     ],
+     "us": [
+      "NVDA",
+      "MSFT"
+     ],
+     "why": "อัตราคิดลดสูงขึ้นกดมูลค่าหุ้นเติบโต"
+    }
+   ],
+   "evidence": [
+    {
+     "title": "ราคาทองโลกร่วงหลุด $3,700 ดอลล์แข็ง, เก็งเฟดขึ้นดอกเบี้ยกดดันตลาด",
+     "link": "https://www.infoquest.co.th/2026/695627",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-18T14:06:47Z"
+    },
+    {
+     "title": "ภาวะตลาดหุ้นยุโรป: หุ้นยุโรปปิดลบ 0.9% กังวลเศรษฐกิจชะลอตัว-ECB จ่อขึ้นดอกเบี้ย",
+     "link": "https://www.infoquest.co.th/2026/694369",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-16T23:45:25Z"
+    },
+    {
+     "title": "Fed rate hikes may not quickly bring down inflation — and could damage the economy instead",
+     "link": "https://www.marketwatch.com/story/fed-rate-hikes-may-not-quickly-bring-down-inflation-and-could-damage-the-economy-instead-6c5a892a?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published": "2026-12-16T16:42:00Z"
+    }
+   ]
+  },
+  {
+   "id": "oil_down",
+   "name": "น้ำมันลง",
+   "count": 3,
+   "impacts": [
+    {
+     "effect": "ถูกกดดัน",
+     "sector": "พลังงาน/ปิโตรเลียม",
+     "set": [
+      "PTT",
+      "PTTEP",
+      "TOP",
+      "BCP"
+     ],
+     "us": [
+      "XOM",
+      "CVX",
+      "COP"
+     ],
+     "why": "ราคาน้ำมันต่ำลงกดรายได้ผู้ผลิต"
+    },
+    {
+     "effect": "ได้ประโยชน์",
+     "sector": "สายการบิน/ขนส่ง",
+     "set": [
+      "AAV"
+     ],
+     "us": [
+      "DAL",
+      "UAL"
+     ],
+     "why": "ต้นทุนน้ำมันเครื่องบินลดลง"
+    }
+   ],
+   "evidence": [
+    {
+     "title": "ราคาน้ำมันโลกร่วง แต่มีแนวโน้มพุ่งกว่า 5% สัปดาห์นี้ กังวลอิหร่านโจมตีเรือบรรทุกน้ำมัน",
+     "link": "https://www.infoquest.co.th/2026/695623",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-18T13:23:09Z"
+    },
+    {
+     "title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex เปิดลบ 129.75 จุด วิตกราคาน้ำมันพุ่ง กลบข่าวข้อตกลงการค้าเสรีกับ EU",
+     "link": "https://www.infoquest.co.th/2026/694649",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-17T04:41:06Z"
+    },
+    {
+     "title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดพุ่ง $2.26 ขานรับสต็อกน้ำมันดิบร่วง-แนวโน้มอุปทานตอ.กลางชะงัก",
+     "link": "https://www.infoquest.co.th/2026/694317",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-16T23:44:31Z"
+    }
+   ]
+  },
+  {
    "id": "oil_up",
    "name": "น้ำมันขึ้น",
-   "count": 4,
+   "count": 3,
    "impacts": [
     {
      "effect": "ได้ประโยชน์",
@@ -72,124 +190,6 @@
      "link": "https://www.infoquest.co.th/2026/694317",
      "source": "อินโฟเควสท์",
      "published": "2026-12-16T23:44:31Z"
-    }
-   ]
-  },
-  {
-   "id": "oil_down",
-   "name": "น้ำมันลง",
-   "count": 3,
-   "impacts": [
-    {
-     "effect": "ถูกกดดัน",
-     "sector": "พลังงาน/ปิโตรเลียม",
-     "set": [
-      "PTT",
-      "PTTEP",
-      "TOP",
-      "BCP"
-     ],
-     "us": [
-      "XOM",
-      "CVX",
-      "COP"
-     ],
-     "why": "ราคาน้ำมันต่ำลงกดรายได้ผู้ผลิต"
-    },
-    {
-     "effect": "ได้ประโยชน์",
-     "sector": "สายการบิน/ขนส่ง",
-     "set": [
-      "AAV"
-     ],
-     "us": [
-      "DAL",
-      "UAL"
-     ],
-     "why": "ต้นทุนน้ำมันเครื่องบินลดลง"
-    }
-   ],
-   "evidence": [
-    {
-     "title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex เปิดลบ 129.75 จุด วิตกราคาน้ำมันพุ่ง กลบข่าวข้อตกลงการค้าเสรีกับ EU",
-     "link": "https://www.infoquest.co.th/2026/694649",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-17T04:41:06Z"
-    },
-    {
-     "title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดพุ่ง $2.26 ขานรับสต็อกน้ำมันดิบร่วง-แนวโน้มอุปทานตอ.กลางชะงัก",
-     "link": "https://www.infoquest.co.th/2026/694317",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-16T23:44:31Z"
-    },
-    {
-     "title": "ราคาน้ำมันโลกพุ่งกว่า 2% รับเหตุโจมตีเรือบรรทุกน้ำมันในตะวันออกกลาง",
-     "link": "https://www.infoquest.co.th/2026/694329",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-16T14:19:27Z"
-    }
-   ]
-  },
-  {
-   "id": "rate_hike",
-   "name": "ขึ้นดอกเบี้ย",
-   "count": 3,
-   "impacts": [
-    {
-     "effect": "ได้ประโยชน์",
-     "sector": "ธนาคาร",
-     "set": [
-      "KBANK",
-      "SCB",
-      "BBL"
-     ],
-     "us": [
-      "JPM",
-      "BAC"
-     ],
-     "why": "ส่วนต่างดอกเบี้ย (NIM) มักกว้างขึ้น"
-    },
-    {
-     "effect": "ถูกกดดัน",
-     "sector": "อสังหาริมทรัพย์",
-     "set": [
-      "LH",
-      "CPN"
-     ],
-     "us": [],
-     "why": "ต้นทุนการเงินสูงขึ้น"
-    },
-    {
-     "effect": "ถูกกดดัน",
-     "sector": "หุ้นเติบโต/เทคโนโลยี",
-     "set": [
-      "DELTA"
-     ],
-     "us": [
-      "NVDA",
-      "MSFT"
-     ],
-     "why": "อัตราคิดลดสูงขึ้นกดมูลค่าหุ้นเติบโต"
-    }
-   ],
-   "evidence": [
-    {
-     "title": "ภาวะตลาดหุ้นยุโรป: หุ้นยุโรปปิดลบ 0.9% กังวลเศรษฐกิจชะลอตัว-ECB จ่อขึ้นดอกเบี้ย",
-     "link": "https://www.infoquest.co.th/2026/694369",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-16T23:45:25Z"
-    },
-    {
-     "title": "Fed rate hikes may not quickly bring down inflation — and could damage the economy instead",
-     "link": "https://www.marketwatch.com/story/fed-rate-hikes-may-not-quickly-bring-down-inflation-and-could-damage-the-economy-instead-6c5a892a?mod=mw_rss_topstories",
-     "source": "MarketWatch",
-     "published": "2026-12-16T16:42:00Z"
-    },
-    {
-     "title": "อังกฤษเผยเงินเฟ้อพ.ย. เพิ่มขึ้น 3.6% ทรงตัวจากเดือนต.ค. คาด BoE ขึ้นดอกเบี้ยพรุ่งนี้",
-     "link": "https://www.infoquest.co.th/2026/694339",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-16T16:26:24Z"
     }
    ]
   },
@@ -250,36 +250,6 @@
      "published": "2026-12-17T18:06:12Z"
     }
    ]
-  },
-  {
-   "id": "tech_rally",
-   "name": "หุ้นเทคโนโลยี/ชิปพุ่ง",
-   "count": 1,
-   "impacts": [
-    {
-     "effect": "ได้ประโยชน์",
-     "sector": "ชิป/อิเล็กทรอนิกส์",
-     "set": [
-      "DELTA",
-      "HANA",
-      "KCE"
-     ],
-     "us": [
-      "NVDA",
-      "TSM",
-      "AMD"
-     ],
-     "why": "ความต้องการชิปและอุปกรณ์อิเล็กทรอนิกส์ที่เกี่ยวข้องดี"
-    }
-   ],
-   "evidence": [
-    {
-     "title": "ดาวโจนส์เปิดบวก 54 จุด รับหุ้นชิปฟื้นตัว นำโดย Micron พุ่งรับดีล Apple",
-     "link": "https://www.infoquest.co.th/2026/694333",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-16T14:59:51Z"
-    }
-   ]
   }
  ],
  "stories": [
@@ -287,22 +257,38 @@
    "id": "ai-chips",
    "name": "AI และชิป",
    "count": 66,
-   "new_24h": 4,
+   "new_24h": 3,
    "latest": "2026-12-18T09:27:45Z",
    "latest_title": "Qualcomm ยืนยันแผนลดพนักงานทั่วโลก เซ่นตลาดชิปสมาร์ตโฟนซบเซา"
   },
   {
+   "id": "fed",
+   "name": "เฟดและดอกเบี้ยสหรัฐ",
+   "count": 50,
+   "new_24h": 2,
+   "latest": "2026-12-18T14:06:47Z",
+   "latest_title": "ราคาทองโลกร่วงหลุด $3,700 ดอลล์แข็ง, เก็งเฟดขึ้นดอกเบี้ยกดดันตลาด"
+  },
+  {
    "id": "gold",
    "name": "ราคาทองคำ",
-   "count": 46,
+   "count": 47,
    "new_24h": 2,
-   "latest": "2026-12-17T18:06:12Z",
-   "latest_title": "ราคาทองพุ่งทะลุ $3,700 รับอานิสงส์ดอลลาร์อ่อนค่า"
+   "latest": "2026-12-18T14:06:47Z",
+   "latest_title": "ราคาทองโลกร่วงหลุด $3,700 ดอลล์แข็ง, เก็งเฟดขึ้นดอกเบี้ยกดดันตลาด"
+  },
+  {
+   "id": "oil-mideast",
+   "name": "น้ำมันและตะวันออกกลาง",
+   "count": 54,
+   "new_24h": 2,
+   "latest": "2026-12-18T13:23:09Z",
+   "latest_title": "ราคาน้ำมันโลกร่วง แต่มีแนวโน้มพุ่งกว่า 5% สัปดาห์นี้ กังวลอิหร่านโจมตีเรือบรรทุกน้ำมัน"
   },
   {
    "id": "thai-market",
    "name": "ตลาดหุ้นไทย",
-   "count": 41,
+   "count": 39,
    "new_24h": 1,
    "latest": "2026-12-18T02:09:45Z",
    "latest_title": "ภาวะตลาดหุ้นไทย:แนวโน้มดัชนีเช้าบวกตามตปท.หลังคลายกังวล AI Capex-น้ำมันฟื้น-ต่ออายุ Uptick"
@@ -316,33 +302,17 @@
    "latest_title": "The AI boom is driving up the cost of critical U.S. imports at the fastest pace on record"
   },
   {
-   "id": "fed",
-   "name": "เฟดและดอกเบี้ยสหรัฐ",
-   "count": 50,
-   "new_24h": 1,
-   "latest": "2026-12-17T20:30:00Z",
-   "latest_title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy"
-  },
-  {
-   "id": "oil-mideast",
-   "name": "น้ำมันและตะวันออกกลาง",
-   "count": 53,
-   "new_24h": 1,
-   "latest": "2026-12-17T17:20:20Z",
-   "latest_title": "ราคาน้ำมันโลกพุ่งกว่า 3% เหตุอิหร่านเพิ่มการโจมตีเรือบรรทุกน้ำมัน"
-  },
-  {
    "id": "baht",
    "name": "ทิศทางเงินบาท",
    "count": 17,
-   "new_24h": 1,
+   "new_24h": 0,
    "latest": "2026-12-17T10:51:09Z",
    "latest_title": "ภาวะตลาดเงินบาท: ปิด 34.06 อ่อนค่าสุดรอบ 3 สัปดาห์ รับดอลลาร์แข็งค่า-เงินไหลออก"
   },
   {
    "id": "thai-economy",
    "name": "เศรษฐกิจไทย",
-   "count": 22,
+   "count": 21,
    "new_24h": 0,
    "latest": "2026-12-15T10:41:22Z",
    "latest_title": "ครม. เคาะกรอบนำเข้าสินค้าเกษตร 4 รายการ ปี 69-71 คุมโควตา-ภาษี-ช่วงเวลานำเข้า ควบคู่ดูแลเกษตรกรไทย"
@@ -365,6 +335,169 @@
   }
  ],
  "items": [
+  {
+   "id": "87885bc9792e",
+   "title": "🚀ดาวโจนส์/S&P 500/Nasdaq กอดคอพุ่งวันที่ 3 ก่อน “ซานต้า แรลลี่” สัปดาห์หน้า",
+   "link": "https://www.infoquest.co.th/2026/695632",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-18T15:59:52Z",
+   "summary": "ดัชนีดาวโจนส์, ดัชนี S&P 500 และ Nasdaq ต่างพุ่งขึ้นติดต่อกันเป็นวันที่ 3 ขณะที่นักลงทุนจับตาปรากฏการณ์ “ซานต้า แรลลี่” ที่จะเกิดขึ้นในสัปดาห์หน้า ณ เวลา 22.42 น.ตามเวลาไทย The post 🚀ดาวโจนส์/S&P 500/Nasdaq กอดคอพุ่งวันที่ 3 ก่อน “ซานต้า แ…",
+   "image": null,
+   "score": 6,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "0cab2a485ffe",
+   "title": "Why Micron’s stock is sliding after earnings — and weighing down the broader AI trade",
+   "link": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-18T15:51:00Z",
+   "summary": "Micron’s earnings report failed to quell Wall Street’s fears that the memory boom is peaking.",
+   "image": "https://images.mktw.net/im-41304049",
+   "score": 8,
+   "categories": [
+    "earnings",
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "292c04c96395",
+   "title": "Micron’s days of blowout earnings forecasts may be in the past",
+   "link": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-18T14:32:00Z",
+   "summary": "Micron’s outlook topped expectations by a narrow margin on Thursday, and this chart shows how the element of surprise has faded for the memory-chip-giant.",
+   "image": "https://images.mktw.net/im-51502756",
+   "score": 4,
+   "categories": [
+    "earnings"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "8d58a3305af6",
+   "title": "ราคาทองโลกร่วงหลุด $3,700 ดอลล์แข็ง, เก็งเฟดขึ้นดอกเบี้ยกดดันตลาด",
+   "link": "https://www.infoquest.co.th/2026/695627",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-18T14:06:47Z",
+   "summary": "ราคาทองคำโลกปรับตัวลงหลุดระดับ 3,700 ดอลลาร์ในวันนี้ และมีแนวโน้มร่วงลงในสัปดาห์นี้ โดยได้รับผลกระทบจากถ้อยแถลงของเจ้าหน้าที่ธนาคารกลางสหรัฐ (เฟด) ซึ่งส่งสัญญาณการใช้นโยบายการเงินที่เข้มงวด The post ราคาทองโลกร่วงหลุด $3,700 ดอลล์แข็ง, เก็…",
+   "image": null,
+   "score": 14,
+   "categories": [
+    "monetary",
+    "gold"
+   ],
+   "signals": [
+    "rate_hike"
+   ],
+   "stories": [
+    "fed",
+    "gold"
+   ]
+  },
+  {
+   "id": "b5613691af47",
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-18T14:04:00Z",
+   "summary": "“I’m referring to banks and other institutions being cyber attacked, not me being scammed personally.”",
+   "image": "https://images.mktw.net/im-45418197",
+   "score": 3,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "c74017536a03",
+   "title": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
+   "link": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-18T14:03:00Z",
+   "summary": "Revenue drops again, with particular weakness in Greater China.",
+   "image": "https://images.mktw.net/im-09152203",
+   "score": 4,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "65aca71d4078",
+   "title": "ราคาน้ำมันโลกร่วง แต่มีแนวโน้มพุ่งกว่า 5% สัปดาห์นี้ กังวลอิหร่านโจมตีเรือบรรทุกน้ำมัน",
+   "link": "https://www.infoquest.co.th/2026/695623",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-18T13:23:09Z",
+   "summary": "ราคาน้ำมันดิบในตลาดโลกร่วงลงในวันนี้ แต่มีแนวโน้มพุ่งขึ้นกว่า 5% ในสัปดาห์นี้ จากการที่อิหร่านเพิ่มการโจมตีเรือบรรทุกน้ำมันในช่องแคบฮอร์มุซ ซึ่งทำให้นักลงทุนเกิดความกังวลเกี่ยวกับปริมาณน้ำมันในตลาด ณ The post ราคาน้ำมันโลกร่วง แต่มีแนวโน้ม…",
+   "image": null,
+   "score": 7,
+   "categories": [
+    "oil_energy"
+   ],
+   "signals": [
+    "oil_down"
+   ],
+   "stories": [
+    "oil-mideast"
+   ]
+  },
+  {
+   "id": "e8169c7e2bdc",
+   "title": "ดาวโจนส์ฟิวเจอร์แทบไม่ขยับ/S&P 500/Nasdaq ร่วง ส่งสัญญาณวอลล์สตรีทพักฐานคืนนี้",
+   "link": "https://www.infoquest.co.th/2026/695618",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-18T12:00:59Z",
+   "summary": "ดัชนีดาวโจนส์ฟิวเจอร์แทบไม่ขยับในวันนี้ ขณะที่ดัชนี S&P 500 ฟิวเจอร์ และ Nasdaq ฟิวเจอร์ต่างปรับตัวลง ส่งสัญญาณการพักฐานของตลาดหุ้นวอลล์สตรีท หลังจากพุ่งขึ้นอย่างมากในการซื้อขายวานนี้ ณ เวลา The post ดาวโจนส์ฟิวเจอร์แทบไม่ขยับ/S&P 500/Nasd…",
+   "image": null,
+   "score": 6,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
   {
    "id": "bed937bd1412",
    "title": "Qualcomm ยืนยันแผนลดพนักงานทั่วโลก เซ่นตลาดชิปสมาร์ตโฟนซบเซา",
@@ -427,26 +560,6 @@
    "stories": []
   },
   {
-   "id": "0cab2a485ffe",
-   "title": "Why Micron’s stock is dropping after earnings — and weighing down the broader AI trade",
-   "link": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-12-18T09:07:00Z",
-   "summary": "Micron’s earnings report failed to quell Wall Street’s fears that the memory boom is peaking.",
-   "image": "https://images.mktw.net/im-41304049",
-   "score": 8,
-   "categories": [
-    "earnings",
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
    "id": "56e00d5072f0",
    "title": "ภาวะตลาดหุ้นฮ่องกง: ฮั่งเส็งปิดบวก 133.97 จุด ตามทิศทางหุ้นเอเชีย",
    "link": "https://www.infoquest.co.th/2026/695473",
@@ -459,25 +572,6 @@
    "summary": "ดัชนีฮั่งเส็งตลาดหุ้นฮ่องกงปิดบวกในวันนี้ (18 ธ.ค.) นำโดยหุ้นกลุ่มการเงิน โดยบรรยากาศการซื้อขายในภาพรวมเป็นไปตามทิศทางตลาดหุ้นเอเชียที่ดีดตัวขึ้นเป็นส่วนใหญ่ หลังจากตลาดวอลล์สตรีทปิดพุ่งขึ้นอย่างแข็งแ The post ภาวะตลาดหุ้นฮ่องกง: ฮั่งเส็งป…",
    "image": null,
    "score": 6,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "c74017536a03",
-   "title": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
-   "link": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-12-18T02:46:00Z",
-   "summary": "Revenue drops again, with particular weakness in Greater China.",
-   "image": "https://images.mktw.net/im-09152203",
-   "score": 4,
    "categories": [
     "stock_market"
    ],
@@ -617,25 +711,6 @@
    "score": 6,
    "categories": [
     "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "292c04c96395",
-   "title": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
-   "link": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-12-18T01:07:00Z",
-   "summary": "Micron’s outlook topped expectations by a narrow margin on Thursday, and this chart shows how the element of surprise has faded for the memory-chip-giant.",
-   "image": "https://images.mktw.net/im-51502756",
-   "score": 4,
-   "categories": [
-    "earnings"
    ],
    "signals": [],
    "stories": []
@@ -3747,6 +3822,25 @@
    "stories": [
     "trade-war"
    ]
+  },
+  {
+   "id": "46f1277f325e",
+   "title": "Joint credit and market risk modelling for central bank operations",
+   "link": "https://www.ecb.europa.eu//pub/pdf/scpops/ecb.op404.en.pdf",
+   "source": "ECB",
+   "feed": "ecb",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": true,
+   "published": "2026-12-10T23:00:00Z",
+   "summary": "This paper presents the methodology underlying the Eurosystem’s approach to assessing financial risks arising from its operations. Central banks’ balance sheets changed substantially over time, both in size and composition, reflecting the…",
+   "image": null,
+   "score": 5,
+   "categories": [
+    "monetary"
+   ],
+   "signals": [],
+   "stories": []
   },
   {
    "id": "ced61c200a5e",
@@ -16564,133 +16658,6 @@
    "stories": [
     "ai-chips"
    ]
-  },
-  {
-   "id": "c22e83ab6a8d",
-   "title": "‘เอกนิติ’ จับมือ LINE ดัน 3 โครงการใหญ่ ใช้ AI ปั้น SMEs ไทย-สกัดภัยออนไลน์-เตือนภัยพิบัติ",
-   "link": "https://www.prachachat.net/economic/news-2099823",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-20T08:59:39Z",
-   "summary": "“เอกนิติ” นำทีมไทยแลนด์ถกผู้บริหาร LINE ที่ญี่ปุ่น ประกาศ 3 ความร่วมมือใหญ่ ดัน SMEs ไทยใช้ AI เพิ่มยอดขาย ลดต้นทุน ตั้งเป้าอบรม 5,000 รายต่อปี แจกสิทธิประโยชน์ 22,000 สิทธิ มูลค่า 10.5 ล้านบาท พร้อมเชื่อมรัฐ-ธนาคาร-แพลตฟอร์มสกัดมิจฉาชีพออ…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/Cover-149.jpg",
-   "score": 9,
-   "categories": [
-    "bank_property",
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "cc4627271914",
-   "title": "ก.ล.ต.ชี้หุ้นไทยร่วงตามโลก ย้ำเกณฑ์ Short Selling เหมาะสม",
-   "link": "https://www.prachachat.net/finance/news-2099819",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-20T08:56:20Z",
-   "summary": "ก.ล.ต. ประเมินตลาดหุ้นถูกกดดันจากหลายปัจจัย ทั้งทิศทางดอกเบี้ยสหรัฐ แรงขายสินทรัพย์เสี่ยง ชี้เกณฑ์ Short Selling มีทั้งเพิ่มความเข้มงวดและปรับปรุงให้เหมาะสม พร้อมเร่งพัฒนาระบบเตือนภัยนักลงทุน Alert System ศาสตราจารย์ ดร.พรอนงค์ บุษราตระกูล…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/Cover-13.jpg",
-   "score": 7,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": [
-    "thai-market"
-   ]
-  },
-  {
-   "id": "ddebc45ceea4",
-   "title": "เคทีซี-TDRI ชี้โจทย์ท้าทายเศรษฐกิจไทยปี’70 ผู้บริโภคเปลี่ยน จับตาภัยไซเบอร์",
-   "link": "https://www.prachachat.net/finance/news-2099811",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-20T08:52:38Z",
-   "summary": "TDRI-เคทีซี ฉายภาพเศรษฐกิจปี 2570 เผชิญโจทย์ท้าทายพฤติกรรมผู้บริโภคเปลี่ยน ภัยไซเบอร์ที่มีความรุนแรง ต้องยกระดับขีดความสามารถแข่งขัน คาดจีดีพีปี 2569 ขยายตัว 2.0-2.3% ส่วนปี 2570 หดตัวลงมาอยู่ที่ 1.8-2.1% โดยเคทีซีมองปีหน้าเน้นโตอย่างมีคุณ…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2024/05/KTC.jpg",
-   "score": 5,
-   "categories": [
-    "economy"
-   ],
-   "signals": [],
-   "stories": [
-    "thai-economy"
-   ]
-  },
-  {
-   "id": "7d2174fda61c",
-   "title": "จีนกำหนดอัตราค่ากลางเงินหยวนอ่อนค่าลงวันนี้ที่ 6.7131 หยวนต่อดอลลาร์",
-   "link": "https://www.infoquest.co.th/2026/682928",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-20T02:15:31Z",
-   "summary": "China Foreign Exchange Trading System (CFETS) รายงานว่า อัตราค่ากลางสกุลเงินหยวนในวันนี้อ่อนค่าลง 0.0003 หยวน แตะที่ระดับ 6.7131 หยวนต่อดอลลาร์สหรัฐ สำนักข่าวซินหัวรายงานว่า ในตลาดปริวรรตเงินตราต่างปร The post จีนกำหนดอัตราค่ากลางเงินหยวนอ…",
-   "image": null,
-   "score": 4,
-   "categories": [
-    "fx"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "3e1147ee60c8",
-   "title": "ภาวะตลาดหุ้นไทย: แนวโน้มดัชนีเช้าพักตัวเข้าโหมด Risk Off กังวลเฟดขึ้นดอกเบี้ยแรง-ลงทุน AI ชะงัก",
-   "link": "https://www.infoquest.co.th/2026/682920",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-20T02:05:26Z",
-   "summary": "นักวิเคราะห์ฯ คาดหุ้นไทยเช้านี้พักตัวตามบรรยากาศการลงทุนโลกเข้าโหมด risk off จากความกังวลความคุ้มค่าการลงทุน AI รวมทั้งทิศทางอัตราดอกเบี้ยสหรัฐมีโอกาสปรับขึ้นมากกว่า 0.25% ทำให้เม็ดเงินไหลเข้าสินทรัพย The post ภาวะตลาดหุ้นไทย: แนวโน้มดัชนี…",
-   "image": null,
-   "score": 17,
-   "categories": [
-    "stock_market",
-    "monetary",
-    "tech_ai"
-   ],
-   "signals": [
-    "rate_hike"
-   ],
-   "stories": [
-    "fed",
-    "thai-market"
-   ]
-  },
-  {
-   "id": "f3328179361f",
-   "title": "ตลาดหุ้นเอเชียเปิดร่วง วิตกอนาคต AI ไม่แน่นอน หุ้น Anthropic ร่วงนอกเวลาทำการ",
-   "link": "https://www.infoquest.co.th/2026/682868",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-20T01:56:09Z",
-   "summary": "ตลาดหุ้นเอเชียเปิดตลาดลบในวันนี้ (20 พ.ย.) ตามทิศทางหุ้นกลุ่มเทคโนโลยีที่ร่วงลง ท่ามกลางความกังวลเกี่ยวกับแนวโน้มการลงทุนในธุรกิจปัญญาประดิษฐ์ (AI) ขณะที่หุ้น Anthropic ซึ่งเข้าจดทะเบียนในตลาด Nasdaq The post ตลาดหุ้นเอเชียเปิดร่วง วิตกอนา…",
-   "image": null,
-   "score": 11,
-   "categories": [
-    "stock_market",
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": []
   }
  ]
 }

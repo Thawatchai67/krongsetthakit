@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T10:23:52Z",
+ "generated_at": "2026-12-18T16:12:56Z",
  "horizon_days": 5,
  "min_events": 30,
  "rules": [
@@ -44,14 +44,14 @@
    "effect": "ถูกกดดัน",
    "proxy": "วันที่น้ำมัน WTI ลงเกิน 2%",
    "status": "confirmed",
-   "events": 404,
+   "events": 405,
    "since": "2016-11-29",
-   "hit_after": 58.4,
-   "edge_after": 0.51,
-   "hit_week": 66.6,
+   "hit_after": 58.5,
+   "edge_after": 0.52,
+   "hit_week": 66.7,
    "ci": [
-    54.3,
-    62.4
+    54.4,
+    62.5
    ]
   },
   {
@@ -61,14 +61,14 @@
    "effect": "ได้ประโยชน์",
    "proxy": "วันที่น้ำมัน WTI ลงเกิน 2%",
    "status": "unclear",
-   "events": 404,
+   "events": 405,
    "since": "2016-11-29",
-   "hit_after": 51.7,
-   "edge_after": 0.13,
-   "hit_week": 53.2,
+   "hit_after": 51.6,
+   "edge_after": 0.11,
+   "hit_week": 53.1,
    "ci": [
-    47.6,
-    55.8
+    47.5,
+    55.7
    ]
   },
   {
