@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-19T18:20:08Z",
+  "generated_at": "2026-12-19T22:03:07Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -86,7 +86,7 @@
   {
    "id": "tariff",
    "name": "ภาษีนำเข้า/สงครามการค้า",
-   "count": 2,
+   "count": 1,
    "impacts": [
     {
      "effect": "ต้องจับตา",
@@ -111,12 +111,6 @@
      "link": "https://www.infoquest.co.th/2026/695668",
      "source": "อินโฟเควสท์",
      "published": "2026-12-19T02:52:34Z"
-    },
-    {
-     "title": "The AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
-     "link": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
-     "source": "MarketWatch",
-     "published": "2026-12-17T20:34:00Z"
     }
    ]
   },
@@ -169,17 +163,9 @@
    "id": "bot",
    "name": "แบงก์ชาติและดอกเบี้ยไทย",
    "count": 15,
-   "new_24h": 3,
+   "new_24h": 2,
    "latest": "2026-12-19T10:58:24Z",
    "latest_title": "KBANK คาดกรอบบาทสัปดาห์หน้า 33.80-34.50 จับตาประชุม กนง.-ราคาทอง-ตัวเลขเศรษฐกิจสหรัฐ"
-  },
-  {
-   "id": "ai-chips",
-   "name": "AI และชิป",
-   "count": 65,
-   "new_24h": 3,
-   "latest": "2026-12-19T08:58:23Z",
-   "latest_title": "หุ้น 3 แบงก์ใหญ่สิงคโปร์ร่วง มูลค่าตลาดวูบ 4.4 หมื่นล้านดอลลาร์ ผวาสินเชื่อ Data Center"
   },
   {
    "id": "gold",
@@ -196,6 +182,14 @@
    "new_24h": 2,
    "latest": "2026-12-19T09:29:11Z",
    "latest_title": "สหรัฐฯ คว่ำบาตรพลังงานอิหร่านเพิ่ม ฟิทช์ชี้เศรษฐกิจอ่าวเปอร์เซียเสี่ยงฟื้นตัวสะดุด"
+  },
+  {
+   "id": "ai-chips",
+   "name": "AI และชิป",
+   "count": 65,
+   "new_24h": 2,
+   "latest": "2026-12-19T08:58:23Z",
+   "latest_title": "หุ้น 3 แบงก์ใหญ่สิงคโปร์ร่วง มูลค่าตลาดวูบ 4.4 หมื่นล้านดอลลาร์ ผวาสินเชื่อ Data Center"
   },
   {
    "id": "fed",
@@ -256,12 +250,32 @@
    "region": "GLOBAL",
    "lang": "en",
    "central_bank": false,
-   "published": "2026-12-19T14:30:00Z",
+   "published": "2026-12-19T21:30:00Z",
    "summary": "“I’m referring to banks and other institutions being cyber attacked.”",
    "image": "https://images.mktw.net/im-45418197",
    "score": 3,
    "categories": [
     "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "50acc10840bf",
+   "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
+   "link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-19T19:31:00Z",
+   "summary": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.",
+   "image": "https://images.mktw.net/im-771629",
+   "score": 7,
+   "categories": [
+    "tech_ai",
+    "stock_market"
    ],
    "signals": [],
    "stories": []
@@ -742,26 +756,6 @@
    "image": null,
    "score": 7,
    "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "50acc10840bf",
-   "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
-   "link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-12-18T22:01:00Z",
-   "summary": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.",
-   "image": "https://images.mktw.net/im-771629",
-   "score": 7,
-   "categories": [
-    "tech_ai",
     "stock_market"
    ],
    "signals": [],
