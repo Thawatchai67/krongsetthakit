@@ -384884,6 +384884,17 @@
   "r1": 2.49,
   "x1": 1.1
  },
+ "tariff|AAPL|2026-12-19": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "AAPL",
+  "market": "US",
+  "effect": "watch",
+  "date": "2026-12-19",
+  "news_title": "แคนาดาจ่อปิดดีลสหรัฐฯ ลดภาษีนำเข้า ก่อนทรัมป์ขึ้นภาษีรถยนต์ 50% ม.ค.นี้",
+  "news_link": "https://www.infoquest.co.th/2026/695668",
+  "base_date": "2026-12-18"
+ },
  "tariff|CPF|2020-12-31": {
   "signal": "tariff",
   "signal_name": "ภาษีนำเข้า/สงครามการค้า",
@@ -398949,6 +398960,17 @@
   "base_date": "2026-12-17",
   "r1": -1.29,
   "x1": -1.8
+ },
+ "tariff|CPF|2026-12-19": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "CPF",
+  "market": "SET",
+  "effect": "watch",
+  "date": "2026-12-19",
+  "news_title": "แคนาดาจ่อปิดดีลสหรัฐฯ ลดภาษีนำเข้า ก่อนทรัมป์ขึ้นภาษีรถยนต์ 50% ม.ค.นี้",
+  "news_link": "https://www.infoquest.co.th/2026/695668",
+  "base_date": "2026-12-18"
  },
  "tariff|DELTA|2020-12-31": {
   "signal": "tariff",
@@ -413016,6 +413038,17 @@
   "r1": -1.98,
   "x1": -2.49
  },
+ "tariff|DELTA|2026-12-19": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "DELTA",
+  "market": "SET",
+  "effect": "watch",
+  "date": "2026-12-19",
+  "news_title": "แคนาดาจ่อปิดดีลสหรัฐฯ ลดภาษีนำเข้า ก่อนทรัมป์ขึ้นภาษีรถยนต์ 50% ม.ค.นี้",
+  "news_link": "https://www.infoquest.co.th/2026/695668",
+  "base_date": "2026-12-18"
+ },
  "tariff|HANA|2020-12-31": {
   "signal": "tariff",
   "signal_name": "ภาษีนำเข้า/สงครามการค้า",
@@ -427082,6 +427115,17 @@
   "r1": 2.73,
   "x1": 2.22
  },
+ "tariff|HANA|2026-12-19": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "HANA",
+  "market": "SET",
+  "effect": "watch",
+  "date": "2026-12-19",
+  "news_title": "แคนาดาจ่อปิดดีลสหรัฐฯ ลดภาษีนำเข้า ก่อนทรัมป์ขึ้นภาษีรถยนต์ 50% ม.ค.นี้",
+  "news_link": "https://www.infoquest.co.th/2026/695668",
+  "base_date": "2026-12-18"
+ },
  "tariff|KCE|2020-12-31": {
   "signal": "tariff",
   "signal_name": "ภาษีนำเข้า/สงครามการค้า",
@@ -441147,6 +441191,17 @@
   "base_date": "2026-12-17",
   "r1": 0.88,
   "x1": 0.36
+ },
+ "tariff|KCE|2026-12-19": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "KCE",
+  "market": "SET",
+  "effect": "watch",
+  "date": "2026-12-19",
+  "news_title": "แคนาดาจ่อปิดดีลสหรัฐฯ ลดภาษีนำเข้า ก่อนทรัมป์ขึ้นภาษีรถยนต์ 50% ม.ค.นี้",
+  "news_link": "https://www.infoquest.co.th/2026/695668",
+  "base_date": "2026-12-18"
  },
  "tariff|TSM|2020-12-31": {
   "signal": "tariff",
@@ -455219,6 +455274,17 @@
   "r1": -0.21,
   "x1": -1.6
  },
+ "tariff|TSM|2026-12-19": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "TSM",
+  "market": "US",
+  "effect": "watch",
+  "date": "2026-12-19",
+  "news_title": "แคนาดาจ่อปิดดีลสหรัฐฯ ลดภาษีนำเข้า ก่อนทรัมป์ขึ้นภาษีรถยนต์ 50% ม.ค.นี้",
+  "news_link": "https://www.infoquest.co.th/2026/695668",
+  "base_date": "2026-12-18"
+ },
  "tariff|TU|2020-12-31": {
   "signal": "tariff",
   "signal_name": "ภาษีนำเข้า/สงครามการค้า",
@@ -469284,6 +469350,17 @@
   "base_date": "2026-12-17",
   "r1": 2.19,
   "x1": 1.68
+ },
+ "tariff|TU|2026-12-19": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "TU",
+  "market": "SET",
+  "effect": "watch",
+  "date": "2026-12-19",
+  "news_title": "แคนาดาจ่อปิดดีลสหรัฐฯ ลดภาษีนำเข้า ก่อนทรัมป์ขึ้นภาษีรถยนต์ 50% ม.ค.นี้",
+  "news_link": "https://www.infoquest.co.th/2026/695668",
+  "base_date": "2026-12-18"
  },
  "tech_rally|AMD|2021-02-25": {
   "signal": "tech_rally",

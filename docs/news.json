@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-19T00:28:59Z",
+  "generated_at": "2026-12-19T06:07:50Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -84,9 +84,46 @@
    ]
   },
   {
+   "id": "tariff",
+   "name": "ภาษีนำเข้า/สงครามการค้า",
+   "count": 2,
+   "impacts": [
+    {
+     "effect": "ต้องจับตา",
+     "sector": "ผู้ส่งออก/ห่วงโซ่อุปทานโลก",
+     "set": [
+      "DELTA",
+      "HANA",
+      "KCE",
+      "CPF",
+      "TU"
+     ],
+     "us": [
+      "AAPL",
+      "TSM"
+     ],
+     "why": "ภาษีและข้อจำกัดการค้ากระทบต้นทุนและความต้องการสินค้า"
+    }
+   ],
+   "evidence": [
+    {
+     "title": "แคนาดาจ่อปิดดีลสหรัฐฯ ลดภาษีนำเข้า ก่อนทรัมป์ขึ้นภาษีรถยนต์ 50% ม.ค.นี้",
+     "link": "https://www.infoquest.co.th/2026/695668",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-19T02:52:34Z"
+    },
+    {
+     "title": "The AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
+     "link": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published": "2026-12-17T20:34:00Z"
+    }
+   ]
+  },
+  {
    "id": "oil_down",
    "name": "น้ำมันลง",
-   "count": 2,
+   "count": 1,
    "impacts": [
     {
      "effect": "ถูกกดดัน",
@@ -123,19 +160,40 @@
      "link": "https://www.infoquest.co.th/2026/695623",
      "source": "อินโฟเควสท์",
      "published": "2026-12-18T13:23:09Z"
-    },
+    }
+   ]
+  },
+  {
+   "id": "gold_up",
+   "name": "ทองคำขึ้น",
+   "count": 1,
+   "impacts": [
     {
-     "title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex เปิดลบ 129.75 จุด วิตกราคาน้ำมันพุ่ง กลบข่าวข้อตกลงการค้าเสรีกับ EU",
-     "link": "https://www.infoquest.co.th/2026/694649",
+     "effect": "ได้ประโยชน์",
+     "sector": "ธุรกิจทอง/เหมืองทอง",
+     "set": [
+      "AURA"
+     ],
+     "us": [
+      "NEM",
+      "GLD"
+     ],
+     "why": "ราคาทองสูงขึ้นหนุนรายได้และมูลค่าสินทรัพย์ (GLD เป็นกองทุน ETF ทองคำ)"
+    }
+   ],
+   "evidence": [
+    {
+     "title": "ราคาทองพุ่งทะลุ $3,700 รับอานิสงส์ดอลลาร์อ่อนค่า",
+     "link": "https://www.infoquest.co.th/2026/695001",
      "source": "อินโฟเควสท์",
-     "published": "2026-12-17T04:41:06Z"
+     "published": "2026-12-17T18:06:12Z"
     }
    ]
   },
   {
    "id": "oil_up",
    "name": "น้ำมันขึ้น",
-   "count": 2,
+   "count": 1,
    "impacts": [
     {
      "effect": "ได้ประโยชน์",
@@ -172,70 +230,6 @@
      "link": "https://www.infoquest.co.th/2026/694997",
      "source": "อินโฟเควสท์",
      "published": "2026-12-17T17:20:20Z"
-    },
-    {
-     "title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex เปิดลบ 129.75 จุด วิตกราคาน้ำมันพุ่ง กลบข่าวข้อตกลงการค้าเสรีกับ EU",
-     "link": "https://www.infoquest.co.th/2026/694649",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-17T04:41:06Z"
-    }
-   ]
-  },
-  {
-   "id": "tariff",
-   "name": "ภาษีนำเข้า/สงครามการค้า",
-   "count": 1,
-   "impacts": [
-    {
-     "effect": "ต้องจับตา",
-     "sector": "ผู้ส่งออก/ห่วงโซ่อุปทานโลก",
-     "set": [
-      "DELTA",
-      "HANA",
-      "KCE",
-      "CPF",
-      "TU"
-     ],
-     "us": [
-      "AAPL",
-      "TSM"
-     ],
-     "why": "ภาษีและข้อจำกัดการค้ากระทบต้นทุนและความต้องการสินค้า"
-    }
-   ],
-   "evidence": [
-    {
-     "title": "The AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
-     "link": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
-     "source": "MarketWatch",
-     "published": "2026-12-17T20:34:00Z"
-    }
-   ]
-  },
-  {
-   "id": "gold_up",
-   "name": "ทองคำขึ้น",
-   "count": 1,
-   "impacts": [
-    {
-     "effect": "ได้ประโยชน์",
-     "sector": "ธุรกิจทอง/เหมืองทอง",
-     "set": [
-      "AURA"
-     ],
-     "us": [
-      "NEM",
-      "GLD"
-     ],
-     "why": "ราคาทองสูงขึ้นหนุนรายได้และมูลค่าสินทรัพย์ (GLD เป็นกองทุน ETF ทองคำ)"
-    }
-   ],
-   "evidence": [
-    {
-     "title": "ราคาทองพุ่งทะลุ $3,700 รับอานิสงส์ดอลลาร์อ่อนค่า",
-     "link": "https://www.infoquest.co.th/2026/695001",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-17T18:06:12Z"
     }
    ]
   }
@@ -260,7 +254,7 @@
   {
    "id": "gold",
    "name": "ราคาทองคำ",
-   "count": 46,
+   "count": 45,
    "new_24h": 2,
    "latest": "2026-12-18T23:54:19Z",
    "latest_title": "ภาวะตลาดทองคำนิวยอร์ก: ทองปิดร่วง 1.5% หลังดอลล์แข็ง-บอนด์ยีลด์พุ่ง นักลงทุนหวั่นเฟดขึ้นดอกเบี้ย"
@@ -274,6 +268,14 @@
    "latest_title": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards"
   },
   {
+   "id": "trade-war",
+   "name": "สงครามการค้า สหรัฐ-จีน",
+   "count": 20,
+   "new_24h": 1,
+   "latest": "2026-12-19T02:52:34Z",
+   "latest_title": "แคนาดาจ่อปิดดีลสหรัฐฯ ลดภาษีนำเข้า ก่อนทรัมป์ขึ้นภาษีรถยนต์ 50% ม.ค.นี้"
+  },
+  {
    "id": "bot",
    "name": "แบงก์ชาติและดอกเบี้ยไทย",
    "count": 13,
@@ -284,18 +286,10 @@
   {
    "id": "thai-market",
    "name": "ตลาดหุ้นไทย",
-   "count": 39,
-   "new_24h": 1,
+   "count": 38,
+   "new_24h": 0,
    "latest": "2026-12-18T02:09:45Z",
    "latest_title": "ภาวะตลาดหุ้นไทย:แนวโน้มดัชนีเช้าบวกตามตปท.หลังคลายกังวล AI Capex-น้ำมันฟื้น-ต่ออายุ Uptick"
-  },
-  {
-   "id": "trade-war",
-   "name": "สงครามการค้า สหรัฐ-จีน",
-   "count": 19,
-   "new_24h": 0,
-   "latest": "2026-12-17T20:34:00Z",
-   "latest_title": "The AI boom is driving up the cost of critical U.S. imports at the fastest pace on record"
   },
   {
    "id": "baht",
@@ -323,6 +317,147 @@
   }
  ],
  "items": [
+  {
+   "id": "d0919dff6fbe",
+   "title": "หวั่น AI พัฒนาตัวเองเกินควบคุม! Anthropic จำกัดงานวิจัย Claude รุ่นใหม่",
+   "link": "https://www.infoquest.co.th/2026/695683",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-19T05:06:09Z",
+   "summary": "แอนโทรปิก (Anthropic) ประกาศเมื่อวันศุกร์ (18 ธ.ค.) ว่า บริษัทจะเพิ่มมาตรการจำกัดความสามารถด้านการวิจัยของ Claude เพื่อชะลอความก้าวหน้าของเทคโนโลยีปัญญาประดิษฐ์ (AI) ที่อาจพัฒนาไปอย่างรวดเร็วจนยากต่อก The post หวั่น AI พัฒนาตัวเองเกินควบคุ…",
+   "image": null,
+   "score": 5,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "0ccbd006f291",
+   "title": "รัฐบาลทรัมป์เดินหน้าขายอาวุธเกือบ 7 พันล้านดอลลาร์ให้อิสราเอล แม้เดโมแครตคัดค้าน",
+   "link": "https://www.infoquest.co.th/2026/695680",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-19T04:35:47Z",
+   "summary": "รัฐบาลสหรัฐฯ เดินหน้าผลักดันแผนขายอาวุธเชิงรุกให้อิสราเอล มูลค่าเกือบ 7 พันล้านดอลลาร์สหรัฐ แม้ถูกคัดค้านจากสมาชิกระดับสูงของพรรคเดโมแครตในสภาคองเกรส โดยหนังสือพิมพ์นิวยอร์กไทมส์รายงานเมื่อวันศุกร์ The post รัฐบาลทรัมป์เดินหน้าขายอาวุธเกือ…",
+   "image": null,
+   "score": 4,
+   "categories": [
+    "trade_geo"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "191f4c46b9fe",
+   "title": "สกมช. เตือนตั้งการ์ดรับมือภัยไซเบอร์!! แนะปิดช่องโหว่สกัด AI เจาะระบบ-ดันแผนแม่บทรับมือภัยควอนตัม",
+   "link": "https://www.infoquest.co.th/2026/695665",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-19T04:01:25Z",
+   "summary": "สกมช. ชี้ผลสำรวจความเสี่ยงปี 69 พบ 68.1% หวั่นภัยโจมตีที่ใช้ AI เป็นหลัก พร้อมเร่งปิดช่องโหว่ เฝ้าระวัง Real-time และสำรองข้อมูลแยก ขณะเดียวกัน ดันแผนเปลี่ยนผ่านสู่ความปลอดภัยเชิงควอนตัม (PQC) รองรับ The post สกมช. เตือนตั้งการ์ดรับมือภัยไ…",
+   "image": null,
+   "score": 4,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "59839657f7bd",
+   "title": "หุ้น Anthropic พุ่ง 12.78% ดันมาร์เก็ตแคปทะลุ 2 ล้านล้านดอลลาร์ครั้งแรก",
+   "link": "https://www.infoquest.co.th/2026/695674",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-19T03:33:40Z",
+   "summary": "หุ้น Anthropic ทะยาน 12.78% ปิดที่ 155.07 ดอลลาร์ในวันศุกร์ (18 ธ.ค.) ส่งผลให้มูลค่าหลักทรัพย์ตามราคาตลาด (Market Capitalization) ของบริษัทปัญญาประดิษฐ์ (AI) แห่งนี้พุ่งทะลุ 2 ล้านล้านดอลลาร์สหรัฐเป็น The post หุ้น Anthropic พุ่ง 12.78% ดั…",
+   "image": null,
+   "score": 6,
+   "categories": [
+    "stock_market",
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "687138820a37",
+   "title": "แคนาดาจ่อปิดดีลสหรัฐฯ ลดภาษีนำเข้า ก่อนทรัมป์ขึ้นภาษีรถยนต์ 50% ม.ค.นี้",
+   "link": "https://www.infoquest.co.th/2026/695668",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-19T02:52:34Z",
+   "summary": "มาร์ก คาร์นีย์ นายกรัฐมนตรีแคนาดา เปิดเผยว่า รัฐบาลกำลังเข้าใกล้การบรรลุข้อตกลงกับสหรัฐฯ เพื่อลดภาษีนำเข้า หลังจากความตึงเครียดทางการค้าระหว่างสองประเทศยืดเยื้อมาหลายเดือน ขณะที่ภาคธุรกิจยังมีความเสี่ The post แคนาดาจ่อปิดดีลสหรัฐฯ ลดภาษีน…",
+   "image": null,
+   "score": 12,
+   "categories": [
+    "trade_geo",
+    "economy"
+   ],
+   "signals": [
+    "tariff"
+   ],
+   "stories": [
+    "trade-war"
+   ]
+  },
+  {
+   "id": "b3844351fc73",
+   "title": "ทรัมป์ส่งสัญญาณพบคิม จองอึนปีหน้า รื้อฟื้นสัมพันธ์สหรัฐฯ-เกาหลีเหนือ",
+   "link": "https://www.infoquest.co.th/2026/695658",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-19T01:06:25Z",
+   "summary": "ประธานาธิบดีโดนัลด์ ทรัมป์ ผู้นำสหรัฐฯ แสดงความหวังเมื่อวันศุกร์ (18 ธ.ค.) ว่าจะได้พบหารือกับคิม จองอึน ผู้นำเกาหลีเหนือ ในปีหน้า หลังจากที่เคยส่งสัญญาณถึงความเป็นไปได้ในการพบกันระหว่างการเดินทางเยือน The post ทรัมป์ส่งสัญญาณพบคิม จองอึนปี…",
+   "image": null,
+   "score": 4,
+   "categories": [
+    "trade_geo"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "f56166340336",
+   "title": "ภาวะตลาดหุ้นลอนดอน: FTSE 100 ปิดบวก 0.84% รับแรงซื้อหุ้นแบงก์-พลังงาน ยอดค้าปลีกโตเกินคาด",
+   "link": "https://www.infoquest.co.th/2026/695656",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-19T00:51:07Z",
+   "summary": "ตลาดหุ้นลอนดอนปิดบวกในวันศุกร์ (18 ธ.ค.) โดยได้แรงหนุนจากการปรับตัวขึ้นของหุ้นกลุ่มธนาคารและพลังงาน ขณะที่ยอดค้าปลีกที่แข็งแกร่งเกินคาดช่วยเพิ่มความหวังต่อแนวโน้มเศรษฐกิจภายในประเทศ ทั้งนี้ ดัชนี The post ภาวะตลาดหุ้นลอนดอน: FTSE 100 ปิดบว…",
+   "image": null,
+   "score": 16,
+   "categories": [
+    "stock_market",
+    "economy",
+    "oil_energy"
+   ],
+   "signals": [],
+   "stories": []
+  },
   {
    "id": "47db815c8700",
    "title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่าต่อเนื่อง รับคาดการณ์เฟดขึ้นดอกเบี้ย",
@@ -16504,146 +16639,6 @@
    ],
    "signals": [],
    "stories": []
-  },
-  {
-   "id": "641c26b10165",
-   "title": "ตลาดหลักทรัพย์ฯ หนุน SETCarbon ดึงภาคการเงิน เร่งเครื่องปล่อยสินเชื่อสีเขียว",
-   "link": "https://www.prachachat.net/finance/news-2100122",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-20T12:49:07Z",
-   "summary": "ตลาดหลักทรัพย์ฯ เร่งขยายเครือข่าย “SETCarbon” หนุนภาคการเงินเข้าร่วม เร่งดึงกลุ่มบริษัทนอกตลาด-SME เข้าสู่ระบบ ผนึกธนาคารยูโอบี เชื่อมฐานข้อมูลก๊าซเรือนกระจกเข้ากับโครงการ “UOB Thailand SAGE” ใช้ข้อมูลชุดเดียวขอสินเชื่อดอกเบี้ … อ่านข่าวต้…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/S__79159306.jpg",
-   "score": 6,
-   "categories": [
-    "bank_property"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "83cd41466aa3",
-   "title": "บอนด์ยีลด์ร่วงหลุด 5% นักลงทุนซื้อพันธบัตรเป็นที่หลบภัย หลังแห่เทขายหุ้นเทคฯ",
-   "link": "https://www.infoquest.co.th/2026/683489",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-20T12:41:50Z",
-   "summary": "อัตราผลตอบแทนพันธบัตรรัฐบาลสหรัฐอายุ 10 ปีร่วงหลุดระดับ 5% ในวันนี้ ขณะที่นักลงทุนพากันเทขายหุ้นกลุ่มเทคโนโลยี และหันไปซื้อพันธบัตรในฐานะสินทรัพย์ปลอดภัย ณ เวลา 19.18 น. ตามเวลาไทย The post บอนด์ยีลด์ร่วงหลุด 5% นักลงทุนซื้อพันธบัตรเป็นที่…",
-   "image": null,
-   "score": 6,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "be771423c6bd",
-   "title": "Talktime: ผ่าวิกฤตโลกปี 2027 ชัตดาวน์ระบบการเงิน-พลังงาน ไทยเสี่ยงแค่ไหน ?",
-   "link": "https://www.infoquest.co.th/2026/682497",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-20T11:06:59Z",
-   "summary": "นับถอยหลังสู่ปี 2570 แบบตื่นตระหนกสุด ๆ ! เพราะปีหน้าอาจจะเป็นปีที่ทั่วทุกมุมโลกเสี่ยงปะทุเป็นสมรภูมิเดือด ทั้งสงครามในยุโรปที่ลามขยายเป็นวงกว้าง วิกฤตตะวันออกกลางปิดช่องแคบฮอร์มุซ The post Talktime: ผ่าวิกฤตโลกปี 2027 ชัตดาวน์ระบบการเงิน-…",
-   "image": null,
-   "score": 5,
-   "categories": [
-    "oil_energy",
-    "trade_geo"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "efd01e926050",
-   "title": "ภาวะตลาดอนุพันธ์: แรงขาย DELTA เป็นหลัก Fund Flow ไหลออก, ทองคำพลิกเป็นขาลง",
-   "link": "https://www.infoquest.co.th/2026/683398",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-20T11:05:35Z",
-   "summary": "นายชาญชัย พัฒนธรรมสิทธิ์, IAA นักวิเคราะห์อนุพันธ์ บล.กรุงศรี กล่าวว่า การซื้อขาย SET50 Index Future วันนี้ อ่อนตัว ภาพตลาดปรับตัวลงทุกกลุ่ม นำโดยหุ้น DELTA ซึ่งได้รับปัจจัยลบเพิ่มจาก ราคาหุ้น DELTA The post ภาวะตลาดอนุพันธ์: แรงขาย DELTA…",
-   "image": null,
-   "score": 4,
-   "categories": [
-    "gold"
-   ],
-   "signals": [],
-   "stories": [
-    "gold"
-   ]
-  },
-  {
-   "id": "584f086b0ab1",
-   "title": "Apple seems to be building its own AI agent. This could be bad news for Meta’s Muse.",
-   "link": "https://www.marketwatch.com/story/apple-seems-to-be-building-its-own-ai-agent-this-could-be-bad-news-for-metas-muse-8d9be2a7?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-20T11:05:00Z",
-   "summary": "Shares in Apple climbed in premarket trading after the company posted a number of job openings seeking engineers to help build an agentic artificial-intelligence system.",
-   "image": "https://images.mktw.net/im-87586292",
-   "score": 3,
-   "categories": [
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "28396693f09e",
-   "title": "KTC จ่อออกหุ้นกู้ชุดใหม่ อายุ 4 และ 5 ปี เปิดให้สถาบัน-รายใหญ่จองซื้อ 24-26 พ.ย.",
-   "link": "https://www.infoquest.co.th/2026/683419",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-20T10:54:38Z",
-   "summary": "บมจ.บัตรกรุงไทย [KTC] ยื่นร่างแบบแสดงรายการต่อสำนักงานคณะกรรมการกำกับหลักทรัพย์และตลาดหลักทรัพย์ (ก.ล.ต.)โดยออกและเสนอขายหุ้นกู้ ไม่ด้อยสิทธิ ไม่มีประกัน เสนอขายให้แก่ผู้ลงทุนสถาบัน และ/หรือ The post KTC จ่อออกหุ้นกู้ชุดใหม่ อายุ 4 และ 5 ป…",
-   "image": null,
-   "score": 4,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "bfe567b8266f",
-   "title": "หุ้นไทยดิ่งแรงเฉียด 20 จุด บล.กสิกรไทยชี้ 5 ปัจจัยกดดัน",
-   "link": "https://www.prachachat.net/finance/news-2100057",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-20T10:54:25Z",
-   "summary": "หุ้นไทยร่วงแรงเฉียด 20 จุด ต่างชาติเทขาย 2,366 ล้านบาท บล.กสิกรไทยชี้ 5 ปัจจัยกดดัน ทั้งทิศทางดอกเบี้ยสหรัฐที่จะปรับขึ้นดอกเบี้ย ความไม่แน่นอนลงทุน AI และค่าไฟฟ้าภาคอุตสาหกรรมไทยที่จ่อปรับขึ้นใน Q1/70 กดดันผลกำไร บจ.ไทย รายงานข่าวจากตลาดหล…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/01/1-4-1-scaled.jpg",
-   "score": 11,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [
-    "rate_hike"
-   ],
-   "stories": [
-    "thai-market"
-   ]
   }
  ]
 }
