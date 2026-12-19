@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-19T13:09:26Z",
+  "generated_at": "2026-12-19T18:20:08Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -162,87 +162,9 @@
      "published": "2026-12-18T13:23:09Z"
     }
    ]
-  },
-  {
-   "id": "gold_up",
-   "name": "ทองคำขึ้น",
-   "count": 1,
-   "impacts": [
-    {
-     "effect": "ได้ประโยชน์",
-     "sector": "ธุรกิจทอง/เหมืองทอง",
-     "set": [
-      "AURA"
-     ],
-     "us": [
-      "NEM",
-      "GLD"
-     ],
-     "why": "ราคาทองสูงขึ้นหนุนรายได้และมูลค่าสินทรัพย์ (GLD เป็นกองทุน ETF ทองคำ)"
-    }
-   ],
-   "evidence": [
-    {
-     "title": "ราคาทองพุ่งทะลุ $3,700 รับอานิสงส์ดอลลาร์อ่อนค่า",
-     "link": "https://www.infoquest.co.th/2026/695001",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-17T18:06:12Z"
-    }
-   ]
-  },
-  {
-   "id": "oil_up",
-   "name": "น้ำมันขึ้น",
-   "count": 1,
-   "impacts": [
-    {
-     "effect": "ได้ประโยชน์",
-     "sector": "พลังงาน/ปิโตรเลียม",
-     "set": [
-      "PTT",
-      "PTTEP",
-      "TOP",
-      "BCP"
-     ],
-     "us": [
-      "XOM",
-      "CVX",
-      "COP"
-     ],
-     "why": "ราคาน้ำมันสูงขึ้นหนุนรายได้ผู้ผลิต (โรงกลั่นขึ้นกับส่วนต่างราคา ไม่ใช่ราคาน้ำมันอย่างเดียว)"
-    },
-    {
-     "effect": "ถูกกดดัน",
-     "sector": "สายการบิน/ขนส่ง",
-     "set": [
-      "AAV"
-     ],
-     "us": [
-      "DAL",
-      "UAL"
-     ],
-     "why": "ต้นทุนน้ำมันเครื่องบินสูงขึ้น"
-    }
-   ],
-   "evidence": [
-    {
-     "title": "ราคาน้ำมันโลกพุ่งกว่า 3% เหตุอิหร่านเพิ่มการโจมตีเรือบรรทุกน้ำมัน",
-     "link": "https://www.infoquest.co.th/2026/694997",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-17T17:20:20Z"
-    }
-   ]
   }
  ],
  "stories": [
-  {
-   "id": "oil-mideast",
-   "name": "น้ำมันและตะวันออกกลาง",
-   "count": 56,
-   "new_24h": 4,
-   "latest": "2026-12-19T09:29:11Z",
-   "latest_title": "สหรัฐฯ คว่ำบาตรพลังงานอิหร่านเพิ่ม ฟิทช์ชี้เศรษฐกิจอ่าวเปอร์เซียเสี่ยงฟื้นตัวสะดุด"
-  },
   {
    "id": "bot",
    "name": "แบงก์ชาติและดอกเบี้ยไทย",
@@ -252,26 +174,34 @@
    "latest_title": "KBANK คาดกรอบบาทสัปดาห์หน้า 33.80-34.50 จับตาประชุม กนง.-ราคาทอง-ตัวเลขเศรษฐกิจสหรัฐ"
   },
   {
-   "id": "gold",
-   "name": "ราคาทองคำ",
-   "count": 46,
-   "new_24h": 3,
-   "latest": "2026-12-19T10:58:24Z",
-   "latest_title": "KBANK คาดกรอบบาทสัปดาห์หน้า 33.80-34.50 จับตาประชุม กนง.-ราคาทอง-ตัวเลขเศรษฐกิจสหรัฐ"
-  },
-  {
    "id": "ai-chips",
    "name": "AI และชิป",
-   "count": 68,
+   "count": 65,
    "new_24h": 3,
    "latest": "2026-12-19T08:58:23Z",
    "latest_title": "หุ้น 3 แบงก์ใหญ่สิงคโปร์ร่วง มูลค่าตลาดวูบ 4.4 หมื่นล้านดอลลาร์ ผวาสินเชื่อ Data Center"
   },
   {
+   "id": "gold",
+   "name": "ราคาทองคำ",
+   "count": 46,
+   "new_24h": 2,
+   "latest": "2026-12-19T10:58:24Z",
+   "latest_title": "KBANK คาดกรอบบาทสัปดาห์หน้า 33.80-34.50 จับตาประชุม กนง.-ราคาทอง-ตัวเลขเศรษฐกิจสหรัฐ"
+  },
+  {
+   "id": "oil-mideast",
+   "name": "น้ำมันและตะวันออกกลาง",
+   "count": 56,
+   "new_24h": 2,
+   "latest": "2026-12-19T09:29:11Z",
+   "latest_title": "สหรัฐฯ คว่ำบาตรพลังงานอิหร่านเพิ่ม ฟิทช์ชี้เศรษฐกิจอ่าวเปอร์เซียเสี่ยงฟื้นตัวสะดุด"
+  },
+  {
    "id": "fed",
    "name": "เฟดและดอกเบี้ยสหรัฐ",
    "count": 52,
-   "new_24h": 3,
+   "new_24h": 2,
    "latest": "2026-12-19T00:23:04Z",
    "latest_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่าต่อเนื่อง รับคาดการณ์เฟดขึ้นดอกเบี้ย"
   },
@@ -317,6 +247,85 @@
   }
  ],
  "items": [
+  {
+   "id": "b5613691af47",
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-19T14:30:00Z",
+   "summary": "“I’m referring to banks and other institutions being cyber attacked.”",
+   "image": "https://images.mktw.net/im-45418197",
+   "score": 3,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "4b91197efa3c",
+   "title": "The economy is beset by high inflation and an AI backlash. Will the new year be better?",
+   "link": "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-19T14:00:00Z",
+   "summary": "High inflation, rising interest rates and AI anxiety pose obstacles to growth",
+   "image": "https://images.mktw.net/im-27886616",
+   "score": 12,
+   "categories": [
+    "inflation",
+    "tech_ai",
+    "economy"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "fb09a53da4ab",
+   "title": "Why this bond-market indicator suggests the stock market’s selloff has further to go",
+   "link": "https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-19T13:31:00Z",
+   "summary": "Credit spreads aren’t nearly as tight as they need to be — and that’s bad news for the S&P 500",
+   "image": "https://images.mktw.net/im-34464143",
+   "score": 4,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "3cdf78042b9f",
+   "title": "Wall Street’s new ‘chipdollar’ theory — that AI is fueling the dollar — has one fatal flaw",
+   "link": "https://www.marketwatch.com/story/wall-streets-new-chipdollar-theory-that-ai-is-fueling-the-dollar-has-one-fatal-flaw-c0def744?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-19T13:20:00Z",
+   "summary": "Chipdollar describes a new era of U.S. dollar strength driven by commerce tied to artificial intelligence and semiconductors rather than oil.",
+   "image": "https://images.mktw.net/im-74959311",
+   "score": 8,
+   "categories": [
+    "tech_ai",
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
   {
    "id": "4228eada3062",
    "title": "Democrats will soon take control of Congress. Here are 3 stocks that could benefit.",
@@ -718,25 +727,6 @@
    "stories": [
     "oil-mideast"
    ]
-  },
-  {
-   "id": "b5613691af47",
-   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-12-18T23:32:00Z",
-   "summary": "“I’m referring to banks and other institutions being cyber attacked, not me being scammed personally.”",
-   "image": "https://images.mktw.net/im-45418197",
-   "score": 3,
-   "categories": [
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": []
   },
   {
    "id": "cce448196029",
@@ -16587,71 +16577,6 @@
    ],
    "signals": [],
    "stories": []
-  },
-  {
-   "id": "c0da7ec0e124",
-   "title": "Alphabet just overtook Nvidia in market value for the first time in over 2 years",
-   "link": "https://www.marketwatch.com/story/alphabet-just-overtook-nvidia-in-market-value-for-the-first-time-in-over-2-years-23e296ee?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-20T19:23:00Z",
-   "summary": "Nvidia is now the fourth most valuable U.S. company, behind Apple, Microsoft and Alphabet.",
-   "image": "https://images.mktw.net/im-15432700",
-   "score": 4,
-   "categories": [
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": [
-    "ai-chips"
-   ]
-  },
-  {
-   "id": "e84def67155c",
-   "title": "Trump is trying to stop Big Tech’s push to build data centers outside the U.S.",
-   "link": "https://www.marketwatch.com/story/trump-is-trying-to-stop-big-techs-push-to-build-data-centers-outside-the-u-s-86f32f7f?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-20T18:57:00Z",
-   "summary": "The companies behind the artificial-intelligence buildout have been working to build their next frontier abroad, amid growing wariness of data centers from politicians and ordinary Americans.",
-   "image": "https://images.mktw.net/im-06197162",
-   "score": 7,
-   "categories": [
-    "tech_ai",
-    "trade_geo"
-   ],
-   "signals": [],
-   "stories": [
-    "ai-chips"
-   ]
-  },
-  {
-   "id": "548818013579",
-   "title": "“ทรัมป์” ประกาศห้ามบริษัทสหรัฐสร้างดาต้าเซ็นเตอร์ในต่างประเทศ",
-   "link": "https://www.infoquest.co.th/2026/683507",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-20T18:29:26Z",
-   "summary": "ประธานาธิบดีโดนัลด์ ทรัมป์ ผู้นำสหรัฐ กล่าวว่า บริษัทสหรัฐจะถูกห้ามไม่ให้สร้างศูนย์ข้อมูล (Data Center) ในต่างประเทศ มิฉะนั้นจะต้องเผชิญกับบทลงโทษทางภาษีในอัตราที่สูงมาก หากยังคงดำเนินการดังกล่าว The post “ทรัมป์” ประกาศห้ามบริษัทสหรัฐสร้า…",
-   "image": null,
-   "score": 8,
-   "categories": [
-    "tech_ai",
-    "trade_geo"
-   ],
-   "signals": [],
-   "stories": [
-    "ai-chips"
-   ]
   }
  ]
 }
