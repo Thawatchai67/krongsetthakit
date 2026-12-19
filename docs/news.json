@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-19T06:07:50Z",
+  "generated_at": "2026-12-19T13:09:26Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -236,6 +236,38 @@
  ],
  "stories": [
   {
+   "id": "oil-mideast",
+   "name": "น้ำมันและตะวันออกกลาง",
+   "count": 56,
+   "new_24h": 4,
+   "latest": "2026-12-19T09:29:11Z",
+   "latest_title": "สหรัฐฯ คว่ำบาตรพลังงานอิหร่านเพิ่ม ฟิทช์ชี้เศรษฐกิจอ่าวเปอร์เซียเสี่ยงฟื้นตัวสะดุด"
+  },
+  {
+   "id": "bot",
+   "name": "แบงก์ชาติและดอกเบี้ยไทย",
+   "count": 15,
+   "new_24h": 3,
+   "latest": "2026-12-19T10:58:24Z",
+   "latest_title": "KBANK คาดกรอบบาทสัปดาห์หน้า 33.80-34.50 จับตาประชุม กนง.-ราคาทอง-ตัวเลขเศรษฐกิจสหรัฐ"
+  },
+  {
+   "id": "gold",
+   "name": "ราคาทองคำ",
+   "count": 46,
+   "new_24h": 3,
+   "latest": "2026-12-19T10:58:24Z",
+   "latest_title": "KBANK คาดกรอบบาทสัปดาห์หน้า 33.80-34.50 จับตาประชุม กนง.-ราคาทอง-ตัวเลขเศรษฐกิจสหรัฐ"
+  },
+  {
+   "id": "ai-chips",
+   "name": "AI และชิป",
+   "count": 68,
+   "new_24h": 3,
+   "latest": "2026-12-19T08:58:23Z",
+   "latest_title": "หุ้น 3 แบงก์ใหญ่สิงคโปร์ร่วง มูลค่าตลาดวูบ 4.4 หมื่นล้านดอลลาร์ ผวาสินเชื่อ Data Center"
+  },
+  {
    "id": "fed",
    "name": "เฟดและดอกเบี้ยสหรัฐ",
    "count": 52,
@@ -244,28 +276,12 @@
    "latest_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่าต่อเนื่อง รับคาดการณ์เฟดขึ้นดอกเบี้ย"
   },
   {
-   "id": "oil-mideast",
-   "name": "น้ำมันและตะวันออกกลาง",
-   "count": 56,
-   "new_24h": 3,
-   "latest": "2026-12-18T23:39:46Z",
-   "latest_title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดทรงตัว แต่บวกกว่า 5% รอบสัปดาห์นี้ หลังอิหร่านยกระดับโจมตีเรือบรรทุกน้ำมัน"
-  },
-  {
-   "id": "gold",
-   "name": "ราคาทองคำ",
-   "count": 45,
-   "new_24h": 2,
-   "latest": "2026-12-18T23:54:19Z",
-   "latest_title": "ภาวะตลาดทองคำนิวยอร์ก: ทองปิดร่วง 1.5% หลังดอลล์แข็ง-บอนด์ยีลด์พุ่ง นักลงทุนหวั่นเฟดขึ้นดอกเบี้ย"
-  },
-  {
-   "id": "ai-chips",
-   "name": "AI และชิป",
-   "count": 66,
-   "new_24h": 2,
-   "latest": "2026-12-18T21:47:00Z",
-   "latest_title": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards"
+   "id": "baht",
+   "name": "ทิศทางเงินบาท",
+   "count": 17,
+   "new_24h": 1,
+   "latest": "2026-12-19T10:58:24Z",
+   "latest_title": "KBANK คาดกรอบบาทสัปดาห์หน้า 33.80-34.50 จับตาประชุม กนง.-ราคาทอง-ตัวเลขเศรษฐกิจสหรัฐ"
   },
   {
    "id": "trade-war",
@@ -276,28 +292,12 @@
    "latest_title": "แคนาดาจ่อปิดดีลสหรัฐฯ ลดภาษีนำเข้า ก่อนทรัมป์ขึ้นภาษีรถยนต์ 50% ม.ค.นี้"
   },
   {
-   "id": "bot",
-   "name": "แบงก์ชาติและดอกเบี้ยไทย",
-   "count": 13,
-   "new_24h": 1,
-   "latest": "2026-12-18T18:43:31Z",
-   "latest_title": "แบงก์ชาติรัสเซียประกาศคงดอกเบี้ยที่ระดับ 14%"
-  },
-  {
    "id": "thai-market",
    "name": "ตลาดหุ้นไทย",
    "count": 38,
    "new_24h": 0,
    "latest": "2026-12-18T02:09:45Z",
    "latest_title": "ภาวะตลาดหุ้นไทย:แนวโน้มดัชนีเช้าบวกตามตปท.หลังคลายกังวล AI Capex-น้ำมันฟื้น-ต่ออายุ Uptick"
-  },
-  {
-   "id": "baht",
-   "name": "ทิศทางเงินบาท",
-   "count": 16,
-   "new_24h": 0,
-   "latest": "2026-12-17T10:51:09Z",
-   "latest_title": "ภาวะตลาดเงินบาท: ปิด 34.06 อ่อนค่าสุดรอบ 3 สัปดาห์ รับดอลลาร์แข็งค่า-เงินไหลออก"
   },
   {
    "id": "thai-economy",
@@ -317,6 +317,197 @@
   }
  ],
  "items": [
+  {
+   "id": "4228eada3062",
+   "title": "Democrats will soon take control of Congress. Here are 3 stocks that could benefit.",
+   "link": "https://www.marketwatch.com/story/democrats-will-soon-take-control-of-congress-here-are-3-stocks-that-could-benefit-f4363692?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-19T12:30:00Z",
+   "summary": "These overlooked companies may emerge as winners from Washington’s political shakeup",
+   "image": "https://images.mktw.net/im-40077870",
+   "score": 3,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "13151ea32016",
+   "title": "KBANK คาดกรอบบาทสัปดาห์หน้า 33.80-34.50 จับตาประชุม กนง.-ราคาทอง-ตัวเลขเศรษฐกิจสหรัฐ",
+   "link": "https://www.infoquest.co.th/2026/695695",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-19T10:58:24Z",
+   "summary": "ธนาคารกสิกรไทย (KBANK) มองกรอบเงินบาทสัปดาห์หน้า (21-25 ธ.ค.) ที่ 33.80-34.50 บาท/ดอลลาร์ จากปิดตลาดในวันศุกร์ (18 ธ.ค.) ที่ 34.20 บาท/ดอลลาร์ (อ่อนค่าสุดในรอบ 20 เดือน) โดยในช่วงต้นสัปดาห์เงินบาทขยับ The post KBANK คาดกรอบบาทสัปดาห์หน้า 3…",
+   "image": null,
+   "score": 15,
+   "categories": [
+    "fx",
+    "monetary",
+    "gold"
+   ],
+   "signals": [],
+   "stories": [
+    "bot",
+    "baht",
+    "gold"
+   ]
+  },
+  {
+   "id": "42c7c554c5a9",
+   "title": "สหรัฐฯ คว่ำบาตรพลังงานอิหร่านเพิ่ม ฟิทช์ชี้เศรษฐกิจอ่าวเปอร์เซียเสี่ยงฟื้นตัวสะดุด",
+   "link": "https://www.infoquest.co.th/2026/695700",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-19T09:29:11Z",
+   "summary": "สหรัฐฯ ประกาศมาตรการคว่ำบาตรครั้งใหม่ต่อธุรกิจพลังงานของอิหร่าน ท่ามกลางสถานการณ์การเดินเรือที่ยังคงหยุดชะงักและการโจมตีโครงสร้างพื้นฐานด้านพลังงานของซาอุดีอาระเบีย ซึ่งเพิ่มความเสี่ยงต่อการฟื้นตัวของ The post สหรัฐฯ คว่ำบาตรพลังงานอิหร่าน…",
+   "image": null,
+   "score": 11,
+   "categories": [
+    "oil_energy",
+    "trade_geo",
+    "economy"
+   ],
+   "signals": [],
+   "stories": [
+    "oil-mideast"
+   ]
+  },
+  {
+   "id": "0e836ab67ca1",
+   "title": "“วราวุธ” มอบนโยบายสอจ. ปรับบทบาทเน้นทำงานเชิงรุก กาง 5 ภารกิจเร่งด่วน ดันบูสต์เศรษฐกิจ",
+   "link": "https://www.infoquest.co.th/2026/695697",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-19T09:11:54Z",
+   "summary": "นายวราวุธ ศิลปอาชา รมว.อุตสาหกรรม กล่าวมอบนโยบายแก่ผู้บริหารและเจ้าหน้าที่สำนักงานอุตสาหกรรมจังหวัด (สอจ.) ทั้ง 76 จังหวัด ว่า เพื่อยกระดับเศรษฐกิจ ควบคู่กับการจัดการปัญหาโรงงานผิดกฎหมายและมลพิษอุตสาห The post “วราวุธ” มอบนโยบายสอจ. ปรับบท…",
+   "image": null,
+   "score": 4,
+   "categories": [
+    "economy"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "f89284085be1",
+   "title": "หุ้น 3 แบงก์ใหญ่สิงคโปร์ร่วง มูลค่าตลาดวูบ 4.4 หมื่นล้านดอลลาร์ ผวาสินเชื่อ Data Center",
+   "link": "https://www.infoquest.co.th/2026/695694",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-19T08:58:23Z",
+   "summary": "หุ้นธนาคารรายใหญ่ 3 แห่งของสิงคโปร์ ได้แก่ DBS, UOB และ OCBC สูญเสียมูลค่าหลักทรัพย์ตามราคาตลาดรวมกันถึง 4.4 หมื่นล้านดอลลาร์สหรัฐ นับตั้งแต่สหรัฐฯ เข้มงวดมาตรการควบคุมการส่งออกชิปเมื่อช่วงกลางเดือนพ. The post หุ้น 3 แบงก์ใหญ่สิงคโปร์ร่วง…",
+   "image": null,
+   "score": 13,
+   "categories": [
+    "tech_ai",
+    "bank_property",
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": [
+    "ai-chips"
+   ]
+  },
+  {
+   "id": "8744492e2f70",
+   "title": "ทรัมป์ถูกฟ้อง! ปมสั่งเปลี่ยนชื่อทะเลสาบออนแทรีโอเป็นทะเลสาบอเมริกา",
+   "link": "https://www.infoquest.co.th/2026/695692",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-19T08:16:00Z",
+   "summary": "เทศบาลเมืองโรเชสเตอร์และเทศมณฑลมอนโร ในรัฐนิวยอร์ก ยื่นฟ้องประธานาธิบดีโดนัลด์ ทรัมป์ ผู้นำสหรัฐฯ พร้อมกระทรวงมหาดไทยสหรัฐฯ และดัก เบอร์กัม รัฐมนตรีว่าการกระทรวงมหาดไทย ต่อศาลรัฐบาลกลางเมื่อวันศุกร์ The post ทรัมป์ถูกฟ้อง! ปมสั่งเปลี่ยนชื่…",
+   "image": null,
+   "score": 4,
+   "categories": [
+    "trade_geo"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "857624fea78b",
+   "title": "สหรัฐฯ ขึ้นบัญชีดำ 47 บริษัทจาก 12 ประเทศ สกัดลอบส่งต่อชิป AI ขั้นสูง พบ 1 บริษัทไทยติดโผ",
+   "link": "https://www.infoquest.co.th/2026/695688",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-19T07:05:32Z",
+   "summary": "กระทรวงพาณิชย์สหรัฐฯ เพิ่มรายชื่อบริษัทและหน่วยงานอีก 47 แห่งจาก 12 ประเทศเข้าสู่บัญชีดำควบคุมการส่งออกเมื่อวันศุกร์ (18 ธ.ค.) โดยมีบริษัทญี่ปุ่น 3 แห่งและบริษัทไทย 1 แห่งรวมอยู่ด้วย The post สหรัฐฯ ขึ้นบัญชีดำ 47 บริษัทจาก 12 ประเทศ สกัดล…",
+   "image": null,
+   "score": 5,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": [
+    "ai-chips"
+   ]
+  },
+  {
+   "id": "edf6605c1a5f",
+   "title": "สนค.ผนึกธปท. เดินหน้าพัฒนาดัชนีเงินเฟ้อ เตรียมปรับปีฐานใหม่ใน ก.พ.72 เพิ่มความแม่นยำสะท้อนภาวะเศรษฐกิจ",
+   "link": "https://www.infoquest.co.th/2026/695687",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-19T06:54:55Z",
+   "summary": "นายนันทพงษ์ จิระเลิศพงษ์ ผู้อำนวยการสำนักงานนโยบายและยุทธศาสตร์การค้า (สนค.) กระทรวงพาณิชย์ เปิดเผยว่า สนค. และธนาคารแห่งประเทศไทย (ธปท.) มีความร่วมมือในการพัฒนาดัชนีราคาผู้บริโภค (CPI) ซึ่งเป็นเครื่อ The post สนค.ผนึกธปท. เดินหน้าพัฒนาดัช…",
+   "image": null,
+   "score": 19,
+   "categories": [
+    "monetary",
+    "inflation",
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": [
+    "bot"
+   ]
+  },
+  {
+   "id": "84d74a6c431d",
+   "title": "สหรัฐฯ-เกาหลีใต้ตึงเครียด! ทรัมป์ขู่ถอนทหาร แลกแก้ปัญหาการค้า",
+   "link": "https://www.infoquest.co.th/2026/695685",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-19T06:15:45Z",
+   "summary": "ประธานาธิบดีโดนัลด์ ทรัมป์ ผู้นำสหรัฐฯ ขู่ถอนกำลังทหารอเมริกันราว 28,500 นายออกจากเกาหลีใต้ หากทั้งสองประเทศไม่สามารถบรรลุข้อตกลงแก้ไขปัญหาการขาดดุลการค้าของสหรัฐฯ กับเกาหลีใต้ได้ โดยทรัมป์กล่าวเตือนร The post สหรัฐฯ-เกาหลีใต้ตึงเครียด! ทร…",
+   "image": null,
+   "score": 6,
+   "categories": [
+    "trade_geo"
+   ],
+   "signals": [],
+   "stories": []
+  },
   {
    "id": "d0919dff6fbe",
    "title": "หวั่น AI พัฒนาตัวเองเกินควบคุม! Anthropic จำกัดงานวิจัย Claude รุ่นใหม่",
@@ -16461,184 +16652,6 @@
    "stories": [
     "ai-chips"
    ]
-  },
-  {
-   "id": "8bc190430e14",
-   "title": "Why year-end portfolio rebalancing is a risky bet that bonds will beat stocks in 2027",
-   "link": "https://www.marketwatch.com/story/why-year-end-portfolio-rebalancing-is-a-risky-bet-that-bonds-will-beat-stocks-in-2027-1b438892?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-20T17:49:00Z",
-   "summary": "Portfolio rebalancing involves many implicit bets that investors may not even be aware of",
-   "image": "https://images.mktw.net/im-56191142",
-   "score": 3,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "a9cae844e108",
-   "title": "รัสเซียยันพร้อมเจรจาเกี่ยวกับหลักประกันความมั่นคงสำหรับยูเครน",
-   "link": "https://www.infoquest.co.th/2026/683503",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-20T16:55:20Z",
-   "summary": "นายเซอร์เก รยาบคอฟ รัฐมนตรีช่วยว่าการกระทรวงการต่างประเทศรัสเซีย กล่าวว่า รัสเซียพร้อมเจรจาเกี่ยวกับหลักประกันความมั่นคงสำหรับยูเครน “ผมคิดว่าเราสามารถหารือกันเกี่ยวกับประเด็นหลักประกันความมั่นคงในรูป The post รัสเซียยันพร้อมเจรจาเกี่ยวกับ…",
-   "image": null,
-   "score": 4,
-   "categories": [
-    "trade_geo"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "9f3e89a0c1b9",
-   "title": "เศรษฐกิจเวลเนสไทย โตแตะ 4.65 หมื่นล้าน USD",
-   "link": "https://www.prachachat.net/business/news-2097503",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-20T16:09:53Z",
-   "summary": "ปิดฉากเวทีประชุม Global Wellness Summit ครั้งที่ 20 ที่จัดขึ้นเมื่อ 10-13 พฤศจิกายนที่ผ่านมา ณ จังหวัดภูเก็ต นับเป็นหมุดหมายสำคัญของประเทศ และเป็นโอกาสให้ไทยได้แสดงศักยภาพด้านเวลเนสบนเวทีโลก และเชื่อว่าอุตสาหกรรมเวลเนสเป็นหนึ่งในเครื่องยนต…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/16-2pok.jpg",
-   "score": 3,
-   "categories": [
-    "economy"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "901025ff5446",
-   "title": "คต.ดัน AI จัดระบบ มุ่ง Food Security สร้างมูลค่าเพิ่ม",
-   "link": "https://www.prachachat.net/economic/news-2097489",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-20T16:05:37Z",
-   "summary": "กรมการค้าต่างประเทศเตรียมปรับเกมการค้าปี 2570 วาง “AI-ความมั่นคงทางอาหาร” เป็นหนึ่งในแกนขับเคลื่อนสำคัญ หลังการค้าโลกเผชิญความผันผวนสูง ทั้งกำลังซื้อที่เปลี่ยนไป ราคาสินค้าและค่าเงินแข่งขันรุนแรง ตลอดจนปัญหาวัตถุดิบสินค้าเกษตรไม่เพียงพอ โด…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/5-1-2.jpg",
-   "score": 6,
-   "categories": [
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "2bd71893b433",
-   "title": "ดาวโจนส์พุ่ง สวนทาง Nasdaq ร่วง หุ้น Anthropic ฉุดตลาด",
-   "link": "https://www.infoquest.co.th/2026/683497",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-20T15:05:29Z",
-   "summary": "ดัชนีดาวโจนส์ดีดตัวขึ้นในวันนี้ สวนทางดัชนี S&P 500 และ Nasdaq ที่ปรับตัวลง โดยได้รับผลกระทบจากแรงขายหุ้นกลุ่มเทคโนโลยี นำโดยหุ้น Anthropic ณ เวลา 21.44 น.ตามเวลาไทย ดัชนีเฉลี่ยอุตสาหกรรมดาวโจนส์ The post ดาวโจนส์พุ่ง สวนทาง Nasdaq ร่วง หุ…",
-   "image": null,
-   "score": 6,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "e80a1e0e7c55",
-   "title": "ดอลลาร์อ่อนค่า แต่ยังเคลื่อนไหวใกล้นิวไฮ 19 เดือน",
-   "link": "https://www.infoquest.co.th/2026/683495",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-20T14:42:02Z",
-   "summary": "ดอลลาร์อ่อนค่าลงในวันนี้ แต่ยังคงเคลื่อนไหวใกล้ระดับสูงสุดในรอบ 19 เดือน และมีแนวโน้มดีดตัวขึ้นติดต่อกันเป็นสัปดาห์ที่ 4 โดยได้รับแรงหนุนจากการคาดการณ์ว่าธนาคารกลางสหรัฐ (เฟด) จะเดินหน้าปรับขึ้นอัตราด The post ดอลลาร์อ่อนค่า แต่ยังเคลื่อนไ…",
-   "image": null,
-   "score": 7,
-   "categories": [
-    "fx",
-    "monetary"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "094213f8e13c",
-   "title": "ราคาน้ำมันโลกร่วง หลังการส่งออกน้ำมันจากตะวันออกกลางยังคงอยู่ในระดับสูง",
-   "link": "https://www.infoquest.co.th/2026/683493",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-20T13:44:40Z",
-   "summary": "ราคาน้ำมันดิบในตลาดโลกร่วงลงในวันนี้ และมีแนวโน้มปรับตัวลงในสัปดาห์นี้ เนื่องจากการส่งออกน้ำมันจากตะวันออกกลางยังคงอยู่ในระดับสูง ณ เวลา 20.13 น.ตามเวลาไทย ราคาน้ำมันดิบเวสต์เท็กซัส (WTI) [WTI.X] The post ราคาน้ำมันโลกร่วง หลังการส่งออกน้ำ…",
-   "image": null,
-   "score": 15,
-   "categories": [
-    "oil_energy",
-    "economy",
-    "trade_geo"
-   ],
-   "signals": [
-    "oil_down"
-   ],
-   "stories": [
-    "oil-mideast"
-   ]
-  },
-  {
-   "id": "20c721aaeed0",
-   "title": "ดาวโจนส์ฟิวเจอร์/S&P 500/Nasdaq กอดคอร่วง หุ้น Anthropic กดดันตลาด",
-   "link": "https://www.infoquest.co.th/2026/683491",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-20T13:06:48Z",
-   "summary": "ดัชนีดาวโจนส์ฟิวเจอร์ร่วงลงในวันนี้ สอดคล้องดัชนี S&P 500 ฟิวเจอร์ และ Nasdaq ฟิวเจอร์ที่ปรับตัวลงเช่นกัน โดยได้รับแรงกดดันจากแรงขายหุ้นกลุ่มเทคโนโลยี นำโดยหุ้น Anthropic ณ เวลา 19.49 The post ดาวโจนส์ฟิวเจอร์/S&P 500/Nasdaq กอดคอร่วง หุ้น…",
-   "image": null,
-   "score": 6,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "57f0abe9942c",
-   "title": "ASP กำไร 9 เดือนพุ่ง 145% แตะ 437 ล้าน รายได้ 4 ธุรกิจโตยกแผง",
-   "link": "https://www.prachachat.net/finance/news-2100146",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-20T12:54:13Z",
-   "summary": "บมจ.เอเซีย พลัส กรุ๊ป โฮลดิ้งส์ (ASP) โชว์กำไรสุทธิ 9 เดือนแรกปี 2569 แตะ 437 ล้านบาท โต 145% รายได้รวมเพิ่ม 34% แตะ 2,176 ล้านบาท รับแรงหนุน 4 ธุรกิจหลักเติบโต โดยเฉพาะธุรกิจเงินลงทุนรายได้พุ่ง 72% ขณะที่ AUM เพิ่ม 15% แตะ 7.7 หมื่นล้านบา…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/08/ASP.jpg",
-   "score": 4,
-   "categories": [
-    "earnings"
-   ],
-   "signals": [],
-   "stories": []
   }
  ]
 }
