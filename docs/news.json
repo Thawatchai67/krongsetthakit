@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-18T21:06:33Z",
+  "generated_at": "2026-12-19T00:28:59Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -21,9 +21,72 @@
  },
  "signals": [
   {
+   "id": "rate_hike",
+   "name": "ขึ้นดอกเบี้ย",
+   "count": 3,
+   "impacts": [
+    {
+     "effect": "ได้ประโยชน์",
+     "sector": "ธนาคาร",
+     "set": [
+      "KBANK",
+      "SCB",
+      "BBL"
+     ],
+     "us": [
+      "JPM",
+      "BAC"
+     ],
+     "why": "ส่วนต่างดอกเบี้ย (NIM) มักกว้างขึ้น"
+    },
+    {
+     "effect": "ถูกกดดัน",
+     "sector": "อสังหาริมทรัพย์",
+     "set": [
+      "LH",
+      "CPN"
+     ],
+     "us": [],
+     "why": "ต้นทุนการเงินสูงขึ้น"
+    },
+    {
+     "effect": "ถูกกดดัน",
+     "sector": "หุ้นเติบโต/เทคโนโลยี",
+     "set": [
+      "DELTA"
+     ],
+     "us": [
+      "NVDA",
+      "MSFT"
+     ],
+     "why": "อัตราคิดลดสูงขึ้นกดมูลค่าหุ้นเติบโต"
+    }
+   ],
+   "evidence": [
+    {
+     "title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่าต่อเนื่อง รับคาดการณ์เฟดขึ้นดอกเบี้ย",
+     "link": "https://www.infoquest.co.th/2026/695652",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-19T00:23:04Z"
+    },
+    {
+     "title": "ภาวะตลาดทองคำนิวยอร์ก: ทองปิดร่วง 1.5% หลังดอลล์แข็ง-บอนด์ยีลด์พุ่ง นักลงทุนหวั่นเฟดขึ้นดอกเบี้ย",
+     "link": "https://www.infoquest.co.th/2026/695650",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-18T23:54:19Z"
+    },
+    {
+     "title": "ราคาทองโลกร่วงหลุด $3,700 ดอลล์แข็ง, เก็งเฟดขึ้นดอกเบี้ยกดดันตลาด",
+     "link": "https://www.infoquest.co.th/2026/695627",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-18T14:06:47Z"
+    }
+   ]
+  },
+  {
    "id": "oil_down",
    "name": "น้ำมันลง",
-   "count": 3,
+   "count": 2,
    "impacts": [
     {
      "effect": "ถูกกดดัน",
@@ -66,19 +129,13 @@
      "link": "https://www.infoquest.co.th/2026/694649",
      "source": "อินโฟเควสท์",
      "published": "2026-12-17T04:41:06Z"
-    },
-    {
-     "title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดพุ่ง $2.26 ขานรับสต็อกน้ำมันดิบร่วง-แนวโน้มอุปทานตอ.กลางชะงัก",
-     "link": "https://www.infoquest.co.th/2026/694317",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-16T23:44:31Z"
     }
    ]
   },
   {
    "id": "oil_up",
    "name": "น้ำมันขึ้น",
-   "count": 3,
+   "count": 2,
    "impacts": [
     {
      "effect": "ได้ประโยชน์",
@@ -121,69 +178,6 @@
      "link": "https://www.infoquest.co.th/2026/694649",
      "source": "อินโฟเควสท์",
      "published": "2026-12-17T04:41:06Z"
-    },
-    {
-     "title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดพุ่ง $2.26 ขานรับสต็อกน้ำมันดิบร่วง-แนวโน้มอุปทานตอ.กลางชะงัก",
-     "link": "https://www.infoquest.co.th/2026/694317",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-16T23:44:31Z"
-    }
-   ]
-  },
-  {
-   "id": "rate_hike",
-   "name": "ขึ้นดอกเบี้ย",
-   "count": 2,
-   "impacts": [
-    {
-     "effect": "ได้ประโยชน์",
-     "sector": "ธนาคาร",
-     "set": [
-      "KBANK",
-      "SCB",
-      "BBL"
-     ],
-     "us": [
-      "JPM",
-      "BAC"
-     ],
-     "why": "ส่วนต่างดอกเบี้ย (NIM) มักกว้างขึ้น"
-    },
-    {
-     "effect": "ถูกกดดัน",
-     "sector": "อสังหาริมทรัพย์",
-     "set": [
-      "LH",
-      "CPN"
-     ],
-     "us": [],
-     "why": "ต้นทุนการเงินสูงขึ้น"
-    },
-    {
-     "effect": "ถูกกดดัน",
-     "sector": "หุ้นเติบโต/เทคโนโลยี",
-     "set": [
-      "DELTA"
-     ],
-     "us": [
-      "NVDA",
-      "MSFT"
-     ],
-     "why": "อัตราคิดลดสูงขึ้นกดมูลค่าหุ้นเติบโต"
-    }
-   ],
-   "evidence": [
-    {
-     "title": "ราคาทองโลกร่วงหลุด $3,700 ดอลล์แข็ง, เก็งเฟดขึ้นดอกเบี้ยกดดันตลาด",
-     "link": "https://www.infoquest.co.th/2026/695627",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-18T14:06:47Z"
-    },
-    {
-     "title": "ภาวะตลาดหุ้นยุโรป: หุ้นยุโรปปิดลบ 0.9% กังวลเศรษฐกิจชะลอตัว-ECB จ่อขึ้นดอกเบี้ย",
-     "link": "https://www.infoquest.co.th/2026/694369",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-16T23:45:25Z"
     }
    ]
   },
@@ -248,20 +242,36 @@
  ],
  "stories": [
   {
+   "id": "fed",
+   "name": "เฟดและดอกเบี้ยสหรัฐ",
+   "count": 52,
+   "new_24h": 3,
+   "latest": "2026-12-19T00:23:04Z",
+   "latest_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่าต่อเนื่อง รับคาดการณ์เฟดขึ้นดอกเบี้ย"
+  },
+  {
    "id": "oil-mideast",
    "name": "น้ำมันและตะวันออกกลาง",
-   "count": 55,
+   "count": 56,
+   "new_24h": 3,
+   "latest": "2026-12-18T23:39:46Z",
+   "latest_title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดทรงตัว แต่บวกกว่า 5% รอบสัปดาห์นี้ หลังอิหร่านยกระดับโจมตีเรือบรรทุกน้ำมัน"
+  },
+  {
+   "id": "gold",
+   "name": "ราคาทองคำ",
+   "count": 46,
    "new_24h": 2,
-   "latest": "2026-12-18T17:06:47Z",
-   "latest_title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex ปิดบวก ราคาน้ำมันกดดันตลาด"
+   "latest": "2026-12-18T23:54:19Z",
+   "latest_title": "ภาวะตลาดทองคำนิวยอร์ก: ทองปิดร่วง 1.5% หลังดอลล์แข็ง-บอนด์ยีลด์พุ่ง นักลงทุนหวั่นเฟดขึ้นดอกเบี้ย"
   },
   {
    "id": "ai-chips",
    "name": "AI และชิป",
-   "count": 65,
+   "count": 66,
    "new_24h": 2,
-   "latest": "2026-12-18T09:27:45Z",
-   "latest_title": "Qualcomm ยืนยันแผนลดพนักงานทั่วโลก เซ่นตลาดชิปสมาร์ตโฟนซบเซา"
+   "latest": "2026-12-18T21:47:00Z",
+   "latest_title": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards"
   },
   {
    "id": "bot",
@@ -270,22 +280,6 @@
    "new_24h": 1,
    "latest": "2026-12-18T18:43:31Z",
    "latest_title": "แบงก์ชาติรัสเซียประกาศคงดอกเบี้ยที่ระดับ 14%"
-  },
-  {
-   "id": "fed",
-   "name": "เฟดและดอกเบี้ยสหรัฐ",
-   "count": 50,
-   "new_24h": 1,
-   "latest": "2026-12-18T14:06:47Z",
-   "latest_title": "ราคาทองโลกร่วงหลุด $3,700 ดอลล์แข็ง, เก็งเฟดขึ้นดอกเบี้ยกดดันตลาด"
-  },
-  {
-   "id": "gold",
-   "name": "ราคาทองคำ",
-   "count": 46,
-   "new_24h": 1,
-   "latest": "2026-12-18T14:06:47Z",
-   "latest_title": "ราคาทองโลกร่วงหลุด $3,700 ดอลล์แข็ง, เก็งเฟดขึ้นดอกเบี้ยกดดันตลาด"
   },
   {
    "id": "thai-market",
@@ -298,7 +292,7 @@
   {
    "id": "trade-war",
    "name": "สงครามการค้า สหรัฐ-จีน",
-   "count": 20,
+   "count": 19,
    "new_24h": 0,
    "latest": "2026-12-17T20:34:00Z",
    "latest_title": "The AI boom is driving up the cost of critical U.S. imports at the fastest pace on record"
@@ -306,7 +300,7 @@
   {
    "id": "baht",
    "name": "ทิศทางเงินบาท",
-   "count": 17,
+   "count": 16,
    "new_24h": 0,
    "latest": "2026-12-17T10:51:09Z",
    "latest_title": "ภาวะตลาดเงินบาท: ปิด 34.06 อ่อนค่าสุดรอบ 3 สัปดาห์ รับดอลลาร์แข็งค่า-เงินไหลออก"
@@ -329,6 +323,174 @@
   }
  ],
  "items": [
+  {
+   "id": "47db815c8700",
+   "title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่าต่อเนื่อง รับคาดการณ์เฟดขึ้นดอกเบี้ย",
+   "link": "https://www.infoquest.co.th/2026/695652",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-19T00:23:04Z",
+   "summary": "ดอลลาร์สหรัฐแข็งค่าขึ้นเมื่อเทียบกับสกุลเงินหลัก ๆ ในการซื้อขายที่ตลาดปริวรรตเงินตรานิวยอร์กในวันศุกร์ (18 ธ.ค.) และทำสถิติปรับตัวขึ้นรายสัปดาห์ติดต่อกันยาวนานที่สุดในรอบกว่า 2 ปี โดยได้รับแรงหนุนจากก The post ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์…",
+   "image": null,
+   "score": 9,
+   "categories": [
+    "monetary",
+    "fx"
+   ],
+   "signals": [
+    "rate_hike"
+   ],
+   "stories": [
+    "fed"
+   ]
+  },
+  {
+   "id": "7b9730cfcfb0",
+   "title": "ภาวะตลาดทองคำนิวยอร์ก: ทองปิดร่วง 1.5% หลังดอลล์แข็ง-บอนด์ยีลด์พุ่ง นักลงทุนหวั่นเฟดขึ้นดอกเบี้ย",
+   "link": "https://www.infoquest.co.th/2026/695650",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-18T23:54:19Z",
+   "summary": "สัญญาทองคำตลาดนิวยอร์กปิดปรับตัวลงมากกว่า 1% ในวันศุกร์ (18 ธ.ค.) และลดลงเป็นสัปดาห์ที่ 2 ติดต่อกัน โดยได้รับแรงกดดันจากเงินดอลลาร์สหรัฐและอัตราผลตอบแทนพันธบัตรรัฐบาลสหรัฐฯ ที่ปรับตัวสูงขึ้น The post ภาวะตลาดทองคำนิวยอร์ก: ทองปิดร่วง 1.5%…",
+   "image": null,
+   "score": 11,
+   "categories": [
+    "monetary",
+    "gold"
+   ],
+   "signals": [
+    "rate_hike"
+   ],
+   "stories": [
+    "fed",
+    "gold"
+   ]
+  },
+  {
+   "id": "67260aad655f",
+   "title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดทรงตัว แต่บวกกว่า 5% รอบสัปดาห์นี้ หลังอิหร่านยกระดับโจมตีเรือบรรทุกน้ำมัน",
+   "link": "https://www.infoquest.co.th/2026/695648",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-18T23:39:46Z",
+   "summary": "สัญญาน้ำมันดิบเวสต์เท็กซัส (WTI) ตลาดนิวยอร์กปิดทรงตัวในวันศุกร์ (18 ธ.ค.) และปรับตัวขึ้นในรอบสัปดาห์นี้ หลังอิหร่านยกระดับการโจมตีเรือบรรทุกน้ำมันในตะวันออกกลาง ตลอดทั้งสัปดาห์ ราคาน้ำมันดิบเบรนท์ปรั The post ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิ…",
+   "image": null,
+   "score": 7,
+   "categories": [
+    "oil_energy"
+   ],
+   "signals": [],
+   "stories": [
+    "oil-mideast"
+   ]
+  },
+  {
+   "id": "b5613691af47",
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-18T23:32:00Z",
+   "summary": "“I’m referring to banks and other institutions being cyber attacked, not me being scammed personally.”",
+   "image": "https://images.mktw.net/im-45418197",
+   "score": 3,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "cce448196029",
+   "title": "ภาวะตลาดหุ้นนิวยอร์ก: ดาวโจนส์ปิดบวก 1.23% จากแรงซื้อคืนหุ้นราคาถูก",
+   "link": "https://www.infoquest.co.th/2026/695646",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-18T23:12:43Z",
+   "summary": "ดัชนีดาวโจนส์ตลาดหุ้นนิวยอร์กปิดปรับตัวขึ้นต่อเนื่องเป็นวันที่ 3 ในวันศุกร์ (18 ธ.ค.) โดยได้แรงหนุนส่วนหนึ่งจากการปรับตัวขึ้นของหุ้นกลุ่มสินค้าฟุ่มเฟือยและสินค้าตามวัฏจักรเศรษฐกิจ อย่างไรก็ตาม The post ภาวะตลาดหุ้นนิวยอร์ก: ดาวโจนส์ปิดบวก…",
+   "image": null,
+   "score": 7,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "50acc10840bf",
+   "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
+   "link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-18T22:01:00Z",
+   "summary": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.",
+   "image": "https://images.mktw.net/im-771629",
+   "score": 7,
+   "categories": [
+    "tech_ai",
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "95d6ed5f79ad",
+   "title": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
+   "link": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-18T21:47:00Z",
+   "summary": "Nvidia’s stock performance ranks second-to-last in a major chip index for the year.",
+   "image": "https://images.mktw.net/im-54768770",
+   "score": 6,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": [
+    "ai-chips"
+   ]
+  },
+  {
+   "id": "273d7f54ed19",
+   "title": "Marijuana stocks slide after judge recommends against rescheduling for recreational weed",
+   "link": "https://www.marketwatch.com/story/marijuana-stocks-plunge-after-judge-recommends-against-rescheduling-for-recreational-weed-4737e6f1?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-18T21:37:00Z",
+   "summary": "One cannabis ETF finished down by 25% on Friday following the DEA judge’s recommendation.",
+   "image": "https://images.mktw.net/im-45894442",
+   "score": 3,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
   {
    "id": "b2c71e1346b8",
    "title": "Perella Weinberg’s stock plunge exposes Wall Street’s increasing run-on-the-rainmaker risk",
@@ -530,25 +692,6 @@
     "fed",
     "gold"
    ]
-  },
-  {
-   "id": "b5613691af47",
-   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-12-18T14:04:00Z",
-   "summary": "“I’m referring to banks and other institutions being cyber attacked, not me being scammed personally.”",
-   "image": "https://images.mktw.net/im-45418197",
-   "score": 3,
-   "categories": [
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": []
   },
   {
    "id": "c74017536a03",
@@ -16500,149 +16643,6 @@
    ],
    "stories": [
     "thai-market"
-   ]
-  },
-  {
-   "id": "bc79d698df61",
-   "title": "นายกฯ ใช้เวทีอาเซียน-เอเปค เปิดตลาดการค้าใหม่-เพิ่มลงทุน ย้ำดีล ART รักษาตลาดส่งออก",
-   "link": "https://www.infoquest.co.th/2026/683448",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-20T10:49:39Z",
-   "summary": "นายอนุทิน ชาญวีรกูล นายกรัฐมนตรีและรมว.มหาดไทย เปิดเผยภายหลังเสร็จสิ้นภารกิจการประชุมสุดยอดอาเซียนที่กรุงมะนิลา ประเทศฟิลิปปินส์ และการประชุมผู้นำเขตเศรษฐกิจเอเปคที่นครเซินเจิ้น ประเทศจีน ว่า The post นายกฯ ใช้เวทีอาเซียน-เอเปค เปิดตลาดการ…",
-   "image": null,
-   "score": 7,
-   "categories": [
-    "economy",
-    "trade_geo"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "20015654d206",
-   "title": "ราคาทองวันนี้ (20 พ.ย. 69) ร่วงลง 2,300 บาท ทองรูปพรรณบาทละ 58,400 บาท",
-   "link": "https://www.prachachat.net/finance/news-2099510",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-20T10:42:25Z",
-   "summary": "อัพเดตล่าสุด 20 พ.ย. 2569 เวลา 17.29 น. ราคาทองคำวันนี้ (20 พ.ย. 2569) ร่วงลง 2,300 บาท เมื่อเทียบกับราคาปิดวานนี้ ทองรูปพรรณขายออกที่บาทละ 58,400 บาท อ้างอิงข้อมูลล่าสุดจากสมาคมค้าทองคำ ที่เผยแพร่ผ่านทางเว็บไซต์ เมื่อเวลา 17.29 น. ที่ผ่าน…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/08/gold-1.jpg",
-   "score": 5,
-   "categories": [
-    "gold"
-   ],
-   "signals": [],
-   "stories": [
-    "gold"
-   ]
-  },
-  {
-   "id": "96fe893a3a43",
-   "title": "กฟผ. ผนึก Google ลงนาม MOU ยุทธศาสตร์ด้านพลังงาน-โครงสร้างพื้นฐาน หนุนไทยสู่ฮับดิจิทัลและพลังงานสะอาด",
-   "link": "https://www.infoquest.co.th/2026/683445",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-20T10:42:14Z",
-   "summary": "นายเอกนัฏ พร้อมพันธุ์ รมว.พลังงาน เป็นประธานและสักขีพยานในพิธีลงนามบันทึกความเข้าใจ (MOU) ความร่วมมือเชิงยุทธศาสตร์ด้านพลังงานและโครงสร้างพื้นฐาน ระหว่างการไฟฟ้าฝ่ายผลิตแห่งประเทศไทย (กฟผ.) และ The post กฟผ. ผนึก Google ลงนาม MOU ยุทธศาสตร…",
-   "image": null,
-   "score": 4,
-   "categories": [
-    "oil_energy"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "b61c53826daa",
-   "title": "ภาวะตลาดเงินบาท: ปิด 33.91/92 แกว่งกรอบแคบ ตลาดไร้ปัจจัยใหม่ คาดกรอบต้นสัปดาห์หน้า 33.80-34.10",
-   "link": "https://www.infoquest.co.th/2026/683379",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-20T10:37:14Z",
-   "summary": "เงินบาท [USDTHB.X] ปิดตลาดเย็นนี้ อยู่ที่ระดับ 33.91/92 บาท/ดอลลาร์ จากช่วงเช้าที่เปิดตลาดที่ระดับ 33.94 บาท/ดอลลาร์ นักบริหารเงินจากธนาคารกรุงเทพ ระบุว่า ระหว่างวันเงินบาทยังไร้ปัจจัยใหม่ The post ภาวะตลาดเงินบาท: ปิด 33.91/92 แกว่งกรอบแค…",
-   "image": null,
-   "score": 5,
-   "categories": [
-    "fx"
-   ],
-   "signals": [],
-   "stories": [
-    "baht"
-   ]
-  },
-  {
-   "id": "b241703ce551",
-   "title": "เฟรเซอร์ส พร็อพเพอร์ตี้ ชู “Make Way for Life” ใน SX2026 เมื่อความยั่งยืนกลายเป็นเกราะป้องกันธุรกิจอสังหาฯ",
-   "link": "https://www.prachachat.net/sd/news-2100003",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-20T10:25:00Z",
-   "summary": "เศรษฐกิจผันผวน ประเด็นด้านภูมิรัฐศาสตร์ และผลกระทบจากสภาพภูมิอากาศที่รุนแรงขึ้นทุกปี กำลังท้าทายผู้พัฒนาอสังหาริมทรัพย์ให้ต้องทบทวนว่าจะสร้างพื้นที่อย่างไรให้ทั้งทนทานต่อความเปลี่ยนแปลงและรักษาคุณภาพชีวิตของผู้คนไว้ได้ในระยะยาว คำตอบที่ เฟ…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/1.Mr-Lim-Hua-Tiong-1.jpg",
-   "score": 5,
-   "categories": [
-    "bank_property"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "9be288057064",
-   "title": "ย้ำต้องรักษา ‘สหรัฐฯ’ ตลาดส่งออกอันดับ 1 ยันได้เปรียบดุลการค้า",
-   "link": "https://www.prachachat.net/politics/news-2099951",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-20T10:12:28Z",
-   "summary": "นายกฯ ชูไทยขยับบทบาทกำหนดวาระภูมิภาค เปิดประตูการค้า–ลงทุนจากอาเซียนถึงเอเปค ย้ำ Joint Statement สหรัฐฯ ยังไม่ใช่ ART ฉบับสมบูรณ์ ชี้ต้องรักษาตลาดส่งออกอันดับ 1 ไทยไว้ ยันไทยได้เปรียบดุลการค้า นายอนุทิน ชาญวีรกูล นายกรัฐมนตรี และ รมว.มหาดไ…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/20261117195429_9820.jpg",
-   "score": 8,
-   "categories": [
-    "economy",
-    "trade_geo"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "a531f0b33b66",
-   "title": "Here’s what happened next after previous times the S&P 500 losing streak reached six sessions",
-   "link": "https://www.marketwatch.com/story/heres-what-happened-next-after-previous-times-the-s-p-500-losing-streak-reached-six-sessions-13ff7704?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-20T10:08:00Z",
-   "summary": "For markets, it’s been a week from hell — or, more accurately, the worst stretch for the S&P 500 since the “Liberation Day” tariffs of 2025 — but the history of six-session losing streaks actually points to some better news ahead.",
-   "image": "https://images.mktw.net/im-43594431",
-   "score": 7,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [
-    "tariff"
-   ],
-   "stories": [
-    "trade-war"
    ]
   }
  ]

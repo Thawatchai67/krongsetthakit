@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T21:07:07Z",
+ "generated_at": "2026-12-19T00:29:27Z",
  "since": "2020-10-02",
  "by_year": {
   "2020": {
@@ -40,8 +40,8 @@
  },
  "backfill": 26642,
  "overall": {
-  "total": 27395,
-  "news": 3306,
+  "total": 27405,
+  "news": 3307,
   "d1": {
    "evaluated": 21503,
    "hit_rate": 50.5,
@@ -254,8 +254,8 @@
    "name": "ภาษีนำเข้า/สงครามการค้า"
   },
   {
-   "total": 4950,
-   "news": 495,
+   "total": 4960,
+   "news": 496,
    "d1": {
     "evaluated": 4791,
     "hit_rate": 48.3,

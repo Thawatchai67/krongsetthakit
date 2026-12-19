@@ -292343,6 +292343,17 @@
   "x1": 0.01,
   "base_date": "2026-12-17"
  },
+ "rate_hike|BAC|2026-12-19": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "BAC",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-19",
+  "news_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่าต่อเนื่อง รับคาดการณ์เฟดขึ้นดอกเบี้ย",
+  "news_link": "https://www.infoquest.co.th/2026/695652",
+  "base_date": "2026-12-18"
+ },
  "rate_hike|BBL|2020-10-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -301169,6 +301180,17 @@
   "r1": 0.0,
   "x1": -0.51,
   "base_date": "2026-12-17"
+ },
+ "rate_hike|BBL|2026-12-19": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "BBL",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-19",
+  "news_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่าต่อเนื่อง รับคาดการณ์เฟดขึ้นดอกเบี้ย",
+  "news_link": "https://www.infoquest.co.th/2026/695652",
+  "base_date": "2026-12-18"
  },
  "rate_hike|CPN|2020-10-05": {
   "signal": "rate_hike",
@@ -309997,6 +310019,17 @@
   "x1": -0.51,
   "base_date": "2026-12-17"
  },
+ "rate_hike|CPN|2026-12-19": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "CPN",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-19",
+  "news_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่าต่อเนื่อง รับคาดการณ์เฟดขึ้นดอกเบี้ย",
+  "news_link": "https://www.infoquest.co.th/2026/695652",
+  "base_date": "2026-12-18"
+ },
  "rate_hike|DELTA|2020-10-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -318823,6 +318856,17 @@
   "r1": -1.98,
   "x1": -2.49,
   "base_date": "2026-12-17"
+ },
+ "rate_hike|DELTA|2026-12-19": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "DELTA",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-19",
+  "news_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่าต่อเนื่อง รับคาดการณ์เฟดขึ้นดอกเบี้ย",
+  "news_link": "https://www.infoquest.co.th/2026/695652",
+  "base_date": "2026-12-18"
  },
  "rate_hike|JPM|2020-10-05": {
   "signal": "rate_hike",
@@ -327661,6 +327705,17 @@
   "x1": 0.12,
   "base_date": "2026-12-17"
  },
+ "rate_hike|JPM|2026-12-19": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "JPM",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-19",
+  "news_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่าต่อเนื่อง รับคาดการณ์เฟดขึ้นดอกเบี้ย",
+  "news_link": "https://www.infoquest.co.th/2026/695652",
+  "base_date": "2026-12-18"
+ },
  "rate_hike|KBANK|2020-10-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -336488,6 +336543,17 @@
   "x1": -0.51,
   "base_date": "2026-12-17"
  },
+ "rate_hike|KBANK|2026-12-19": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "KBANK",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-19",
+  "news_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่าต่อเนื่อง รับคาดการณ์เฟดขึ้นดอกเบี้ย",
+  "news_link": "https://www.infoquest.co.th/2026/695652",
+  "base_date": "2026-12-18"
+ },
  "rate_hike|LH|2020-10-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -345314,6 +345380,17 @@
   "r1": 0.0,
   "x1": -0.51,
   "base_date": "2026-12-17"
+ },
+ "rate_hike|LH|2026-12-19": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "LH",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-19",
+  "news_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่าต่อเนื่อง รับคาดการณ์เฟดขึ้นดอกเบี้ย",
+  "news_link": "https://www.infoquest.co.th/2026/695652",
+  "base_date": "2026-12-18"
  },
  "rate_hike|MSFT|2020-10-05": {
   "signal": "rate_hike",
@@ -354152,6 +354229,17 @@
   "x1": 1.31,
   "base_date": "2026-12-17"
  },
+ "rate_hike|MSFT|2026-12-19": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "MSFT",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-19",
+  "news_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่าต่อเนื่อง รับคาดการณ์เฟดขึ้นดอกเบี้ย",
+  "news_link": "https://www.infoquest.co.th/2026/695652",
+  "base_date": "2026-12-18"
+ },
  "rate_hike|NVDA|2020-10-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -362989,6 +363077,17 @@
   "x1": -1.25,
   "base_date": "2026-12-17"
  },
+ "rate_hike|NVDA|2026-12-19": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "NVDA",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-19",
+  "news_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่าต่อเนื่อง รับคาดการณ์เฟดขึ้นดอกเบี้ย",
+  "news_link": "https://www.infoquest.co.th/2026/695652",
+  "base_date": "2026-12-18"
+ },
  "rate_hike|SCB|2020-10-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -370702,6 +370801,17 @@
   "r1": 0.33,
   "x1": -0.18,
   "base_date": "2026-12-17"
+ },
+ "rate_hike|SCB|2026-12-19": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "SCB",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-19",
+  "news_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่าต่อเนื่อง รับคาดการณ์เฟดขึ้นดอกเบี้ย",
+  "news_link": "https://www.infoquest.co.th/2026/695652",
+  "base_date": "2026-12-18"
  },
  "tariff|AAPL|2020-12-31": {
   "signal": "tariff",
