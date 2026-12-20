@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-20T13:13:38Z",
+  "generated_at": "2026-12-20T18:17:20Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -23,7 +23,7 @@
   {
    "id": "rate_hike",
    "name": "ขึ้นดอกเบี้ย",
-   "count": 3,
+   "count": 2,
    "impacts": [
     {
      "effect": "ได้ประโยชน์",
@@ -74,12 +74,6 @@
      "link": "https://www.infoquest.co.th/2026/695650",
      "source": "อินโฟเควสท์",
      "published": "2026-12-18T23:54:19Z"
-    },
-    {
-     "title": "ราคาทองโลกร่วงหลุด $3,700 ดอลล์แข็ง, เก็งเฟดขึ้นดอกเบี้ยกดดันตลาด",
-     "link": "https://www.infoquest.co.th/2026/695627",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-18T14:06:47Z"
     }
    ]
   },
@@ -111,49 +105,6 @@
      "link": "https://www.infoquest.co.th/2026/695668",
      "source": "อินโฟเควสท์",
      "published": "2026-12-19T02:52:34Z"
-    }
-   ]
-  },
-  {
-   "id": "oil_down",
-   "name": "น้ำมันลง",
-   "count": 1,
-   "impacts": [
-    {
-     "effect": "ถูกกดดัน",
-     "sector": "พลังงาน/ปิโตรเลียม",
-     "set": [
-      "PTT",
-      "PTTEP",
-      "TOP",
-      "BCP"
-     ],
-     "us": [
-      "XOM",
-      "CVX",
-      "COP"
-     ],
-     "why": "ราคาน้ำมันต่ำลงกดรายได้ผู้ผลิต"
-    },
-    {
-     "effect": "ได้ประโยชน์",
-     "sector": "สายการบิน/ขนส่ง",
-     "set": [
-      "AAV"
-     ],
-     "us": [
-      "DAL",
-      "UAL"
-     ],
-     "why": "ต้นทุนน้ำมันเครื่องบินลดลง"
-    }
-   ],
-   "evidence": [
-    {
-     "title": "ราคาน้ำมันโลกร่วง แต่มีแนวโน้มพุ่งกว่า 5% สัปดาห์นี้ กังวลอิหร่านโจมตีเรือบรรทุกน้ำมัน",
-     "link": "https://www.infoquest.co.th/2026/695623",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-18T13:23:09Z"
     }
    ]
   }
@@ -194,7 +145,7 @@
   {
    "id": "ai-chips",
    "name": "AI และชิป",
-   "count": 65,
+   "count": 64,
    "new_24h": 0,
    "latest": "2026-12-19T08:58:23Z",
    "latest_title": "หุ้น 3 แบงก์ใหญ่สิงคโปร์ร่วง มูลค่าตลาดวูบ 4.4 หมื่นล้านดอลลาร์ ผวาสินเชื่อ Data Center"
@@ -241,6 +192,61 @@
   }
  ],
  "items": [
+  {
+   "id": "b5613691af47",
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-20T17:05:00Z",
+   "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+   "image": "https://images.mktw.net/im-88436405",
+   "score": 4,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "c6550a3729ec",
+   "title": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
+   "link": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-20T15:01:00Z",
+   "summary": "Within the S&P 500, only Nvidia is set to deliver more operating profit than Micron next year.",
+   "image": "https://images.mktw.net/im-37186273",
+   "score": 3,
+   "categories": [],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "1fcec399f2bf",
+   "title": "Can stocks pull off the sort of Christmas miracle we haven’t seen in 18 years?",
+   "link": "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-20T14:59:00Z",
+   "summary": "All investors want for Christmas is to break even in December.",
+   "image": "https://images.mktw.net/im-07525768",
+   "score": 3,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
   {
    "id": "03e2d0a14979",
    "title": "Stocks just surged out of correction territory — why that’s actually bad news for the bulls",
@@ -295,25 +301,6 @@
    "categories": [
     "oil_energy",
     "trade_geo"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "b5613691af47",
-   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-12-19T21:30:00Z",
-   "summary": "“I’m referring to banks and other institutions being cyber attacked.”",
-   "image": "https://images.mktw.net/im-45418197",
-   "score": 3,
-   "categories": [
-    "tech_ai"
    ],
    "signals": [],
    "stories": []
@@ -16525,46 +16512,6 @@
    ],
    "signals": [],
    "stories": []
-  },
-  {
-   "id": "eadd2e9099a2",
-   "title": "These stocks were crushed the most this week as the tech wreck accelerated",
-   "link": "https://www.marketwatch.com/story/these-stocks-were-crushed-the-most-this-week-as-the-tech-wreck-accelerated-8d6f7323?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-20T22:44:00Z",
-   "summary": "94% of stocks in the S&P 500 declined for the week, 11 of them by at least 20%. But for now, analysts still think you can make a lot of money if you buy them.",
-   "image": "https://images.mktw.net/im-51562776",
-   "score": 5,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "b9618c609f31",
-   "title": "Nvidia’s stock clinches a stretch of weekly losses not seen since 2008",
-   "link": "https://www.marketwatch.com/story/nvidias-stock-heads-for-a-stretch-of-weekly-losses-unseen-since-2008-91aba9a6?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-20T21:58:00Z",
-   "summary": "One fund manager says the continued uncertainty makes Nvidia vulnerable to more selling, even as the stock has erased $1.16 trillion in market value in the past seven trading sessions.",
-   "image": "https://images.mktw.net/im-34722118",
-   "score": 4,
-   "categories": [
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": [
-    "ai-chips"
-   ]
   }
  ]
 }
