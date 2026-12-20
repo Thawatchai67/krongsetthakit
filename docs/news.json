@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-20T06:12:31Z",
+  "generated_at": "2026-12-20T13:13:38Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -163,23 +163,15 @@
    "id": "bot",
    "name": "แบงก์ชาติและดอกเบี้ยไทย",
    "count": 15,
-   "new_24h": 2,
+   "new_24h": 0,
    "latest": "2026-12-19T10:58:24Z",
    "latest_title": "KBANK คาดกรอบบาทสัปดาห์หน้า 33.80-34.50 จับตาประชุม กนง.-ราคาทอง-ตัวเลขเศรษฐกิจสหรัฐ"
-  },
-  {
-   "id": "ai-chips",
-   "name": "AI และชิป",
-   "count": 65,
-   "new_24h": 2,
-   "latest": "2026-12-19T08:58:23Z",
-   "latest_title": "หุ้น 3 แบงก์ใหญ่สิงคโปร์ร่วง มูลค่าตลาดวูบ 4.4 หมื่นล้านดอลลาร์ ผวาสินเชื่อ Data Center"
   },
   {
    "id": "baht",
    "name": "ทิศทางเงินบาท",
    "count": 17,
-   "new_24h": 1,
+   "new_24h": 0,
    "latest": "2026-12-19T10:58:24Z",
    "latest_title": "KBANK คาดกรอบบาทสัปดาห์หน้า 33.80-34.50 จับตาประชุม กนง.-ราคาทอง-ตัวเลขเศรษฐกิจสหรัฐ"
   },
@@ -187,7 +179,7 @@
    "id": "gold",
    "name": "ราคาทองคำ",
    "count": 46,
-   "new_24h": 1,
+   "new_24h": 0,
    "latest": "2026-12-19T10:58:24Z",
    "latest_title": "KBANK คาดกรอบบาทสัปดาห์หน้า 33.80-34.50 จับตาประชุม กนง.-ราคาทอง-ตัวเลขเศรษฐกิจสหรัฐ"
   },
@@ -195,9 +187,17 @@
    "id": "oil-mideast",
    "name": "น้ำมันและตะวันออกกลาง",
    "count": 56,
-   "new_24h": 1,
+   "new_24h": 0,
    "latest": "2026-12-19T09:29:11Z",
    "latest_title": "สหรัฐฯ คว่ำบาตรพลังงานอิหร่านเพิ่ม ฟิทช์ชี้เศรษฐกิจอ่าวเปอร์เซียเสี่ยงฟื้นตัวสะดุด"
+  },
+  {
+   "id": "ai-chips",
+   "name": "AI และชิป",
+   "count": 65,
+   "new_24h": 0,
+   "latest": "2026-12-19T08:58:23Z",
+   "latest_title": "หุ้น 3 แบงก์ใหญ่สิงคโปร์ร่วง มูลค่าตลาดวูบ 4.4 หมื่นล้านดอลลาร์ ผวาสินเชื่อ Data Center"
   },
   {
    "id": "trade-war",
@@ -210,7 +210,7 @@
   {
    "id": "fed",
    "name": "เฟดและดอกเบี้ยสหรัฐ",
-   "count": 52,
+   "count": 51,
    "new_24h": 0,
    "latest": "2026-12-19T00:23:04Z",
    "latest_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่าต่อเนื่อง รับคาดการณ์เฟดขึ้นดอกเบี้ย"
@@ -241,6 +241,64 @@
   }
  ],
  "items": [
+  {
+   "id": "03e2d0a14979",
+   "title": "Stocks just surged out of correction territory — why that’s actually bad news for the bulls",
+   "link": "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-20T13:00:00Z",
+   "summary": "Contrarian analysts continue to believe the market’s trend is down",
+   "image": "https://images.mktw.net/im-76242235",
+   "score": 3,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "13cb8adb6701",
+   "title": "ฝีมือคนไทยสู้ฝุ่น PM2.5 นำกล้อง AI สแกนไฟป่าระยะไกล ตั้งเป้าอากาศสะอาดก่อนวิกฤต ก.พ. 70",
+   "link": "https://www.infoquest.co.th/2026/695777",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-20T10:20:23Z",
+   "summary": "ร.อ.หญิง ภัทร์ดารัสมิ์ ทองสลวยกร รองโฆษกประจำสำนักนายกรัฐมนตรี เปิดเผยว่า รัฐบาลเตรียมความพร้อมรับมือสถานการณ์ไฟป่าและฝุ่นละออง PM2.5 ในพื้นที่ภาคเหนือตอนบน ก่อนเข้าสู่ช่วงวิกฤตในเดือนกุมภาพันธ์ 2570 The post ฝีมือคนไทยสู้ฝุ่น PM2.5 นำกล้อ…",
+   "image": null,
+   "score": 3,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "3cdb1ac4eaac",
+   "title": "ยูเครนโจมตีโรงกลั่นน้ำมันทางใต้ของรัสเซีย",
+   "link": "https://www.infoquest.co.th/2026/695710",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-20T07:40:03Z",
+   "summary": "เสนาธิการทหารแห่งกองทัพยูเครนเปิดเผยว่า กองกำลังยูเครนได้โจมตีโรงกลั่นน้ำมันอิลสกีในแคว้นครัสโนดาร์ทางตอนใต้ของรัสเซีย ตั้งแต่ช่วงค่ำวันศุกร์ต่อเนื่องไปจนถึงเช้ามืดวันเสาร์ แถลงการณ์ที่เสนาธิการทหารยู The post ยูเครนโจมตีโรงกลั่นน้ำมันทางใ…",
+   "image": null,
+   "score": 8,
+   "categories": [
+    "oil_energy",
+    "trade_geo"
+   ],
+   "signals": [],
+   "stories": []
+  },
   {
    "id": "b5613691af47",
    "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
@@ -16507,70 +16565,6 @@
    "stories": [
     "ai-chips"
    ]
-  },
-  {
-   "id": "137217fbade8",
-   "title": "Federal Reserve announces College Fed Challenge winners",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
-   "source": "Federal Reserve",
-   "feed": "fed",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": true,
-   "published": "2026-11-20T21:15:00Z",
-   "summary": "Federal Reserve announces College Fed Challenge winners",
-   "image": null,
-   "score": 5,
-   "categories": [
-    "monetary"
-   ],
-   "signals": [],
-   "stories": [
-    "fed"
-   ]
-  },
-  {
-   "id": "7bbdc82bf9fc",
-   "title": "The Fed is too busy fighting inflation to rescue the stock market",
-   "link": "https://www.marketwatch.com/story/the-fed-is-too-busy-fighting-inflation-to-rescue-the-stock-market-11dda598?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-20T19:53:00Z",
-   "summary": "Federal Reserve officials will continue to raise interest rates, despite the recent selloff in the stock market, as equity-market gains over the past four years dwarf the recent declines, economists said Friday.",
-   "image": "https://images.mktw.net/im-84179279",
-   "score": 13,
-   "categories": [
-    "monetary",
-    "stock_market",
-    "inflation"
-   ],
-   "signals": [
-    "rate_hike"
-   ],
-   "stories": []
-  },
-  {
-   "id": "8bf1339f28ae",
-   "title": "Stocks could face a ‘doom loop’ if Wall Street underestimates the risk of an economic downturn, strategist warns",
-   "link": "https://www.marketwatch.com/story/bank-of-america-strategist-warns-doom-loop-could-hit-stocks-with-wall-street-underpricing-hard-landing-risks-c3181e57?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-20T19:43:00Z",
-   "summary": "The S&P 500 is nearing a level worth buying if the U.S. avoids a recession, but one strategist warns Wall Street is underpricing the hard-landing risk as he said investors should wait before buying risky assets.",
-   "image": "https://images.mktw.net/im-43012277",
-   "score": 10,
-   "categories": [
-    "stock_market",
-    "economy"
-   ],
-   "signals": [],
-   "stories": []
   }
  ]
 }
