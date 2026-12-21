@@ -42,7 +42,9 @@
   "news_link": "https://www.infoquest.co.th/2026/692780",
   "base_date": "2026-12-11",
   "r1": 7.02,
-  "x1": 6.4
+  "x1": 6.4,
+  "r5": 0.0,
+  "x5": -0.41
  },
  "baht_strong|CPF|2026-11-14": {
   "signal": "baht_strong",
@@ -87,7 +89,9 @@
   "news_link": "https://www.infoquest.co.th/2026/692780",
   "base_date": "2026-12-11",
   "r1": 0.77,
-  "x1": 0.15
+  "x1": 0.15,
+  "r5": -1.79,
+  "x5": -2.2
  },
  "baht_strong|DELTA|2026-11-14": {
   "signal": "baht_strong",
@@ -132,7 +136,9 @@
   "news_link": "https://www.infoquest.co.th/2026/692780",
   "base_date": "2026-12-11",
   "r1": 2.07,
-  "x1": 1.46
+  "x1": 1.46,
+  "r5": 6.21,
+  "x5": 5.8
  },
  "baht_strong|TU|2026-11-14": {
   "signal": "baht_strong",
@@ -177,7 +183,9 @@
   "news_link": "https://www.infoquest.co.th/2026/692780",
   "base_date": "2026-12-11",
   "r1": 0.7,
-  "x1": 0.09
+  "x1": 0.09,
+  "r5": -3.15,
+  "x5": -3.56
  },
  "baht_weak|AAV|2026-11-19": {
   "signal": "baht_weak",
@@ -192,7 +200,9 @@
   "r1": 0.0,
   "x1": -0.1,
   "r5": -2.78,
-  "x5": -0.98
+  "x5": -0.98,
+  "r20": -20.83,
+  "x20": -18.84
  },
  "baht_weak|AAV|2026-11-23": {
   "signal": "baht_weak",
@@ -252,7 +262,9 @@
   "r1": -0.51,
   "x1": -0.61,
   "r5": -1.78,
-  "x5": 0.02
+  "x5": 0.02,
+  "r20": -2.29,
+  "x20": -0.29
  },
  "baht_weak|CPF|2026-11-23": {
   "signal": "baht_weak",
@@ -312,7 +324,9 @@
   "r1": 0.84,
   "x1": 0.74,
   "r5": -2.79,
-  "x5": -1.0
+  "x5": -1.0,
+  "r20": 0.28,
+  "x20": 2.28
  },
  "baht_weak|DELTA|2026-11-23": {
   "signal": "baht_weak",
@@ -372,7 +386,9 @@
   "r1": 0.78,
   "x1": 0.68,
   "r5": 1.94,
-  "x5": 3.73
+  "x5": 3.73,
+  "r20": 7.36,
+  "x20": 9.36
  },
  "baht_weak|TU|2026-11-23": {
   "signal": "baht_weak",
@@ -33099,7 +33115,9 @@
   "r1": 0.0,
   "x1": -0.1,
   "r5": -2.78,
-  "x5": -0.98
+  "x5": -0.98,
+  "r20": -20.83,
+  "x20": -18.84
  },
  "oil_down|AAV|2026-11-20": {
   "signal": "oil_down",
@@ -33172,7 +33190,9 @@
   "news_link": "https://www.prachachat.net/economic/news-2110327",
   "base_date": "2026-12-11",
   "r1": 7.02,
-  "x1": 6.4
+  "x1": 6.4,
+  "r5": 0.0,
+  "x5": -0.41
  },
  "oil_down|AAV|2026-12-14": {
   "signal": "oil_down",
@@ -33185,7 +33205,9 @@
   "news_link": "https://www.prachachat.net/finance/news-2110661",
   "r1": 7.02,
   "x1": 6.4,
-  "base_date": "2026-12-11"
+  "base_date": "2026-12-11",
+  "r5": 0.0,
+  "x5": -0.41
  },
  "oil_down|AAV|2026-12-16": {
   "signal": "oil_down",
@@ -41929,7 +41951,9 @@
   "r1": 0.92,
   "x1": 0.82,
   "r5": -3.69,
-  "x5": -1.89
+  "x5": -1.89,
+  "r20": -7.6,
+  "x20": -5.61
  },
  "oil_down|BCP|2026-11-20": {
   "signal": "oil_down",
@@ -42002,7 +42026,9 @@
   "news_link": "https://www.prachachat.net/economic/news-2110327",
   "base_date": "2026-12-11",
   "r1": 0.77,
-  "x1": 0.15
+  "x1": 0.15,
+  "r5": 2.56,
+  "x5": 2.15
  },
  "oil_down|BCP|2026-12-14": {
   "signal": "oil_down",
@@ -42015,7 +42041,9 @@
   "news_link": "https://www.prachachat.net/finance/news-2110661",
   "r1": 0.77,
   "x1": 0.15,
-  "base_date": "2026-12-11"
+  "base_date": "2026-12-11",
+  "r5": 2.56,
+  "x5": 2.15
  },
  "oil_down|BCP|2026-12-16": {
   "signal": "oil_down",
@@ -77273,7 +77301,9 @@
   "r1": 0.35,
   "x1": 0.25,
   "r5": -1.4,
-  "x5": 0.4
+  "x5": 0.4,
+  "r20": -2.1,
+  "x20": -0.1
  },
  "oil_down|PTTEP|2026-11-20": {
   "signal": "oil_down",
@@ -77346,7 +77376,9 @@
   "news_link": "https://www.prachachat.net/economic/news-2110327",
   "base_date": "2026-12-11",
   "r1": -0.35,
-  "x1": -0.97
+  "x1": -0.97,
+  "r5": -0.71,
+  "x5": -1.12
  },
  "oil_down|PTTEP|2026-12-14": {
   "signal": "oil_down",
@@ -77359,7 +77391,9 @@
   "news_link": "https://www.prachachat.net/finance/news-2110661",
   "r1": -0.35,
   "x1": -0.97,
-  "base_date": "2026-12-11"
+  "base_date": "2026-12-11",
+  "r5": -0.71,
+  "x5": -1.12
  },
  "oil_down|PTTEP|2026-12-16": {
   "signal": "oil_down",
@@ -86103,7 +86137,9 @@
   "r1": 0.0,
   "x1": -0.1,
   "r5": -0.53,
-  "x5": 1.26
+  "x5": 1.26,
+  "r20": 0.8,
+  "x20": 2.8
  },
  "oil_down|PTT|2026-11-20": {
   "signal": "oil_down",
@@ -86176,7 +86212,9 @@
   "news_link": "https://www.prachachat.net/economic/news-2110327",
   "base_date": "2026-12-11",
   "r1": 0.26,
-  "x1": -0.35
+  "x1": -0.35,
+  "r5": -0.26,
+  "x5": -0.67
  },
  "oil_down|PTT|2026-12-14": {
   "signal": "oil_down",
@@ -86189,7 +86227,9 @@
   "news_link": "https://www.prachachat.net/finance/news-2110661",
   "r1": 0.26,
   "x1": -0.35,
-  "base_date": "2026-12-11"
+  "base_date": "2026-12-11",
+  "r5": -0.26,
+  "x5": -0.67
  },
  "oil_down|PTT|2026-12-16": {
   "signal": "oil_down",
@@ -94933,7 +94973,9 @@
   "r1": 0.0,
   "x1": -0.1,
   "r5": -6.52,
-  "x5": -4.73
+  "x5": -4.73,
+  "r20": -7.39,
+  "x20": -5.4
  },
  "oil_down|TOP|2026-11-20": {
   "signal": "oil_down",
@@ -95006,7 +95048,9 @@
   "news_link": "https://www.prachachat.net/economic/news-2110327",
   "base_date": "2026-12-11",
   "r1": 1.91,
-  "x1": 1.3
+  "x1": 1.3,
+  "r5": 1.91,
+  "x5": 1.5
  },
  "oil_down|TOP|2026-12-14": {
   "signal": "oil_down",
@@ -95019,7 +95063,9 @@
   "news_link": "https://www.prachachat.net/finance/news-2110661",
   "r1": 1.91,
   "x1": 1.3,
-  "base_date": "2026-12-11"
+  "base_date": "2026-12-11",
+  "r5": 1.91,
+  "x5": 1.5
  },
  "oil_down|TOP|2026-12-16": {
   "signal": "oil_down",
@@ -123332,7 +123378,9 @@
   "r1": 0.0,
   "x1": -0.1,
   "r5": -2.78,
-  "x5": -0.98
+  "x5": -0.98,
+  "r20": -20.83,
+  "x20": -18.84
  },
  "oil_up|AAV|2026-11-23": {
   "signal": "oil_up",
@@ -123510,7 +123558,9 @@
   "news_link": "https://www.infoquest.co.th/2026/693472",
   "r1": 7.02,
   "x1": 6.4,
-  "base_date": "2026-12-11"
+  "base_date": "2026-12-11",
+  "r5": 0.0,
+  "x5": -0.41
  },
  "oil_up|AAV|2026-12-16": {
   "signal": "oil_up",
@@ -134147,7 +134197,9 @@
   "r1": 0.92,
   "x1": 0.82,
   "r5": -3.69,
-  "x5": -1.89
+  "x5": -1.89,
+  "r20": -7.6,
+  "x20": -5.61
  },
  "oil_up|BCP|2026-11-23": {
   "signal": "oil_up",
@@ -134325,7 +134377,9 @@
   "news_link": "https://www.infoquest.co.th/2026/693472",
   "r1": 0.77,
   "x1": 0.15,
-  "base_date": "2026-12-11"
+  "base_date": "2026-12-11",
+  "r5": 2.56,
+  "x5": 2.15
  },
  "oil_up|BCP|2026-12-16": {
   "signal": "oil_up",
@@ -177419,7 +177473,9 @@
   "r1": 0.35,
   "x1": 0.25,
   "r5": -1.4,
-  "x5": 0.4
+  "x5": 0.4,
+  "r20": -2.1,
+  "x20": -0.1
  },
  "oil_up|PTTEP|2026-11-23": {
   "signal": "oil_up",
@@ -177597,7 +177653,9 @@
   "news_link": "https://www.infoquest.co.th/2026/693472",
   "r1": -0.35,
   "x1": -0.97,
-  "base_date": "2026-12-11"
+  "base_date": "2026-12-11",
+  "r5": -0.71,
+  "x5": -1.12
  },
  "oil_up|PTTEP|2026-12-16": {
   "signal": "oil_up",
@@ -188234,7 +188292,9 @@
   "r1": 0.0,
   "x1": -0.1,
   "r5": -0.53,
-  "x5": 1.26
+  "x5": 1.26,
+  "r20": 0.8,
+  "x20": 2.8
  },
  "oil_up|PTT|2026-11-23": {
   "signal": "oil_up",
@@ -188412,7 +188472,9 @@
   "news_link": "https://www.infoquest.co.th/2026/693472",
   "r1": 0.26,
   "x1": -0.35,
-  "base_date": "2026-12-11"
+  "base_date": "2026-12-11",
+  "r5": -0.26,
+  "x5": -0.67
  },
  "oil_up|PTT|2026-12-16": {
   "signal": "oil_up",
@@ -199049,7 +199111,9 @@
   "r1": 0.0,
   "x1": -0.1,
   "r5": -6.52,
-  "x5": -4.73
+  "x5": -4.73,
+  "r20": -7.39,
+  "x20": -5.4
  },
  "oil_up|TOP|2026-11-23": {
   "signal": "oil_up",
@@ -199227,7 +199291,9 @@
   "news_link": "https://www.infoquest.co.th/2026/693472",
   "r1": 1.91,
   "x1": 1.3,
-  "base_date": "2026-12-11"
+  "base_date": "2026-12-11",
+  "r5": 1.91,
+  "x5": 1.5
  },
  "oil_up|TOP|2026-12-16": {
   "signal": "oil_up",
@@ -300861,7 +300927,9 @@
   "r1": 0.28,
   "x1": 0.18,
   "r5": -1.1,
-  "x5": 0.69
+  "x5": 0.69,
+  "r20": -1.65,
+  "x20": 0.34
  },
  "rate_hike|BBL|2026-11-20": {
   "signal": "rate_hike",
@@ -301114,7 +301182,9 @@
   "news_link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
   "base_date": "2026-12-11",
   "r1": 0.84,
-  "x1": 0.22
+  "x1": 0.22,
+  "r5": -0.28,
+  "x5": -0.69
  },
  "rate_hike|BBL|2026-12-13": {
   "signal": "rate_hike",
@@ -301127,7 +301197,9 @@
   "news_link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
   "base_date": "2026-12-11",
   "r1": 0.84,
-  "x1": 0.22
+  "x1": 0.22,
+  "r5": -0.28,
+  "x5": -0.69
  },
  "rate_hike|BBL|2026-12-14": {
   "signal": "rate_hike",
@@ -301140,7 +301212,9 @@
   "news_link": "https://www.prachachat.net/finance/news-2110132",
   "r1": 0.84,
   "x1": 0.22,
-  "base_date": "2026-12-11"
+  "base_date": "2026-12-11",
+  "r5": -0.28,
+  "x5": -0.69
  },
  "rate_hike|BBL|2026-12-16": {
   "signal": "rate_hike",
@@ -301190,7 +301264,9 @@
   "date": "2026-12-19",
   "news_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่าต่อเนื่อง รับคาดการณ์เฟดขึ้นดอกเบี้ย",
   "news_link": "https://www.infoquest.co.th/2026/695652",
-  "base_date": "2026-12-18"
+  "base_date": "2026-12-18",
+  "r1": 0.56,
+  "x1": 0.15
  },
  "rate_hike|CPN|2020-10-05": {
   "signal": "rate_hike",
@@ -309699,7 +309775,9 @@
   "r1": -1.9,
   "x1": -2.0,
   "r5": -2.28,
-  "x5": -0.48
+  "x5": -0.48,
+  "r20": -2.66,
+  "x20": -0.67
  },
  "rate_hike|CPN|2026-11-20": {
   "signal": "rate_hike",
@@ -309952,7 +310030,9 @@
   "news_link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
   "base_date": "2026-12-11",
   "r1": 0.77,
-  "x1": 0.16
+  "x1": 0.16,
+  "r5": -1.16,
+  "x5": -1.57
  },
  "rate_hike|CPN|2026-12-13": {
   "signal": "rate_hike",
@@ -309965,7 +310045,9 @@
   "news_link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
   "base_date": "2026-12-11",
   "r1": 0.77,
-  "x1": 0.16
+  "x1": 0.16,
+  "r5": -1.16,
+  "x5": -1.57
  },
  "rate_hike|CPN|2026-12-14": {
   "signal": "rate_hike",
@@ -309978,7 +310060,9 @@
   "news_link": "https://www.prachachat.net/finance/news-2110132",
   "r1": 0.77,
   "x1": 0.16,
-  "base_date": "2026-12-11"
+  "base_date": "2026-12-11",
+  "r5": -1.16,
+  "x5": -1.57
  },
  "rate_hike|CPN|2026-12-16": {
   "signal": "rate_hike",
@@ -310028,7 +310112,9 @@
   "date": "2026-12-19",
   "news_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่าต่อเนื่อง รับคาดการณ์เฟดขึ้นดอกเบี้ย",
   "news_link": "https://www.infoquest.co.th/2026/695652",
-  "base_date": "2026-12-18"
+  "base_date": "2026-12-18",
+  "r1": 0.0,
+  "x1": -0.41
  },
  "rate_hike|DELTA|2020-10-05": {
   "signal": "rate_hike",
@@ -318537,7 +318623,9 @@
   "r1": 0.84,
   "x1": 0.74,
   "r5": -2.79,
-  "x5": -1.0
+  "x5": -1.0,
+  "r20": 0.28,
+  "x20": 2.28
  },
  "rate_hike|DELTA|2026-11-20": {
   "signal": "rate_hike",
@@ -318790,7 +318878,9 @@
   "news_link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
   "base_date": "2026-12-11",
   "r1": 2.07,
-  "x1": 1.46
+  "x1": 1.46,
+  "r5": 6.21,
+  "x5": 5.8
  },
  "rate_hike|DELTA|2026-12-13": {
   "signal": "rate_hike",
@@ -318803,7 +318893,9 @@
   "news_link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
   "base_date": "2026-12-11",
   "r1": 2.07,
-  "x1": 1.46
+  "x1": 1.46,
+  "r5": 6.21,
+  "x5": 5.8
  },
  "rate_hike|DELTA|2026-12-14": {
   "signal": "rate_hike",
@@ -318816,7 +318908,9 @@
   "news_link": "https://www.prachachat.net/finance/news-2110132",
   "r1": 2.07,
   "x1": 1.46,
-  "base_date": "2026-12-11"
+  "base_date": "2026-12-11",
+  "r5": 6.21,
+  "x5": 5.8
  },
  "rate_hike|DELTA|2026-12-16": {
   "signal": "rate_hike",
@@ -318866,7 +318960,9 @@
   "date": "2026-12-19",
   "news_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่าต่อเนื่อง รับคาดการณ์เฟดขึ้นดอกเบี้ย",
   "news_link": "https://www.infoquest.co.th/2026/695652",
-  "base_date": "2026-12-18"
+  "base_date": "2026-12-18",
+  "r1": 3.46,
+  "x1": 3.05
  },
  "rate_hike|JPM|2020-10-05": {
   "signal": "rate_hike",
@@ -336223,7 +336319,9 @@
   "r1": -0.4,
   "x1": -0.5,
   "r5": -0.4,
-  "x5": 1.4
+  "x5": 1.4,
+  "r20": -2.79,
+  "x20": -0.79
  },
  "rate_hike|KBANK|2026-11-20": {
   "signal": "rate_hike",
@@ -336476,7 +336574,9 @@
   "news_link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
   "base_date": "2026-12-11",
   "r1": 0.0,
-  "x1": -0.61
+  "x1": -0.61,
+  "r5": -1.61,
+  "x5": -2.02
  },
  "rate_hike|KBANK|2026-12-13": {
   "signal": "rate_hike",
@@ -336489,7 +336589,9 @@
   "news_link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
   "base_date": "2026-12-11",
   "r1": 0.0,
-  "x1": -0.61
+  "x1": -0.61,
+  "r5": -1.61,
+  "x5": -2.02
  },
  "rate_hike|KBANK|2026-12-14": {
   "signal": "rate_hike",
@@ -336502,7 +336604,9 @@
   "news_link": "https://www.prachachat.net/finance/news-2110132",
   "r1": 0.0,
   "x1": -0.61,
-  "base_date": "2026-12-11"
+  "base_date": "2026-12-11",
+  "r5": -1.61,
+  "x5": -2.02
  },
  "rate_hike|KBANK|2026-12-16": {
   "signal": "rate_hike",
@@ -336552,7 +336656,9 @@
   "date": "2026-12-19",
   "news_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่าต่อเนื่อง รับคาดการณ์เฟดขึ้นดอกเบี้ย",
   "news_link": "https://www.infoquest.co.th/2026/695652",
-  "base_date": "2026-12-18"
+  "base_date": "2026-12-18",
+  "r1": 0.41,
+  "x1": 0.0
  },
  "rate_hike|LH|2020-10-05": {
   "signal": "rate_hike",
@@ -345061,7 +345167,9 @@
   "r1": 0.0,
   "x1": -0.1,
   "r5": -1.12,
-  "x5": 0.67
+  "x5": 0.67,
+  "r20": 2.25,
+  "x20": 4.24
  },
  "rate_hike|LH|2026-11-20": {
   "signal": "rate_hike",
@@ -345314,7 +345422,9 @@
   "news_link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
   "base_date": "2026-12-11",
   "r1": 0.55,
-  "x1": -0.07
+  "x1": -0.07,
+  "r5": -0.55,
+  "x5": -0.96
  },
  "rate_hike|LH|2026-12-13": {
   "signal": "rate_hike",
@@ -345327,7 +345437,9 @@
   "news_link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
   "base_date": "2026-12-11",
   "r1": 0.55,
-  "x1": -0.07
+  "x1": -0.07,
+  "r5": -0.55,
+  "x5": -0.96
  },
  "rate_hike|LH|2026-12-14": {
   "signal": "rate_hike",
@@ -345340,7 +345452,9 @@
   "news_link": "https://www.prachachat.net/finance/news-2110132",
   "r1": 0.55,
   "x1": -0.07,
-  "base_date": "2026-12-11"
+  "base_date": "2026-12-11",
+  "r5": -0.55,
+  "x5": -0.96
  },
  "rate_hike|LH|2026-12-16": {
   "signal": "rate_hike",
@@ -345390,7 +345504,9 @@
   "date": "2026-12-19",
   "news_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่าต่อเนื่อง รับคาดการณ์เฟดขึ้นดอกเบี้ย",
   "news_link": "https://www.infoquest.co.th/2026/695652",
-  "base_date": "2026-12-18"
+  "base_date": "2026-12-18",
+  "r1": 0.55,
+  "x1": 0.14
  },
  "rate_hike|MSFT|2020-10-05": {
   "signal": "rate_hike",
@@ -370482,7 +370598,9 @@
   "r1": -0.65,
   "x1": -0.75,
   "r5": -0.33,
-  "x5": 1.47
+  "x5": 1.47,
+  "r20": -0.98,
+  "x20": 1.02
  },
  "rate_hike|SCB|2026-11-20": {
   "signal": "rate_hike",
@@ -370735,7 +370853,9 @@
   "news_link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
   "base_date": "2026-12-11",
   "r1": 0.0,
-  "x1": -0.61
+  "x1": -0.61,
+  "r5": -0.98,
+  "x5": -1.39
  },
  "rate_hike|SCB|2026-12-13": {
   "signal": "rate_hike",
@@ -370748,7 +370868,9 @@
   "news_link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
   "base_date": "2026-12-11",
   "r1": 0.0,
-  "x1": -0.61
+  "x1": -0.61,
+  "r5": -0.98,
+  "x5": -1.39
  },
  "rate_hike|SCB|2026-12-14": {
   "signal": "rate_hike",
@@ -370761,7 +370883,9 @@
   "news_link": "https://www.prachachat.net/finance/news-2110132",
   "r1": 0.0,
   "x1": -0.61,
-  "base_date": "2026-12-11"
+  "base_date": "2026-12-11",
+  "r5": -0.98,
+  "x5": -1.39
  },
  "rate_hike|SCB|2026-12-16": {
   "signal": "rate_hike",
@@ -370811,7 +370935,9 @@
   "date": "2026-12-19",
   "news_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่าต่อเนื่อง รับคาดการณ์เฟดขึ้นดอกเบี้ย",
   "news_link": "https://www.infoquest.co.th/2026/695652",
-  "base_date": "2026-12-18"
+  "base_date": "2026-12-18",
+  "r1": 0.66,
+  "x1": 0.25
  },
  "tariff|AAPL|2020-12-31": {
   "signal": "tariff",
@@ -398933,7 +399059,9 @@
   "news_link": "https://www.prachachat.net/automotive/news-2109486",
   "base_date": "2026-12-11",
   "r1": 0.77,
-  "x1": 0.15
+  "x1": 0.15,
+  "r5": -1.79,
+  "x5": -2.2
  },
  "tariff|CPF|2026-12-17": {
   "signal": "tariff",
@@ -398970,7 +399098,9 @@
   "date": "2026-12-19",
   "news_title": "แคนาดาจ่อปิดดีลสหรัฐฯ ลดภาษีนำเข้า ก่อนทรัมป์ขึ้นภาษีรถยนต์ 50% ม.ค.นี้",
   "news_link": "https://www.infoquest.co.th/2026/695668",
-  "base_date": "2026-12-18"
+  "base_date": "2026-12-18",
+  "r1": 0.26,
+  "x1": -0.15
  },
  "tariff|DELTA|2020-12-31": {
   "signal": "tariff",
@@ -413010,7 +413140,9 @@
   "news_link": "https://www.prachachat.net/automotive/news-2109486",
   "base_date": "2026-12-11",
   "r1": 2.07,
-  "x1": 1.46
+  "x1": 1.46,
+  "r5": 6.21,
+  "x5": 5.8
  },
  "tariff|DELTA|2026-12-17": {
   "signal": "tariff",
@@ -413047,7 +413179,9 @@
   "date": "2026-12-19",
   "news_title": "แคนาดาจ่อปิดดีลสหรัฐฯ ลดภาษีนำเข้า ก่อนทรัมป์ขึ้นภาษีรถยนต์ 50% ม.ค.นี้",
   "news_link": "https://www.infoquest.co.th/2026/695668",
-  "base_date": "2026-12-18"
+  "base_date": "2026-12-18",
+  "r1": 3.46,
+  "x1": 3.05
  },
  "tariff|HANA|2020-12-31": {
   "signal": "tariff",
@@ -427087,7 +427221,9 @@
   "news_link": "https://www.prachachat.net/automotive/news-2109486",
   "base_date": "2026-12-11",
   "r1": 6.97,
-  "x1": 6.35
+  "x1": 6.35,
+  "r5": 12.94,
+  "x5": 12.53
  },
  "tariff|HANA|2026-12-17": {
   "signal": "tariff",
@@ -427124,7 +427260,9 @@
   "date": "2026-12-19",
   "news_title": "แคนาดาจ่อปิดดีลสหรัฐฯ ลดภาษีนำเข้า ก่อนทรัมป์ขึ้นภาษีรถยนต์ 50% ม.ค.นี้",
   "news_link": "https://www.infoquest.co.th/2026/695668",
-  "base_date": "2026-12-18"
+  "base_date": "2026-12-18",
+  "r1": 0.67,
+  "x1": 0.26
  },
  "tariff|KCE|2020-12-31": {
   "signal": "tariff",
@@ -441164,7 +441302,9 @@
   "news_link": "https://www.prachachat.net/automotive/news-2109486",
   "base_date": "2026-12-11",
   "r1": 8.25,
-  "x1": 7.64
+  "x1": 7.64,
+  "r5": 15.05,
+  "x5": 14.64
  },
  "tariff|KCE|2026-12-17": {
   "signal": "tariff",
@@ -441201,7 +441341,9 @@
   "date": "2026-12-19",
   "news_title": "แคนาดาจ่อปิดดีลสหรัฐฯ ลดภาษีนำเข้า ก่อนทรัมป์ขึ้นภาษีรถยนต์ 50% ม.ค.นี้",
   "news_link": "https://www.infoquest.co.th/2026/695668",
-  "base_date": "2026-12-18"
+  "base_date": "2026-12-18",
+  "r1": 3.04,
+  "x1": 2.63
  },
  "tariff|TSM|2020-12-31": {
   "signal": "tariff",
@@ -469323,7 +469465,9 @@
   "news_link": "https://www.prachachat.net/automotive/news-2109486",
   "base_date": "2026-12-11",
   "r1": 0.7,
-  "x1": 0.09
+  "x1": 0.09,
+  "r5": -3.15,
+  "x5": -3.56
  },
  "tariff|TU|2026-12-17": {
   "signal": "tariff",
@@ -469360,7 +469504,9 @@
   "date": "2026-12-19",
   "news_title": "แคนาดาจ่อปิดดีลสหรัฐฯ ลดภาษีนำเข้า ก่อนทรัมป์ขึ้นภาษีรถยนต์ 50% ม.ค.นี้",
   "news_link": "https://www.infoquest.co.th/2026/695668",
-  "base_date": "2026-12-18"
+  "base_date": "2026-12-18",
+  "r1": -1.07,
+  "x1": -1.48
  },
  "tech_rally|AMD|2021-02-25": {
   "signal": "tech_rally",

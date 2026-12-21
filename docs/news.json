@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-21T01:59:28Z",
+  "generated_at": "2026-12-21T08:47:06Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -17,42 +17,26 @@
   "feeds_ok": 5,
   "feed_errors": [],
   "total_raw": 85,
-  "total_kept": 792
+  "total_kept": 790
  },
- "signals": [
-  {
-   "id": "tariff",
-   "name": "ภาษีนำเข้า/สงครามการค้า",
-   "count": 1,
-   "impacts": [
-    {
-     "effect": "ต้องจับตา",
-     "sector": "ผู้ส่งออก/ห่วงโซ่อุปทานโลก",
-     "set": [
-      "DELTA",
-      "HANA",
-      "KCE",
-      "CPF",
-      "TU"
-     ],
-     "us": [
-      "AAPL",
-      "TSM"
-     ],
-     "why": "ภาษีและข้อจำกัดการค้ากระทบต้นทุนและความต้องการสินค้า"
-    }
-   ],
-   "evidence": [
-    {
-     "title": "แคนาดาจ่อปิดดีลสหรัฐฯ ลดภาษีนำเข้า ก่อนทรัมป์ขึ้นภาษีรถยนต์ 50% ม.ค.นี้",
-     "link": "https://www.infoquest.co.th/2026/695668",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-19T02:52:34Z"
-    }
-   ]
-  }
- ],
+ "signals": [],
  "stories": [
+  {
+   "id": "ai-chips",
+   "name": "AI และชิป",
+   "count": 66,
+   "new_24h": 2,
+   "latest": "2026-12-21T07:40:32Z",
+   "latest_title": "รมว.พลังงาน เตรียมประกาศค่าไฟกลุ่ม Data Center จ่อจ่ายแพงสุด-ถกเอกชนทบทวนต้นทุนภาคอุตสาหกรรม"
+  },
+  {
+   "id": "thai-economy",
+   "name": "เศรษฐกิจไทย",
+   "count": 20,
+   "new_24h": 1,
+   "latest": "2026-12-21T08:19:08Z",
+   "latest_title": "“เอกนิติ” เตรียมชง ครม. เคาะเป้าหมายเงินเฟ้อปี 70 ที่กรอบเดิม 1-3% ยันยังดูแลเสถียรภาพศก.ได้ดี"
+  },
   {
    "id": "fed",
    "name": "เฟดและดอกเบี้ยสหรัฐ",
@@ -80,7 +64,7 @@
   {
    "id": "gold",
    "name": "ราคาทองคำ",
-   "count": 45,
+   "count": 44,
    "new_24h": 0,
    "latest": "2026-12-19T10:58:24Z",
    "latest_title": "KBANK คาดกรอบบาทสัปดาห์หน้า 33.80-34.50 จับตาประชุม กนง.-ราคาทอง-ตัวเลขเศรษฐกิจสหรัฐ"
@@ -88,18 +72,10 @@
   {
    "id": "oil-mideast",
    "name": "น้ำมันและตะวันออกกลาง",
-   "count": 55,
+   "count": 54,
    "new_24h": 0,
    "latest": "2026-12-19T09:29:11Z",
    "latest_title": "สหรัฐฯ คว่ำบาตรพลังงานอิหร่านเพิ่ม ฟิทช์ชี้เศรษฐกิจอ่าวเปอร์เซียเสี่ยงฟื้นตัวสะดุด"
-  },
-  {
-   "id": "ai-chips",
-   "name": "AI และชิป",
-   "count": 64,
-   "new_24h": 0,
-   "latest": "2026-12-19T08:58:23Z",
-   "latest_title": "หุ้น 3 แบงก์ใหญ่สิงคโปร์ร่วง มูลค่าตลาดวูบ 4.4 หมื่นล้านดอลลาร์ ผวาสินเชื่อ Data Center"
   },
   {
    "id": "trade-war",
@@ -118,14 +94,6 @@
    "latest_title": "ภาวะตลาดหุ้นไทย:แนวโน้มดัชนีเช้าบวกตามตปท.หลังคลายกังวล AI Capex-น้ำมันฟื้น-ต่ออายุ Uptick"
   },
   {
-   "id": "thai-economy",
-   "name": "เศรษฐกิจไทย",
-   "count": 20,
-   "new_24h": 0,
-   "latest": "2026-12-15T10:41:22Z",
-   "latest_title": "ครม. เคาะกรอบนำเข้าสินค้าเกษตร 4 รายการ ปี 69-71 คุมโควตา-ภาษี-ช่วงเวลานำเข้า ควบคู่ดูแลเกษตรกรไทย"
-  },
-  {
    "id": "thai-us-china",
    "name": "ไทยกับสหรัฐ-จีน",
    "count": 1,
@@ -135,6 +103,188 @@
   }
  ],
  "items": [
+  {
+   "id": "8699efc852e8",
+   "title": "PPS โค้งท้ายปีมุ่งหน้าลดต้นทุนดึง AI เสริมแกร่ง ลุยประมูลดาต้าเซนเตอร์-สนามบินดันผลงานฟื้นต่อเนื่อง",
+   "link": "https://www.infoquest.co.th/2026/696038",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-21T08:28:15Z",
+   "summary": "บมจ. โปรเจค แพลนนิ่ง เซอร์วิส [PPS] เผยทิศทางธุรกิจไตรมาส 4/69 เพิ่มความแข็งแกร่งฐานะการเงิน ดันผลประกอบการฟื้นตัวต่อเนื่อง ทยอยรับรู้รายได้งานในมือ 112 โครงการ มูลค่ากว่า 465.44 ล้านบาท The post PPS โค้งท้ายปีมุ่งหน้าลดต้นทุนดึง AI เสริมแ…",
+   "image": null,
+   "score": 5,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "7b9f341132fb",
+   "title": "รมว.คมนาคม คุมเข้มจราจรปีใหม่ สั่งหยุดซ่อมถนน 26 ธ.ค.- กำชับปั๊มสำรองน้ำมัน",
+   "link": "https://www.infoquest.co.th/2026/696206",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-21T08:26:38Z",
+   "summary": "นายพิพัฒน์ รัชกิจประการ รองนายกรัฐมนตรี และรมว.คมนาคม กล่าวถึง การอำนวยความสะดวกด้านการจราจรให้ประชาชนในช่วงปีใหม่ว่า ได้กำชับให้หยุดซ่อมถนนตั้งแต่วันที่ 26 ธ.ค. ส่วนเรื่องป้ายต่างๆ ต้องมีความชัดเจน The post รมว.คมนาคม คุมเข้มจราจรปีใหม่ ส…",
+   "image": null,
+   "score": 3,
+   "categories": [
+    "oil_energy"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "8df29b40b55b",
+   "title": "“เอกนิติ” เตรียมชง ครม. เคาะเป้าหมายเงินเฟ้อปี 70 ที่กรอบเดิม 1-3% ยันยังดูแลเสถียรภาพศก.ได้ดี",
+   "link": "https://www.infoquest.co.th/2026/696244",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-21T08:19:08Z",
+   "summary": "นายเอกนิติ นิติทัณฑ์ประภาศ รองนายกรัฐมนตรี และ รมว.คลัง กล่าวว่า กระทรวงการคลัง เตรียมเสนอที่ประชุมคณะรัฐมนตรี (ครม.) รับทราบกรอบเป้าหมายอัตราเงินเฟ้อปี 2570 ของประเทศไทย ภายหลังจากที่กระทรวงการคลัง The post “เอกนิติ” เตรียมชง ครม. เคาะเป้…",
+   "image": null,
+   "score": 4,
+   "categories": [
+    "inflation"
+   ],
+   "signals": [],
+   "stories": [
+    "thai-economy"
+   ]
+  },
+  {
+   "id": "a437111ee64d",
+   "title": "ธุรกิจประกันวินาศภัยปี 69 ลุ้นโต 8.5% รับแรงหนุนโครงการภัยพิบัติแห่งชาติ มองปี 70 ยังโตต่อเนื่อง จับตาความเสี่ยงเศรษฐกิจโลก-ต้นทุนค่าสินไหม-ภัยธรรมชาติ",
+   "link": "https://www.infoquest.co.th/2026/696166",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-21T08:10:21Z",
+   "summary": "สมาคมประกันวินาศภัยไทย เผยภาพรวมธุรกิจประกันวินาศภัยในช่วง 9 เดือนแรกของปี 2569 มีเบี้ยประกันภัยรับโดยตรงรวม 220,912 ล้านบาท เติบโต 2.75% คาดทั้งปีเติบโต 7.5–8.5% หากรวมโครงการประกันภัยพิบัติแห่งชาติ The post ธุรกิจประกันวินาศภัยปี 69 ลุ้น…",
+   "image": null,
+   "score": 3,
+   "categories": [
+    "economy"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "4664fec12087",
+   "title": "ภาวะตลาดหุ้นจีน: เซี่ยงไฮ้คอมโพสิตปิดบวกเล็กน้อย หลังจีนคงดอกเบี้ย LPR ติดต่อกัน 19 เดือน",
+   "link": "https://www.infoquest.co.th/2026/696146",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-21T07:49:31Z",
+   "summary": "ดัชนีเซี่ยงไฮ้คอมโพสิตตลาดหุ้นจีนปิดบวกในวันนี้ (21 ธ.ค.) หลังจากธนาคารกลางจีนมีมติคงอัตราดอกเบี้ยลูกค้าชั้นดี (LPR) ไว้ที่ระดับต่ำสุดเป็นประวัติการณ์ติดต่อกันเป็นเดือนที่ 19 ดัชนีเซี่ยงไฮ้คอมโพสิต The post ภาวะตลาดหุ้นจีน: เซี่ยงไฮ้คอมโพส…",
+   "image": null,
+   "score": 12,
+   "categories": [
+    "stock_market",
+    "monetary"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "200341a472f3",
+   "title": "รมว.พลังงาน เตรียมประกาศค่าไฟกลุ่ม Data Center จ่อจ่ายแพงสุด-ถกเอกชนทบทวนต้นทุนภาคอุตสาหกรรม",
+   "link": "https://www.infoquest.co.th/2026/696204",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-21T07:40:32Z",
+   "summary": "รมว.พลังงาน เตรียมทบทวนค่าไฟภาคอุตสาหกรรม งวด ม.ค.-เม.ย. 70 เฉลี่ย 4.73 บาทต่อหน่วย ยืนยันบ้านอยู่อาศัย รายเล็ก และเกษตรกรไม่ขึ้น ขณะที่กลุ่ม Data Center เตรียมประกาศอัตราค่าไฟประเภทที่ 9 The post รมว.พลังงาน เตรียมประกาศค่าไฟกลุ่ม Data Ce…",
+   "image": null,
+   "score": 8,
+   "categories": [
+    "oil_energy",
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": [
+    "ai-chips"
+   ]
+  },
+  {
+   "id": "11498b76e50f",
+   "title": "ภาวะตลาดหุ้นโตเกียว: นิกเกอิปิดพุ่ง 956.41 จุด คลายกังวลธุรกิจ AI-แรงช้อนซื้อหนุนก่อนหยุดคริสต์มาส",
+   "link": "https://www.infoquest.co.th/2026/696226",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-21T07:37:47Z",
+   "summary": "ดัชนีนิกเกอิตลาดหุ้นโตเกียวปิดพุ่งขึ้นในวันนี้ (21 ธ.ค.) เนื่องจากนักลงทุนคลายความกังวลเกี่ยวกับแนวโน้มธุรกิจที่เกี่ยวข้องกับปัญญาประดิษฐ์ (AI) ขณะที่แรงช้อนซื้อหุ้นที่ปรับตัวลงหนักในช่วงก่อนหน้านี้ช่ The post ภาวะตลาดหุ้นโตเกียว: นิกเกอิป…",
+   "image": null,
+   "score": 11,
+   "categories": [
+    "stock_market",
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "f709184e744f",
+   "title": "ภาวะตลาดหุ้นเกาหลีใต้: หุ้นโซลปิดพุ่ง 2.72% รับแรงซื้อหุ้นเทคฯ-ยอดส่งออกชิปโตแกร่ง",
+   "link": "https://www.infoquest.co.th/2026/696143",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-21T07:33:16Z",
+   "summary": "ดัชนีคอมโพสิตตลาดหุ้นเกาหลีใต้ปิดบวกในวันนี้ (21 ธ.ค.) โดยได้รับแรงหนุนจากการพุ่งขึ้นของหุ้นกลุ่มเทคโนโลยี หลังรายงานยอดส่งออกเซมิคอนดักเตอร์ที่แข็งแกร่งของเกาหลีใต้ช่วยกระตุ้นบรรยากาศการลงทุนให้เป็นไ The post ภาวะตลาดหุ้นเกาหลีใต้: หุ้นโซ…",
+   "image": null,
+   "score": 14,
+   "categories": [
+    "stock_market",
+    "economy",
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": [
+    "ai-chips"
+   ]
+  },
+  {
+   "id": "b5613691af47",
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-21T04:30:00Z",
+   "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+   "image": "https://images.mktw.net/im-88436405",
+   "score": 4,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
   {
    "id": "5c2a8d564e2b",
    "title": "ตลาดหุ้นเอเชียเปิดบวกส่วนใหญ่ ตามทิศทางวอลล์สตรีท จับตาดัชนี PCE ประเมินดอกเบี้ยเฟด",
@@ -232,25 +382,6 @@
    "categories": [
     "economy",
     "monetary"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "b5613691af47",
-   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-12-20T17:05:00Z",
-   "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-   "image": "https://images.mktw.net/im-88436405",
-   "score": 4,
-   "categories": [
-    "tech_ai"
    ],
    "signals": [],
    "stories": []
@@ -16093,204 +16224,6 @@
    ],
    "signals": [],
    "stories": []
-  },
-  {
-   "id": "543fa7f3f766",
-   "title": "ธอส. ทำยอดสินเชื่อปล่อยใหม่ปี’69 เฉียด 2.2 แสนล้าน คาดทั้งปีได้ตามเป้า",
-   "link": "https://www.prachachat.net/finance/news-2100283",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-21T08:12:36Z",
-   "summary": "ธอส. ทำยอดสินเชื่อปล่อยใหม่ปี’69 เฉียด 2.2 แสนล้าน หรือกว่า 89% คาดทั้งปีได้ตามเป้า เดินหน้าเป็นผู้นำด้านสินเชื่อที่อยู่อาศัย มุ่งใช้ข้อมูลทางเลือกช่วยลูกค้าทุกกลุ่ม ผ่อนปรนเกณฑ์เฟิร์สจอบเบอร์-ฟรีแลนซ์ ดร.มหัทธนะ อัมพรพิสิฏฐ์ กรรมการผู้จัด…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/S__41951318.jpg",
-   "score": 4,
-   "categories": [
-    "bank_property"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "c3c2dca9e925",
-   "title": "ธอส. กางแผนชู Data ดันสินเชื่อใหม่ 2.46 แสนล้าน หนุนคนรุ่นใหม่-อาชีพอิสระมีบ้าน พร้อมลุย ESG Loan",
-   "link": "https://www.infoquest.co.th/2026/683582",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-21T08:08:02Z",
-   "summary": "ธนาคารอาคารสงเคราะห์ (ธอส.) ยกระดับสู่ Beyond Housing Bank นำ Data วิเคราะห์เชิงลึกดันยอดปล่อยสินเชื่อใหม่ตามเป้า เติมเม็ดเงินเข้าระบบเศรษฐกิจไม่ต่ำกว่า 2.4 แสนล้านบาท ย้ำบทบาทผู้นำสินเชื่อบ้านดูแลภาค The post ธอส. กางแผนชู Data ดันสินเชื่…",
-   "image": null,
-   "score": 6,
-   "categories": [
-    "bank_property"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "fc9863214a0e",
-   "title": "อิหร่านย้ำพร้อมเจรจาสหรัฐฯ เสนอเปิดช่องแคบฮอร์มุซใน 2 วัน",
-   "link": "https://www.infoquest.co.th/2026/683580",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-21T07:42:02Z",
-   "summary": "อับบาส อารักชี รัฐมนตรีว่าการกระทรวงการต่างประเทศอิหร่าน ระบุว่า อิหร่านพร้อมหาทางยุติภาวะเผชิญหน้าที่ไม่ถึงขั้นสงคราม แต่ก็ยังไม่มีสันติภาพ ผ่านการเจรจากับสหรัฐฯ พร้อมยืนยันว่าข้อเสนอเปิดช่องแคบฮอร์ม The post อิหร่านย้ำพร้อมเจรจาสหรัฐฯ เส…",
-   "image": null,
-   "score": 3,
-   "categories": [
-    "trade_geo"
-   ],
-   "signals": [],
-   "stories": [
-    "oil-mideast"
-   ]
-  },
-  {
-   "id": "ad793202660c",
-   "title": "คณะไต่สวนอิสระมติเอกฉันท์ 9-0 ‘เอกวิทย์ วัชชวัลคุ’ ผิดปมถูกกล่าวหารับทองคำ 246 บาท",
-   "link": "https://www.prachachat.net/news/news-2100261",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-21T07:09:35Z",
-   "summary": "คณะผู้ไต่สวนอิสระมีมติเป็นเอกฉันท์ 9 ต่อ 0 เห็นว่า นายเอกวิทย์ วัชชวัลคุ กรรมการ ป.ป.ช. กระทำผิดตามข้อกล่าวหากรณีรับสินบนทองคำ 246 บาท จาก พล.ต.อ.สุรเชษฐ์ หักพาล อดีตรองผู้บัญชาการตำรวจแห่งชาติ เตรียมส่งสำนวนให้อัยการสูงสุดพิจารณายื่นฟ้องต…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/ekawit-gold.png",
-   "score": 4,
-   "categories": [
-    "gold"
-   ],
-   "signals": [],
-   "stories": [
-    "gold"
-   ]
-  },
-  {
-   "id": "df4a4e78fc50",
-   "title": "“อี แจมยอง” เร่งเกาหลีใต้แข่งขัน AI โลก ชี้ความเร็วเป็นปัจจัยสำคัญ",
-   "link": "https://www.infoquest.co.th/2026/683578",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-21T07:08:31Z",
-   "summary": "ประธานาธิบดีอี แจมยอง ของเกาหลีใต้ เรียกร้องให้ประเทศเร่งพัฒนาขีดความสามารถด้านปัญญาประดิษฐ์ (AI) เพื่อแข่งขันในเวทีโลก โดยระบุว่าความรวดเร็วเป็นปัจจัยสำคัญในการแข่งขัน ขณะเยี่ยมชมศูนย์ข้อมูลที่อยู่ระ The post “อี แจมยอง” เร่งเกาหลีใต้แข่ง…",
-   "image": null,
-   "score": 5,
-   "categories": [
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "47ff5f87531b",
-   "title": "ชาวญี่ปุ่น 4.7 หมื่นคนยื่นคำร้องค้านรัฐบาลจัดหาเรือดำน้ำพลังงานนิวเคลียร์",
-   "link": "https://www.infoquest.co.th/2026/683573",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-21T05:30:31Z",
-   "summary": "กลุ่มภาคประชาสังคมญี่ปุ่นยื่นคำร้องพร้อมรายชื่อประชาชน 47,000 คนต่อกระทรวงกลาโหมเมื่อวันศุกร์ (20 พ.ย.) เพื่อคัดค้านแผนจัดหาเรือดำน้ำพลังงานนิวเคลียร์ และเรียกร้องให้รัฐบาลยกเลิกแผนดังกล่าว The post ชาวญี่ปุ่น 4.7 หมื่นคนยื่นคำร้องค้านรัฐบ…",
-   "image": null,
-   "score": 4,
-   "categories": [
-    "oil_energy"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "c787910a8128",
-   "title": "นายกฯ ย้ำดีลการค้าสหรัฐฯ ต้องคุ้มค่า รักษาตลาดส่งออกหลัก พร้อมดัน DEFA วางกติกาอาเซียนคุมสแกม-สินค้าเถื่อน",
-   "link": "https://www.infoquest.co.th/2026/683564",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-21T05:01:07Z",
-   "summary": "นายอนุทิน ชาญวีรกูล นายกรัฐมนตรีและรมว.มหาดไทย เปิดเผยในรายการ “คุยกับนายกฯ อนุทิน” โดยรายการบันทึกระหว่างภารกิจการเข้าร่วมประชุมผู้นำเอเปค ที่นครเซินเจิ้น สาธารณรัฐประชาชนจีน ถึงการลงนามแถลงการณ์ร่วม The post นายกฯ ย้ำดีลการค้าสหรัฐฯ ต้อง…",
-   "image": null,
-   "score": 7,
-   "categories": [
-    "trade_geo",
-    "economy"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "d636b17ffa4f",
-   "title": "ยักษ์ค้าปลีกปรับกลยุทธ์ดึงคน พลิกพื้นที่ลุยอีเวนต์-สปอร์ตฮับ",
-   "link": "https://www.prachachat.net/no1/news-2100073",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-21T04:33:00Z",
-   "summary": "“เซ็นทรัล-เดอะมอลล์-อินเด็กซ์ฯ-บิ๊กซี” ตบเท้าปรับกลยุทธ์ พลิกพื้นที่เพิ่มมูลค่า ผุดลานกีฬา-ต่อยอดเทรนด์สุขภาพ ชิงทราฟฟิก-กำลังซื้อ เซ็นทรัลดึงฟิตเนส-สนามกีฬาปักธง เตรียมเปิด COURTSIDE สนาม Pickleball แห่งแรกในเครือ เดอะมอลล์ปั้น SPORTY CLU…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/1-1-2.jpg",
-   "score": 3,
-   "categories": [
-    "economy"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "0ea9d658f89b",
-   "title": "Pet Economy สะท้อนสังคมไทยเปลี่ยน 7.3 ล้านชีวิตสี่ขา โตสวนทางเด็กเกิดใหม่",
-   "link": "https://www.prachachat.net/finance/news-2100220",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-21T03:28:57Z",
-   "summary": "วิจัยกรุงศรีชี้ 7.3 ล้านชีวิตสี่ขา โตสวนทางเด็กเกิดใหม่ จาก “สัตว์เลี้ยง” สู่ “สมาชิกสำคัญของบ้าน” ขยาย Pet Economy ในทุกมิติของชีวิต เปลี่ยนนิยามครอบครัว-วิถีชีวิตคนไทย รายงานจากวิจัยกรุงศรี เปิดเผยว่า วันนี้ “สัตว์เลี้ยง” ไม่ได้เป็นเพียง…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/661073.jpg",
-   "score": 4,
-   "categories": [
-    "economy"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "c0b7109035c9",
-   "title": "เปิด 3 โจทย์ใหญ่เศรษฐกิจไทย ปลดล็อกสินเชื่อ SME-ปราบคอร์รัปชัน-รับมือโลกเปลี่ยน",
-   "link": "https://www.prachachat.net/economic/news-2100154",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-21T03:03:00Z",
-   "summary": "เวทีเสวนา “ปลูก-ปลุกธรรมาภิบาลไทย เพื่อไปต่อ” เปิดโจทย์ใหญ่เศรษฐกิจไทย ทั้งความเสี่ยงสินเชื่อ SME ที่มีอัตราหนี้สูญสูงกว่าธุรกิจขนาดใหญ่เกือบ 8 เท่า ผลสำรวจผู้ประกอบการมองคอร์รัปชันเป็นอุปสรรคในการทำธุรกิจ ขณะที่ภาคธุรกิจเสนอใช้ AI เพิ่มโอ…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/Governance-scaled.jpg",
-   "score": 11,
-   "categories": [
-    "bank_property",
-    "economy"
-   ],
-   "signals": [],
-   "stories": [
-    "thai-economy"
-   ]
   }
  ]
 }
