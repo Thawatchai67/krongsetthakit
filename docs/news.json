@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-20T22:18:32Z",
+  "generated_at": "2026-12-21T01:59:28Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -17,66 +17,9 @@
   "feeds_ok": 5,
   "feed_errors": [],
   "total_raw": 85,
-  "total_kept": 800
+  "total_kept": 792
  },
  "signals": [
-  {
-   "id": "rate_hike",
-   "name": "ขึ้นดอกเบี้ย",
-   "count": 2,
-   "impacts": [
-    {
-     "effect": "ได้ประโยชน์",
-     "sector": "ธนาคาร",
-     "set": [
-      "KBANK",
-      "SCB",
-      "BBL"
-     ],
-     "us": [
-      "JPM",
-      "BAC"
-     ],
-     "why": "ส่วนต่างดอกเบี้ย (NIM) มักกว้างขึ้น"
-    },
-    {
-     "effect": "ถูกกดดัน",
-     "sector": "อสังหาริมทรัพย์",
-     "set": [
-      "LH",
-      "CPN"
-     ],
-     "us": [],
-     "why": "ต้นทุนการเงินสูงขึ้น"
-    },
-    {
-     "effect": "ถูกกดดัน",
-     "sector": "หุ้นเติบโต/เทคโนโลยี",
-     "set": [
-      "DELTA"
-     ],
-     "us": [
-      "NVDA",
-      "MSFT"
-     ],
-     "why": "อัตราคิดลดสูงขึ้นกดมูลค่าหุ้นเติบโต"
-    }
-   ],
-   "evidence": [
-    {
-     "title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่าต่อเนื่อง รับคาดการณ์เฟดขึ้นดอกเบี้ย",
-     "link": "https://www.infoquest.co.th/2026/695652",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-19T00:23:04Z"
-    },
-    {
-     "title": "ภาวะตลาดทองคำนิวยอร์ก: ทองปิดร่วง 1.5% หลังดอลล์แข็ง-บอนด์ยีลด์พุ่ง นักลงทุนหวั่นเฟดขึ้นดอกเบี้ย",
-     "link": "https://www.infoquest.co.th/2026/695650",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-18T23:54:19Z"
-    }
-   ]
-  },
   {
    "id": "tariff",
    "name": "ภาษีนำเข้า/สงครามการค้า",
@@ -111,6 +54,14 @@
  ],
  "stories": [
   {
+   "id": "fed",
+   "name": "เฟดและดอกเบี้ยสหรัฐ",
+   "count": 50,
+   "new_24h": 1,
+   "latest": "2026-12-21T01:52:00Z",
+   "latest_title": "ตลาดหุ้นเอเชียเปิดบวกส่วนใหญ่ ตามทิศทางวอลล์สตรีท จับตาดัชนี PCE ประเมินดอกเบี้ยเฟด"
+  },
+  {
    "id": "bot",
    "name": "แบงก์ชาติและดอกเบี้ยไทย",
    "count": 15,
@@ -129,7 +80,7 @@
   {
    "id": "gold",
    "name": "ราคาทองคำ",
-   "count": 46,
+   "count": 45,
    "new_24h": 0,
    "latest": "2026-12-19T10:58:24Z",
    "latest_title": "KBANK คาดกรอบบาทสัปดาห์หน้า 33.80-34.50 จับตาประชุม กนง.-ราคาทอง-ตัวเลขเศรษฐกิจสหรัฐ"
@@ -137,7 +88,7 @@
   {
    "id": "oil-mideast",
    "name": "น้ำมันและตะวันออกกลาง",
-   "count": 56,
+   "count": 55,
    "new_24h": 0,
    "latest": "2026-12-19T09:29:11Z",
    "latest_title": "สหรัฐฯ คว่ำบาตรพลังงานอิหร่านเพิ่ม ฟิทช์ชี้เศรษฐกิจอ่าวเปอร์เซียเสี่ยงฟื้นตัวสะดุด"
@@ -153,18 +104,10 @@
   {
    "id": "trade-war",
    "name": "สงครามการค้า สหรัฐ-จีน",
-   "count": 20,
+   "count": 19,
    "new_24h": 0,
    "latest": "2026-12-19T02:52:34Z",
    "latest_title": "แคนาดาจ่อปิดดีลสหรัฐฯ ลดภาษีนำเข้า ก่อนทรัมป์ขึ้นภาษีรถยนต์ 50% ม.ค.นี้"
-  },
-  {
-   "id": "fed",
-   "name": "เฟดและดอกเบี้ยสหรัฐ",
-   "count": 51,
-   "new_24h": 0,
-   "latest": "2026-12-19T00:23:04Z",
-   "latest_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่าต่อเนื่อง รับคาดการณ์เฟดขึ้นดอกเบี้ย"
   },
   {
    "id": "thai-market",
@@ -192,6 +135,107 @@
   }
  ],
  "items": [
+  {
+   "id": "5c2a8d564e2b",
+   "title": "ตลาดหุ้นเอเชียเปิดบวกส่วนใหญ่ ตามทิศทางวอลล์สตรีท จับตาดัชนี PCE ประเมินดอกเบี้ยเฟด",
+   "link": "https://www.infoquest.co.th/2026/695810",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-21T01:52:00Z",
+   "summary": "ตลาดหุ้นเอเชียเปิดบวกเป็นส่วนใหญ่ในวันนี้ (21 ธ.ค.) โดยปรับตัวตามทิศทางตลาดหุ้นวอลล์สตรีทที่ปิดพุ่งขึ้นอย่างแข็งแกร่งในวันศุกร์ (18 ธ.ค.) ขณะที่นักลงทุนจับตาการเปิดเผยดัชนีราคาการใช้จ่ายเพื่อการบริโภค The post ตลาดหุ้นเอเชียเปิดบวกส่วนใหญ่…",
+   "image": null,
+   "score": 13,
+   "categories": [
+    "stock_market",
+    "monetary",
+    "inflation"
+   ],
+   "signals": [],
+   "stories": [
+    "fed"
+   ]
+  },
+  {
+   "id": "04b88534f36a",
+   "title": "ภาวะตลาดหุ้นจีน: เซี่ยงไฮ้คอมโพสิตเปิดลบเล็กน้อย หลังจีนคงดอกเบี้ย LPR ตามคาด",
+   "link": "https://www.infoquest.co.th/2026/695805",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-21T01:45:58Z",
+   "summary": "ดัชนีเซี่ยงไฮ้คอมโพสิตตลาดหุ้นจีนเปิดขยับลงเล็กน้อยในวันนี้ (21 ธ.ค.) หลังจากธนาคารกลางจีนมีมติคงอัตราดอกเบี้ยลูกค้าชั้นดี (LPR) ตามคาด ทั้งนี้ ดัชนีเซี่ยงไฮ้คอมโพสิต [SSE.X] เปิดที่ระดับ 3,613.73 The post ภาวะตลาดหุ้นจีน: เซี่ยงไฮ้คอมโพสิ…",
+   "image": null,
+   "score": 12,
+   "categories": [
+    "stock_market",
+    "monetary"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "6b6a38bee5fd",
+   "title": "ภาวะตลาดหุ้นฮ่องกง: ฮั่งเส็งเปิดบวก 30.89 จุด ตามทิศทางตลาดเอเชีย",
+   "link": "https://www.infoquest.co.th/2026/695807",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-21T01:39:27Z",
+   "summary": "ดัชนีฮั่งเส็งตลาดหุ้นฮ่องกงเปิดบวกในวันนี้ (21 ธ.ค.) โดยปรับตัวตามทิศทางตลาดหุ้นเอเชียที่เปิดบวกเป็นส่วนใหญ่ในวันนี้ ขณะที่นักลงทุนรอดูการเปิดเผยดัชนีราคาการใช้จ่ายเพื่อการบริโภคส่วนบุคคล (PCE) The post ภาวะตลาดหุ้นฮ่องกง: ฮั่งเส็งเปิดบวก…",
+   "image": null,
+   "score": 7,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "0c4f9f7ba464",
+   "title": "US Economic Calendar รายสัปดาห์ ระหว่างวันที่ 21-25 ธันวาคม 2569",
+   "link": "https://www.infoquest.co.th/2026/695836",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-21T01:11:51Z",
+   "summary": "ปฏิทินเศรษฐกิจสหรัฐฯ ในรอบสัปดาห์ (ตามเวลาประเทศไทย) วันที่ เวลา ข้อมูล วันจันทร์ที่ 21 พ.ย. 20.30 น. ดัชนีกิจกรรมทางเศรษฐกิจทั่วประเทศเดือนพ.ย.จากเฟดสาขาชิคาโก วันอังคารที่ 22 ธ.ค. 20.15 น. The post US Economic Calendar รายสัปดาห์ ระหว่าง…",
+   "image": null,
+   "score": 7,
+   "categories": [
+    "economy"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "d4d532cade91",
+   "title": "World Economic Calendar รายสัปดาห์ ประจำวันที่ 21 ธันวาคม 2569",
+   "link": "https://www.infoquest.co.th/2026/695834",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-21T01:08:13Z",
+   "summary": "ปฏิทินเศรษฐกิจรอบโลกในรอบสัปดาห์ (ตามเวลาประเทศไทย) วันจันทร์ที่ 21 ธันวาคม 2569 ประเทศ เวลา ข้อมูล จีน 08.15 น. ธนาคารกลางจีนประกาศอัตราดอกเบี้ยเงินกู้ลูกค้าชั้นดี (LPR) สหรัฐฯ 20.30 น. The post World Economic Calendar รายสัปดาห์ ประจำวัน…",
+   "image": null,
+   "score": 8,
+   "categories": [
+    "economy",
+    "monetary"
+   ],
+   "signals": [],
+   "stories": []
+  },
   {
    "id": "b5613691af47",
    "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
@@ -1166,25 +1210,6 @@
    "categories": [
     "monetary",
     "bank_property"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "56e00d5072f0",
-   "title": "ภาวะตลาดหุ้นฮ่องกง: ฮั่งเส็งปิดบวก 133.97 จุด ตามทิศทางหุ้นเอเชีย",
-   "link": "https://www.infoquest.co.th/2026/695473",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-12-18T08:43:54Z",
-   "summary": "ดัชนีฮั่งเส็งตลาดหุ้นฮ่องกงปิดบวกในวันนี้ (18 ธ.ค.) นำโดยหุ้นกลุ่มการเงิน โดยบรรยากาศการซื้อขายในภาพรวมเป็นไปตามทิศทางตลาดหุ้นเอเชียที่ดีดตัวขึ้นเป็นส่วนใหญ่ หลังจากตลาดวอลล์สตรีทปิดพุ่งขึ้นอย่างแข็งแ The post ภาวะตลาดหุ้นฮ่องกง: ฮั่งเส็งป…",
-   "image": null,
-   "score": 6,
-   "categories": [
-    "stock_market"
    ],
    "signals": [],
    "stories": []
@@ -9684,25 +9709,6 @@
    "stories": []
   },
   {
-   "id": "b7d5e4e3986b",
-   "title": "World Economic Calendar รายสัปดาห์ ประจำวันที่ 1 ธันวาคม 2569",
-   "link": "https://www.infoquest.co.th/2026/687727",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-12-01T01:38:38Z",
-   "summary": "ปฏิทินเศรษฐกิจรอบโลกในรอบสัปดาห์ (ตามเวลาประเทศไทย) วันอังคารที่ 1 ธันวาคม 2569 ประเทศ เวลา ข้อมูล ออสเตรเลีย 05.00 น. ดัชนีผู้จัดการฝ่ายจัดซื้อ (PMI) ภาคการผลิตขั้นสุดท้ายเดือนพ.ย.จาก S&P Global The post World Economic Calendar รายสัปดาห์…",
-   "image": null,
-   "score": 6,
-   "categories": [
-    "economy"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
    "id": "303bfa2c7f9e",
    "title": "ภาวะตลาดหุ้นจีน: เซี่ยงไฮ้คอมโพสิตเปิดลบ 30.29 จุด จากแรงขายทำกำไร-กังวลแนวโน้มเศรษฐกิจ",
    "link": "https://www.infoquest.co.th/2026/687711",
@@ -16285,233 +16291,6 @@
    "stories": [
     "thai-economy"
    ]
-  },
-  {
-   "id": "ce686f29344d",
-   "title": "ราคาประเมินที่ดินขึ้นอีก 16% อสังหาจุกอกต้นทุนเพิ่ม 3 เด้ง",
-   "link": "https://www.prachachat.net/no1/news-2099978",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-21T01:29:00Z",
-   "summary": "กรมธนารักษ์เริ่มใช้ราคาประเมินใหม่ 1 ม.ค. 70 ทั่วประเทศปรับขึ้นกว่า 16% แพงสุดย่านเศรษฐกิจ แนวรถไฟฟ้า “สีลม-เพลินจิต-พระราม 1-วิทยุ” ทะลุเพดาน ตร.ว.ละ 1 ล้าน AREA เปิดราคาตลาด 10 ทำเลซื้อขายสูงสุด “สยาม” แชมป์ ตร.ว.ละ 3.95 ล้าน อสังหาฯ จุก…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/11-3.jpg",
-   "score": 5,
-   "categories": [
-    "bank_property"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "e669e86764fa",
-   "title": "ภาวะตลาดหุ้นลอนดอน: FTSE 100 ปิดร่วง 1% ต่ำสุดในรอบ 5 เดือน แรงขายหุ้นธนาคาร-เหมืองแร่ฉุดตลาด",
-   "link": "https://www.infoquest.co.th/2026/683520",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-21T01:12:41Z",
-   "summary": "ตลาดหุ้นลอนดอนปิดร่วงลงในวันศุกร์ (20 พ.ย.) โดยได้รับแรงกดดันจากการเทขายหุ้นทั่วโลก ท่ามกลางความกังวลเกี่ยวกับมูลค่าหุ้นที่เกี่ยวข้องกับปัญญาประดิษฐ์ (AI) และแนวโน้มอัตราดอกเบี้ยสหรัฐฯ The post ภาวะตลาดหุ้นลอนดอน: FTSE 100 ปิดร่วง 1% ต่ำสุ…",
-   "image": null,
-   "score": 12,
-   "categories": [
-    "stock_market",
-    "bank_property",
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "cf32a59ca2bd",
-   "title": "ภาวะตลาดหุ้นยุโรป: หุ้นยุโรปปิดร่วง 2% หลังแรงเทขายหุ้น AI ลามทั่วตลาด",
-   "link": "https://www.infoquest.co.th/2026/683518",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-21T00:58:00Z",
-   "summary": "ตลาดหุ้นยุโรปปิดร่วงลง 2% ในวันศุกร์ (20 พ.ย.) และทำสถิติปรับตัวลงรายสัปดาห์รุนแรงที่สุดนับตั้งแต่ปลายเดือนมี.ค. 2568 หลังนักลงทุนเทขายหุ้นที่เกี่ยวข้องกับ AI เนื่องจากการเข้าจดทะเบียนในตลาดหุ้นของ The post ภาวะตลาดหุ้นยุโรป: หุ้นยุโรปปิดร…",
-   "image": null,
-   "score": 10,
-   "categories": [
-    "stock_market",
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "55ab1f1627bd",
-   "title": "แห่ค้าน-หนุน‘ภาษีทรัมป์’ จับตาลงนามฉบับสมบูรณ์",
-   "link": "https://www.prachachat.net/no1/news-2099998",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-21T00:38:00Z",
-   "summary": "“อนุทิน-ทรัมป์” ลงนามในแถลงการณ์ร่วม ART “ศุภจี” แจงใช้เวลาอีกหลายเดือนกว่าจะลงนามฉบับสมบูรณ์รอฟังความเห็น เสนอ ครม.-ผ่านสภา “ดร.อมรเทพ ซีไอเอ็มบี” ชี้เป็นสัญญาณบวก แต่ภารกิจเจรจายังไม่จบ อัตราภาษีสหรัฐต้องต่ำกว่าจีน-เวียดนาม ถึงจะรักษาตลา…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/1-pok-7.jpg",
-   "score": 4,
-   "categories": [
-    "trade_geo"
-   ],
-   "signals": [],
-   "stories": [
-    "trade-war"
-   ]
-  },
-  {
-   "id": "0e22a1362410",
-   "title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์พักฐาน หลังแข็งค่าต่อเนื่อง 8 วัน นักลงทุนจับตาทิศทางดอกเบี้ยเฟด",
-   "link": "https://www.infoquest.co.th/2026/683516",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-21T00:31:45Z",
-   "summary": "ดอลลาร์สหรัฐอ่อนค่าลงเมื่อเทียบกับสกุลเงินหลักส่วนใหญ่ในวันศุกร์ (20 พ.ย.) หลังแรงหนุนจากการเก็งกำไรเกี่ยวกับแนวโน้มการดำเนินนโยบายการเงินที่เข้มงวดของธนาคารกลางสหรัฐฯ (เฟด) ซึ่งผลักดันให้ดอลลาร์แข็งค The post ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์…",
-   "image": null,
-   "score": 9,
-   "categories": [
-    "monetary"
-   ],
-   "signals": [],
-   "stories": [
-    "fed"
-   ]
-  },
-  {
-   "id": "68b8349666c7",
-   "title": "ภาวะตลาดทองคำนิวยอร์ก: ทองปิดดิ่ง 4.6% เซ่นคาดการณ์เฟดขึ้นดอกเบี้ย-แรงเทขายหุ้น AI",
-   "link": "https://www.infoquest.co.th/2026/683513",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-21T00:10:28Z",
-   "summary": "สัญญาทองคำตลาดนิวยอร์กปิดร่วงลงในวันศุกร์ (20 พ.ย.) แตะระดับต่ำสุดในรอบ 14 เดือน และปรับตัวลงรายสัปดาห์รุนแรงที่สุดในรอบ 8 เดือน ท่ามกลางแรงกดดันจากการคาดการณ์แนวโน้มอัตราดอกเบี้ยที่เพิ่มขึ้น The post ภาวะตลาดทองคำนิวยอร์ก: ทองปิดดิ่ง 4.6%…",
-   "image": null,
-   "score": 17,
-   "categories": [
-    "monetary",
-    "gold",
-    "tech_ai"
-   ],
-   "signals": [
-    "rate_hike"
-   ],
-   "stories": [
-    "fed",
-    "gold"
-   ]
-  },
-  {
-   "id": "6879008acb81",
-   "title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดบวก 0.93% รับแรงซื้อก่อนวันหยุด Thanksgiving หวั่นสงครามอิหร่านปะทุ",
-   "link": "https://www.infoquest.co.th/2026/683511",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-20T23:43:17Z",
-   "summary": "สัญญาน้ำมันดิบเวสต์เท็กซัส (WTI) ตลาดนิวยอร์กปิดปรับตัวขึ้นในวันศุกร์ (20 พ.ย.) ท่ามกลางความกังวลว่าอาจเกิดการโจมตีระลอกใหม่ในสงครามระหว่างสหรัฐฯ-อิสราเอลกับอิหร่าน ขณะเดียวกันนักลงทุนเข้าซื้อน้ำมันดิ The post ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิ…",
-   "image": null,
-   "score": 6,
-   "categories": [
-    "oil_energy"
-   ],
-   "signals": [],
-   "stories": [
-    "oil-mideast"
-   ]
-  },
-  {
-   "id": "0403a832e8de",
-   "title": "ภาวะตลาดหุ้นนิวยอร์ก: ดาวโจนส์ปิดลบ 1.93% เข้าสู่ภาวะปรับฐาน หลังหุ้น AI ถูกเทขายต่อเนื่อง",
-   "link": "https://www.infoquest.co.th/2026/683509",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-20T23:18:29Z",
-   "summary": "ดัชนีดาวโจนส์ตลาดหุ้นนิวยอร์กปิดร่วงลงต่อเนื่องในวันศุกร์ (20 พ.ย.) โดยดัชนีดาวโจนส์และ S&P500 ต่างยืนยันการเข้าสู่ภาวะปรับฐาน หลังการเปิดตัวในตลาดหุ้นของ Anthropic ซึ่งได้รับความสนใจอย่างมากกลับไ The post ภาวะตลาดหุ้นนิวยอร์ก: ดาวโจนส์ปิด…",
-   "image": null,
-   "score": 9,
-   "categories": [
-    "stock_market",
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "3a41654216b6",
-   "title": "จับเทรนด์ตลาด ‘อสังหาริมทรัพย์ ปี’70’ บ้านมือ 2-คอนโดฯ เกาะรถไฟฟ้ามาแรง",
-   "link": "https://www.prachachat.net/real-estate/news-2097595",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-20T23:15:00Z",
-   "summary": "แม้ปัจจุบันตลาดที่อยู่อาศัยจะได้รับการสนับสนุนจากมาตรการรัฐลดค่าโอน-จดจำนอง 0.01% ผ่อนเกณฑ์ LTV ถึง 30 มิถุนายน 2570 อัตราดอกเบี้ยที่อยู่ในระดับต่ำและโครงการสินเชื่อบ้านคนละหลัง PLUS วงเงิน 50,000 ล้านบาท สำหรับที่อยู่อาศัยไม่เกิน 3 ล้านบา…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/P061911.jpg",
-   "score": 5,
-   "categories": [
-    "bank_property"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "4371c6cf8e98",
-   "title": "Dow, S&P 500 enter correction as Nasdaq suffers worst week since 2020",
-   "link": "https://www.marketwatch.com/story/dow-s-p-500-enter-correction-as-nasdaq-suffers-worst-week-since-2020-bd74dadf?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-20T22:46:00Z",
-   "summary": "All 11 S&P 500 sectors finished more than 1% lower this week for the first time since April 2025.",
-   "image": "https://images.mktw.net/im-22825043",
-   "score": 5,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "6db58f120f92",
-   "title": "Chip stocks see $2.3 trillion weekly wipeout as panic grips the AI trade",
-   "link": "https://www.marketwatch.com/story/chip-stocks-see-2-3-trillion-weekly-wipeout-as-panic-grips-the-ai-trade-371f2f03?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-20T22:44:00Z",
-   "summary": "A major semiconductor index just posted its worst weekly performance in 25 years.",
-   "image": "https://images.mktw.net/im-69966637",
-   "score": 8,
-   "categories": [
-    "tech_ai",
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
   }
  ]
 }
