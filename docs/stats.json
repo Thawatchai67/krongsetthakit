@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T18:53:08Z",
+ "generated_at": "2026-12-21T20:30:02Z",
  "since": "2020-10-02",
  "by_year": {
   "2020": {
@@ -43,7 +43,7 @@
   "total": 27432,
   "news": 3310,
   "d1": {
-   "evaluated": 21533,
+   "evaluated": 21513,
    "hit_rate": 50.5,
    "avg_edge": 0.12
   },
@@ -257,7 +257,7 @@
    "total": 4970,
    "news": 497,
    "d1": {
-    "evaluated": 4811,
+    "evaluated": 4801,
     "hit_rate": 48.2,
     "avg_edge": -0.03
    },
