@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T10:40:43Z",
+ "generated_at": "2026-12-21T18:53:08Z",
  "since": "2020-10-02",
  "by_year": {
   "2020": {
@@ -40,10 +40,10 @@
  },
  "backfill": 26642,
  "overall": {
-  "total": 27412,
-  "news": 3308,
+  "total": 27432,
+  "news": 3310,
   "d1": {
-   "evaluated": 21509,
+   "evaluated": 21533,
    "hit_rate": 50.5,
    "avg_edge": 0.12
   },
@@ -53,7 +53,7 @@
    "avg_edge": 0.07
   },
   "d20": {
-   "evaluated": 20990,
+   "evaluated": 21007,
    "hit_rate": 49.0,
    "avg_edge": 0.03
   }
@@ -212,10 +212,10 @@
  },
  "signals": [
   {
-   "total": 6040,
-   "news": 604,
+   "total": 6050,
+   "news": 605,
    "d1": {
-    "evaluated": 6040,
+    "evaluated": 6050,
     "hit_rate": 53.2,
     "avg_edge": 0.21
    },
@@ -225,7 +225,7 @@
     "avg_edge": 0.29
    },
    "d20": {
-    "evaluated": 5890,
+    "evaluated": 5895,
     "hit_rate": 52.1,
     "avg_edge": 0.7
    },
@@ -254,10 +254,10 @@
    "name": "ภาษีนำเข้า/สงครามการค้า"
   },
   {
-   "total": 4960,
-   "news": 496,
+   "total": 4970,
+   "news": 497,
    "d1": {
-    "evaluated": 4797,
+    "evaluated": 4811,
     "hit_rate": 48.2,
     "avg_edge": -0.03
    },
@@ -267,7 +267,7 @@
     "avg_edge": -0.25
    },
    "d20": {
-    "evaluated": 4575,
+    "evaluated": 4587,
     "hit_rate": 46.7,
     "avg_edge": -0.89
    },

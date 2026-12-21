@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-21T08:47:06Z",
+  "generated_at": "2026-12-21T18:52:37Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -17,10 +17,121 @@
   "feeds_ok": 5,
   "feed_errors": [],
   "total_raw": 85,
-  "total_kept": 790
+  "total_kept": 793
  },
- "signals": [],
+ "signals": [
+  {
+   "id": "rate_hike",
+   "name": "ขึ้นดอกเบี้ย",
+   "count": 1,
+   "impacts": [
+    {
+     "effect": "ได้ประโยชน์",
+     "sector": "ธนาคาร",
+     "set": [
+      "KBANK",
+      "SCB",
+      "BBL"
+     ],
+     "us": [
+      "JPM",
+      "BAC"
+     ],
+     "why": "ส่วนต่างดอกเบี้ย (NIM) มักกว้างขึ้น"
+    },
+    {
+     "effect": "ถูกกดดัน",
+     "sector": "อสังหาริมทรัพย์",
+     "set": [
+      "LH",
+      "CPN"
+     ],
+     "us": [],
+     "why": "ต้นทุนการเงินสูงขึ้น"
+    },
+    {
+     "effect": "ถูกกดดัน",
+     "sector": "หุ้นเติบโต/เทคโนโลยี",
+     "set": [
+      "DELTA"
+     ],
+     "us": [
+      "NVDA",
+      "MSFT"
+     ],
+     "why": "อัตราคิดลดสูงขึ้นกดมูลค่าหุ้นเติบโต"
+    }
+   ],
+   "evidence": [
+    {
+     "title": "ราคาทองย่อตัว กังวลเฟดเดินหน้าขึ้นดอกเบี้ยสกัดเงินเฟ้อ",
+     "link": "https://www.infoquest.co.th/2026/696449",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-21T13:22:50Z"
+    }
+   ]
+  },
+  {
+   "id": "oil_up",
+   "name": "น้ำมันขึ้น",
+   "count": 1,
+   "impacts": [
+    {
+     "effect": "ได้ประโยชน์",
+     "sector": "พลังงาน/ปิโตรเลียม",
+     "set": [
+      "PTT",
+      "PTTEP",
+      "TOP",
+      "BCP"
+     ],
+     "us": [
+      "XOM",
+      "CVX",
+      "COP"
+     ],
+     "why": "ราคาน้ำมันสูงขึ้นหนุนรายได้ผู้ผลิต (โรงกลั่นขึ้นกับส่วนต่างราคา ไม่ใช่ราคาน้ำมันอย่างเดียว)"
+    },
+    {
+     "effect": "ถูกกดดัน",
+     "sector": "สายการบิน/ขนส่ง",
+     "set": [
+      "AAV"
+     ],
+     "us": [
+      "DAL",
+      "UAL"
+     ],
+     "why": "ต้นทุนน้ำมันเครื่องบินสูงขึ้น"
+    }
+   ],
+   "evidence": [
+    {
+     "title": "ราคาน้ำมันโลกดีดตัว กังวลอิหร่าน-ฮูตียังคงโจมตีโครงสร้างพื้นฐานน้ำมัน",
+     "link": "https://www.infoquest.co.th/2026/696447",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-21T12:36:01Z"
+    }
+   ]
+  }
+ ],
  "stories": [
+  {
+   "id": "oil-mideast",
+   "name": "น้ำมันและตะวันออกกลาง",
+   "count": 55,
+   "new_24h": 3,
+   "latest": "2026-12-21T18:08:37Z",
+   "latest_title": "“ไอเซนคอต” เผยอิหร่านจะเป็นประเด็นหลักในการเจรจากับ “ทรัมป์”"
+  },
+  {
+   "id": "fed",
+   "name": "เฟดและดอกเบี้ยสหรัฐ",
+   "count": 51,
+   "new_24h": 2,
+   "latest": "2026-12-21T13:22:50Z",
+   "latest_title": "ราคาทองย่อตัว กังวลเฟดเดินหน้าขึ้นดอกเบี้ยสกัดเงินเฟ้อ"
+  },
   {
    "id": "ai-chips",
    "name": "AI และชิป",
@@ -30,20 +141,20 @@
    "latest_title": "รมว.พลังงาน เตรียมประกาศค่าไฟกลุ่ม Data Center จ่อจ่ายแพงสุด-ถกเอกชนทบทวนต้นทุนภาคอุตสาหกรรม"
   },
   {
+   "id": "gold",
+   "name": "ราคาทองคำ",
+   "count": 44,
+   "new_24h": 1,
+   "latest": "2026-12-21T13:22:50Z",
+   "latest_title": "ราคาทองย่อตัว กังวลเฟดเดินหน้าขึ้นดอกเบี้ยสกัดเงินเฟ้อ"
+  },
+  {
    "id": "thai-economy",
    "name": "เศรษฐกิจไทย",
    "count": 20,
    "new_24h": 1,
    "latest": "2026-12-21T08:19:08Z",
    "latest_title": "“เอกนิติ” เตรียมชง ครม. เคาะเป้าหมายเงินเฟ้อปี 70 ที่กรอบเดิม 1-3% ยันยังดูแลเสถียรภาพศก.ได้ดี"
-  },
-  {
-   "id": "fed",
-   "name": "เฟดและดอกเบี้ยสหรัฐ",
-   "count": 50,
-   "new_24h": 1,
-   "latest": "2026-12-21T01:52:00Z",
-   "latest_title": "ตลาดหุ้นเอเชียเปิดบวกส่วนใหญ่ ตามทิศทางวอลล์สตรีท จับตาดัชนี PCE ประเมินดอกเบี้ยเฟด"
   },
   {
    "id": "bot",
@@ -62,25 +173,9 @@
    "latest_title": "KBANK คาดกรอบบาทสัปดาห์หน้า 33.80-34.50 จับตาประชุม กนง.-ราคาทอง-ตัวเลขเศรษฐกิจสหรัฐ"
   },
   {
-   "id": "gold",
-   "name": "ราคาทองคำ",
-   "count": 44,
-   "new_24h": 0,
-   "latest": "2026-12-19T10:58:24Z",
-   "latest_title": "KBANK คาดกรอบบาทสัปดาห์หน้า 33.80-34.50 จับตาประชุม กนง.-ราคาทอง-ตัวเลขเศรษฐกิจสหรัฐ"
-  },
-  {
-   "id": "oil-mideast",
-   "name": "น้ำมันและตะวันออกกลาง",
-   "count": 54,
-   "new_24h": 0,
-   "latest": "2026-12-19T09:29:11Z",
-   "latest_title": "สหรัฐฯ คว่ำบาตรพลังงานอิหร่านเพิ่ม ฟิทช์ชี้เศรษฐกิจอ่าวเปอร์เซียเสี่ยงฟื้นตัวสะดุด"
-  },
-  {
    "id": "trade-war",
    "name": "สงครามการค้า สหรัฐ-จีน",
-   "count": 19,
+   "count": 18,
    "new_24h": 0,
    "latest": "2026-12-19T02:52:34Z",
    "latest_title": "แคนาดาจ่อปิดดีลสหรัฐฯ ลดภาษีนำเข้า ก่อนทรัมป์ขึ้นภาษีรถยนต์ 50% ม.ค.นี้"
@@ -88,7 +183,7 @@
   {
    "id": "thai-market",
    "name": "ตลาดหุ้นไทย",
-   "count": 38,
+   "count": 37,
    "new_24h": 0,
    "latest": "2026-12-18T02:09:45Z",
    "latest_title": "ภาวะตลาดหุ้นไทย:แนวโน้มดัชนีเช้าบวกตามตปท.หลังคลายกังวล AI Capex-น้ำมันฟื้น-ต่ออายุ Uptick"
@@ -103,6 +198,232 @@
   }
  ],
  "items": [
+  {
+   "id": "0d9b850fac56",
+   "title": "More Epstein files may be released in days. Here’s how it could hit stocks.",
+   "link": "https://www.marketwatch.com/story/more-epstein-files-may-be-released-in-days-heres-how-it-could-hit-stocks-2599b0ea?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-21T18:16:00Z",
+   "summary": "Researchers found January’s release of Epstein documents triggered stock drops — and they wouldn’t be surprised to see more slides",
+   "image": "https://images.mktw.net/im-97436890",
+   "score": 3,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "7822899fa2d1",
+   "title": "“ไอเซนคอต” เผยอิหร่านจะเป็นประเด็นหลักในการเจรจากับ “ทรัมป์”",
+   "link": "https://www.infoquest.co.th/2026/696468",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-21T18:08:37Z",
+   "summary": "นายกาดี ไอเซนคอต นายกรัฐมนตรีอิสราเอล กล่าวในวันนี้ (21 ธ.ค.) ว่า ประเด็นเกี่ยวกับอิหร่านจะเป็นหัวข้อหลักในการหารือกับประธานาธิบดีโดนัลด์ ทรัมป์ เมื่อผู้นำทั้งสองพบกันเป็นครั้งแรกที่รัฐฟลอริดาในวันอัง The post “ไอเซนคอต” เผยอิหร่านจะเป็นปร…",
+   "image": null,
+   "score": 4,
+   "categories": [
+    "trade_geo"
+   ],
+   "signals": [],
+   "stories": [
+    "oil-mideast"
+   ]
+  },
+  {
+   "id": "050256b2c82c",
+   "title": "Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches",
+   "link": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-21T18:02:00Z",
+   "summary": "The launch of Gemini Agent and new AI models is helping Google flip a sluggish 2026 narrative.",
+   "image": "https://images.mktw.net/im-91920328",
+   "score": 4,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "699ef7d037f0",
+   "title": "13 bargain stocks that are prime plays on the AI buildout, according to a veteran value investor",
+   "link": "https://www.marketwatch.com/story/13-bargain-stocks-that-are-prime-plays-on-the-ai-buildout-according-to-a-veteran-value-investor-ae397ef5?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-21T17:32:00Z",
+   "summary": "The worries that have weighed on the AI trade have been misplaced, says John Buckingham of Value87 Investment Partners.",
+   "image": "https://images.mktw.net/im-89203293",
+   "score": 7,
+   "categories": [
+    "tech_ai",
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "b3af2c8ae85f",
+   "title": "รัสเซียเห็นพ้องเจรจาสามฝ่ายแก้วิกฤตยูเครน หลังช่วงปีใหม่",
+   "link": "https://www.infoquest.co.th/2026/696463",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-21T17:02:58Z",
+   "summary": "นายดมิทรี เพสคอฟ โฆษกทำเนียบเครมลิน กล่าวในวันนี้ว่า รัสเซียหวังที่จะกลับมาเจรจาสามฝ่ายเกี่ยวกับความขัดแย้งในยูเครนอีกครั้ง หลังสิ้นสุดวันหยุดช่วงเทศกาลปีใหม่ นายเพสคอฟกล่าวเพิ่มเติมว่า The post รัสเซียเห็นพ้องเจรจาสามฝ่ายแก้วิกฤตยูเครน หล…",
+   "image": null,
+   "score": 4,
+   "categories": [
+    "trade_geo"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "92c8638ef5bd",
+   "title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex ร่วงกว่า 300 จุด หุ้นแบงก์ดิ่งนำตลาด",
+   "link": "https://www.infoquest.co.th/2026/696461",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-21T16:24:01Z",
+   "summary": "ดัชนี Sensex ตลาดหุ้นอินเดีย ร่วงลงกว่า 300 จุด โดยได้รับผลกระทบจากการพุ่งขึ้นของราคาน้ำมัน การแข็งค่าของดอลลาร์ และการดีดตัวขึ้นของอัตราผลตอบแทนพันธบัตรรัฐบาลสหรัฐ ดัชนี S&P BSE Sensex [BSE.X] The post ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex ร่…",
+   "image": null,
+   "score": 7,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "6c8c281d8793",
+   "title": "“ทรัมป์” โวยเดโมแครตขวางงบประมาณกลาโหม แม้อิหร่านกำลังพ่ายแพ้",
+   "link": "https://www.infoquest.co.th/2026/696457",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-21T16:03:13Z",
+   "summary": "ประธานาธิบดีโดนัลด์ ทรัมป์ ผู้นำสหรัฐ โพสต์ข้อความบน Truth Social ในวันนี้ แสดงความไม่พอใจต่อการที่พรรคเดโมแครตขัดขวางร่างกฎหมายงบประมาณกลาโหม ซึ่งถือเป็นอุปสรรคต่อการที่สหรัฐจะได้รับชัยชนะในการทำสงคร The post “ทรัมป์” โวยเดโมแครตขวางงบประ…",
+   "image": null,
+   "score": 4,
+   "categories": [
+    "trade_geo"
+   ],
+   "signals": [],
+   "stories": [
+    "oil-mideast"
+   ]
+  },
+  {
+   "id": "2c79fe40149b",
+   "title": "ดาวโจนส์พุ่งกว่า 100 จุด S&P 500/Nasdaq ดีดตัวรับแรงซื้อหุ้นกลุ่มเทคโนโลยี",
+   "link": "https://www.infoquest.co.th/2026/696455",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-21T15:21:52Z",
+   "summary": "ดัชนีดาวโจนส์พุ่งขึ้นกว่า 100 จุด ขณะที่ดัชนี S&P 500 และ Nasdaq ดีดตัวขึ้นเช่นกัน ขณะที่นักลงทุนพากันเข้าซื้อหุ้นกลุ่มเทคโนโลยี ส่งผลให้ตลาดหุ้นวอลล์สตรีทปรับตัวขึ้นต่อเนื่องจากการพุ่งขึ้นในสัปดา The post ดาวโจนส์พุ่งกว่า 100 จุด S&P 500/…",
+   "image": null,
+   "score": 6,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "61e62f94137d",
+   "title": "ดอลลาร์อ่อนค่า นักลงทุนจับตาตัวเลขเงินเฟ้อสหรัฐ",
+   "link": "https://www.infoquest.co.th/2026/696453",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-21T14:57:58Z",
+   "summary": "ดอลลาร์อ่อนค่าในวันนี้ ขณะที่นักลงทุนจับตาการเปิดเผยดัชนีราคาการใช้จ่ายเพื่อการบริโภคส่วนบุคคล (PCE) ของสหรัฐในวันพุธ ณ เวลา 21.08 น.ตามเวลาไทย ดัชนีดอลลาร์ ซึ่งเป็นดัชนีวัดความเคลื่อนไหวของดอลลาร์เมื The post ดอลลาร์อ่อนค่า นักลงทุนจับตาต…",
+   "image": null,
+   "score": 10,
+   "categories": [
+    "fx",
+    "inflation"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "8a813fa75af4",
+   "title": "ราคาทองย่อตัว กังวลเฟดเดินหน้าขึ้นดอกเบี้ยสกัดเงินเฟ้อ",
+   "link": "https://www.infoquest.co.th/2026/696449",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-21T13:22:50Z",
+   "summary": "ราคาทองย่อตัวลงในวันนี้ ท่ามกลางความกังวลเกี่ยวกับการปรับขึ้นอัตราดอกเบี้ยของธนาคารกลางสหรัฐ (เฟด) เพื่อสกัดเงินเฟ้อ ณ เวลา 19.45 น.ตามเวลาไทย ราคาทองสปอต [GOLD.X] ลบ 23.10 ดอลลาร์ หรือ 0.63% The post ราคาทองย่อตัว กังวลเฟดเดินหน้าขึ้นดอกเ…",
+   "image": null,
+   "score": 18,
+   "categories": [
+    "monetary",
+    "gold",
+    "inflation"
+   ],
+   "signals": [
+    "rate_hike"
+   ],
+   "stories": [
+    "fed",
+    "gold"
+   ]
+  },
+  {
+   "id": "32c6b47a8d24",
+   "title": "ราคาน้ำมันโลกดีดตัว กังวลอิหร่าน-ฮูตียังคงโจมตีโครงสร้างพื้นฐานน้ำมัน",
+   "link": "https://www.infoquest.co.th/2026/696447",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-21T12:36:01Z",
+   "summary": "ราคาน้ำมันโลกดีดตัวขึ้นในวันนี้ ท่ามกลางความกังวลต่อการที่อิหร่านและกลุ่มฮูตีในเยเมนยังคงทำการโจมตีเรือบรรทุกน้ำมัน และโครงสร้างพื้นฐานด้านน้ำมันและก๊าซ ณ เวลา 19.30 น.ตามเวลาไทย ราคาน้ำมันดิบเวสต์เท็ The post ราคาน้ำมันโลกดีดตัว กังวลอิหร…",
+   "image": null,
+   "score": 7,
+   "categories": [
+    "oil_energy"
+   ],
+   "signals": [
+    "oil_up"
+   ],
+   "stories": [
+    "oil-mideast"
+   ]
+  },
   {
    "id": "8699efc852e8",
    "title": "PPS โค้งท้ายปีมุ่งหน้าลดต้นทุนดึง AI เสริมแกร่ง ลุยประมูลดาต้าเซนเตอร์-สนามบินดันผลงานฟื้นต่อเนื่อง",
@@ -1280,6 +1601,25 @@
    "score": 6,
    "categories": [
     "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "46f1277f325e",
+   "title": "Joint credit and market risk modelling for central bank operations",
+   "link": "https://www.ecb.europa.eu//pub/pdf/scpops/ecb.op404.en.pdf",
+   "source": "ECB",
+   "feed": "ecb",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": true,
+   "published": "2026-12-18T10:00:00Z",
+   "summary": "This paper presents the methodology underlying the Eurosystem’s approach to assessing financial risks arising from its operations. Central banks’ balance sheets changed substantially over time, both in size and composition, reflecting the…",
+   "image": null,
+   "score": 5,
+   "categories": [
+    "monetary"
    ],
    "signals": [],
    "stories": []
@@ -4589,25 +4929,6 @@
    "stories": [
     "trade-war"
    ]
-  },
-  {
-   "id": "46f1277f325e",
-   "title": "Joint credit and market risk modelling for central bank operations",
-   "link": "https://www.ecb.europa.eu//pub/pdf/scpops/ecb.op404.en.pdf",
-   "source": "ECB",
-   "feed": "ecb",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": true,
-   "published": "2026-12-10T23:00:00Z",
-   "summary": "This paper presents the methodology underlying the Eurosystem’s approach to assessing financial risks arising from its operations. Central banks’ balance sheets changed substantially over time, both in size and composition, reflecting the…",
-   "image": null,
-   "score": 5,
-   "categories": [
-    "monetary"
-   ],
-   "signals": [],
-   "stories": []
   },
   {
    "id": "ced61c200a5e",
@@ -16053,174 +16374,6 @@
    "score": 3,
    "categories": [
     "economy"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "8c6b5225b0fb",
-   "title": "Micron and Sandisk stocks might look like bargains, but analysts say that’s actually a red flag",
-   "link": "https://www.marketwatch.com/story/micron-and-sandisk-stocks-might-look-like-bargains-but-analysts-say-thats-actually-a-red-flag-da1f1f5d?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-21T15:35:00Z",
-   "summary": "Cheap valuation multiples for memory stocks have historically been associated with peak pricing levels, according to analysts.",
-   "image": "https://images.mktw.net/im-18553565",
-   "score": 4,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "c58d8da5fef8",
-   "title": "How a brutal week for stocks almost wiped out their gains for the entire year",
-   "link": "https://www.marketwatch.com/story/how-a-brutal-week-for-stocks-almost-wiped-out-their-gains-for-the-entire-year-ae6773c3?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-21T14:17:00Z",
-   "summary": "Investors are now more focused on protecting their portfolios than looking for bargains",
-   "image": "https://images.mktw.net/im-34953773",
-   "score": 3,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "7bf9f202b705",
-   "title": "คลังแก้โจทย์ใหญ่ จับตาแผนเร่งด่วน ดีเดย์ ม.ค.70 ‘รื้อภาษี-แก้ปมสินเชื่อ-เปลี่ยนผ่านพลังงาน’",
-   "link": "https://www.prachachat.net/finance/news-2099632",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-21T12:14:57Z",
-   "summary": "ตามที่ “ดร.เอกนิติ นิติทัณฑ์ประภาศ” รองนายกรัฐมนตรีและ รมว.คลัง ได้ประกาศแผน “MOF Transformation : ทรานส์ฟอร์มประเทศด้วย STI ทรานส์ฟอร์มคลังให้ DEE เพื่อประชาชน” ไปเมื่อเร็ว ๆ นี้ ภายใต้หลักคิดการขับเคลื่อนเศรษฐกิจด้วย STI (Stabilize Today…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/mof.jpg",
-   "score": 7,
-   "categories": [
-    "oil_energy",
-    "bank_property"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "10e1c5595757",
-   "title": "วิกฤตสารพิษ เขย่า ‘ครัวของโลก’",
-   "link": "https://www.prachachat.net/columns/news-2099740",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-21T12:13:14Z",
-   "summary": "ท่ามกลางปัญหาสงครามเศรษฐกิจ สงครามการค้าที่พัดถล่มประเทศไทย อีกหนึ่งปัญหาใหญ่ของประเทศไทยคือปัญหาสารพิษปนเปื้อนในแม่น้ำกก-แม่น้ำสาย และรวก ที่เป็นผลพวงโดยตรงจากการทำเหมืองแร่ต้นน้ำฝั่งเมียนมา กำลังลุกลามสู่ภาวะวิกฤตด้านสิ่งแวดล้อมและสาธารณ…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/P022311.jpg",
-   "score": 5,
-   "categories": [
-    "trade_geo"
-   ],
-   "signals": [
-    "tariff"
-   ],
-   "stories": [
-    "trade-war"
-   ]
-  },
-  {
-   "id": "1875432ce7bf",
-   "title": "ประกาศสงครามแก้มลพิษ จ่อห้ามส่งออกสารตั้งต้นแรร์เอิร์ธ-คุมแนวแม่น้ำกก 150 กม.",
-   "link": "https://www.prachachat.net/politics/news-2100236",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-21T11:36:01Z",
-   "summary": "รัฐบาลประกาศสงครามมลพิษ แก้ปัญหาสารพิษแหล่งน้ำ งัดมาตรการ สมช.ห้ามส่งออก-นำผ่าน สารตั้งต้นแรร์เอิร์ธ ด้าน ทส.จ่อประกาศเขตควบคุมมลพิษ ตลอดแนวน้ำกกฝั่งไทย 150 กิโลเมตร หลัง คกก.สิ่งแวดล้อมแห่งชาติ ไฟเขียว 2 ธ.ค.นี้ นายยศชนัน วงศ์สวัสดิ์ รองน…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/20261121115730_6589.jpg",
-   "score": 4,
-   "categories": [
-    "economy"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "ef6b1b368fa4",
-   "title": "บล.กสิกรฯ คาดดัชนีหุ้นไทยสัปดาห์หน้า 1,410-1,490 ติดตามตัวเลขส่งออกต.ค.-สงครามตอ.กลาง-ทิศทางเงินทุนต่างชาติ",
-   "link": "https://www.infoquest.co.th/2026/683594",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-21T10:44:37Z",
-   "summary": "บริษัทหลักทรัพย์กสิกรไทย จำกัด ประเมินกรอบดัชนีหุ้นไทยสำหรับสัปดาห์ถัดไป (23–27 พ.ย. 2569) แนวรับที่ 1,435 และ 1,410 จุด ขณะที่แนวต้านอยู่ที่ 1,475 และ 1,490 จุด ตามลำดับ โดยศูนย์วิจัยกสิกรไทยประเมินป The post บล.กสิกรฯ คาดดัชนีหุ้นไทยสัปด…",
-   "image": null,
-   "score": 12,
-   "categories": [
-    "stock_market",
-    "economy",
-    "trade_geo"
-   ],
-   "signals": [],
-   "stories": [
-    "oil-mideast",
-    "thai-market"
-   ]
-  },
-  {
-   "id": "6c0450857aec",
-   "title": "KBANK คาดบาทสัปดาห์หน้า 33.70-34.20 จับตาส่งออก ต.ค. ราคาทองคำ สงครามตอ.กลาง ฟันด์โฟลว์",
-   "link": "https://www.infoquest.co.th/2026/683591",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-21T10:06:47Z",
-   "summary": "ธนาคารกสิกรไทย (KBANK) ประเมินกรอบการเคลื่อนไหวของค่าเงินบาทในสัปดาห์หน้า (23-27 พ.ย.) อยู่ที่ระดับ 33.70-34.20 บาทต่อดอลลาร์ฯ ขณะที่ศูนย์วิจัยกสิกรไทยประเมินปัจจัยสำคัญที่ต้องติดตาม ได้แก่ The post KBANK คาดบาทสัปดาห์หน้า 33.70-34.20 จับต…",
-   "image": null,
-   "score": 13,
-   "categories": [
-    "gold",
-    "economy",
-    "trade_geo"
-   ],
-   "signals": [],
-   "stories": [
-    "oil-mideast",
-    "gold"
-   ]
-  },
-  {
-   "id": "8a776e7357a4",
-   "title": "บิตคอยน์ร่วงต่ำสุดในรอบ 2 ปี แตะ 55,830 ดอลลาร์ กังวลหุ้น AI มูลค่าสูงเกินจริง",
-   "link": "https://www.infoquest.co.th/2026/683585",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-21T09:34:02Z",
-   "summary": "บิตคอยน์ [BTC.X] ซึ่งเป็นคริปโทเคอร์เรนซีที่มีมูลค่าตลาดสูงที่สุดในโลก ปรับตัวลงแตะระดับต่ำสุดในรอบ 2 ปี ท่ามกลางความกังวลเกี่ยวกับมูลค่าหุ้นกลุ่มปัญญาประดิษฐ์ (AI) ที่สูงเกินไป ซึ่งส่งผลกระทบต่อความเ The post บิตคอยน์ร่วงต่ำสุดในรอบ 2 ปี…",
-   "image": null,
-   "score": 9,
-   "categories": [
-    "tech_ai",
-    "stock_market"
    ],
    "signals": [],
    "stories": []
