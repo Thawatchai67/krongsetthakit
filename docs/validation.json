@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T05:35:54Z",
+ "generated_at": "2026-12-22T08:47:23Z",
  "horizon_days": 5,
  "min_events": 30,
  "rules": [
@@ -201,7 +201,7 @@
    "since": "2016-11-29",
    "hit_after": 58.5,
    "edge_after": 0.31,
-   "hit_week": 59.3,
+   "hit_week": 58.9,
    "ci": [
     53.3,
     63.6
@@ -217,7 +217,7 @@
    "events": 246,
    "since": "2016-11-29",
    "hit_after": 56.5,
-   "edge_after": 0.52,
+   "edge_after": 0.51,
    "hit_week": 54.5,
    "ci": [
     51.3,
