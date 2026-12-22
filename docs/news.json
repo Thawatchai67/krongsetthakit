@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-21T18:52:37Z",
+  "generated_at": "2026-12-22T01:21:24Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -17,7 +17,7 @@
   "feeds_ok": 5,
   "feed_errors": [],
   "total_raw": 85,
-  "total_kept": 793
+  "total_kept": 797
  },
  "signals": [
   {
@@ -117,6 +117,22 @@
  ],
  "stories": [
   {
+   "id": "ai-chips",
+   "name": "AI และชิป",
+   "count": 67,
+   "new_24h": 4,
+   "latest": "2026-12-22T00:51:49Z",
+   "latest_title": "ภาวะตลาดหุ้นโตเกียว: นิกเกอิเปิดลบ 41.61 จุด วิตกสหรัฐฯ เพิ่มมาตรการสกัดส่งออกชิป"
+  },
+  {
+   "id": "fed",
+   "name": "เฟดและดอกเบี้ยสหรัฐ",
+   "count": 52,
+   "new_24h": 3,
+   "latest": "2026-12-21T23:53:57Z",
+   "latest_title": "ภาวะตลาดทองคำนิวยอร์ก: ทองปิดลบ $42 เหตุบอนด์ยีลด์พุ่ง กังวลเฟดเดินหน้าขึ้นดบ."
+  },
+  {
    "id": "oil-mideast",
    "name": "น้ำมันและตะวันออกกลาง",
    "count": 55,
@@ -125,28 +141,12 @@
    "latest_title": "“ไอเซนคอต” เผยอิหร่านจะเป็นประเด็นหลักในการเจรจากับ “ทรัมป์”"
   },
   {
-   "id": "fed",
-   "name": "เฟดและดอกเบี้ยสหรัฐ",
-   "count": 51,
-   "new_24h": 2,
-   "latest": "2026-12-21T13:22:50Z",
-   "latest_title": "ราคาทองย่อตัว กังวลเฟดเดินหน้าขึ้นดอกเบี้ยสกัดเงินเฟ้อ"
-  },
-  {
-   "id": "ai-chips",
-   "name": "AI และชิป",
-   "count": 66,
-   "new_24h": 2,
-   "latest": "2026-12-21T07:40:32Z",
-   "latest_title": "รมว.พลังงาน เตรียมประกาศค่าไฟกลุ่ม Data Center จ่อจ่ายแพงสุด-ถกเอกชนทบทวนต้นทุนภาคอุตสาหกรรม"
-  },
-  {
    "id": "gold",
    "name": "ราคาทองคำ",
-   "count": 44,
-   "new_24h": 1,
-   "latest": "2026-12-21T13:22:50Z",
-   "latest_title": "ราคาทองย่อตัว กังวลเฟดเดินหน้าขึ้นดอกเบี้ยสกัดเงินเฟ้อ"
+   "count": 45,
+   "new_24h": 2,
+   "latest": "2026-12-21T23:53:57Z",
+   "latest_title": "ภาวะตลาดทองคำนิวยอร์ก: ทองปิดลบ $42 เหตุบอนด์ยีลด์พุ่ง กังวลเฟดเดินหน้าขึ้นดบ."
   },
   {
    "id": "thai-economy",
@@ -199,6 +199,152 @@
  ],
  "items": [
   {
+   "id": "00b5848846b0",
+   "title": "ภาวะตลาดหุ้นโตเกียว: นิกเกอิเปิดลบ 41.61 จุด วิตกสหรัฐฯ เพิ่มมาตรการสกัดส่งออกชิป",
+   "link": "https://www.infoquest.co.th/2026/696520",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-22T00:51:49Z",
+   "summary": "ดัชนีนิกเกอิตลาดหุ้นญี่ปุ่นเปิดลบในวันนี้ (22 ธ.ค.) แม้ตลาดหุ้นสหรัฐฯ ปิดบวกเมื่อคืนที่ผ่านมา โดยบรรยากาศการลงทุนถูกกดดันจากการที่สภาคองเกรสสหรัฐฯ เห็นชอบร่างกฎหมายเพิ่มความเข้มงวดในการควบคุมการส่งออก The post ภาวะตลาดหุ้นโตเกียว: นิกเกอิเ…",
+   "image": null,
+   "score": 13,
+   "categories": [
+    "stock_market",
+    "economy",
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": [
+    "ai-chips"
+   ]
+  },
+  {
+   "id": "7ddb9e32cc7c",
+   "title": "World Today: ประเด็นข่าวต่างประเทศน่าติดตามวันนี้",
+   "link": "https://www.infoquest.co.th/2026/696507",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-22T00:31:48Z",
+   "summary": "ตลาดหุ้นเอเชียมีแนวโน้มเปิดลบเช้าวันนี้ (22 ธ.ค.) ท่ามกลางความกังวลเกี่ยวกับแนวโน้มการปรับขึ้นอัตราดอกเบี้ยของธนาคารกลางสหรัฐฯ (เฟด) และมูลค่าหุ้นกลุ่มเทคโนโลยีและปัญญาประดิษฐ์ (AI) The post World Today: ประเด็นข่าวต่างประเทศน่าติดตามวันนี…",
+   "image": null,
+   "score": 7,
+   "categories": [
+    "monetary",
+    "tech_ai",
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "8d326b7a8ab0",
+   "title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์อ่อนค่า นลท.ลดถือสกุลเงินปลอดภัยหลังตลาดหุ้นพุ่งต่อเนื่อง",
+   "link": "https://www.infoquest.co.th/2026/696480",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-22T00:03:25Z",
+   "summary": "ดอลลาร์สหรัฐอ่อนค่าลงเมื่อเทียบกับสกุลเงินหลัก ๆ ในการซื้อขายที่ตลาดปริวรรตเงินตรานิวยอร์กในวันจันทร์ (21 ธ.ค.) เนื่องจากการพุ่งขึ้นอย่างต่อเนื่องของตลาดหุ้นวอลล์สตรีทส่งผลให้นักลงทุนเปิดรับความเสี่ยง The post ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์…",
+   "image": null,
+   "score": 9,
+   "categories": [
+    "stock_market",
+    "fx"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "38ff292b66ee",
+   "title": "ภาวะตลาดทองคำนิวยอร์ก: ทองปิดลบ $42 เหตุบอนด์ยีลด์พุ่ง กังวลเฟดเดินหน้าขึ้นดบ.",
+   "link": "https://www.infoquest.co.th/2026/696478",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-21T23:53:57Z",
+   "summary": "สัญญาทองคำตลาดนิวยอร์กปิดลบในวันจันทร์ (21 ธ.ค.) โดยตลาดถูกกดดันจากการพุ่งขึ้นของอัตราผลตอบแทนพันธบัตรรัฐบาลสหรัฐฯ ท่ามกลางกระแสการคาดการณ์ที่ว่าธนาคารกลางสหรัฐฯ (เฟด) จะปรับขึ้นอัตราดอกเบี้ยอีกในปีหน The post ภาวะตลาดทองคำนิวยอร์ก: ทองปิด…",
+   "image": null,
+   "score": 11,
+   "categories": [
+    "monetary",
+    "gold"
+   ],
+   "signals": [],
+   "stories": [
+    "fed",
+    "gold"
+   ]
+  },
+  {
+   "id": "5f654ea3e861",
+   "title": "SpaceX shares are landing in ‘Trump accounts.’ This is the best way to use that investment.",
+   "link": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-21T23:25:00Z",
+   "summary": "More than 70 million children have a Trump account in their name, and more than 30 million accounts have funds waiting to be claimed",
+   "image": "https://images.mktw.net/im-77770215",
+   "score": 4,
+   "categories": [
+    "trade_geo"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "d34bd1233643",
+   "title": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
+   "link": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-21T22:07:00Z",
+   "summary": "The House approved an export-controls package after the Senate gave its OK over the weekend.",
+   "image": "https://images.mktw.net/im-81977171",
+   "score": 4,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": [
+    "ai-chips"
+   ]
+  },
+  {
+   "id": "050256b2c82c",
+   "title": "Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches",
+   "link": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-21T21:30:00Z",
+   "summary": "The launch of Gemini Agent and new AI models is helping Google flip a sluggish 2026 narrative.",
+   "image": "https://images.mktw.net/im-91920328",
+   "score": 4,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
    "id": "0d9b850fac56",
    "title": "More Epstein files may be released in days. Here’s how it could hit stocks.",
    "link": "https://www.marketwatch.com/story/more-epstein-files-may-be-released-in-days-heres-how-it-could-hit-stocks-2599b0ea?mod=mw_rss_topstories",
@@ -237,25 +383,6 @@
    "stories": [
     "oil-mideast"
    ]
-  },
-  {
-   "id": "050256b2c82c",
-   "title": "Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches",
-   "link": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-12-21T18:02:00Z",
-   "summary": "The launch of Gemini Agent and new AI models is helping Google flip a sluggish 2026 narrative.",
-   "image": "https://images.mktw.net/im-91920328",
-   "score": 4,
-   "categories": [
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": []
   },
   {
    "id": "699ef7d037f0",
@@ -16334,46 +16461,6 @@
    "score": 3,
    "categories": [
     "oil_energy"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "5533fb9b20bd",
-   "title": "การ ‘ปะทะ’ ของ 2 รมต.สหรัฐ ปม Nvidia และ ‘สายลับ’ จีน",
-   "link": "https://www.prachachat.net/world/news-2099319",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-22T00:00:00Z",
-   "summary": "ถัดจาก “พีต เฮกเซ็ธ” รัฐมนตรีกลาโหมสหรัฐ ที่ตกเป็นเป้ากระสุนตก หลังจากรีพับลิกันพ่ายแพ้เลือกตั้งกลางเทอมแบบถล่มทลาย เพราะสงครามอิหร่าน คิวต่อมาก็เป็น “ฮาวเวิร์ด ลุตนิก” รัฐมนตรีพาณิชย์ ที่กำลังมีข่าวว่าถูกบรรดาที่ปรึกษาของประธานาธิบดีโดนัล…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/10-pok-2.jpg",
-   "score": 3,
-   "categories": [
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": [
-    "ai-chips"
-   ]
-  },
-  {
-   "id": "4b4d9eaeb4ee",
-   "title": "เปิดรถไฟ ‘เด่นชัย-เชียงของ’ บูมเศรษฐกิจ-ท่องเที่ยวไทย-ลาว-จีน",
-   "link": "https://www.prachachat.net/real-estate/news-2099465",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-21T23:55:00Z",
-   "summary": "หากทุกอย่างเดินหน้าไปตามแผน ภายในปี 2571 ประเทศไทยจะได้ฤกษ์กดปุ่มรถไฟทางคู่สายเด่นชัย-เชียงราย-เชียงของ รถไฟสายใหม่ ซึ่งการรถไฟแห่งประเทศไทย (ร.ฟ.ท.) ได้ทุ่มงบประมาณก่อสร้างและเวนคืนที่ดินไปกว่า 85,345 ล้านบาท เชื่อม 4 จังหวัดภาคเหนือ แนวเ…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/P0623.jpg",
-   "score": 3,
-   "categories": [
-    "economy"
    ],
    "signals": [],
    "stories": []

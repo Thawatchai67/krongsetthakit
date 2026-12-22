@@ -292568,6 +292568,19 @@
   "r1": 0.89,
   "x1": 0.32
  },
+ "rate_hike|BAC|2026-12-21": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "BAC",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-21",
+  "news_title": "ราคาทองย่อตัว กังวลเฟดเดินหน้าขึ้นดอกเบี้ยสกัดเงินเฟ้อ",
+  "news_link": "https://www.infoquest.co.th/2026/696449",
+  "r1": 0.89,
+  "x1": 0.24,
+  "base_date": "2026-12-18"
+ },
  "rate_hike|BBL|2020-10-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -328007,6 +328020,19 @@
   "r1": 0.56,
   "x1": -0.01
  },
+ "rate_hike|JPM|2026-12-21": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "JPM",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-21",
+  "news_title": "ราคาทองย่อตัว กังวลเฟดเดินหน้าขึ้นดอกเบี้ยสกัดเงินเฟ้อ",
+  "news_link": "https://www.infoquest.co.th/2026/696449",
+  "r1": 0.56,
+  "x1": -0.09,
+  "base_date": "2026-12-18"
+ },
  "rate_hike|KBANK|2020-10-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -354585,6 +354611,19 @@
   "r1": 1.6,
   "x1": 1.03
  },
+ "rate_hike|MSFT|2026-12-21": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "MSFT",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-21",
+  "news_title": "ราคาทองย่อตัว กังวลเฟดเดินหน้าขึ้นดอกเบี้ยสกัดเงินเฟ้อ",
+  "news_link": "https://www.infoquest.co.th/2026/696449",
+  "r1": 1.6,
+  "x1": 0.94,
+  "base_date": "2026-12-18"
+ },
  "rate_hike|NVDA|2020-10-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -363440,6 +363479,19 @@
   "base_date": "2026-12-18",
   "r1": -0.08,
   "x1": -0.65
+ },
+ "rate_hike|NVDA|2026-12-21": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "NVDA",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-21",
+  "news_title": "ราคาทองย่อตัว กังวลเฟดเดินหน้าขึ้นดอกเบี้ยสกัดเงินเฟ้อ",
+  "news_link": "https://www.infoquest.co.th/2026/696449",
+  "r1": -0.08,
+  "x1": -0.73,
+  "base_date": "2026-12-18"
  },
  "rate_hike|SCB|2020-10-05": {
   "signal": "rate_hike",
