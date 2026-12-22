@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-22T08:46:54Z",
+  "generated_at": "2026-12-22T16:40:31Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -17,13 +17,13 @@
   "feeds_ok": 5,
   "feed_errors": [],
   "total_raw": 85,
-  "total_kept": 794
+  "total_kept": 797
  },
  "signals": [
   {
    "id": "rate_hike",
    "name": "ขึ้นดอกเบี้ย",
-   "count": 1,
+   "count": 2,
    "impacts": [
     {
      "effect": "ได้ประโยชน์",
@@ -63,6 +63,12 @@
     }
    ],
    "evidence": [
+    {
+     "title": "เม่าหนาวพร้อมลมหนาว! ทองดิ่งหลุด $3,600 ต่ำสุด 3 สัปดาห์ ผวาเฟดขึ้นดอกเบี้ย",
+     "link": "https://www.infoquest.co.th/2026/697138",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-22T12:19:09Z"
+    },
     {
      "title": "ราคาทองย่อตัว กังวลเฟดเดินหน้าขึ้นดอกเบี้ยสกัดเงินเฟ้อ",
      "link": "https://www.infoquest.co.th/2026/696449",
@@ -119,34 +125,18 @@
   {
    "id": "ai-chips",
    "name": "AI และชิป",
-   "count": 69,
-   "new_24h": 4,
-   "latest": "2026-12-22T08:27:46Z",
-   "latest_title": "จีนไม่พอใจสหรัฐฯ ผ่านกฎหมายควบคุมส่งออกชิป ลั่นเตรียมใช้มาตรการตอบโต้"
-  },
-  {
-   "id": "oil-mideast",
-   "name": "น้ำมันและตะวันออกกลาง",
-   "count": 55,
-   "new_24h": 3,
-   "latest": "2026-12-21T18:08:37Z",
-   "latest_title": "“ไอเซนคอต” เผยอิหร่านจะเป็นประเด็นหลักในการเจรจากับ “ทรัมป์”"
+   "count": 70,
+   "new_24h": 5,
+   "latest": "2026-12-22T16:25:00Z",
+   "latest_title": "What happens if Jensen Huang gets ‘hit by a bus’? Nvidia now has a partial answer on succession."
   },
   {
    "id": "fed",
    "name": "เฟดและดอกเบี้ยสหรัฐ",
-   "count": 52,
+   "count": 53,
    "new_24h": 2,
-   "latest": "2026-12-21T23:53:57Z",
-   "latest_title": "ภาวะตลาดทองคำนิวยอร์ก: ทองปิดลบ $42 เหตุบอนด์ยีลด์พุ่ง กังวลเฟดเดินหน้าขึ้นดบ."
-  },
-  {
-   "id": "gold",
-   "name": "ราคาทองคำ",
-   "count": 45,
-   "new_24h": 2,
-   "latest": "2026-12-21T23:53:57Z",
-   "latest_title": "ภาวะตลาดทองคำนิวยอร์ก: ทองปิดลบ $42 เหตุบอนด์ยีลด์พุ่ง กังวลเฟดเดินหน้าขึ้นดบ."
+   "latest": "2026-12-22T12:19:09Z",
+   "latest_title": "เม่าหนาวพร้อมลมหนาว! ทองดิ่งหลุด $3,600 ต่ำสุด 3 สัปดาห์ ผวาเฟดขึ้นดอกเบี้ย"
   },
   {
    "id": "thai-economy",
@@ -157,9 +147,25 @@
    "latest_title": "ครม. ไฟเขียวสินเชื่อดอกเบี้ยต่ำ 6 พันลบ. หนุน SMEs – รายย่อย 5 จังหวัดชายแดนใต้"
   },
   {
+   "id": "gold",
+   "name": "ราคาทองคำ",
+   "count": 45,
+   "new_24h": 1,
+   "latest": "2026-12-21T23:53:57Z",
+   "latest_title": "ภาวะตลาดทองคำนิวยอร์ก: ทองปิดลบ $42 เหตุบอนด์ยีลด์พุ่ง กังวลเฟดเดินหน้าขึ้นดบ."
+  },
+  {
+   "id": "oil-mideast",
+   "name": "น้ำมันและตะวันออกกลาง",
+   "count": 55,
+   "new_24h": 1,
+   "latest": "2026-12-21T18:08:37Z",
+   "latest_title": "“ไอเซนคอต” เผยอิหร่านจะเป็นประเด็นหลักในการเจรจากับ “ทรัมป์”"
+  },
+  {
    "id": "bot",
    "name": "แบงก์ชาติและดอกเบี้ยไทย",
-   "count": 15,
+   "count": 14,
    "new_24h": 0,
    "latest": "2026-12-19T10:58:24Z",
    "latest_title": "KBANK คาดกรอบบาทสัปดาห์หน้า 33.80-34.50 จับตาประชุม กนง.-ราคาทอง-ตัวเลขเศรษฐกิจสหรัฐ"
@@ -187,17 +193,210 @@
    "new_24h": 0,
    "latest": "2026-12-18T02:09:45Z",
    "latest_title": "ภาวะตลาดหุ้นไทย:แนวโน้มดัชนีเช้าบวกตามตปท.หลังคลายกังวล AI Capex-น้ำมันฟื้น-ต่ออายุ Uptick"
-  },
-  {
-   "id": "thai-us-china",
-   "name": "ไทยกับสหรัฐ-จีน",
-   "count": 1,
-   "new_24h": 0,
-   "latest": "2026-11-22T10:18:38Z",
-   "latest_title": "“อนุสรณ์” จี้รัฐบาลเปิดร่างข้อตกลงการค้าไทย-สหรัฐฯก่อนชงรัฐสภา หวั่นซ้ำเติมเกษตรกรรายย่อย"
   }
  ],
  "items": [
+  {
+   "id": "fdc100842481",
+   "title": "What happens if Jensen Huang gets ‘hit by a bus’? Nvidia now has a partial answer on succession.",
+   "link": "https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-22T16:25:00Z",
+   "summary": "Nvidia is “pressure testing” its succession planning and creating an “interim chief operating team,” according to Huang’s first podcast appearance since his scandal broke.",
+   "image": "https://images.mktw.net/im-02343593",
+   "score": 4,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": [
+    "ai-chips"
+   ]
+  },
+  {
+   "id": "1e904a3b39e9",
+   "title": "บอนด์ยีลด์ยืนเหนือ 5% นลท.จับตาตัวเลขเงินเฟ้อสหรัฐ",
+   "link": "https://www.infoquest.co.th/2026/697152",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-22T16:14:42Z",
+   "summary": "อัตราผลตอบแทนพันธบัตรรัฐบาลสหรัฐอายุ 10 ปียังคงปรับตัวขึ้นเหนือระดับ 5% ในวันนี้ ขณะที่นักลงทุนจับตาดัชนีราคาการใช้จ่ายเพื่อการบริโภคส่วนบุคคล (PCE) ที่จะมีการเปิดเผยในวันพรุ่งนี้ ซึ่งจะบ่งชี้ทิศทางอั The post บอนด์ยีลด์ยืนเหนือ 5% นลท.จับ…",
+   "image": null,
+   "score": 6,
+   "categories": [
+    "inflation",
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "f50a218b3a90",
+   "title": "Home buyers may be stuck with 7% mortgage rates next year. Blame the AI borrowing spree.",
+   "link": "https://www.marketwatch.com/story/home-buyers-may-be-stuck-with-7-mortgage-rates-next-year-blame-the-ai-borrowing-spree-affb14c2?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-22T16:10:00Z",
+   "summary": "Americans’ financial lives are quickly getting tied to AI’s future — and all the challenges and opportunities of the technology.",
+   "image": "https://images.mktw.net/im-06067147",
+   "score": 7,
+   "categories": [
+    "tech_ai",
+    "bank_property"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "57659237048b",
+   "title": "ดาวโจนส์บวก สวนทาง Nasdaq ร่วง แรงขายหุ้นเทคฯ ฉุดตลาด",
+   "link": "https://www.infoquest.co.th/2026/697148",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-22T15:37:07Z",
+   "summary": "ดัชนีดาวโจนส์ดีดตัวขึ้นในวันนี้ สวนทางดัชนี S&P 500 และ Nasdaq ที่ปรับตัวลง โดยได้รับผลกระทบจากแรงขายหุ้นกลุ่มเทคโนโลยี ท่ามกลางความกังวลเกี่ยวกับมาตรการจำกัดการส่งออกชิปไปยังจีน The post ดาวโจนส์บวก สวนทาง Nasdaq ร่วง แรงขายหุ้นเทคฯ ฉุดตล…",
+   "image": null,
+   "score": 8,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "b5613691af47",
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-22T14:45:00Z",
+   "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+   "image": "https://images.mktw.net/im-88436405",
+   "score": 4,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "f0c5592b8e9c",
+   "title": "My friend of 35 years is obsessed with other people’s mortgages and house prices. Should I end the friendship?",
+   "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-22T14:45:00Z",
+   "summary": "“We’re both married, and over the decades we’ve raised children.”",
+   "image": "https://images.mktw.net/im-00924947",
+   "score": 3,
+   "categories": [
+    "bank_property"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "471e9e61b580",
+   "title": "ดัชนีดาวโจนส์ฟิวเจอร์/Nasdaq/S&P 500 กอดคอร่วง ส่งสัญญาณวอลล์สตรีทวูบคืนนี้",
+   "link": "https://www.infoquest.co.th/2026/697144",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-22T14:24:15Z",
+   "summary": "ดัชนีดาวโจนส์ฟิวเจอร์, ดัชนี Nasdaq ฟิวเจอร์ และ S&P ฟิวเจอร์ต่างปรับตัวลงในวันนี้ ส่งสัญญาณการร่วงลงของตลาดหุ้นวอลล์สตรีทในคืนนี้ หลังจากดีดตัวขึ้นวานนี้ ตลาดหุ้นสหรัฐจะมีการซื้อขายเพียงครึ่งวันใ The post ดัชนีดาวโจนส์ฟิวเจอร์/Nasdaq/S&P…",
+   "image": null,
+   "score": 6,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "8c8083db817e",
+   "title": "กูรูแนะจับตาดัชนี PCE พรุ่งนี้ ชี้ขาด “ซานต้า” มา “แรลลี่” ปีนี้ หรือหายตัวอีก 1 ปี",
+   "link": "https://www.infoquest.co.th/2026/697141",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-22T13:54:49Z",
+   "summary": "นักลงทุนในตลาดหุ้นวอลล์สตรีทกำลังจับตาดูว่า ซานตาคลอส แรลลี่ หรือที่เรียกสั้น ๆ ว่า ซานต้า แรลลี่ จะเกิดขึ้นในปีนี้หรือไม่ หลังจากว่างเว้นไปเป็นเวลานานถึง 3 ปี ทั้งนี้ ซานต้า แรลลี่ The post กูรูแนะจับตาดัชนี PCE พรุ่งนี้ ชี้ขาด “ซานต้า” ม…",
+   "image": null,
+   "score": 9,
+   "categories": [
+    "stock_market",
+    "inflation"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "7bcf88166d29",
+   "title": "เม่าหนาวพร้อมลมหนาว! ทองดิ่งหลุด $3,600 ต่ำสุด 3 สัปดาห์ ผวาเฟดขึ้นดอกเบี้ย",
+   "link": "https://www.infoquest.co.th/2026/697138",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-22T12:19:09Z",
+   "summary": "ราคาทองร่วงหลุด 3,600 ดอลลาร์ แตะระดับต่ำสุดในรอบเกือบ 3 สัปดาห์ในวันนี้ โดยถูกกดดันจากการแข็งค่าของดอลลาร์ และการดีดตัวขึ้นของอัตราผลตอบแทนพันธบัตรรัฐบาลสหรัฐ ท่ามกลางการคาดการณ์ที่ว่า The post เม่าหนาวพร้อมลมหนาว! ทองดิ่งหลุด $3,600 ต่ำส…",
+   "image": null,
+   "score": 8,
+   "categories": [
+    "monetary"
+   ],
+   "signals": [
+    "rate_hike"
+   ],
+   "stories": [
+    "fed"
+   ]
+  },
+  {
+   "id": "40450e1b025b",
+   "title": "คาดสหรัฐเผยดัชนี PCE +3.7% เดือนพ.ย. จาก +3.8% เดือนต.ค.",
+   "link": "https://www.infoquest.co.th/2026/697135",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-22T11:26:53Z",
+   "summary": "นักลงทุนจับตาดัชนีราคาการใช้จ่ายเพื่อการบริโภคส่วนบุคคล (PCE) ที่จะมีการเปิดเผยในวันพรุ่งนี้ โดยดัชนี PCE เป็นมาตรวัดเงินเฟ้อที่ธนาคารกลางสหรัฐ (เฟด) ให้ความสำคัญ เนื่องจากสามารถตรวจจับการเปลี่ยนแปลงใ The post คาดสหรัฐเผยดัชนี PCE +3.7% เด…",
+   "image": null,
+   "score": 12,
+   "categories": [
+    "inflation",
+    "stock_market",
+    "monetary"
+   ],
+   "signals": [],
+   "stories": []
+  },
   {
    "id": "f0a12d306940",
    "title": "ครม. ไฟเขียวสินเชื่อดอกเบี้ยต่ำ 6 พันลบ. หนุน SMEs – รายย่อย 5 จังหวัดชายแดนใต้",
@@ -800,25 +999,6 @@
    "stories": [
     "ai-chips"
    ]
-  },
-  {
-   "id": "b5613691af47",
-   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-12-21T04:30:00Z",
-   "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-   "image": "https://images.mktw.net/im-88436405",
-   "score": 4,
-   "categories": [
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": []
   },
   {
    "id": "5c2a8d564e2b",
@@ -16292,128 +16472,6 @@
    "signals": [],
    "stories": [
     "ai-chips"
-   ]
-  },
-  {
-   "id": "d6d28b06e4a5",
-   "title": "Stocks are in a correction heading into the Thanksgiving holiday. What to brace for next.",
-   "link": "https://www.marketwatch.com/story/stocks-are-in-a-correction-heading-into-the-thanksgiving-holiday-what-to-brace-for-next-a1e82491?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-22T14:00:00Z",
-   "summary": "Other stocks are in a bear market, which could be bad timing with the crucial holiday shopping period ahead",
-   "image": "https://images.mktw.net/im-25122458",
-   "score": 4,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "5846632e2117",
-   "title": "Can stocks bounce back after a brutal week? This timing model says history is on the market’s side.",
-   "link": "https://www.marketwatch.com/story/can-stocks-bounce-back-after-a-brutal-week-this-timing-model-says-history-is-on-the-markets-side-beff1753?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-22T12:30:00Z",
-   "summary": "Norm Fosback’s ‘Seasonality Timing System’ has one of the very best long-term track records, and suggests the market has an upside bias for the next two weeks",
-   "image": "https://images.mktw.net/im-35352334",
-   "score": 3,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "07136394c50e",
-   "title": "BCP ยืนยันปฏิบัติตามกฎหมาย ย้ำผลิตภัณฑ์ LFO ที่ส่งออกทางเรือ MT XAN ไม่ใช่น้ำมันดีเซล",
-   "link": "https://www.infoquest.co.th/2026/683665",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-22T10:46:39Z",
-   "summary": "บมจ.บางจาก คอร์ปอเรชั่น [BCP] ชี้แจงกรณีที่มีการรายงานในสื่อโซเชียลถึงข้อสงสัยว่าเรือ MT XAN บรรทุกน้ำมันดีเซลหรือน้ำมันเบนซินเพื่อส่งออกหรือไม่ ว่าสินค้าที่เรือลำดังกล่าวรับจากโรงกลั่นน้ำมันบางจาก The post BCP ยืนยันปฏิบัติตามกฎหมาย ย้ำผล…",
-   "image": null,
-   "score": 8,
-   "categories": [
-    "oil_energy",
-    "economy"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "6b99850cbf2e",
-   "title": "“อนุสรณ์” จี้รัฐบาลเปิดร่างข้อตกลงการค้าไทย-สหรัฐฯก่อนชงรัฐสภา หวั่นซ้ำเติมเกษตรกรรายย่อย",
-   "link": "https://www.infoquest.co.th/2026/683663",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-22T10:18:38Z",
-   "summary": "นายอนุสรณ์ ธรรมใจ รองประธานคณะกรรมาธิการการเงิน การคลัง สถาบันการเงินและตลาดการเงิน และ สมาชิกสภาผู้แทนราษฎร กรุงเทพฯ พรรคประชาชน เปิดเผยว่า รัฐบาลไทย และรัฐบาลสหรัฐฯได้ ลงนามแถลงการณ์ร่วมว่าด้วยความต The post “อนุสรณ์” จี้รัฐบาลเปิดร่างข้…",
-   "image": null,
-   "score": 3,
-   "categories": [
-    "trade_geo"
-   ],
-   "signals": [],
-   "stories": [
-    "thai-us-china"
-   ]
-  },
-  {
-   "id": "e706b6833f50",
-   "title": "เปิดแผน Oil Plan 2026 เป้าเลิกโซฮอล์ 91 ปีหน้า-ส่วน 95 รอปี’75",
-   "link": "https://www.prachachat.net/economic/news-2099453",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-22T10:17:00Z",
-   "summary": "ในขณะที่การเปลี่ยนผ่านพลังงานกำลังกลายเป็นโจทย์ใหญ่ของประเทศ เมื่อวิกฤตภูมิรัฐศาสตร์ทำให้เห็นความเปราะบางของห่วงโซ่อุปทานน้ำมัน ขณะเดียวกันเป้าหมายลดการปล่อยก๊าซเรือนกระจกและการเติบโตของรถยนต์ไฟฟ้า (EV) กำลังเปลี่ยนรูปแบบการใช้เชื้อเพลิงใน…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/P032311.jpg",
-   "score": 5,
-   "categories": [
-    "oil_energy"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "4e7fe30cbc98",
-   "title": "เงินเฟ้อสวิสพุ่งเกินคาด จุดกระแสลุ้นขึ้นดอกเบี้ยธ.ค. แบงก์ชาติสวิสจับตาผลกระทบเงินเฟ้อระลอกสอง",
-   "link": "https://www.infoquest.co.th/2026/683660",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-22T09:31:19Z",
-   "summary": "อัตราเงินเฟ้อรายปีของสวิตเซอร์แลนด์ในเดือนต.ค. พุ่งขึ้นเร็วกว่าคาดมาอยู่ที่ 1.5% จาก 1% ในเดือนก.ย. จุดกระแสคาดการณ์ว่าธนาคารกลางสวิตเซอร์แลนด์ (SNB) อาจปรับขึ้นอัตราดอกเบี้ยในเดือนธ.ค. นี้ ขณะที่ The post เงินเฟ้อสวิสพุ่งเกินคาด จุดกระแสล…",
-   "image": null,
-   "score": 12,
-   "categories": [
-    "monetary",
-    "inflation"
-   ],
-   "signals": [
-    "rate_hike"
-   ],
-   "stories": [
-    "bot"
    ]
   }
  ]

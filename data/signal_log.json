@@ -50825,7 +50825,9 @@
   "r1": 2.23,
   "x1": 2.69,
   "r5": 6.38,
-  "x5": 4.03
+  "x5": 4.03,
+  "r20": 3.27,
+  "x20": 2.37
  },
  "oil_down|COP|2026-11-25": {
   "signal": "oil_down",
@@ -50898,7 +50900,9 @@
   "news_link": "https://www.infoquest.co.th/2026/694329",
   "r1": -0.05,
   "x1": -0.8,
-  "base_date": "2026-12-15"
+  "base_date": "2026-12-15",
+  "r5": 10.95,
+  "x5": 5.02
  },
  "oil_down|COP|2026-12-17": {
   "signal": "oil_down",
@@ -59663,7 +59667,9 @@
   "r1": 1.63,
   "x1": 2.09,
   "r5": 3.55,
-  "x5": 1.2
+  "x5": 1.2,
+  "r20": 1.1,
+  "x20": 0.2
  },
  "oil_down|CVX|2026-11-25": {
   "signal": "oil_down",
@@ -59736,7 +59742,9 @@
   "news_link": "https://www.infoquest.co.th/2026/694329",
   "r1": 0.42,
   "x1": -0.34,
-  "base_date": "2026-12-15"
+  "base_date": "2026-12-15",
+  "r5": 8.89,
+  "x5": 2.96
  },
  "oil_down|CVX|2026-12-17": {
   "signal": "oil_down",
@@ -68501,7 +68509,9 @@
   "r1": -0.19,
   "x1": 0.27,
   "r5": -1.61,
-  "x5": -3.97
+  "x5": -3.97,
+  "r20": -3.11,
+  "x20": -4.0
  },
  "oil_down|DAL|2026-11-25": {
   "signal": "oil_down",
@@ -68574,7 +68584,9 @@
   "news_link": "https://www.infoquest.co.th/2026/694329",
   "r1": -1.31,
   "x1": -2.06,
-  "base_date": "2026-12-15"
+  "base_date": "2026-12-15",
+  "r5": 1.68,
+  "x5": -4.24
  },
  "oil_down|DAL|2026-12-17": {
   "signal": "oil_down",
@@ -103853,7 +103865,9 @@
   "r1": -0.88,
   "x1": -0.42,
   "r5": -1.51,
-  "x5": -3.87
+  "x5": -3.87,
+  "r20": -4.1,
+  "x20": -5.0
  },
  "oil_down|UAL|2026-11-25": {
   "signal": "oil_down",
@@ -103926,7 +103940,9 @@
   "news_link": "https://www.infoquest.co.th/2026/694329",
   "r1": -2.75,
   "x1": -3.51,
-  "base_date": "2026-12-15"
+  "base_date": "2026-12-15",
+  "r5": -3.5,
+  "x5": -9.42
  },
  "oil_down|UAL|2026-12-17": {
   "signal": "oil_down",
@@ -112691,7 +112707,9 @@
   "r1": 1.23,
   "x1": 1.69,
   "r5": 3.59,
-  "x5": 1.24
+  "x5": 1.24,
+  "r20": 1.29,
+  "x20": 0.4
  },
  "oil_down|XOM|2026-11-25": {
   "signal": "oil_down",
@@ -112764,7 +112782,9 @@
   "news_link": "https://www.infoquest.co.th/2026/694329",
   "r1": 0.19,
   "x1": -0.57,
-  "base_date": "2026-12-15"
+  "base_date": "2026-12-15",
+  "r5": 8.39,
+  "x5": 2.46
  },
  "oil_down|XOM|2026-12-17": {
   "signal": "oil_down",
@@ -145086,7 +145106,9 @@
   "x1": 2.37,
   "base_date": "2026-11-23",
   "r5": 6.38,
-  "x5": 4.03
+  "x5": 4.03,
+  "r20": 3.27,
+  "x20": 2.37
  },
  "oil_up|COP|2026-11-26": {
   "signal": "oil_up",
@@ -145249,7 +145271,9 @@
   "news_link": "https://www.infoquest.co.th/2026/694242",
   "base_date": "2026-12-15",
   "r1": -0.05,
-  "x1": -0.8
+  "x1": -0.8,
+  "r5": 10.95,
+  "x5": 5.02
  },
  "oil_up|COP|2026-12-17": {
   "signal": "oil_up",
@@ -155920,7 +155944,9 @@
   "x1": 1.83,
   "base_date": "2026-11-23",
   "r5": 3.55,
-  "x5": 1.2
+  "x5": 1.2,
+  "r20": 1.1,
+  "x20": 0.2
  },
  "oil_up|CVX|2026-11-26": {
   "signal": "oil_up",
@@ -156083,7 +156109,9 @@
   "news_link": "https://www.infoquest.co.th/2026/694242",
   "base_date": "2026-12-15",
   "r1": 0.42,
-  "x1": -0.34
+  "x1": -0.34,
+  "r5": 8.89,
+  "x5": 2.96
  },
  "oil_up|CVX|2026-12-17": {
   "signal": "oil_up",
@@ -166754,7 +166782,9 @@
   "x1": 0.71,
   "base_date": "2026-11-23",
   "r5": -1.61,
-  "x5": -3.97
+  "x5": -3.97,
+  "r20": -3.11,
+  "x20": -4.0
  },
  "oil_up|DAL|2026-11-26": {
   "signal": "oil_up",
@@ -166917,7 +166947,9 @@
   "news_link": "https://www.infoquest.co.th/2026/694242",
   "base_date": "2026-12-15",
   "r1": -1.31,
-  "x1": -2.06
+  "x1": -2.06,
+  "r5": 1.68,
+  "x5": -4.24
  },
  "oil_up|DAL|2026-12-17": {
   "signal": "oil_up",
@@ -210084,7 +210116,9 @@
   "x1": -0.34,
   "base_date": "2026-11-23",
   "r5": -1.51,
-  "x5": -3.87
+  "x5": -3.87,
+  "r20": -4.1,
+  "x20": -5.0
  },
  "oil_up|UAL|2026-11-26": {
   "signal": "oil_up",
@@ -210247,7 +210281,9 @@
   "news_link": "https://www.infoquest.co.th/2026/694242",
   "base_date": "2026-12-15",
   "r1": -2.75,
-  "x1": -3.51
+  "x1": -3.51,
+  "r5": -3.5,
+  "x5": -9.42
  },
  "oil_up|UAL|2026-12-17": {
   "signal": "oil_up",
@@ -220918,7 +220954,9 @@
   "x1": 1.45,
   "base_date": "2026-11-23",
   "r5": 3.59,
-  "x5": 1.24
+  "x5": 1.24,
+  "r20": 1.29,
+  "x20": 0.4
  },
  "oil_up|XOM|2026-11-26": {
   "signal": "oil_up",
@@ -221081,7 +221119,9 @@
   "news_link": "https://www.infoquest.co.th/2026/694242",
   "base_date": "2026-12-15",
   "r1": 0.19,
-  "x1": -0.57
+  "x1": -0.57,
+  "r5": 8.39,
+  "x5": 2.46
  },
  "oil_up|XOM|2026-12-17": {
   "signal": "oil_up",
@@ -292314,7 +292354,9 @@
   "x1": 1.3,
   "base_date": "2026-11-23",
   "r5": 1.5,
-  "x5": -0.86
+  "x5": -0.86,
+  "r20": -3.23,
+  "x20": -4.12
  },
  "rate_hike|BAC|2026-11-25": {
   "signal": "rate_hike",
@@ -292537,7 +292579,9 @@
   "news_link": "https://www.marketwatch.com/story/fed-rate-hikes-may-not-quickly-bring-down-inflation-and-could-damage-the-economy-instead-6c5a892a?mod=mw_rss_topstories",
   "r1": 0.45,
   "x1": -0.3,
-  "base_date": "2026-12-15"
+  "base_date": "2026-12-15",
+  "r5": 5.37,
+  "x5": -0.55
  },
  "rate_hike|BAC|2026-12-17": {
   "signal": "rate_hike",
@@ -292590,6 +292634,19 @@
   "r1": 0.73,
   "x1": 0.08,
   "base_date": "2026-12-18"
+ },
+ "rate_hike|BAC|2026-12-22": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "BAC",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-22",
+  "news_title": "เม่าหนาวพร้อมลมหนาว! ทองดิ่งหลุด $3,600 ต่ำสุด 3 สัปดาห์ ผวาเฟดขึ้นดอกเบี้ย",
+  "news_link": "https://www.infoquest.co.th/2026/697138",
+  "r1": -0.67,
+  "x1": -0.03,
+  "base_date": "2026-12-21"
  },
  "rate_hike|BBL|2020-10-05": {
   "signal": "rate_hike",
@@ -301454,6 +301511,19 @@
   "x1": -0.46,
   "base_date": "2026-12-18"
  },
+ "rate_hike|BBL|2026-12-22": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "BBL",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-22",
+  "news_title": "เม่าหนาวพร้อมลมหนาว! ทองดิ่งหลุด $3,600 ต่ำสุด 3 สัปดาห์ ผวาเฟดขึ้นดอกเบี้ย",
+  "news_link": "https://www.infoquest.co.th/2026/697138",
+  "r1": 2.8,
+  "x1": 2.6,
+  "base_date": "2026-12-21"
+ },
  "rate_hike|CPN|2020-10-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -310316,6 +310386,19 @@
   "r1": 0.0,
   "x1": -1.02,
   "base_date": "2026-12-18"
+ },
+ "rate_hike|CPN|2026-12-22": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "CPN",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-22",
+  "news_title": "เม่าหนาวพร้อมลมหนาว! ทองดิ่งหลุด $3,600 ต่ำสุด 3 สัปดาห์ ผวาเฟดขึ้นดอกเบี้ย",
+  "news_link": "https://www.infoquest.co.th/2026/697138",
+  "r1": 1.17,
+  "x1": 0.97,
+  "base_date": "2026-12-21"
  },
  "rate_hike|DELTA|2020-10-05": {
   "signal": "rate_hike",
@@ -319180,6 +319263,19 @@
   "x1": 3.01,
   "base_date": "2026-12-18"
  },
+ "rate_hike|DELTA|2026-12-22": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "DELTA",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-22",
+  "news_title": "เม่าหนาวพร้อมลมหนาว! ทองดิ่งหลุด $3,600 ต่ำสุด 3 สัปดาห์ ผวาเฟดขึ้นดอกเบี้ย",
+  "news_link": "https://www.infoquest.co.th/2026/697138",
+  "r1": -1.94,
+  "x1": -2.14,
+  "base_date": "2026-12-21"
+ },
  "rate_hike|JPM|2020-10-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -327772,7 +327868,9 @@
   "x1": 0.83,
   "base_date": "2026-11-23",
   "r5": 2.83,
-  "x5": 0.48
+  "x5": 0.48,
+  "r20": -3.12,
+  "x20": -4.01
  },
  "rate_hike|JPM|2026-11-25": {
   "signal": "rate_hike",
@@ -327995,7 +328093,9 @@
   "news_link": "https://www.marketwatch.com/story/fed-rate-hikes-may-not-quickly-bring-down-inflation-and-could-damage-the-economy-instead-6c5a892a?mod=mw_rss_topstories",
   "r1": -0.03,
   "x1": -0.78,
-  "base_date": "2026-12-15"
+  "base_date": "2026-12-15",
+  "r5": 5.64,
+  "x5": -0.29
  },
  "rate_hike|JPM|2026-12-17": {
   "signal": "rate_hike",
@@ -328048,6 +328148,19 @@
   "r1": 0.56,
   "x1": -0.1,
   "base_date": "2026-12-18"
+ },
+ "rate_hike|JPM|2026-12-22": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "JPM",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-22",
+  "news_title": "เม่าหนาวพร้อมลมหนาว! ทองดิ่งหลุด $3,600 ต่ำสุด 3 สัปดาห์ ผวาเฟดขึ้นดอกเบี้ย",
+  "news_link": "https://www.infoquest.co.th/2026/697138",
+  "r1": 0.28,
+  "x1": 0.92,
+  "base_date": "2026-12-21"
  },
  "rate_hike|KBANK|2020-10-05": {
   "signal": "rate_hike",
@@ -336912,6 +337025,19 @@
   "x1": -0.2,
   "base_date": "2026-12-18"
  },
+ "rate_hike|KBANK|2026-12-22": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "KBANK",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-22",
+  "news_title": "เม่าหนาวพร้อมลมหนาว! ทองดิ่งหลุด $3,600 ต่ำสุด 3 สัปดาห์ ผวาเฟดขึ้นดอกเบี้ย",
+  "news_link": "https://www.infoquest.co.th/2026/697138",
+  "r1": 1.22,
+  "x1": 1.02,
+  "base_date": "2026-12-21"
+ },
  "rate_hike|LH|2020-10-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -345775,6 +345901,19 @@
   "x1": 0.08,
   "base_date": "2026-12-18"
  },
+ "rate_hike|LH|2026-12-22": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "LH",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-22",
+  "news_title": "เม่าหนาวพร้อมลมหนาว! ทองดิ่งหลุด $3,600 ต่ำสุด 3 สัปดาห์ ผวาเฟดขึ้นดอกเบี้ย",
+  "news_link": "https://www.infoquest.co.th/2026/697138",
+  "r1": 1.09,
+  "x1": 0.89,
+  "base_date": "2026-12-21"
+ },
  "rate_hike|MSFT|2020-10-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -354367,7 +354506,9 @@
   "x1": 0.87,
   "base_date": "2026-11-23",
   "r5": -3.25,
-  "x5": -5.6
+  "x5": -5.6,
+  "r20": -7.18,
+  "x20": -8.08
  },
  "rate_hike|MSFT|2026-11-25": {
   "signal": "rate_hike",
@@ -354590,7 +354731,9 @@
   "news_link": "https://www.marketwatch.com/story/fed-rate-hikes-may-not-quickly-bring-down-inflation-and-could-damage-the-economy-instead-6c5a892a?mod=mw_rss_topstories",
   "r1": 0.83,
   "x1": 0.07,
-  "base_date": "2026-12-15"
+  "base_date": "2026-12-15",
+  "r5": 8.25,
+  "x5": 2.33
  },
  "rate_hike|MSFT|2026-12-17": {
   "signal": "rate_hike",
@@ -354643,6 +354786,19 @@
   "r1": 1.46,
   "x1": 0.81,
   "base_date": "2026-12-18"
+ },
+ "rate_hike|MSFT|2026-12-22": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "MSFT",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-22",
+  "news_title": "เม่าหนาวพร้อมลมหนาว! ทองดิ่งหลุด $3,600 ต่ำสุด 3 สัปดาห์ ผวาเฟดขึ้นดอกเบี้ย",
+  "news_link": "https://www.infoquest.co.th/2026/697138",
+  "r1": -0.36,
+  "x1": 0.29,
+  "base_date": "2026-12-21"
  },
  "rate_hike|NVDA|2020-10-05": {
   "signal": "rate_hike",
@@ -363236,7 +363392,9 @@
   "x1": -4.84,
   "base_date": "2026-11-23",
   "r5": -5.38,
-  "x5": -7.73
+  "x5": -7.73,
+  "r20": -18.02,
+  "x20": -18.91
  },
  "rate_hike|NVDA|2026-11-25": {
   "signal": "rate_hike",
@@ -363459,7 +363617,9 @@
   "news_link": "https://www.marketwatch.com/story/fed-rate-hikes-may-not-quickly-bring-down-inflation-and-could-damage-the-economy-instead-6c5a892a?mod=mw_rss_topstories",
   "r1": 0.73,
   "x1": -0.02,
-  "base_date": "2026-12-15"
+  "base_date": "2026-12-15",
+  "r5": 13.5,
+  "x5": 7.58
  },
  "rate_hike|NVDA|2026-12-17": {
   "signal": "rate_hike",
@@ -363512,6 +363672,19 @@
   "r1": 0.16,
   "x1": -0.5,
   "base_date": "2026-12-18"
+ },
+ "rate_hike|NVDA|2026-12-22": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "NVDA",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-22",
+  "news_title": "เม่าหนาวพร้อมลมหนาว! ทองดิ่งหลุด $3,600 ต่ำสุด 3 สัปดาห์ ผวาเฟดขึ้นดอกเบี้ย",
+  "news_link": "https://www.infoquest.co.th/2026/697138",
+  "r1": -4.33,
+  "x1": -3.69,
+  "base_date": "2026-12-21"
  },
  "rate_hike|SCB|2020-10-05": {
   "signal": "rate_hike",
@@ -371262,6 +371435,19 @@
   "r1": 0.99,
   "x1": -0.03,
   "base_date": "2026-12-18"
+ },
+ "rate_hike|SCB|2026-12-22": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "SCB",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-22",
+  "news_title": "เม่าหนาวพร้อมลมหนาว! ทองดิ่งหลุด $3,600 ต่ำสุด 3 สัปดาห์ ผวาเฟดขึ้นดอกเบี้ย",
+  "news_link": "https://www.infoquest.co.th/2026/697138",
+  "r1": 0.98,
+  "x1": 0.78,
+  "base_date": "2026-12-21"
  },
  "tariff|AAPL|2020-12-31": {
   "signal": "tariff",
@@ -472942,7 +473128,9 @@
   "x1": -8.36,
   "base_date": "2026-11-23",
   "r5": 2.14,
-  "x5": -0.21
+  "x5": -0.21,
+  "r20": 3.66,
+  "x20": 2.77
  },
  "tech_rally|AMD|2026-11-28": {
   "signal": "tech_rally",
@@ -472985,7 +473173,9 @@
   "news_link": "https://www.infoquest.co.th/2026/694333",
   "r1": 5.57,
   "x1": 4.81,
-  "base_date": "2026-12-15"
+  "base_date": "2026-12-15",
+  "r5": 13.05,
+  "x5": 7.13
  },
  "tech_rally|DELTA|2021-02-25": {
   "signal": "tech_rally",
@@ -485490,7 +485680,9 @@
   "x1": -5.36,
   "base_date": "2026-11-23",
   "r5": -5.38,
-  "x5": -7.73
+  "x5": -7.73,
+  "r20": -18.02,
+  "x20": -18.91
  },
  "tech_rally|NVDA|2026-11-28": {
   "signal": "tech_rally",
@@ -485533,7 +485725,9 @@
   "news_link": "https://www.infoquest.co.th/2026/694333",
   "r1": 0.73,
   "x1": -0.02,
-  "base_date": "2026-12-15"
+  "base_date": "2026-12-15",
+  "r5": 13.5,
+  "x5": 7.58
  },
  "tech_rally|TSM|2021-02-25": {
   "signal": "tech_rally",
@@ -488627,7 +488821,9 @@
   "x1": -3.46,
   "base_date": "2026-11-23",
   "r5": 4.22,
-  "x5": 1.86
+  "x5": 1.86,
+  "r20": -5.73,
+  "x20": -6.63
  },
  "tech_rally|TSM|2026-11-28": {
   "signal": "tech_rally",
@@ -488670,6 +488866,8 @@
   "news_link": "https://www.infoquest.co.th/2026/694333",
   "r1": 3.62,
   "x1": 2.87,
-  "base_date": "2026-12-15"
+  "base_date": "2026-12-15",
+  "r5": 7.98,
+  "x5": 2.06
  }
 }

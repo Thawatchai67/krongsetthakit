@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T08:47:22Z",
+ "generated_at": "2026-12-22T16:41:02Z",
  "since": "2020-10-02",
  "by_year": {
   "2020": {
@@ -33,29 +33,29 @@
    "avg_edge": -0.1
   },
   "2026": {
-   "evaluated": 3163,
+   "evaluated": 3180,
    "hit_rate": 51.7,
    "avg_edge": 0.25
   }
  },
  "backfill": 26642,
  "overall": {
-  "total": 27432,
-  "news": 3310,
+  "total": 27442,
+  "news": 3311,
   "d1": {
-   "evaluated": 21533,
+   "evaluated": 21543,
    "hit_rate": 50.5,
    "avg_edge": 0.12
   },
   "d5": {
-   "evaluated": 21404,
+   "evaluated": 21421,
    "hit_rate": 50.1,
    "avg_edge": 0.07
   },
   "d20": {
-   "evaluated": 21018,
+   "evaluated": 21035,
    "hit_rate": 49.0,
-   "avg_edge": 0.03
+   "avg_edge": 0.02
   }
  },
  "tickers": {
@@ -70,9 +70,9 @@
    "avg_edge": 0.13
   },
   "AMD": {
-   "evaluated": 174,
-   "hit_rate": 55.2,
-   "avg_edge": 0.9
+   "evaluated": 175,
+   "hit_rate": 55.4,
+   "avg_edge": 0.93
   },
   "AURA": {
    "evaluated": 257,
@@ -80,7 +80,7 @@
    "avg_edge": -0.55
   },
   "BAC": {
-   "evaluated": 841,
+   "evaluated": 842,
    "hit_rate": 44.8,
    "avg_edge": -0.32
   },
@@ -95,7 +95,7 @@
    "avg_edge": 0.31
   },
   "COP": {
-   "evaluated": 1091,
+   "evaluated": 1093,
    "hit_rate": 53.4,
    "avg_edge": 0.37
   },
@@ -110,12 +110,12 @@
    "avg_edge": -0.11
   },
   "CVX": {
-   "evaluated": 1091,
-   "hit_rate": 53.3,
+   "evaluated": 1093,
+   "hit_rate": 53.2,
    "avg_edge": 0.3
   },
   "DAL": {
-   "evaluated": 1091,
+   "evaluated": 1093,
    "hit_rate": 50.6,
    "avg_edge": 0.1
   },
@@ -135,8 +135,8 @@
    "avg_edge": 0.03
   },
   "JPM": {
-   "evaluated": 841,
-   "hit_rate": 44.0,
+   "evaluated": 842,
+   "hit_rate": 43.9,
    "avg_edge": -0.25
   },
   "KBANK": {
@@ -155,8 +155,8 @@
    "avg_edge": -0.13
   },
   "MSFT": {
-   "evaluated": 841,
-   "hit_rate": 47.8,
+   "evaluated": 842,
+   "hit_rate": 47.7,
    "avg_edge": -0.22
   },
   "NEM": {
@@ -165,7 +165,7 @@
    "avg_edge": -0.44
   },
   "NVDA": {
-   "evaluated": 1015,
+   "evaluated": 1017,
    "hit_rate": 49.3,
    "avg_edge": -0.04
   },
@@ -190,9 +190,9 @@
    "avg_edge": 0.17
   },
   "TSM": {
-   "evaluated": 174,
-   "hit_rate": 51.7,
-   "avg_edge": 0.48
+   "evaluated": 175,
+   "hit_rate": 52.0,
+   "avg_edge": 0.49
   },
   "TU": {
    "evaluated": 7,
@@ -200,12 +200,12 @@
    "avg_edge": 2.19
   },
   "UAL": {
-   "evaluated": 1091,
+   "evaluated": 1093,
    "hit_rate": 51.8,
    "avg_edge": 0.11
   },
   "XOM": {
-   "evaluated": 1091,
+   "evaluated": 1093,
    "hit_rate": 53.3,
    "avg_edge": 0.31
   }
@@ -220,12 +220,12 @@
     "avg_edge": 0.21
    },
    "d5": {
-    "evaluated": 6010,
+    "evaluated": 6015,
     "hit_rate": 52.8,
-    "avg_edge": 0.29
+    "avg_edge": 0.3
    },
    "d20": {
-    "evaluated": 5895,
+    "evaluated": 5900,
     "hit_rate": 52.1,
     "avg_edge": 0.7
    },
@@ -254,22 +254,22 @@
    "name": "ภาษีนำเข้า/สงครามการค้า"
   },
   {
-   "total": 4970,
-   "news": 497,
+   "total": 4980,
+   "news": 498,
    "d1": {
-    "evaluated": 4811,
+    "evaluated": 4821,
     "hit_rate": 48.2,
     "avg_edge": -0.03
    },
    "d5": {
-    "evaluated": 4761,
-    "hit_rate": 47.6,
+    "evaluated": 4765,
+    "hit_rate": 47.5,
     "avg_edge": -0.25
    },
    "d20": {
-    "evaluated": 4593,
+    "evaluated": 4597,
     "hit_rate": 46.7,
-    "avg_edge": -0.89
+    "avg_edge": -0.88
    },
    "id": "rate_hike",
    "name": "ขึ้นดอกเบี้ย"
@@ -283,14 +283,14 @@
     "avg_edge": 0.21
    },
    "d5": {
-    "evaluated": 4900,
-    "hit_rate": 52.0,
+    "evaluated": 4905,
+    "hit_rate": 51.9,
     "avg_edge": 0.16
    },
    "d20": {
-    "evaluated": 4850,
-    "hit_rate": 49.9,
-    "avg_edge": -0.36
+    "evaluated": 4855,
+    "hit_rate": 49.8,
+    "avg_edge": -0.37
    },
    "id": "oil_down",
    "name": "น้ำมันลง"
@@ -346,14 +346,14 @@
     "avg_edge": 0.3
    },
    "d5": {
-    "evaluated": 1044,
-    "hit_rate": 51.3,
-    "avg_edge": 0.68
+    "evaluated": 1047,
+    "hit_rate": 51.5,
+    "avg_edge": 0.69
    },
    "d20": {
-    "evaluated": 1026,
+    "evaluated": 1029,
     "hit_rate": 52.4,
-    "avg_edge": 2.26
+    "avg_edge": 2.23
    },
    "id": "tech_rally",
    "name": "หุ้นเทคโนโลยี/ชิปพุ่ง"
