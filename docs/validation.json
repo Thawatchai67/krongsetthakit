@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T01:21:54Z",
+ "generated_at": "2026-12-22T05:35:54Z",
  "horizon_days": 5,
  "min_events": 30,
  "rules": [
@@ -197,14 +197,14 @@
    "effect": "ได้ประโยชน์",
    "proxy": "วันที่ดอลลาร์/บาท ขึ้นเกิน 0.5% (บาทอ่อน)",
    "status": "confirmed",
-   "events": 245,
+   "events": 246,
    "since": "2016-11-29",
-   "hit_after": 58.8,
+   "hit_after": 58.5,
    "edge_after": 0.31,
-   "hit_week": 59.2,
+   "hit_week": 59.3,
    "ci": [
-    53.5,
-    63.8
+    53.3,
+    63.6
    ]
   },
   {
@@ -214,14 +214,14 @@
    "effect": "ถูกกดดัน",
    "proxy": "วันที่ดอลลาร์/บาท ขึ้นเกิน 0.5% (บาทอ่อน)",
    "status": "confirmed",
-   "events": 245,
+   "events": 246,
    "since": "2016-11-29",
-   "hit_after": 56.3,
-   "edge_after": 0.49,
-   "hit_week": 54.3,
+   "hit_after": 56.5,
+   "edge_after": 0.52,
+   "hit_week": 54.5,
    "ci": [
-    51.1,
-    61.4
+    51.3,
+    61.6
    ]
   },
   {

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T01:21:52Z",
+ "generated_at": "2026-12-22T05:35:53Z",
  "since": "2020-10-02",
  "by_year": {
   "2020": {
@@ -53,7 +53,7 @@
    "avg_edge": 0.07
   },
   "d20": {
-   "evaluated": 21007,
+   "evaluated": 21018,
    "hit_rate": 49.0,
    "avg_edge": 0.03
   }
@@ -267,7 +267,7 @@
     "avg_edge": -0.25
    },
    "d20": {
-    "evaluated": 4587,
+    "evaluated": 4593,
     "hit_rate": 46.7,
     "avg_edge": -0.89
    },
@@ -288,7 +288,7 @@
     "avg_edge": 0.16
    },
    "d20": {
-    "evaluated": 4845,
+    "evaluated": 4850,
     "hit_rate": 49.9,
     "avg_edge": -0.36
    },
