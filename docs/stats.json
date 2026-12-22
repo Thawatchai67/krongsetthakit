@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T16:41:02Z",
+ "generated_at": "2026-12-22T19:05:52Z",
  "since": "2020-10-02",
  "by_year": {
   "2020": {
@@ -72,7 +72,7 @@
   "AMD": {
    "evaluated": 175,
    "hit_rate": 55.4,
-   "avg_edge": 0.93
+   "avg_edge": 0.94
   },
   "AURA": {
    "evaluated": 257,
@@ -289,7 +289,7 @@
    },
    "d20": {
     "evaluated": 4855,
-    "hit_rate": 49.8,
+    "hit_rate": 49.9,
     "avg_edge": -0.37
    },
    "id": "oil_down",
