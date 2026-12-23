@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-22T21:54:17Z",
+  "generated_at": "2026-12-23T02:14:29Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -125,18 +125,50 @@
   {
    "id": "ai-chips",
    "name": "AI และชิป",
-   "count": 70,
-   "new_24h": 6,
-   "latest": "2026-12-22T21:18:00Z",
-   "latest_title": "What happens if Jensen Huang gets ‘hit by a bus’? Nvidia now has a partial answer on succession."
+   "count": 74,
+   "new_24h": 8,
+   "latest": "2026-12-23T02:11:47Z",
+   "latest_title": "ภาวะตลาดหุ้นไทย: แนวโน้มดัชนีเช้าอ่อนตัวรับสภาสหรัฐคุมส่งออกชิปกดดัน แต่ได้กลุ่มแบงก์-พลังงานประคอง จับตาสัญญาณดอกเบี้ยกนง."
   },
   {
    "id": "fed",
    "name": "เฟดและดอกเบี้ยสหรัฐ",
-   "count": 53,
+   "count": 54,
    "new_24h": 2,
-   "latest": "2026-12-22T12:19:09Z",
-   "latest_title": "เม่าหนาวพร้อมลมหนาว! ทองดิ่งหลุด $3,600 ต่ำสุด 3 สัปดาห์ ผวาเฟดขึ้นดอกเบี้ย"
+   "latest": "2026-12-23T01:55:06Z",
+   "latest_title": "ตลาดหุ้นเอเชียเปิดผสมผสาน กังวลอเมริกาคุมส่งออกชิป จับตาดัชนี PCE ประเมินดบ.เฟด"
+  },
+  {
+   "id": "bot",
+   "name": "แบงก์ชาติและดอกเบี้ยไทย",
+   "count": 15,
+   "new_24h": 1,
+   "latest": "2026-12-23T02:11:47Z",
+   "latest_title": "ภาวะตลาดหุ้นไทย: แนวโน้มดัชนีเช้าอ่อนตัวรับสภาสหรัฐคุมส่งออกชิปกดดัน แต่ได้กลุ่มแบงก์-พลังงานประคอง จับตาสัญญาณดอกเบี้ยกนง."
+  },
+  {
+   "id": "thai-market",
+   "name": "ตลาดหุ้นไทย",
+   "count": 38,
+   "new_24h": 1,
+   "latest": "2026-12-23T02:11:47Z",
+   "latest_title": "ภาวะตลาดหุ้นไทย: แนวโน้มดัชนีเช้าอ่อนตัวรับสภาสหรัฐคุมส่งออกชิปกดดัน แต่ได้กลุ่มแบงก์-พลังงานประคอง จับตาสัญญาณดอกเบี้ยกนง."
+  },
+  {
+   "id": "gold",
+   "name": "ราคาทองคำ",
+   "count": 46,
+   "new_24h": 1,
+   "latest": "2026-12-23T02:05:33Z",
+   "latest_title": "ราคาทองคำแท่งวันนี้ บาทละ 58,100 บาท"
+  },
+  {
+   "id": "oil-mideast",
+   "name": "น้ำมันและตะวันออกกลาง",
+   "count": 55,
+   "new_24h": 1,
+   "latest": "2026-12-23T01:34:09Z",
+   "latest_title": "ทรัมป์ยันสหรัฐฯ ยังไม่มีแผนโจมตีอิหร่านเพิ่มเติม หลังหารือผู้นำอิสราเอล"
   },
   {
    "id": "thai-economy",
@@ -147,33 +179,9 @@
    "latest_title": "ครม. ไฟเขียวสินเชื่อดอกเบี้ยต่ำ 6 พันลบ. หนุน SMEs – รายย่อย 5 จังหวัดชายแดนใต้"
   },
   {
-   "id": "gold",
-   "name": "ราคาทองคำ",
-   "count": 45,
-   "new_24h": 1,
-   "latest": "2026-12-21T23:53:57Z",
-   "latest_title": "ภาวะตลาดทองคำนิวยอร์ก: ทองปิดลบ $42 เหตุบอนด์ยีลด์พุ่ง กังวลเฟดเดินหน้าขึ้นดบ."
-  },
-  {
-   "id": "oil-mideast",
-   "name": "น้ำมันและตะวันออกกลาง",
-   "count": 55,
-   "new_24h": 0,
-   "latest": "2026-12-21T18:08:37Z",
-   "latest_title": "“ไอเซนคอต” เผยอิหร่านจะเป็นประเด็นหลักในการเจรจากับ “ทรัมป์”"
-  },
-  {
-   "id": "bot",
-   "name": "แบงก์ชาติและดอกเบี้ยไทย",
-   "count": 14,
-   "new_24h": 0,
-   "latest": "2026-12-19T10:58:24Z",
-   "latest_title": "KBANK คาดกรอบบาทสัปดาห์หน้า 33.80-34.50 จับตาประชุม กนง.-ราคาทอง-ตัวเลขเศรษฐกิจสหรัฐ"
-  },
-  {
    "id": "baht",
    "name": "ทิศทางเงินบาท",
-   "count": 17,
+   "count": 16,
    "new_24h": 0,
    "latest": "2026-12-19T10:58:24Z",
    "latest_title": "KBANK คาดกรอบบาทสัปดาห์หน้า 33.80-34.50 จับตาประชุม กนง.-ราคาทอง-ตัวเลขเศรษฐกิจสหรัฐ"
@@ -185,17 +193,205 @@
    "new_24h": 0,
    "latest": "2026-12-19T02:52:34Z",
    "latest_title": "แคนาดาจ่อปิดดีลสหรัฐฯ ลดภาษีนำเข้า ก่อนทรัมป์ขึ้นภาษีรถยนต์ 50% ม.ค.นี้"
-  },
-  {
-   "id": "thai-market",
-   "name": "ตลาดหุ้นไทย",
-   "count": 37,
-   "new_24h": 0,
-   "latest": "2026-12-18T02:09:45Z",
-   "latest_title": "ภาวะตลาดหุ้นไทย:แนวโน้มดัชนีเช้าบวกตามตปท.หลังคลายกังวล AI Capex-น้ำมันฟื้น-ต่ออายุ Uptick"
   }
  ],
  "items": [
+  {
+   "id": "ef6684c56d51",
+   "title": "ภาวะตลาดหุ้นไทย: แนวโน้มดัชนีเช้าอ่อนตัวรับสภาสหรัฐคุมส่งออกชิปกดดัน แต่ได้กลุ่มแบงก์-พลังงานประคอง จับตาสัญญาณดอกเบี้ยกนง.",
+   "link": "https://www.infoquest.co.th/2026/697241",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-23T02:11:47Z",
+   "summary": "นักวิเคราะห์ฯ ประเมินตลาดหุ้นไทยเช้านี้มีโอกาสอ่อนตัวลงในกรอบแนวรับ 1,440 จุด และแนวต้าน 1,460-1,470 จุด เผชิญแรงกดดันหลังสภาคองเกรสสหรัฐผ่านร่างกฎหมายคุมส่งออกชิปฉุดหุ้นกลุ่มอิเล็กทรอนิกส์ The post ภาวะตลาดหุ้นไทย: แนวโน้มดัชนีเช้าอ่อนตัว…",
+   "image": null,
+   "score": 21,
+   "categories": [
+    "stock_market",
+    "monetary",
+    "economy"
+   ],
+   "signals": [],
+   "stories": [
+    "bot",
+    "ai-chips",
+    "thai-market"
+   ]
+  },
+  {
+   "id": "214dea6e4b2a",
+   "title": "ราคาทองคำแท่งวันนี้ บาทละ 58,100 บาท",
+   "link": "https://www.infoquest.co.th/2026/697285",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-23T02:05:33Z",
+   "summary": "รายงานราคาทองคำ (ทองคำ 96.5%) ประจำวันที่ 23 ธันวาคม 2569 ประกาศครั้งที่ 1 เมื่อเวลา 09.00 น. ตามประกาศของสมาคมค้าทองคำ รับซื้อ (บาท) ขายออก (บาท) ทองคำแท่ง 57,900 58,100 ทองรูปพรรณ 56,744 58,900 The post ราคาทองคำแท่งวันนี้ บาทละ 58,100 บ…",
+   "image": null,
+   "score": 6,
+   "categories": [
+    "gold"
+   ],
+   "signals": [],
+   "stories": [
+    "gold"
+   ]
+  },
+  {
+   "id": "55616bcad989",
+   "title": "ตลาดหุ้นเอเชียเปิดผสมผสาน กังวลอเมริกาคุมส่งออกชิป จับตาดัชนี PCE ประเมินดบ.เฟด",
+   "link": "https://www.infoquest.co.th/2026/697210",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-23T01:55:06Z",
+   "summary": "ตลาดหุ้นเอเชียเปิดผสมผสานในวันนี้ (23 ธ.ค.) ท่ามกลางการซื้อขายที่เป็นไปอย่างระมัดระวัง ก่อนที่สหรัฐฯ จะเปิดเผยดัชนีราคาการใช้จ่ายเพื่อการบริโภคส่วนบุคคล (PCE) ในวันนี้ ซึ่งอาจเป็นสัญญาณบ่งชี้ทิศทางอัต The post ตลาดหุ้นเอเชียเปิดผสมผสาน กัง…",
+   "image": null,
+   "score": 19,
+   "categories": [
+    "stock_market",
+    "inflation",
+    "monetary"
+   ],
+   "signals": [],
+   "stories": [
+    "fed",
+    "ai-chips"
+   ]
+  },
+  {
+   "id": "c340804e32a2",
+   "title": "ภาวะตลาดหุ้นจีน: เซี่ยงไฮ้คอมโพสิตเปิดลบ 10.32 จุด วิตกสหรัฐฯ คุมเข้มส่งออกชิป-กังวลขัดแย้งการค้ารอบใหม่",
+   "link": "https://www.infoquest.co.th/2026/697226",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-23T01:42:05Z",
+   "summary": "ดัชนีเซี่ยงไฮ้คอมโพสิตตลาดหุ้นจีนเปิดลบในวันนี้ (23 ธ.ค.) ท่ามกลางแรงกดดันจากหุ้นกลุ่มเทคโนโลยี หลังสหรัฐฯ ผ่านร่างกฎหมายเพิ่มความเข้มงวดในการควบคุมการส่งออกชิปขั้นสูงไปยังจีน ประกอบกับความกังวลว่า The post ภาวะตลาดหุ้นจีน: เซี่ยงไฮ้คอมโพส…",
+   "image": null,
+   "score": 17,
+   "categories": [
+    "stock_market",
+    "economy",
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": [
+    "ai-chips"
+   ]
+  },
+  {
+   "id": "2f090c76e7ac",
+   "title": "ภาวะตลาดหุ้นฮ่องกง: ฮั่งเส็งเปิดบวก 0.86% รับความหวังมาตรการกระตุ้นเศรษฐกิจจีน-จับตาข้อมูลเงินเฟ้อสหรัฐฯ",
+   "link": "https://www.infoquest.co.th/2026/697229",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-23T01:38:07Z",
+   "summary": "ดัชนีฮั่งเส็งตลาดหุ้นฮ่องกงเปิดบวกในวันนี้ (23 ธ.ค.) โดยได้แรงหนุนจากความหวังว่า จีนจะประกาศมาตรการสนับสนุนเพิ่มเติม เพื่อกระตุ้นเศรษฐกิจและการบริโภคภายในประเทศ ขณะที่นักลงทุนจับตาการเปิดเผยดัชนีราคาก The post ภาวะตลาดหุ้นฮ่องกง: ฮั่งเส็งเ…",
+   "image": null,
+   "score": 13,
+   "categories": [
+    "stock_market",
+    "economy",
+    "inflation"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "500090ad2999",
+   "title": "ทรัมป์ยันสหรัฐฯ ยังไม่มีแผนโจมตีอิหร่านเพิ่มเติม หลังหารือผู้นำอิสราเอล",
+   "link": "https://www.infoquest.co.th/2026/697236",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-23T01:34:09Z",
+   "summary": "ประธานาธิบดีโดนัลด์ ทรัมป์ ผู้นำสหรัฐฯ กล่าวว่า สหรัฐฯ ยังไม่มีแผนดำเนินปฏิบัติการทางทหารเพิ่มเติมต่ออิหร่านในทันที หลังจากพบหารือกับ กาดี ไอเซนคอต นายกรัฐมนตรีอิสราเอล ที่รัฐฟลอริดาในวันอังคาร (22 The post ทรัมป์ยันสหรัฐฯ ยังไม่มีแผนโจมตี…",
+   "image": null,
+   "score": 4,
+   "categories": [
+    "trade_geo"
+   ],
+   "signals": [],
+   "stories": [
+    "oil-mideast"
+   ]
+  },
+  {
+   "id": "24e836ed235c",
+   "title": "ภาวะตลาดสินค้าโภคภัณฑ์ CBOT: ถั่วเหลืองปิดร่วงกว่า 2% จากแรงขายทำกำไร-นลท.รอดูข้อมูลเงินเฟ้อสหรัฐฯ",
+   "link": "https://www.infoquest.co.th/2026/697218",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-23T01:03:36Z",
+   "summary": "ภาวะตลาดสินค้าโภคภัณฑ์ CBOT ในวันอังคาร (22 ธ.ค.) สัญญาถั่วเหลืองร่วงลงมากกว่า 2% โดยปรับตัวลงลบล้างการปรับขึ้นในวันก่อนหน้า เนื่องจากนักลงทุนขายทำกำไรและปรับสถานะการลงทุนก่อนการเปิดเผยรายงานเงินเฟ้อส The post ภาวะตลาดสินค้าโภคภัณฑ์ CBOT:…",
+   "image": null,
+   "score": 8,
+   "categories": [
+    "inflation",
+    "earnings"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "f0c5592b8e9c",
+   "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
+   "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-23T00:16:00Z",
+   "summary": "“We’re both married, and over the decades we’ve raised children.”",
+   "image": "https://images.mktw.net/im-00924947",
+   "score": 3,
+   "categories": [
+    "bank_property"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "389c9d3140bb",
+   "title": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
+   "link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-22T22:45:00Z",
+   "summary": "China may wait to see how strictly the rule is implemented by the U.S. and its allies before retaliating, analysts say.",
+   "image": "https://images.mktw.net/im-03914561",
+   "score": 7,
+   "categories": [
+    "tech_ai",
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": [
+    "ai-chips"
+   ]
+  },
   {
    "id": "fdc100842481",
    "title": "What happens if Jensen Huang gets ‘hit by a bus’? Nvidia now has a partial answer on succession.",
@@ -251,25 +447,6 @@
    "score": 4,
    "categories": [
     "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "f0c5592b8e9c",
-   "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
-   "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-12-22T21:00:00Z",
-   "summary": "“We’re both married, and over the decades we’ve raised children.”",
-   "image": "https://images.mktw.net/im-00924947",
-   "score": 3,
-   "categories": [
-    "bank_property"
    ],
    "signals": [],
    "stories": []
@@ -16367,167 +16544,6 @@
    "score": 5,
    "categories": [
     "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "7299eb478c6a",
-   "title": "ราคาน้ำมันดิบได้รับแรงหนุนจากความเสี่ยงภูมิรัฐศาสตร์ในตะวันออกกลางและแรงซื้อก่อนวันหยุด Thanksgiving",
-   "link": "https://www.prachachat.net/economic/news-2100500",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-23T02:28:19Z",
-   "summary": "ราคาน้ำมันดิบได้รับแรงหนุนจากความเสี่ยงภูมิรัฐศาสตร์ในตะวันออกกลางและแรงซื้อก่อนวันหยุด Thanksgiving แม้เผชิญแรงกดดันจากสต๊อกน้ำมันสหรัฐและแนวโน้มอุปทานล้นตลาด หน่วยวิเคราะห์สถานการณ์ราคาน้ำมัน บมจ.ไทยออยล์ ระบุว่า ปัจจัยที่ส่งผลกระทบกับรา…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/09/Oil-1.jpg",
-   "score": 8,
-   "categories": [
-    "oil_energy",
-    "trade_geo"
-   ],
-   "signals": [],
-   "stories": [
-    "oil-mideast"
-   ]
-  },
-  {
-   "id": "c6be4deecf12",
-   "title": "ทองเริ่มมีแรงซื้อกลับ ‘MTS GOLD’ ชี้ยังเสี่ยงลงต่อ หลังสัปดาห์ที่แล้วดิ่งหนัก 8.85%",
-   "link": "https://www.prachachat.net/finance/news-2100498",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-23T02:21:14Z",
-   "summary": "MTS GOLD เผยทองโลกมีแรงซื้อกลับหนุนรีบาวด์ แต่ยังเสี่ยงลงต่อ หลังจากสัปดาห์ที่แล้วดิ่งหนัก 8.85% ทำจุดต่ำสุดรอบ 14 เดือน ผู้สื่อข่าวรายงานว่า สถานการณ์ราคาทองคำล่าสุด เพจ MTS GOLD ของห้างทองแม่ทองสุก ระบุว่า ทองรีบาวด์ ฟื้นเหนือ 3,600 เหรี…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2025/10/Gold-3.jpg",
-   "score": 5,
-   "categories": [
-    "gold"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "8803b195f571",
-   "title": "จีนกำหนดอัตราค่ากลางเงินหยวนแข็งค่าขึ้นวันนี้ที่ 6.7120 หยวนต่อดอลลาร์",
-   "link": "https://www.infoquest.co.th/2026/683757",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-23T02:15:15Z",
-   "summary": "China Foreign Exchange Trading System (CFETS) รายงานว่า อัตราค่ากลางสกุลเงินหยวนในวันนี้แข็งค่าขึ้น 0.0011 หยวน แตะที่ระดับ 6.7120 หยวนต่อดอลลาร์สหรัฐ สำนักข่าวซินหัวรายงานว่า ในตลาดปริวรรตเงินตราต่าง The post จีนกำหนดอัตราค่ากลางเงินหยวนแ…",
-   "image": null,
-   "score": 4,
-   "categories": [
-    "fx"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "527607f4ac8a",
-   "title": "ภาวะตลาดเงินบาท: เปิด 34.01 อ่อนค่าสุดรอบ 19 เดือน คาดกรอบวันนี้ 33.85-34.10",
-   "link": "https://www.infoquest.co.th/2026/683737",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-23T02:13:12Z",
-   "summary": "ค่าเงินบาท [USDTHB.X] เปิดตลาด อยู่ที่ระดับ 34.01 บาท/ดอลลาร์ (อ่อนค่าสุดในรอบ 19 เดือน นับตั้งแต่เดือนเม.ย.ปีก่อน) อ่อนค่าจากเย็นวันศุกร์ที่ปิดตลาดที่ระดับ 33.93 บาท/ดอลลาร์ นักบริหารเงินจากธนาคารกรุ The post ภาวะตลาดเงินบาท: เปิด 34.01 อ…",
-   "image": null,
-   "score": 6,
-   "categories": [
-    "fx"
-   ],
-   "signals": [],
-   "stories": [
-    "baht"
-   ]
-  },
-  {
-   "id": "cc1c104c10a5",
-   "title": "ตลาดหุ้นเอเชียเปิดลบ นลท.เทขายหุ้นกลุ่มเทคฯ ต่อเนื่อง วิตกทิศทาง AI",
-   "link": "https://www.infoquest.co.th/2026/683676",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-23T02:10:36Z",
-   "summary": "ตลาดหุ้นเอเชียเปิดลบในวันนี้ (23 พ.ย.) ซึ่งเป็นการปรับตัวลงต่อเนื่องจากสัปดาห์ที่แล้ว เนื่องจากนักลงทุนยังคงวิตกกังวลเกี่ยวกับทิศทางของธุรกิจปัญญาประดิษฐ์ (AI) บรรยากาศการซื้อขายในตลาดหุ้นเอเชียยังคงถ The post ตลาดหุ้นเอเชียเปิดลบ นลท.เทขา…",
-   "image": null,
-   "score": 11,
-   "categories": [
-    "stock_market",
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "d477a0e049f8",
-   "title": "STOCK FOCUS จับตาหุ้นเด่นวันนี้",
-   "link": "https://www.infoquest.co.th/2026/683732",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-23T02:00:57Z",
-   "summary": "*กลุ่มโรงไฟฟ้า -นสพ.รายงาน ครม.ไฟเขียวแก้กฎ เปิดทาง กฟผ.ขายไฟตรง Data Center ขนาด 200 MW ขึ้นไป รับเทรนด์ AI หนุนดีมานด์ไฟฟ้าก้อนใหญ่ ดัน BGRIM-GULF-GUNKUL-RATCH-GPSC เด่น WHA-AMATA The post STOCK FOCUS จับตาหุ้นเด่นวันนี้ appeared first o…",
-   "image": null,
-   "score": 6,
-   "categories": [
-    "stock_market",
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "89d1c1251753",
-   "title": "ภาวะตลาดหุ้นจีน: เซี่ยงไฮ้คอมโพสิตเปิดลบ 30.27 จุด ตามทิศทางหุ้นเอเชีย",
-   "link": "https://www.infoquest.co.th/2026/683695",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-23T01:58:15Z",
-   "summary": "ดัชนีเซี่ยงไฮ้คอมโพสิตตลาดหุ้นจีนเปิดลบในวันนี้ (23 พ.ย.) โดยปรับตัวตามทิศทางตลาดหุ้นเอเชียที่เปิดตลาดร่วงลงในวันนี้ ท่ามกลางความวิตกกังวลเกี่ยวกับทิศทางของธุรกิจปัญญาประดิษฐ์ (AI) The post ภาวะตลาดหุ้นจีน: เซี่ยงไฮ้คอมโพสิตเปิดลบ 30.27 จุ…",
-   "image": null,
-   "score": 8,
-   "categories": [
-    "stock_market",
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "1102b6493405",
-   "title": "ภาวะตลาดหุ้นฮ่องกง: ฮั่งเส็งเปิดลบ 242.61 จุด กังวลแนวโน้ม AI",
-   "link": "https://www.infoquest.co.th/2026/683702",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-23T01:48:15Z",
-   "summary": "ดัชนีฮั่งเส็งตลาดหุ้นฮ่องกงเปิดลบในวันนี้ (23 พ.ย.) โดยดัชนีปรับตัวลงต่อเนื่องจากเมื่อวันศุกร์ (20 พ.ย.) เนื่องจากนักลงทุนเทขายหุ้นกลุ่มเทคโนโลยี ท่ามกลางความวิตกกังวลว่าข้อจำกัดการส่งออกเซมิคอนดักเตอ The post ภาวะตลาดหุ้นฮ่องกง: ฮั่งเส็งเ…",
-   "image": null,
-   "score": 10,
-   "categories": [
-    "stock_market",
-    "tech_ai"
    ],
    "signals": [],
    "stories": []
