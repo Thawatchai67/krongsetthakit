@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T02:14:56Z",
+ "generated_at": "2026-12-23T04:05:47Z",
  "since": "2020-10-02",
  "by_year": {
   "2020": {
@@ -33,8 +33,8 @@
    "avg_edge": -0.1
   },
   "2026": {
-   "evaluated": 3180,
-   "hit_rate": 51.7,
+   "evaluated": 3215,
+   "hit_rate": 51.8,
    "avg_edge": 0.25
   }
  },
@@ -48,14 +48,14 @@
    "avg_edge": 0.12
   },
   "d5": {
-   "evaluated": 21421,
+   "evaluated": 21456,
    "hit_rate": 50.1,
-   "avg_edge": 0.07
+   "avg_edge": 0.08
   },
   "d20": {
-   "evaluated": 21035,
+   "evaluated": 21062,
    "hit_rate": 49.0,
-   "avg_edge": 0.02
+   "avg_edge": 0.03
   }
  },
  "tickers": {
@@ -65,7 +65,7 @@
    "avg_edge": null
   },
   "AAV": {
-   "evaluated": 1098,
+   "evaluated": 1102,
    "hit_rate": 50.5,
    "avg_edge": 0.13
   },
@@ -85,12 +85,12 @@
    "avg_edge": -0.32
   },
   "BBL": {
-   "evaluated": 841,
-   "hit_rate": 47.8,
-   "avg_edge": 0.02
+   "evaluated": 843,
+   "hit_rate": 47.9,
+   "avg_edge": 0.03
   },
   "BCP": {
-   "evaluated": 1091,
+   "evaluated": 1095,
    "hit_rate": 53.2,
    "avg_edge": 0.31
   },
@@ -105,8 +105,8 @@
    "avg_edge": 1.14
   },
   "CPN": {
-   "evaluated": 841,
-   "hit_rate": 48.2,
+   "evaluated": 843,
+   "hit_rate": 48.3,
    "avg_edge": -0.11
   },
   "CVX": {
@@ -120,7 +120,7 @@
    "avg_edge": 0.1
   },
   "DELTA": {
-   "evaluated": 1022,
+   "evaluated": 1025,
    "hit_rate": 53.0,
    "avg_edge": -0.14
   },
@@ -130,9 +130,9 @@
    "avg_edge": -0.05
   },
   "HANA": {
-   "evaluated": 174,
-   "hit_rate": 45.4,
-   "avg_edge": 0.03
+   "evaluated": 175,
+   "hit_rate": 45.7,
+   "avg_edge": 0.05
   },
   "JPM": {
    "evaluated": 842,
@@ -140,18 +140,18 @@
    "avg_edge": -0.25
   },
   "KBANK": {
-   "evaluated": 841,
-   "hit_rate": 46.6,
-   "avg_edge": -0.12
+   "evaluated": 843,
+   "hit_rate": 46.7,
+   "avg_edge": -0.11
   },
   "KCE": {
-   "evaluated": 174,
-   "hit_rate": 46.0,
-   "avg_edge": 0.71
+   "evaluated": 175,
+   "hit_rate": 46.3,
+   "avg_edge": 0.73
   },
   "LH": {
-   "evaluated": 841,
-   "hit_rate": 46.5,
+   "evaluated": 843,
+   "hit_rate": 46.4,
    "avg_edge": -0.13
   },
   "MSFT": {
@@ -170,22 +170,22 @@
    "avg_edge": -0.04
   },
   "PTT": {
-   "evaluated": 1091,
+   "evaluated": 1095,
    "hit_rate": 52.7,
-   "avg_edge": 0.15
+   "avg_edge": 0.14
   },
   "PTTEP": {
-   "evaluated": 1091,
+   "evaluated": 1095,
    "hit_rate": 53.9,
    "avg_edge": 0.4
   },
   "SCB": {
-   "evaluated": 652,
-   "hit_rate": 46.9,
+   "evaluated": 654,
+   "hit_rate": 47.1,
    "avg_edge": 0.24
   },
   "TOP": {
-   "evaluated": 1091,
+   "evaluated": 1095,
    "hit_rate": 51.5,
    "avg_edge": 0.17
   },
@@ -220,12 +220,12 @@
     "avg_edge": 0.21
    },
    "d5": {
-    "evaluated": 6015,
+    "evaluated": 6025,
     "hit_rate": 52.8,
-    "avg_edge": 0.29
+    "avg_edge": 0.3
    },
    "d20": {
-    "evaluated": 5900,
+    "evaluated": 5905,
     "hit_rate": 52.1,
     "avg_edge": 0.7
    },
@@ -262,13 +262,13 @@
     "avg_edge": -0.03
    },
    "d5": {
-    "evaluated": 4765,
-    "hit_rate": 47.5,
+    "evaluated": 4777,
+    "hit_rate": 47.6,
     "avg_edge": -0.25
    },
    "d20": {
-    "evaluated": 4597,
-    "hit_rate": 46.7,
+    "evaluated": 4615,
+    "hit_rate": 46.6,
     "avg_edge": -0.88
    },
    "id": "rate_hike",
@@ -283,9 +283,9 @@
     "avg_edge": 0.21
    },
    "d5": {
-    "evaluated": 4905,
+    "evaluated": 4915,
     "hit_rate": 51.9,
-    "avg_edge": 0.16
+    "avg_edge": 0.15
    },
    "d20": {
     "evaluated": 4855,
@@ -346,9 +346,9 @@
     "avg_edge": 0.3
    },
    "d5": {
-    "evaluated": 1047,
-    "hit_rate": 51.5,
-    "avg_edge": 0.69
+    "evaluated": 1050,
+    "hit_rate": 51.6,
+    "avg_edge": 0.7
    },
    "d20": {
     "evaluated": 1029,
@@ -372,9 +372,9 @@
     "avg_edge": 3.08
    },
    "d20": {
-    "evaluated": 4,
+    "evaluated": 8,
     "hit_rate": 75.0,
-    "avg_edge": 7.49
+    "avg_edge": 7.26
    },
    "id": "baht_weak",
    "name": "บาทอ่อน"

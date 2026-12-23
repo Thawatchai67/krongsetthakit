@@ -217,7 +217,9 @@
   "x1": -1.96,
   "base_date": "2026-11-20",
   "r5": 0.0,
-  "x5": 0.81
+  "x5": 0.81,
+  "r20": -17.39,
+  "x20": -17.39
  },
  "baht_weak|AAV|2026-11-26": {
   "signal": "baht_weak",
@@ -279,7 +281,9 @@
   "x1": -1.54,
   "base_date": "2026-11-20",
   "r5": -0.77,
-  "x5": 0.04
+  "x5": 0.04,
+  "r20": -0.26,
+  "x20": -0.26
  },
  "baht_weak|CPF|2026-11-26": {
   "signal": "baht_weak",
@@ -341,7 +345,9 @@
   "x1": 0.93,
   "base_date": "2026-11-20",
   "r5": 3.17,
-  "x5": 3.98
+  "x5": 3.98,
+  "r20": 0.86,
+  "x20": 0.86
  },
  "baht_weak|DELTA|2026-11-26": {
   "signal": "baht_weak",
@@ -403,7 +409,9 @@
   "x1": -0.12,
   "base_date": "2026-11-20",
   "r5": 0.39,
-  "x5": 1.2
+  "x5": 1.2,
+  "r20": 10.12,
+  "x20": 10.12
  },
  "baht_weak|TU|2026-11-26": {
   "signal": "baht_weak",
@@ -33222,7 +33230,9 @@
   "news_link": "https://www.infoquest.co.th/2026/694329",
   "base_date": "2026-12-15",
   "r1": -4.84,
-  "x1": -4.63
+  "x1": -4.63,
+  "r5": -8.06,
+  "x5": -8.78
  },
  "oil_down|AAV|2026-12-17": {
   "signal": "oil_down",
@@ -33235,7 +33245,9 @@
   "news_link": "https://www.infoquest.co.th/2026/694317",
   "base_date": "2026-12-15",
   "r1": -4.84,
-  "x1": -4.63
+  "x1": -4.63,
+  "r5": -8.06,
+  "x5": -8.78
  },
  "oil_down|AAV|2026-12-18": {
   "signal": "oil_down",
@@ -42060,7 +42072,9 @@
   "news_link": "https://www.infoquest.co.th/2026/694329",
   "base_date": "2026-12-15",
   "r1": 2.05,
-  "x1": 2.26
+  "x1": 2.26,
+  "r5": 1.28,
+  "x5": 0.57
  },
  "oil_down|BCP|2026-12-17": {
   "signal": "oil_down",
@@ -42073,7 +42087,9 @@
   "news_link": "https://www.infoquest.co.th/2026/694317",
   "base_date": "2026-12-15",
   "r1": 2.05,
-  "x1": 2.26
+  "x1": 2.26,
+  "r5": 1.28,
+  "x5": 0.57
  },
  "oil_down|BCP|2026-12-18": {
   "signal": "oil_down",
@@ -77424,7 +77440,9 @@
   "news_link": "https://www.infoquest.co.th/2026/694329",
   "base_date": "2026-12-15",
   "r1": 0.36,
-  "x1": 0.56
+  "x1": 0.56,
+  "r5": 2.51,
+  "x5": 1.8
  },
  "oil_down|PTTEP|2026-12-17": {
   "signal": "oil_down",
@@ -77437,7 +77455,9 @@
   "news_link": "https://www.infoquest.co.th/2026/694317",
   "base_date": "2026-12-15",
   "r1": 0.36,
-  "x1": 0.56
+  "x1": 0.56,
+  "r5": 2.51,
+  "x5": 1.8
  },
  "oil_down|PTTEP|2026-12-18": {
   "signal": "oil_down",
@@ -86262,7 +86282,9 @@
   "news_link": "https://www.infoquest.co.th/2026/694329",
   "base_date": "2026-12-15",
   "r1": 0.0,
-  "x1": 0.2
+  "x1": 0.2,
+  "r5": 2.4,
+  "x5": 1.69
  },
  "oil_down|PTT|2026-12-17": {
   "signal": "oil_down",
@@ -86275,7 +86297,9 @@
   "news_link": "https://www.infoquest.co.th/2026/694317",
   "base_date": "2026-12-15",
   "r1": 0.0,
-  "x1": 0.2
+  "x1": 0.2,
+  "r5": 2.4,
+  "x5": 1.69
  },
  "oil_down|PTT|2026-12-18": {
   "signal": "oil_down",
@@ -95100,7 +95124,9 @@
   "news_link": "https://www.infoquest.co.th/2026/694329",
   "base_date": "2026-12-15",
   "r1": 1.43,
-  "x1": 1.63
+  "x1": 1.63,
+  "r5": -1.9,
+  "x5": -2.62
  },
  "oil_down|TOP|2026-12-17": {
   "signal": "oil_down",
@@ -95113,7 +95139,9 @@
   "news_link": "https://www.infoquest.co.th/2026/694317",
   "base_date": "2026-12-15",
   "r1": 1.43,
-  "x1": 1.63
+  "x1": 1.63,
+  "r5": -1.9,
+  "x5": -2.62
  },
  "oil_down|TOP|2026-12-18": {
   "signal": "oil_down",
@@ -123425,7 +123453,9 @@
   "x1": -1.96,
   "base_date": "2026-11-20",
   "r5": 0.0,
-  "x5": 0.81
+  "x5": 0.81,
+  "r20": -17.39,
+  "x20": -17.39
  },
  "oil_up|AAV|2026-11-24": {
   "signal": "oil_up",
@@ -123603,7 +123633,9 @@
   "news_link": "https://www.infoquest.co.th/2026/694242",
   "base_date": "2026-12-15",
   "r1": -4.84,
-  "x1": -4.63
+  "x1": -4.63,
+  "r5": -8.06,
+  "x5": -8.78
  },
  "oil_up|AAV|2026-12-17": {
   "signal": "oil_up",
@@ -123616,7 +123648,9 @@
   "news_link": "https://www.infoquest.co.th/2026/694317",
   "base_date": "2026-12-15",
   "r1": -4.84,
-  "x1": -4.63
+  "x1": -4.63,
+  "r5": -8.06,
+  "x5": -8.78
  },
  "oil_up|AAV|2026-12-18": {
   "signal": "oil_up",
@@ -134257,7 +134291,9 @@
   "x1": 1.86,
   "base_date": "2026-11-20",
   "r5": -8.06,
-  "x5": -7.25
+  "x5": -7.25,
+  "r20": -6.4,
+  "x20": -6.4
  },
  "oil_up|BCP|2026-11-24": {
   "signal": "oil_up",
@@ -134435,7 +134471,9 @@
   "news_link": "https://www.infoquest.co.th/2026/694242",
   "base_date": "2026-12-15",
   "r1": 2.05,
-  "x1": 2.26
+  "x1": 2.26,
+  "r5": 1.28,
+  "x5": 0.57
  },
  "oil_up|BCP|2026-12-17": {
   "signal": "oil_up",
@@ -134448,7 +134486,9 @@
   "news_link": "https://www.infoquest.co.th/2026/694317",
   "base_date": "2026-12-15",
   "r1": 2.05,
-  "x1": 2.26
+  "x1": 2.26,
+  "r5": 1.28,
+  "x5": 0.57
  },
  "oil_up|BCP|2026-12-18": {
   "signal": "oil_up",
@@ -177603,7 +177643,9 @@
   "x1": -1.89,
   "base_date": "2026-11-20",
   "r5": 0.35,
-  "x5": 1.16
+  "x5": 1.16,
+  "r20": -0.69,
+  "x20": -0.69
  },
  "oil_up|PTTEP|2026-11-24": {
   "signal": "oil_up",
@@ -177781,7 +177823,9 @@
   "news_link": "https://www.infoquest.co.th/2026/694242",
   "base_date": "2026-12-15",
   "r1": 0.36,
-  "x1": 0.56
+  "x1": 0.56,
+  "r5": 2.51,
+  "x5": 1.8
  },
  "oil_up|PTTEP|2026-12-17": {
   "signal": "oil_up",
@@ -177794,7 +177838,9 @@
   "news_link": "https://www.infoquest.co.th/2026/694317",
   "base_date": "2026-12-15",
   "r1": 0.36,
-  "x1": 0.56
+  "x1": 0.56,
+  "r5": 2.51,
+  "x5": 1.8
  },
  "oil_up|PTTEP|2026-12-18": {
   "signal": "oil_up",
@@ -188435,7 +188481,9 @@
   "x1": -0.51,
   "base_date": "2026-11-20",
   "r5": 0.53,
-  "x5": 1.34
+  "x5": 1.34,
+  "r20": 2.67,
+  "x20": 2.67
  },
  "oil_up|PTT|2026-11-24": {
   "signal": "oil_up",
@@ -188613,7 +188661,9 @@
   "news_link": "https://www.infoquest.co.th/2026/694242",
   "base_date": "2026-12-15",
   "r1": 0.0,
-  "x1": 0.2
+  "x1": 0.2,
+  "r5": 2.4,
+  "x5": 1.69
  },
  "oil_up|PTT|2026-12-17": {
   "signal": "oil_up",
@@ -188626,7 +188676,9 @@
   "news_link": "https://www.infoquest.co.th/2026/694317",
   "base_date": "2026-12-15",
   "r1": 0.0,
-  "x1": 0.2
+  "x1": 0.2,
+  "r5": 2.4,
+  "x5": 1.69
  },
  "oil_up|PTT|2026-12-18": {
   "signal": "oil_up",
@@ -199267,7 +199319,9 @@
   "x1": -0.51,
   "base_date": "2026-11-20",
   "r5": -0.45,
-  "x5": 0.36
+  "x5": 0.36,
+  "r20": -8.04,
+  "x20": -8.04
  },
  "oil_up|TOP|2026-11-24": {
   "signal": "oil_up",
@@ -199445,7 +199499,9 @@
   "news_link": "https://www.infoquest.co.th/2026/694242",
   "base_date": "2026-12-15",
   "r1": 1.43,
-  "x1": 1.63
+  "x1": 1.63,
+  "r5": -1.9,
+  "x5": -2.62
  },
  "oil_up|TOP|2026-12-17": {
   "signal": "oil_up",
@@ -199458,7 +199514,9 @@
   "news_link": "https://www.infoquest.co.th/2026/694317",
   "base_date": "2026-12-15",
   "r1": 1.43,
-  "x1": 1.63
+  "x1": 1.63,
+  "r5": -1.9,
+  "x5": -2.62
  },
  "oil_up|TOP|2026-12-18": {
   "signal": "oil_up",
@@ -301189,7 +301247,9 @@
   "r1": -0.55,
   "x1": -1.06,
   "r5": -0.83,
-  "x5": -0.02
+  "x5": -0.02,
+  "r20": 2.76,
+  "x20": 2.76
  },
  "rate_hike|BBL|2026-11-22": {
   "signal": "rate_hike",
@@ -301204,7 +301264,9 @@
   "r1": -0.55,
   "x1": -1.06,
   "r5": -0.83,
-  "x5": -0.02
+  "x5": -0.02,
+  "r20": 2.76,
+  "x20": 2.76
  },
  "rate_hike|BBL|2026-11-23": {
   "signal": "rate_hike",
@@ -301219,7 +301281,9 @@
   "x1": -1.06,
   "base_date": "2026-11-20",
   "r5": -0.83,
-  "x5": -0.02
+  "x5": -0.02,
+  "r20": 2.76,
+  "x20": 2.76
  },
  "rate_hike|BBL|2026-11-24": {
   "signal": "rate_hike",
@@ -301457,7 +301521,9 @@
   "news_link": "https://www.marketwatch.com/story/fed-rate-hikes-may-not-quickly-bring-down-inflation-and-could-damage-the-economy-instead-6c5a892a?mod=mw_rss_topstories",
   "base_date": "2026-12-15",
   "r1": 0.0,
-  "x1": 0.2
+  "x1": 0.2,
+  "r5": 4.2,
+  "x5": 3.49
  },
  "rate_hike|BBL|2026-12-17": {
   "signal": "rate_hike",
@@ -301470,7 +301536,9 @@
   "news_link": "https://www.infoquest.co.th/2026/694369",
   "base_date": "2026-12-15",
   "r1": 0.0,
-  "x1": 0.2
+  "x1": 0.2,
+  "r5": 4.2,
+  "x5": 3.49
  },
  "rate_hike|BBL|2026-12-18": {
   "signal": "rate_hike",
@@ -310065,7 +310133,9 @@
   "r1": -0.39,
   "x1": -0.9,
   "r5": -0.39,
-  "x5": 0.42
+  "x5": 0.42,
+  "r20": 0.78,
+  "x20": 0.78
  },
  "rate_hike|CPN|2026-11-22": {
   "signal": "rate_hike",
@@ -310080,7 +310150,9 @@
   "r1": -0.39,
   "x1": -0.9,
   "r5": -0.39,
-  "x5": 0.42
+  "x5": 0.42,
+  "r20": 0.78,
+  "x20": 0.78
  },
  "rate_hike|CPN|2026-11-23": {
   "signal": "rate_hike",
@@ -310095,7 +310167,9 @@
   "x1": -0.9,
   "base_date": "2026-11-20",
   "r5": -0.39,
-  "x5": 0.42
+  "x5": 0.42,
+  "r20": 0.78,
+  "x20": 0.78
  },
  "rate_hike|CPN|2026-11-24": {
   "signal": "rate_hike",
@@ -310333,7 +310407,9 @@
   "news_link": "https://www.marketwatch.com/story/fed-rate-hikes-may-not-quickly-bring-down-inflation-and-could-damage-the-economy-instead-6c5a892a?mod=mw_rss_topstories",
   "base_date": "2026-12-15",
   "r1": -0.77,
-  "x1": -0.57
+  "x1": -0.57,
+  "r5": 0.0,
+  "x5": -0.71
  },
  "rate_hike|CPN|2026-12-17": {
   "signal": "rate_hike",
@@ -310346,7 +310422,9 @@
   "news_link": "https://www.infoquest.co.th/2026/694369",
   "base_date": "2026-12-15",
   "r1": -0.77,
-  "x1": -0.57
+  "x1": -0.57,
+  "r5": 0.0,
+  "x5": -0.71
  },
  "rate_hike|CPN|2026-12-18": {
   "signal": "rate_hike",
@@ -318941,7 +319019,9 @@
   "r1": 1.44,
   "x1": 0.93,
   "r5": 3.17,
-  "x5": 3.98
+  "x5": 3.98,
+  "r20": 0.86,
+  "x20": 0.86
  },
  "rate_hike|DELTA|2026-11-22": {
   "signal": "rate_hike",
@@ -318956,7 +319036,9 @@
   "r1": 1.44,
   "x1": 0.93,
   "r5": 3.17,
-  "x5": 3.98
+  "x5": 3.98,
+  "r20": 0.86,
+  "x20": 0.86
  },
  "rate_hike|DELTA|2026-11-23": {
   "signal": "rate_hike",
@@ -318971,7 +319053,9 @@
   "x1": 0.93,
   "base_date": "2026-11-20",
   "r5": 3.17,
-  "x5": 3.98
+  "x5": 3.98,
+  "r20": 0.86,
+  "x20": 0.86
  },
  "rate_hike|DELTA|2026-11-24": {
   "signal": "rate_hike",
@@ -319209,7 +319293,9 @@
   "news_link": "https://www.marketwatch.com/story/fed-rate-hikes-may-not-quickly-bring-down-inflation-and-could-damage-the-economy-instead-6c5a892a?mod=mw_rss_topstories",
   "base_date": "2026-12-15",
   "r1": 3.85,
-  "x1": 4.05
+  "x1": 4.05,
+  "r5": 3.55,
+  "x5": 2.84
  },
  "rate_hike|DELTA|2026-12-17": {
   "signal": "rate_hike",
@@ -319222,7 +319308,9 @@
   "news_link": "https://www.infoquest.co.th/2026/694369",
   "base_date": "2026-12-15",
   "r1": 3.85,
-  "x1": 4.05
+  "x1": 4.05,
+  "r5": 3.55,
+  "x5": 2.84
  },
  "rate_hike|DELTA|2026-12-18": {
   "signal": "rate_hike",
@@ -336703,7 +336791,9 @@
   "r1": 0.8,
   "x1": 0.3,
   "r5": -1.2,
-  "x5": -0.4
+  "x5": -0.4,
+  "r20": 0.0,
+  "x20": 0.0
  },
  "rate_hike|KBANK|2026-11-22": {
   "signal": "rate_hike",
@@ -336718,7 +336808,9 @@
   "r1": 0.8,
   "x1": 0.3,
   "r5": -1.2,
-  "x5": -0.4
+  "x5": -0.4,
+  "r20": 0.0,
+  "x20": 0.0
  },
  "rate_hike|KBANK|2026-11-23": {
   "signal": "rate_hike",
@@ -336733,7 +336825,9 @@
   "x1": 0.3,
   "base_date": "2026-11-20",
   "r5": -1.2,
-  "x5": -0.4
+  "x5": -0.4,
+  "r20": 0.0,
+  "x20": 0.0
  },
  "rate_hike|KBANK|2026-11-24": {
   "signal": "rate_hike",
@@ -336971,7 +337065,9 @@
   "news_link": "https://www.marketwatch.com/story/fed-rate-hikes-may-not-quickly-bring-down-inflation-and-could-damage-the-economy-instead-6c5a892a?mod=mw_rss_topstories",
   "base_date": "2026-12-15",
   "r1": 0.0,
-  "x1": 0.2
+  "x1": 0.2,
+  "r5": 2.47,
+  "x5": 1.76
  },
  "rate_hike|KBANK|2026-12-17": {
   "signal": "rate_hike",
@@ -336984,7 +337080,9 @@
   "news_link": "https://www.infoquest.co.th/2026/694369",
   "base_date": "2026-12-15",
   "r1": 0.0,
-  "x1": 0.2
+  "x1": 0.2,
+  "r5": 2.47,
+  "x5": 1.76
  },
  "rate_hike|KBANK|2026-12-18": {
   "signal": "rate_hike",
@@ -345579,7 +345677,9 @@
   "r1": 0.0,
   "x1": -0.51,
   "r5": -3.41,
-  "x5": -2.6
+  "x5": -2.6,
+  "r20": 3.98,
+  "x20": 3.98
  },
  "rate_hike|LH|2026-11-22": {
   "signal": "rate_hike",
@@ -345594,7 +345694,9 @@
   "r1": 0.0,
   "x1": -0.51,
   "r5": -3.41,
-  "x5": -2.6
+  "x5": -2.6,
+  "r20": 3.98,
+  "x20": 3.98
  },
  "rate_hike|LH|2026-11-23": {
   "signal": "rate_hike",
@@ -345609,7 +345711,9 @@
   "x1": -0.51,
   "base_date": "2026-11-20",
   "r5": -3.41,
-  "x5": -2.6
+  "x5": -2.6,
+  "r20": 3.98,
+  "x20": 3.98
  },
  "rate_hike|LH|2026-11-24": {
   "signal": "rate_hike",
@@ -345847,7 +345951,9 @@
   "news_link": "https://www.marketwatch.com/story/fed-rate-hikes-may-not-quickly-bring-down-inflation-and-could-damage-the-economy-instead-6c5a892a?mod=mw_rss_topstories",
   "base_date": "2026-12-15",
   "r1": -0.55,
-  "x1": -0.35
+  "x1": -0.35,
+  "r5": 1.1,
+  "x5": 0.39
  },
  "rate_hike|LH|2026-12-17": {
   "signal": "rate_hike",
@@ -345860,7 +345966,9 @@
   "news_link": "https://www.infoquest.co.th/2026/694369",
   "base_date": "2026-12-15",
   "r1": -0.55,
-  "x1": -0.35
+  "x1": -0.35,
+  "r5": 1.1,
+  "x5": 0.39
  },
  "rate_hike|LH|2026-12-18": {
   "signal": "rate_hike",
@@ -371114,7 +371222,9 @@
   "r1": 0.66,
   "x1": 0.15,
   "r5": 0.33,
-  "x5": 1.14
+  "x5": 1.14,
+  "r20": 0.98,
+  "x20": 0.98
  },
  "rate_hike|SCB|2026-11-22": {
   "signal": "rate_hike",
@@ -371129,7 +371239,9 @@
   "r1": 0.66,
   "x1": 0.15,
   "r5": 0.33,
-  "x5": 1.14
+  "x5": 1.14,
+  "r20": 0.98,
+  "x20": 0.98
  },
  "rate_hike|SCB|2026-11-23": {
   "signal": "rate_hike",
@@ -371144,7 +371256,9 @@
   "x1": 0.15,
   "base_date": "2026-11-20",
   "r5": 0.33,
-  "x5": 1.14
+  "x5": 1.14,
+  "r20": 0.98,
+  "x20": 0.98
  },
  "rate_hike|SCB|2026-11-24": {
   "signal": "rate_hike",
@@ -371382,7 +371496,9 @@
   "news_link": "https://www.marketwatch.com/story/fed-rate-hikes-may-not-quickly-bring-down-inflation-and-could-damage-the-economy-instead-6c5a892a?mod=mw_rss_topstories",
   "base_date": "2026-12-15",
   "r1": 0.33,
-  "x1": 0.53
+  "x1": 0.53,
+  "r5": 1.99,
+  "x5": 1.27
  },
  "rate_hike|SCB|2026-12-17": {
   "signal": "rate_hike",
@@ -371395,7 +371511,9 @@
   "news_link": "https://www.infoquest.co.th/2026/694369",
   "base_date": "2026-12-15",
   "r1": 0.33,
-  "x1": 0.53
+  "x1": 0.53,
+  "r5": 1.99,
+  "x5": 1.27
  },
  "rate_hike|SCB|2026-12-18": {
   "signal": "rate_hike",
@@ -399472,7 +399590,9 @@
   "r1": -1.03,
   "x1": -1.54,
   "r5": -0.77,
-  "x5": 0.04
+  "x5": 0.04,
+  "r20": -0.26,
+  "x20": -0.26
  },
  "tariff|CPF|2026-11-25": {
   "signal": "tariff",
@@ -399590,7 +399710,9 @@
   "news_link": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
   "r1": -0.51,
   "x1": 0.3,
-  "base_date": "2026-12-15"
+  "base_date": "2026-12-15",
+  "r5": -0.77,
+  "x5": -1.48
  },
  "tariff|CPF|2026-12-18": {
   "signal": "tariff",
@@ -413555,7 +413677,9 @@
   "r1": 1.44,
   "x1": 0.93,
   "r5": 3.17,
-  "x5": 3.98
+  "x5": 3.98,
+  "r20": 0.86,
+  "x20": 0.86
  },
  "tariff|DELTA|2026-11-25": {
   "signal": "tariff",
@@ -413673,7 +413797,9 @@
   "news_link": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
   "r1": 4.73,
   "x1": 5.55,
-  "base_date": "2026-12-15"
+  "base_date": "2026-12-15",
+  "r5": 3.55,
+  "x5": 2.84
  },
  "tariff|DELTA|2026-12-18": {
   "signal": "tariff",
@@ -427638,7 +427764,9 @@
   "r1": 4.36,
   "x1": 3.85,
   "r5": 4.13,
-  "x5": 4.94
+  "x5": 4.94,
+  "r20": 2.75,
+  "x20": 2.75
  },
  "tariff|HANA|2026-11-25": {
   "signal": "tariff",
@@ -427756,7 +427884,9 @@
   "news_link": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
   "r1": 3.05,
   "x1": 3.87,
-  "base_date": "2026-12-15"
+  "base_date": "2026-12-15",
+  "r5": 5.16,
+  "x5": 4.45
  },
  "tariff|HANA|2026-12-18": {
   "signal": "tariff",
@@ -441721,7 +441851,9 @@
   "r1": 4.95,
   "x1": 4.44,
   "r5": 9.9,
-  "x5": 10.71
+  "x5": 10.71,
+  "r20": 15.84,
+  "x20": 15.84
  },
  "tariff|KCE|2026-11-25": {
   "signal": "tariff",
@@ -441839,7 +441971,9 @@
   "news_link": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
   "r1": 1.33,
   "x1": 2.15,
-  "base_date": "2026-12-15"
+  "base_date": "2026-12-15",
+  "r5": 4.0,
+  "x5": 3.29
  },
  "tariff|KCE|2026-12-18": {
   "signal": "tariff",
@@ -469890,7 +470024,9 @@
   "r1": 0.39,
   "x1": -0.12,
   "r5": 0.39,
-  "x5": 1.2
+  "x5": 1.2,
+  "r20": 10.12,
+  "x20": 10.12
  },
  "tariff|TU|2026-11-25": {
   "signal": "tariff",
@@ -470008,7 +470144,9 @@
   "news_link": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
   "r1": -1.44,
   "x1": -0.62,
-  "base_date": "2026-12-15"
+  "base_date": "2026-12-15",
+  "r5": 1.8,
+  "x5": 1.09
  },
  "tariff|TU|2026-12-18": {
   "signal": "tariff",
@@ -476312,7 +476450,9 @@
   "news_link": "https://www.infoquest.co.th/2026/694333",
   "base_date": "2026-12-15",
   "r1": 3.85,
-  "x1": 4.05
+  "x1": 4.05,
+  "r5": 3.55,
+  "x5": 2.84
  },
  "tech_rally|HANA|2021-02-25": {
   "signal": "tech_rally",
@@ -479449,7 +479589,9 @@
   "news_link": "https://www.infoquest.co.th/2026/694333",
   "base_date": "2026-12-15",
   "r1": 1.41,
-  "x1": 1.61
+  "x1": 1.61,
+  "r5": 5.16,
+  "x5": 4.45
  },
  "tech_rally|KCE|2021-02-25": {
   "signal": "tech_rally",
@@ -482586,7 +482728,9 @@
   "news_link": "https://www.infoquest.co.th/2026/694333",
   "base_date": "2026-12-15",
   "r1": 0.44,
-  "x1": 0.65
+  "x1": 0.65,
+  "r5": 4.0,
+  "x5": 3.29
  },
  "tech_rally|NVDA|2021-02-25": {
   "signal": "tech_rally",
