@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-23T17:12:54Z",
+  "generated_at": "2026-12-23T22:51:06Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -17,7 +17,7 @@
   "feeds_ok": 5,
   "feed_errors": [],
   "total_raw": 85,
-  "total_kept": 800
+  "total_kept": 798
  },
  "signals": [
   {
@@ -84,33 +84,45 @@
    ]
   },
   {
-   "id": "tariff",
-   "name": "ภาษีนำเข้า/สงครามการค้า",
+   "id": "oil_up",
+   "name": "น้ำมันขึ้น",
    "count": 1,
    "impacts": [
     {
-     "effect": "ต้องจับตา",
-     "sector": "ผู้ส่งออก/ห่วงโซ่อุปทานโลก",
+     "effect": "ได้ประโยชน์",
+     "sector": "พลังงาน/ปิโตรเลียม",
      "set": [
-      "DELTA",
-      "HANA",
-      "KCE",
-      "CPF",
-      "TU"
+      "PTT",
+      "PTTEP",
+      "TOP",
+      "BCP"
      ],
      "us": [
-      "AAPL",
-      "TSM"
+      "XOM",
+      "CVX",
+      "COP"
      ],
-     "why": "ภาษีและข้อจำกัดการค้ากระทบต้นทุนและความต้องการสินค้า"
+     "why": "ราคาน้ำมันสูงขึ้นหนุนรายได้ผู้ผลิต (โรงกลั่นขึ้นกับส่วนต่างราคา ไม่ใช่ราคาน้ำมันอย่างเดียว)"
+    },
+    {
+     "effect": "ถูกกดดัน",
+     "sector": "สายการบิน/ขนส่ง",
+     "set": [
+      "AAV"
+     ],
+     "us": [
+      "DAL",
+      "UAL"
+     ],
+     "why": "ต้นทุนน้ำมันเครื่องบินสูงขึ้น"
     }
    ],
    "evidence": [
     {
-     "title": "Rare-earth stocks surge as China weighs banning critical-mineral exports, threatening new U.S. trade war",
-     "link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
-     "source": "MarketWatch",
-     "published": "2026-12-23T16:59:00Z"
+     "title": "EIA เผยสต็อกน้ำมันดิบสหรัฐเพิ่มขึ้น สวนทางคาดการณ์",
+     "link": "https://www.infoquest.co.th/2026/697834",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-23T17:41:24Z"
     }
    ]
   },
@@ -160,12 +172,12 @@
  ],
  "stories": [
   {
-   "id": "ai-chips",
-   "name": "AI และชิป",
-   "count": 73,
-   "new_24h": 6,
-   "latest": "2026-12-23T02:11:47Z",
-   "latest_title": "ภาวะตลาดหุ้นไทย: แนวโน้มดัชนีเช้าอ่อนตัวรับสภาสหรัฐคุมส่งออกชิปกดดัน แต่ได้กลุ่มแบงก์-พลังงานประคอง จับตาสัญญาณดอกเบี้ยกนง."
+   "id": "oil-mideast",
+   "name": "น้ำมันและตะวันออกกลาง",
+   "count": 55,
+   "new_24h": 3,
+   "latest": "2026-12-23T17:41:24Z",
+   "latest_title": "EIA เผยสต็อกน้ำมันดิบสหรัฐเพิ่มขึ้น สวนทางคาดการณ์"
   },
   {
    "id": "fed",
@@ -184,12 +196,12 @@
    "latest_title": "ราคาทองโลกพลิกร่วง หลังสหรัฐเผยดัชนี PCE สูงเกินคาด หนุนเฟดขึ้นดอกเบี้ย"
   },
   {
-   "id": "oil-mideast",
-   "name": "น้ำมันและตะวันออกกลาง",
-   "count": 54,
-   "new_24h": 2,
-   "latest": "2026-12-23T09:18:12Z",
-   "latest_title": "ตลาดหุ้นยุโรปเปิดบวก บรรยากาศฟื้นหลังราคาน้ำมันถูกลง"
+   "id": "ai-chips",
+   "name": "AI และชิป",
+   "count": 70,
+   "new_24h": 3,
+   "latest": "2026-12-23T02:11:47Z",
+   "latest_title": "ภาวะตลาดหุ้นไทย: แนวโน้มดัชนีเช้าอ่อนตัวรับสภาสหรัฐคุมส่งออกชิปกดดัน แต่ได้กลุ่มแบงก์-พลังงานประคอง จับตาสัญญาณดอกเบี้ยกนง."
   },
   {
    "id": "thai-market",
@@ -198,14 +210,6 @@
    "new_24h": 2,
    "latest": "2026-12-23T08:45:59Z",
    "latest_title": "ตลท.แจงปมขายชอร์ต Zero Plus Tick ไม่ได้ทำหุ้นร่วง ยันอิงสถิติทุกมาตรการ เปิดไส้ในเฮียริ่ง 71 รายทั่วถึงทุกกลุ่มผู้เกี่ยวข้อง"
-  },
-  {
-   "id": "trade-war",
-   "name": "สงครามการค้า สหรัฐ-จีน",
-   "count": 19,
-   "new_24h": 1,
-   "latest": "2026-12-23T16:59:00Z",
-   "latest_title": "Rare-earth stocks surge as China weighs banning critical-mineral exports, threatening new U.S. trade war"
   },
   {
    "id": "bot",
@@ -230,33 +234,154 @@
    "new_24h": 0,
    "latest": "2026-12-19T10:58:24Z",
    "latest_title": "KBANK คาดกรอบบาทสัปดาห์หน้า 33.80-34.50 จับตาประชุม กนง.-ราคาทอง-ตัวเลขเศรษฐกิจสหรัฐ"
+  },
+  {
+   "id": "trade-war",
+   "name": "สงครามการค้า สหรัฐ-จีน",
+   "count": 18,
+   "new_24h": 0,
+   "latest": "2026-12-19T02:52:34Z",
+   "latest_title": "แคนาดาจ่อปิดดีลสหรัฐฯ ลดภาษีนำเข้า ก่อนทรัมป์ขึ้นภาษีรถยนต์ 50% ม.ค.นี้"
   }
  ],
  "items": [
   {
+   "id": "56cc57101dcd",
+   "title": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
+   "link": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-23T22:13:00Z",
+   "summary": "A five-year farm bill signed into law by President Donald Trump looks likely to help grocery chains and other food retailers, as it delays a plan to push more of the Supplemental Nutrition Assistance Program’s costs onto states.",
+   "image": "https://images.mktw.net/im-06786767",
+   "score": 7,
+   "categories": [
+    "trade_geo",
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
    "id": "a0be0a94dd94",
-   "title": "Rare-earth stocks surge as China weighs banning critical-mineral exports, threatening new U.S. trade war",
+   "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
    "link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "feed": "marketwatch",
    "region": "GLOBAL",
    "lang": "en",
    "central_bank": false,
-   "published": "2026-12-23T16:59:00Z",
+   "published": "2026-12-23T22:03:00Z",
    "summary": "China is reportedly threatening to curb its rare-earth sales in the wake of Washington’s move to restrict chip exports.",
    "image": "https://images.mktw.net/im-19985744",
-   "score": 13,
+   "score": 5,
    "categories": [
-    "economy",
-    "trade_geo",
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "b5613691af47",
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-23T21:30:00Z",
+   "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+   "image": "https://images.mktw.net/im-88436405",
+   "score": 4,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "0e5f33dd6de8",
+   "title": "Does the stock market close early tomorrow for Christmas Eve? What’s open on Christmas Day?",
+   "link": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-23T21:22:00Z",
+   "summary": "The U.S. stock market will close early at 1 p.m. ET on Thursday, and stay closed Friday for Christmas Day. Banks and mail delivery will also be affected.",
+   "image": "https://images.mktw.net/im-84333710",
+   "score": 4,
+   "categories": [
     "stock_market"
    ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "e3b68941b97e",
+   "title": "“ทรัมป์” พูดชัด! สหรัฐยังไม่มีแผนโจมตีคิวบาขณะนี้",
+   "link": "https://www.infoquest.co.th/2026/697838",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-23T18:48:16Z",
+   "summary": "ประธานาธิบดีโดนัลด์ ทรัมป์ ผู้นำสหรัฐ กล่าวยืนยันว่า เขายังไม่มีแผนการโจมตีคิวบาในขณะนี้ ทั้งนี้ ในการให้สัมภาษณ์กับสำนักข่าว Politico เมื่อวันอังคาร ปธน.ทรัมป์ กล่าวว่า ขณะนี้ยังไม่มีสถานการณ์เร่งด่ว The post “ทรัมป์” พูดชัด! สหรัฐยังไม่ม…",
+   "image": null,
+   "score": 4,
+   "categories": [
+    "trade_geo"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "b5e168ac63e5",
+   "title": "EIA เผยสต็อกน้ำมันดิบสหรัฐเพิ่มขึ้น สวนทางคาดการณ์",
+   "link": "https://www.infoquest.co.th/2026/697834",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-23T17:41:24Z",
+   "summary": "สำนักงานสารสนเทศด้านการพลังงานของรัฐบาลสหรัฐ (EIA) เปิดเผยว่า สต็อกน้ำมันดิบสหรัฐเพิ่มขึ้น 828,000 บาร์เรลในสัปดาห์ที่แล้ว ขณะที่นักวิเคราะห์คาดว่าลดลง 900,000 บาร์เรล สต็อกน้ำมันดิบที่เมืองคูชิง The post EIA เผยสต็อกน้ำมันดิบสหรัฐเพิ่มขึ้…",
+   "image": null,
+   "score": 7,
+   "categories": [
+    "oil_energy"
+   ],
    "signals": [
-    "tariff"
+    "oil_up"
    ],
    "stories": [
-    "trade-war"
+    "oil-mideast"
    ]
+  },
+  {
+   "id": "641bbf96244e",
+   "title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex ปิดบวก ซื้อขายซบเซา ก่อนถึงช่วงวันหยุด",
+   "link": "https://www.infoquest.co.th/2026/697832",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-23T17:27:15Z",
+   "summary": "ดัชนี Sensex ตลาดหุ้นอินเดีย ปรับตัวขึ้นเล็กน้อยในวันนี้ ท่ามกลางการซื้อขายที่เบาบาง โดยนักลงทุนส่วนใหญ่อยู่นอกตลาด ขณะใกล้เทศกาลวันหยุด ดัชนี S&P BSE Sensex [BSE.X] ปิดตลาดที่ 82,965.33 บวก The post ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex ปิดบว…",
+   "image": null,
+   "score": 6,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
   },
   {
    "id": "6d45c5caf303",
@@ -868,25 +993,6 @@
    "stories": [
     "ai-chips"
    ]
-  },
-  {
-   "id": "b5613691af47",
-   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-12-22T21:00:00Z",
-   "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-   "image": "https://images.mktw.net/im-88436405",
-   "score": 4,
-   "categories": [
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": []
   },
   {
    "id": "aa10b7a82b7d",
@@ -16447,149 +16553,6 @@
    ],
    "signals": [],
    "stories": []
-  },
-  {
-   "id": "3df0fac4819b",
-   "title": "Nvidia’s stock is surging again. What to know before chasing the AI rally.",
-   "link": "https://www.marketwatch.com/story/nvidias-stock-is-surging-again-what-to-know-before-chasing-the-ai-rally-226688d7?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-23T22:04:00Z",
-   "summary": "Jensen Huang’s return to Nvidia was the good news that the AI trade needed, but investors should prepare for more volatility",
-   "image": "https://images.mktw.net/im-93028733",
-   "score": 6,
-   "categories": [
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": [
-    "ai-chips"
-   ]
-  },
-  {
-   "id": "132a8126f799",
-   "title": "U.S. stocks see best day in more than a year, as return of Jensen Huang revives AI enthusiasm",
-   "link": "https://www.marketwatch.com/story/u-s-stocks-see-best-day-in-more-than-a-year-as-return-of-jensen-huang-revives-ai-enthusiasm-c3b9d274?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-23T21:51:00Z",
-   "summary": "Jensen Huang’s return as CEO of Nvidia powered a massive bounce in the U.S. stock market on Monday by helping to restore faith in the artificial-intelligence trade.",
-   "image": "https://images.mktw.net/im-11808731",
-   "score": 8,
-   "categories": [
-    "tech_ai",
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "1273406ed2c6",
-   "title": "Consumer stocks, seen as safe bet amid cracks in AI trade, were among the S&P 500’s biggest losers Monday",
-   "link": "https://www.marketwatch.com/story/consumer-stocks-seen-as-safe-bet-amid-cracks-in-ai-trade-are-among-the-s-p-500s-biggest-losers-monday-80cf8f81?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-23T21:45:00Z",
-   "summary": "Shares of Kroger and Tyson Foods fall, as Nvidia storms higher",
-   "image": "https://images.mktw.net/im-05512747",
-   "score": 8,
-   "categories": [
-    "tech_ai",
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "dade4541a6c0",
-   "title": "These stocks are the biggest gainers after Jensen Huang’s return to Nvidia",
-   "link": "https://www.marketwatch.com/story/these-stocks-are-the-biggest-gainers-after-jensen-huangs-return-to-nvidia-bb886140?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-23T21:36:00Z",
-   "summary": "Huang’s comeback offers relief to the battered AI trade and drives major boosts across the tech sector.",
-   "image": "https://images.mktw.net/im-93778378",
-   "score": 7,
-   "categories": [
-    "tech_ai",
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": [
-    "ai-chips"
-   ]
-  },
-  {
-   "id": "564931ea5664",
-   "title": "Amazon may have just found a ‘cheap’ way to get a lot more out of its chips",
-   "link": "https://www.marketwatch.com/story/amazon-may-have-just-found-a-cheap-way-to-get-a-lot-more-out-of-its-chips-bd822bd5?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-23T21:33:00Z",
-   "summary": "Amazon’s deal for Decart’s AI technology, with a reported price of $7.5 billion, may be a relatively inexpensive way to boost the speed and efficiency of its custom chips, says an analyst.",
-   "image": "https://images.mktw.net/im-71032583",
-   "score": 5,
-   "categories": [
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "e10705ac0f6e",
-   "title": "Oracle and CoreWeave stocks stage big gains as investors bet the AI cash will keep flowing",
-   "link": "https://www.marketwatch.com/story/oracle-and-coreweave-stocks-stage-big-gains-as-investors-bet-the-ai-cash-will-keep-flowing-eeb1aa85?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-23T21:24:00Z",
-   "summary": "Nvidia’s financing of the AI ecosystem has been crucial for cloud companies like Oracle, CoreWeave, Nebius and Iren.",
-   "image": "https://images.mktw.net/im-36916244",
-   "score": 8,
-   "categories": [
-    "tech_ai",
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "0ec33f301d02",
-   "title": "Short sellers get smoked as Nvidia tallies biggest one-day gain in stock-market history",
-   "link": "https://www.marketwatch.com/story/short-sellers-get-smoked-as-nvidia-tallies-biggest-one-day-gain-in-stock-market-history-e9dc6e9c?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-23T21:19:00Z",
-   "summary": "Two products aiming to profit off daily declines in Nvidia shares were nearly wiped out as the stock rallied more than 30%.",
-   "image": "https://images.mktw.net/im-63949548",
-   "score": 5,
-   "categories": [
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": [
-    "ai-chips"
-   ]
   }
  ]
 }

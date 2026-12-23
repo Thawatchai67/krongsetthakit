@@ -169316,6 +169316,17 @@
   "x1": 0.76,
   "base_date": "2026-12-18"
  },
+ "oil_up|AAV|2026-12-24": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "AAV",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-24",
+  "news_title": "EIA เผยสต็อกน้ำมันดิบสหรัฐเพิ่มขึ้น สวนทางคาดการณ์",
+  "news_link": "https://www.infoquest.co.th/2026/697834",
+  "base_date": "2026-12-23"
+ },
  "oil_up|BCP|2018-10-15": {
   "signal": "oil_up",
   "signal_name": "น้ำมันขึ้น",
@@ -183789,6 +183800,17 @@
   "r1": -0.25,
   "x1": -1.27,
   "base_date": "2026-12-18"
+ },
+ "oil_up|BCP|2026-12-24": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "BCP",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-24",
+  "news_title": "EIA เผยสต็อกน้ำมันดิบสหรัฐเพิ่มขึ้น สวนทางคาดการณ์",
+  "news_link": "https://www.infoquest.co.th/2026/697834",
+  "base_date": "2026-12-23"
  },
  "oil_up|COP|2018-10-15": {
   "signal": "oil_up",
@@ -198266,6 +198288,17 @@
   "x1": 1.26,
   "base_date": "2026-12-18"
  },
+ "oil_up|COP|2026-12-24": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "COP",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-24",
+  "news_title": "EIA เผยสต็อกน้ำมันดิบสหรัฐเพิ่มขึ้น สวนทางคาดการณ์",
+  "news_link": "https://www.infoquest.co.th/2026/697834",
+  "base_date": "2026-12-23"
+ },
  "oil_up|CVX|2018-10-15": {
   "signal": "oil_up",
   "signal_name": "น้ำมันขึ้น",
@@ -212741,6 +212774,17 @@
   "r1": 1.6,
   "x1": 1.09,
   "base_date": "2026-12-18"
+ },
+ "oil_up|CVX|2026-12-24": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "CVX",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-24",
+  "news_title": "EIA เผยสต็อกน้ำมันดิบสหรัฐเพิ่มขึ้น สวนทางคาดการณ์",
+  "news_link": "https://www.infoquest.co.th/2026/697834",
+  "base_date": "2026-12-23"
  },
  "oil_up|DAL|2018-10-15": {
   "signal": "oil_up",
@@ -227218,6 +227262,17 @@
   "x1": -0.24,
   "base_date": "2026-12-18"
  },
+ "oil_up|DAL|2026-12-24": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "DAL",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-24",
+  "news_title": "EIA เผยสต็อกน้ำมันดิบสหรัฐเพิ่มขึ้น สวนทางคาดการณ์",
+  "news_link": "https://www.infoquest.co.th/2026/697834",
+  "base_date": "2026-12-23"
+ },
  "oil_up|PTTEP|2018-10-15": {
   "signal": "oil_up",
   "signal_name": "น้ำมันขึ้น",
@@ -241691,6 +241746,17 @@
   "r1": 1.08,
   "x1": 0.06,
   "base_date": "2026-12-18"
+ },
+ "oil_up|PTTEP|2026-12-24": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "PTTEP",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-24",
+  "news_title": "EIA เผยสต็อกน้ำมันดิบสหรัฐเพิ่มขึ้น สวนทางคาดการณ์",
+  "news_link": "https://www.infoquest.co.th/2026/697834",
+  "base_date": "2026-12-23"
  },
  "oil_up|PTT|2018-10-15": {
   "signal": "oil_up",
@@ -256166,6 +256232,17 @@
   "x1": -0.22,
   "base_date": "2026-12-18"
  },
+ "oil_up|PTT|2026-12-24": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "PTT",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-24",
+  "news_title": "EIA เผยสต็อกน้ำมันดิบสหรัฐเพิ่มขึ้น สวนทางคาดการณ์",
+  "news_link": "https://www.infoquest.co.th/2026/697834",
+  "base_date": "2026-12-23"
+ },
  "oil_up|TOP|2018-10-15": {
   "signal": "oil_up",
   "signal_name": "น้ำมันขึ้น",
@@ -270639,6 +270716,17 @@
   "r1": -0.47,
   "x1": -1.49,
   "base_date": "2026-12-18"
+ },
+ "oil_up|TOP|2026-12-24": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "TOP",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-24",
+  "news_title": "EIA เผยสต็อกน้ำมันดิบสหรัฐเพิ่มขึ้น สวนทางคาดการณ์",
+  "news_link": "https://www.infoquest.co.th/2026/697834",
+  "base_date": "2026-12-23"
  },
  "oil_up|UAL|2018-10-15": {
   "signal": "oil_up",
@@ -285116,6 +285204,17 @@
   "x1": -1.2,
   "base_date": "2026-12-18"
  },
+ "oil_up|UAL|2026-12-24": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "UAL",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-24",
+  "news_title": "EIA เผยสต็อกน้ำมันดิบสหรัฐเพิ่มขึ้น สวนทางคาดการณ์",
+  "news_link": "https://www.infoquest.co.th/2026/697834",
+  "base_date": "2026-12-23"
+ },
  "oil_up|XOM|2018-10-15": {
   "signal": "oil_up",
   "signal_name": "น้ำมันขึ้น",
@@ -299591,6 +299690,17 @@
   "r1": 0.96,
   "x1": 0.45,
   "base_date": "2026-12-18"
+ },
+ "oil_up|XOM|2026-12-24": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "XOM",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-24",
+  "news_title": "EIA เผยสต็อกน้ำมันดิบสหรัฐเพิ่มขึ้น สวนทางคาดการณ์",
+  "news_link": "https://www.infoquest.co.th/2026/697834",
+  "base_date": "2026-12-23"
  },
  "rate_cut|BAC|2019-02-01": {
   "signal": "rate_cut",
@@ -403958,6 +404068,19 @@
   "x1": -0.03,
   "base_date": "2026-12-21"
  },
+ "rate_hike|BAC|2026-12-23": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "BAC",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-23",
+  "news_title": "ดอลลาร์พุ่งใกล้นิวไฮ 21 เดือน เก็งเฟดขึ้นดอกเบี้ย หลังดัชนี PCE สูงเกินคาด",
+  "news_link": "https://www.infoquest.co.th/2026/697828",
+  "r1": 0.77,
+  "x1": -0.05,
+  "base_date": "2026-12-22"
+ },
  "rate_hike|BBL|2019-01-09": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -413887,6 +414010,19 @@
   "r1": 2.8,
   "x1": 2.6,
   "base_date": "2026-12-21"
+ },
+ "rate_hike|BBL|2026-12-23": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "BBL",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-23",
+  "news_title": "ดอลลาร์พุ่งใกล้นิวไฮ 21 เดือน เก็งเฟดขึ้นดอกเบี้ย หลังดัชนี PCE สูงเกินคาด",
+  "news_link": "https://www.infoquest.co.th/2026/697828",
+  "r1": 1.63,
+  "x1": 1.84,
+  "base_date": "2026-12-22"
  },
  "rate_hike|CPN|2019-01-09": {
   "signal": "rate_hike",
@@ -423818,6 +423954,19 @@
   "x1": 0.97,
   "base_date": "2026-12-21"
  },
+ "rate_hike|CPN|2026-12-23": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "CPN",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-23",
+  "news_title": "ดอลลาร์พุ่งใกล้นิวไฮ 21 เดือน เก็งเฟดขึ้นดอกเบี้ย หลังดัชนี PCE สูงเกินคาด",
+  "news_link": "https://www.infoquest.co.th/2026/697828",
+  "r1": -0.39,
+  "x1": -0.18,
+  "base_date": "2026-12-22"
+ },
  "rate_hike|DELTA|2019-01-09": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -433747,6 +433896,19 @@
   "r1": -1.94,
   "x1": -2.14,
   "base_date": "2026-12-21"
+ },
+ "rate_hike|DELTA|2026-12-23": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "DELTA",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-23",
+  "news_title": "ดอลลาร์พุ่งใกล้นิวไฮ 21 เดือน เก็งเฟดขึ้นดอกเบี้ย หลังดัชนี PCE สูงเกินคาด",
+  "news_link": "https://www.infoquest.co.th/2026/697828",
+  "r1": 0.85,
+  "x1": 1.05,
+  "base_date": "2026-12-22"
  },
  "rate_hike|JPM|2019-01-09": {
   "signal": "rate_hike",
@@ -443682,6 +443844,19 @@
   "x1": 0.92,
   "base_date": "2026-12-21"
  },
+ "rate_hike|JPM|2026-12-23": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "JPM",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-23",
+  "news_title": "ดอลลาร์พุ่งใกล้นิวไฮ 21 เดือน เก็งเฟดขึ้นดอกเบี้ย หลังดัชนี PCE สูงเกินคาด",
+  "news_link": "https://www.infoquest.co.th/2026/697828",
+  "r1": 0.48,
+  "x1": -0.34,
+  "base_date": "2026-12-22"
+ },
  "rate_hike|KBANK|2019-01-09": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -453612,6 +453787,19 @@
   "x1": 1.02,
   "base_date": "2026-12-21"
  },
+ "rate_hike|KBANK|2026-12-23": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "KBANK",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-23",
+  "news_title": "ดอลลาร์พุ่งใกล้นิวไฮ 21 เดือน เก็งเฟดขึ้นดอกเบี้ย หลังดัชนี PCE สูงเกินคาด",
+  "news_link": "https://www.infoquest.co.th/2026/697828",
+  "r1": 0.0,
+  "x1": 0.2,
+  "base_date": "2026-12-22"
+ },
  "rate_hike|LH|2019-01-09": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -463541,6 +463729,19 @@
   "r1": 1.09,
   "x1": 0.89,
   "base_date": "2026-12-21"
+ },
+ "rate_hike|LH|2026-12-23": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "LH",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-23",
+  "news_title": "ดอลลาร์พุ่งใกล้นิวไฮ 21 เดือน เก็งเฟดขึ้นดอกเบี้ย หลังดัชนี PCE สูงเกินคาด",
+  "news_link": "https://www.infoquest.co.th/2026/697828",
+  "r1": -1.08,
+  "x1": -0.88,
+  "base_date": "2026-12-22"
  },
  "rate_hike|MSFT|2019-01-09": {
   "signal": "rate_hike",
@@ -473476,6 +473677,19 @@
   "x1": 0.29,
   "base_date": "2026-12-21"
  },
+ "rate_hike|MSFT|2026-12-23": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "MSFT",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-23",
+  "news_title": "ดอลลาร์พุ่งใกล้นิวไฮ 21 เดือน เก็งเฟดขึ้นดอกเบี้ย หลังดัชนี PCE สูงเกินคาด",
+  "news_link": "https://www.infoquest.co.th/2026/697828",
+  "r1": 0.28,
+  "x1": -0.54,
+  "base_date": "2026-12-22"
+ },
  "rate_hike|NVDA|2019-01-09": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -483410,6 +483624,19 @@
   "x1": -3.69,
   "base_date": "2026-12-21"
  },
+ "rate_hike|NVDA|2026-12-23": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "NVDA",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-23",
+  "news_title": "ดอลลาร์พุ่งใกล้นิวไฮ 21 เดือน เก็งเฟดขึ้นดอกเบี้ย หลังดัชนี PCE สูงเกินคาด",
+  "news_link": "https://www.infoquest.co.th/2026/697828",
+  "r1": 4.36,
+  "x1": 3.53,
+  "base_date": "2026-12-22"
+ },
  "rate_hike|SCB|2019-01-09": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -491820,6 +492047,19 @@
   "r1": 0.98,
   "x1": 0.78,
   "base_date": "2026-12-21"
+ },
+ "rate_hike|SCB|2026-12-23": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "SCB",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-23",
+  "news_title": "ดอลลาร์พุ่งใกล้นิวไฮ 21 เดือน เก็งเฟดขึ้นดอกเบี้ย หลังดัชนี PCE สูงเกินคาด",
+  "news_link": "https://www.infoquest.co.th/2026/697828",
+  "r1": -0.32,
+  "x1": -0.12,
+  "base_date": "2026-12-22"
  },
  "tariff|AAPL|2018-10-19": {
   "signal": "tariff",
