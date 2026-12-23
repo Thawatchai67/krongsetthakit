@@ -1,37 +1,37 @@
 {
- "generated_at": "2026-12-23T04:05:46Z",
+ "generated_at": "2026-12-23T09:51:33Z",
  "source": "Yahoo Finance",
  "errors": [],
  "prices": {
   "PTT": {
-   "price": 38.4,
-   "change_pct": 0.52,
+   "price": 38.3,
+   "change_pct": 0.26,
    "currency": "THB",
-   "asof": "2026-12-23T03:35:22Z",
+   "asof": "2026-12-23T09:21:08Z",
    "market": "SET",
    "symbol": "PTT.BK"
   },
   "PTTEP": {
-   "price": 143.0,
-   "change_pct": 0.7,
+   "price": 142.5,
+   "change_pct": 0.35,
    "currency": "THB",
-   "asof": "2026-12-23T03:35:16Z",
+   "asof": "2026-12-23T09:21:08Z",
    "market": "SET",
    "symbol": "PTTEP.BK"
   },
   "TOP": {
-   "price": 51.5,
-   "change_pct": -4.63,
+   "price": 51.75,
+   "change_pct": -4.17,
    "currency": "THB",
-   "asof": "2026-12-23T03:35:25Z",
+   "asof": "2026-12-23T09:21:07Z",
    "market": "SET",
    "symbol": "TOP.BK"
   },
   "BCP": {
-   "price": 39.5,
-   "change_pct": -1.5,
+   "price": 39.2,
+   "change_pct": -2.24,
    "currency": "THB",
-   "asof": "2026-12-23T03:35:23Z",
+   "asof": "2026-12-23T09:21:15Z",
    "market": "SET",
    "symbol": "BCP.BK"
   },
@@ -63,7 +63,7 @@
    "price": 0.57,
    "change_pct": 0.0,
    "currency": "THB",
-   "asof": "2026-12-23T03:32:26Z",
+   "asof": "2026-12-23T09:18:21Z",
    "market": "SET",
    "symbol": "AAV.BK"
   },
@@ -84,26 +84,26 @@
    "symbol": "UAL"
   },
   "LH": {
-   "price": 3.66,
-   "change_pct": -1.08,
+   "price": 3.68,
+   "change_pct": -0.54,
    "currency": "THB",
-   "asof": "2026-12-23T03:34:20Z",
+   "asof": "2026-12-23T09:21:16Z",
    "market": "SET",
    "symbol": "LH.BK"
   },
   "CPN": {
-   "price": 64.75,
-   "change_pct": 0.0,
+   "price": 64.5,
+   "change_pct": -0.39,
    "currency": "THB",
-   "asof": "2026-12-23T03:35:23Z",
+   "asof": "2026-12-23T09:21:16Z",
    "market": "SET",
    "symbol": "CPN.BK"
   },
   "DELTA": {
-   "price": 175.0,
-   "change_pct": -1.13,
+   "price": 178.0,
+   "change_pct": 0.56,
    "currency": "THB",
-   "asof": "2026-12-23T03:35:28Z",
+   "asof": "2026-12-23T09:21:17Z",
    "market": "SET",
    "symbol": "DELTA.BK"
   },
@@ -124,10 +124,10 @@
    "symbol": "MSFT"
   },
   "KBANK": {
-   "price": 249.0,
-   "change_pct": 0.4,
+   "price": 248.0,
+   "change_pct": 0.0,
    "currency": "THB",
-   "asof": "2026-12-23T03:34:20Z",
+   "asof": "2026-12-23T09:20:59Z",
    "market": "SET",
    "symbol": "KBANK.BK"
   },
@@ -135,15 +135,15 @@
    "price": 154.0,
    "change_pct": 0.0,
    "currency": "THB",
-   "asof": "2026-12-23T03:34:53Z",
+   "asof": "2026-12-23T09:21:17Z",
    "market": "SET",
    "symbol": "SCB.BK"
   },
   "BBL": {
-   "price": 186.0,
-   "change_pct": 1.36,
+   "price": 186.5,
+   "change_pct": 1.63,
    "currency": "THB",
-   "asof": "2026-12-23T03:35:21Z",
+   "asof": "2026-12-23T09:21:07Z",
    "market": "SET",
    "symbol": "BBL.BK"
   },
@@ -164,10 +164,10 @@
    "symbol": "BAC"
   },
   "AURA": {
-   "price": 12.25,
-   "change_pct": 0.82,
+   "price": 12.3,
+   "change_pct": 1.23,
    "currency": "THB",
-   "asof": "2026-12-23T03:33:38Z",
+   "asof": "2026-12-23T09:15:04Z",
    "market": "SET",
    "symbol": "AURA.BK"
   },
@@ -188,34 +188,34 @@
    "symbol": "GLD"
   },
   "CPF": {
-   "price": 19.35,
-   "change_pct": 0.26,
+   "price": 19.4,
+   "change_pct": 0.52,
    "currency": "THB",
-   "asof": "2026-12-23T03:35:28Z",
+   "asof": "2026-12-23T09:21:14Z",
    "market": "SET",
    "symbol": "CPF.BK"
   },
   "TU": {
-   "price": 14.15,
-   "change_pct": -0.35,
+   "price": 14.25,
+   "change_pct": 0.35,
    "currency": "THB",
-   "asof": "2026-12-23T03:35:37Z",
+   "asof": "2026-12-23T09:21:18Z",
    "market": "SET",
    "symbol": "TU.BK"
   },
   "HANA": {
-   "price": 44.8,
-   "change_pct": -1.97,
+   "price": 45.1,
+   "change_pct": -1.31,
    "currency": "THB",
-   "asof": "2026-12-23T03:35:04Z",
+   "asof": "2026-12-23T09:21:20Z",
    "market": "SET",
    "symbol": "HANA.BK"
   },
   "KCE": {
-   "price": 58.5,
-   "change_pct": -0.43,
+   "price": 59.0,
+   "change_pct": 0.43,
    "currency": "THB",
-   "asof": "2026-12-23T03:35:36Z",
+   "asof": "2026-12-23T09:21:13Z",
    "market": "SET",
    "symbol": "KCE.BK"
   },
@@ -244,10 +244,10 @@
    "symbol": "AMD"
   },
   "^SET": {
-   "price": 9.88,
-   "change_pct": 1.02,
+   "price": 9.89,
+   "change_pct": -0.1,
    "currency": "THB",
-   "asof": "2026-12-23T03:34:36Z",
+   "asof": "2026-12-23T08:53:23Z",
    "market": "SET",
    "symbol": "TDEX.BK"
   },
@@ -262,10 +262,10 @@
  },
  "market": [
   {
-   "price": 1451.77,
-   "change_pct": -0.2,
+   "price": 1453.77,
+   "change_pct": -0.06,
    "currency": "THB",
-   "asof": "2026-12-23T03:50:27Z",
+   "asof": "2026-12-23T09:30:09Z",
    "key": "SET",
    "name": "SET"
   },
@@ -286,26 +286,26 @@
    "name": "Nasdaq"
   },
   {
-   "price": 34.09,
-   "change_pct": -0.18,
+   "price": 34.05,
+   "change_pct": -0.29,
    "currency": "THB",
-   "asof": "2026-12-23T04:05:43Z",
+   "asof": "2026-12-23T09:51:26Z",
    "key": "USDTHB",
    "name": "ดอลลาร์/บาท"
   },
   {
-   "price": 3609.9,
-   "change_pct": 0.07,
+   "price": 3621.7,
+   "change_pct": 0.4,
    "currency": "USD",
-   "asof": "2026-12-23T03:55:33Z",
+   "asof": "2026-12-23T09:41:14Z",
    "key": "GOLD",
    "name": "ทองคำ"
   },
   {
-   "price": 83.87,
-   "change_pct": -0.56,
+   "price": 81.83,
+   "change_pct": -2.98,
    "currency": "USD",
-   "asof": "2026-12-23T03:55:43Z",
+   "asof": "2026-12-23T09:41:28Z",
    "key": "OIL",
    "name": "น้ำมัน WTI"
   },
@@ -318,10 +318,10 @@
    "name": "บอนด์สหรัฐ 10 ปี"
   },
   {
-   "price": 17.35,
-   "change_pct": 2.06,
+   "price": 17.25,
+   "change_pct": 1.47,
    "currency": "USD",
-   "asof": "2026-12-22T21:15:01Z",
+   "asof": "2026-12-23T09:36:16Z",
    "key": "VIX",
    "name": "VIX ดัชนีความกลัว"
   }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T04:05:47Z",
+ "generated_at": "2026-12-23T09:51:33Z",
  "since": "2020-10-02",
  "by_year": {
   "2020": {
@@ -40,10 +40,10 @@
  },
  "backfill": 26642,
  "overall": {
-  "total": 27442,
-  "news": 3311,
+  "total": 27452,
+  "news": 3312,
   "d1": {
-   "evaluated": 21543,
+   "evaluated": 21548,
    "hit_rate": 50.5,
    "avg_edge": 0.12
   },
@@ -275,10 +275,10 @@
    "name": "ขึ้นดอกเบี้ย"
   },
   {
-   "total": 4930,
-   "news": 493,
+   "total": 4940,
+   "news": 494,
    "d1": {
-    "evaluated": 4930,
+    "evaluated": 4935,
     "hit_rate": 53.2,
     "avg_edge": 0.21
    },

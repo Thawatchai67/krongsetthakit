@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-23T02:14:29Z",
+  "generated_at": "2026-12-23T09:51:05Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -17,7 +17,7 @@
   "feeds_ok": 5,
   "feed_errors": [],
   "total_raw": 85,
-  "total_kept": 800
+  "total_kept": 798
  },
  "signals": [
   {
@@ -78,6 +78,49 @@
    ]
   },
   {
+   "id": "oil_down",
+   "name": "น้ำมันลง",
+   "count": 1,
+   "impacts": [
+    {
+     "effect": "ถูกกดดัน",
+     "sector": "พลังงาน/ปิโตรเลียม",
+     "set": [
+      "PTT",
+      "PTTEP",
+      "TOP",
+      "BCP"
+     ],
+     "us": [
+      "XOM",
+      "CVX",
+      "COP"
+     ],
+     "why": "ราคาน้ำมันต่ำลงกดรายได้ผู้ผลิต"
+    },
+    {
+     "effect": "ได้ประโยชน์",
+     "sector": "สายการบิน/ขนส่ง",
+     "set": [
+      "AAV"
+     ],
+     "us": [
+      "DAL",
+      "UAL"
+     ],
+     "why": "ต้นทุนน้ำมันเครื่องบินลดลง"
+    }
+   ],
+   "evidence": [
+    {
+     "title": "ตลาดหุ้นยุโรปเปิดบวก บรรยากาศฟื้นหลังราคาน้ำมันถูกลง",
+     "link": "https://www.infoquest.co.th/2026/697673",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-23T09:18:12Z"
+    }
+   ]
+  },
+  {
    "id": "oil_up",
    "name": "น้ำมันขึ้น",
    "count": 1,
@@ -126,9 +169,25 @@
    "id": "ai-chips",
    "name": "AI และชิป",
    "count": 74,
-   "new_24h": 8,
+   "new_24h": 6,
    "latest": "2026-12-23T02:11:47Z",
    "latest_title": "ภาวะตลาดหุ้นไทย: แนวโน้มดัชนีเช้าอ่อนตัวรับสภาสหรัฐคุมส่งออกชิปกดดัน แต่ได้กลุ่มแบงก์-พลังงานประคอง จับตาสัญญาณดอกเบี้ยกนง."
+  },
+  {
+   "id": "oil-mideast",
+   "name": "น้ำมันและตะวันออกกลาง",
+   "count": 55,
+   "new_24h": 2,
+   "latest": "2026-12-23T09:18:12Z",
+   "latest_title": "ตลาดหุ้นยุโรปเปิดบวก บรรยากาศฟื้นหลังราคาน้ำมันถูกลง"
+  },
+  {
+   "id": "thai-market",
+   "name": "ตลาดหุ้นไทย",
+   "count": 39,
+   "new_24h": 2,
+   "latest": "2026-12-23T08:45:59Z",
+   "latest_title": "ตลท.แจงปมขายชอร์ต Zero Plus Tick ไม่ได้ทำหุ้นร่วง ยันอิงสถิติทุกมาตรการ เปิดไส้ในเฮียริ่ง 71 รายทั่วถึงทุกกลุ่มผู้เกี่ยวข้อง"
   },
   {
    "id": "fed",
@@ -141,15 +200,7 @@
   {
    "id": "bot",
    "name": "แบงก์ชาติและดอกเบี้ยไทย",
-   "count": 15,
-   "new_24h": 1,
-   "latest": "2026-12-23T02:11:47Z",
-   "latest_title": "ภาวะตลาดหุ้นไทย: แนวโน้มดัชนีเช้าอ่อนตัวรับสภาสหรัฐคุมส่งออกชิปกดดัน แต่ได้กลุ่มแบงก์-พลังงานประคอง จับตาสัญญาณดอกเบี้ยกนง."
-  },
-  {
-   "id": "thai-market",
-   "name": "ตลาดหุ้นไทย",
-   "count": 38,
+   "count": 14,
    "new_24h": 1,
    "latest": "2026-12-23T02:11:47Z",
    "latest_title": "ภาวะตลาดหุ้นไทย: แนวโน้มดัชนีเช้าอ่อนตัวรับสภาสหรัฐคุมส่งออกชิปกดดัน แต่ได้กลุ่มแบงก์-พลังงานประคอง จับตาสัญญาณดอกเบี้ยกนง."
@@ -163,18 +214,10 @@
    "latest_title": "ราคาทองคำแท่งวันนี้ บาทละ 58,100 บาท"
   },
   {
-   "id": "oil-mideast",
-   "name": "น้ำมันและตะวันออกกลาง",
-   "count": 55,
-   "new_24h": 1,
-   "latest": "2026-12-23T01:34:09Z",
-   "latest_title": "ทรัมป์ยันสหรัฐฯ ยังไม่มีแผนโจมตีอิหร่านเพิ่มเติม หลังหารือผู้นำอิสราเอล"
-  },
-  {
    "id": "thai-economy",
    "name": "เศรษฐกิจไทย",
-   "count": 21,
-   "new_24h": 1,
+   "count": 20,
+   "new_24h": 0,
    "latest": "2026-12-22T08:39:20Z",
    "latest_title": "ครม. ไฟเขียวสินเชื่อดอกเบี้ยต่ำ 6 พันลบ. หนุน SMEs – รายย่อย 5 จังหวัดชายแดนใต้"
   },
@@ -196,6 +239,109 @@
   }
  ],
  "items": [
+  {
+   "id": "70d193a34414",
+   "title": "ญี่ปุ่นคาดเศรษฐกิจโต 1.4% ปีงบ 70 อานิสงส์ลดภาษีอาหาร หนุนการใช้จ่ายภาคครัวเรือน",
+   "link": "https://www.infoquest.co.th/2026/697652",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-23T09:33:26Z",
+   "summary": "รัฐบาลญี่ปุ่นเปิดเผยในวันนี้ (23 ธ.ค.) ว่า เศรษฐกิจที่แท้จริงของญี่ปุ่นมีแนวโน้มขยายตัว 1.4% ในปีงบประมาณ 2570 เพิ่มขึ้นจากปีงบประมาณ 2569 ที่คาดว่าจะขยายตัว 1.0% โดยได้รับแรงหนุนจากมาตรการลดภาษีการบร The post ญี่ปุ่นคาดเศรษฐกิจโต 1.4% ปีง…",
+   "image": null,
+   "score": 4,
+   "categories": [
+    "economy"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "e1b5623585a4",
+   "title": "Asia Markets: สรุปภาวะตลาดหุ้นในภูมิภาคเอเชียประจำวันที่ 23 ธันวาคม 2569",
+   "link": "https://www.infoquest.co.th/2026/697680",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-23T09:23:10Z",
+   "summary": "ดัชนีเซี่ยงไฮ้คอมโพสิต [SSE.X] ปิดที่ระดับ 3,578.63 จุด ลดลง 24.43 จุด หรือ -0.68% ดัชนีฮั่งเส็ง [HSI.X] ปิดที่ระดับ 22,593.49 จุด เพิ่มขึ้น 362.81 จุด หรือ +1.63% ดัชนีนิกเกอิ [NIKKEI.X] ปิดที่ระดับ The post Asia Markets: สรุปภาวะตลาดหุ้น…",
+   "image": null,
+   "score": 6,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "5a981fd3748d",
+   "title": "ตลาดหุ้นยุโรปเปิดบวก บรรยากาศฟื้นหลังราคาน้ำมันถูกลง",
+   "link": "https://www.infoquest.co.th/2026/697673",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-23T09:18:12Z",
+   "summary": "ตลาดหุ้นยุโรปเปิดบวกในการซื้อขายวันนี้ (23 ธ.ค.) โดยได้แรงหนุนจากหุ้นกลุ่มธนาคารและกลาโหม ขณะที่ราคาน้ำมันที่ปรับตัวลดลงช่วยหนุนบรรยากาศการลงทุนเช่นกัน ราคาน้ำมันส่อแววหยุดสถิติบวก 5 วันติด The post ตลาดหุ้นยุโรปเปิดบวก บรรยากาศฟื้นหลังราค…",
+   "image": null,
+   "score": 13,
+   "categories": [
+    "stock_market",
+    "oil_energy"
+   ],
+   "signals": [
+    "oil_down"
+   ],
+   "stories": [
+    "oil-mideast"
+   ]
+  },
+  {
+   "id": "a5aa5fa23a15",
+   "title": "ภาวะตลาดหุ้นฮ่องกง: ฮั่งเส็งปิดทะยาน 362.81 จุด รับแรงหนุนหุ้นเทคฯ-จับตา PCE สหรัฐฯ",
+   "link": "https://www.infoquest.co.th/2026/697667",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-23T09:00:34Z",
+   "summary": "ดัชนีฮั่งเส็งตลาดหุ้นฮ่องกงปิดปรับตัวขึ้นในวันนี้ (23 ธ.ค.) โดยปิดแดนบวกติดต่อกันเป็นวันที่ 4 และเป็นระดับสูงสุดนับตั้งแต่ต้นเดือนธ.ค. โดยได้แรงหนุนจากหุ้นกลุ่มเทคโนโลยีและกลุ่มการเงินที่ปรับตัวขึ้น The post ภาวะตลาดหุ้นฮ่องกง: ฮั่งเส็งปิด…",
+   "image": null,
+   "score": 9,
+   "categories": [
+    "stock_market",
+    "inflation"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "029cbdfaf05a",
+   "title": "ตลท.แจงปมขายชอร์ต Zero Plus Tick ไม่ได้ทำหุ้นร่วง ยันอิงสถิติทุกมาตรการ เปิดไส้ในเฮียริ่ง 71 รายทั่วถึงทุกกลุ่มผู้เกี่ยวข้อง",
+   "link": "https://www.infoquest.co.th/2026/697558",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-23T08:45:59Z",
+   "summary": "นายรองรักษ์ พนาปวุฒิกุล รองผู้จัดการตลาดหลักทรัพย์แห่งประเทศไทย (ตลท.) เปิดเผยรายละเอียดที่คณะกรรมาธิการ การเศรษฐกิจ การเงิน และการคลัง วุฒิสภา จัดการประชุมพิจารณาญัตติ “ผลกระทบจากมาตรการชอร์ตเซ The post ตลท.แจงปมขายชอร์ต Zero Plus Tick ไม…",
+   "image": null,
+   "score": 4,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": [
+    "thai-market"
+   ]
+  },
   {
    "id": "ef6684c56d51",
    "title": "ภาวะตลาดหุ้นไทย: แนวโน้มดัชนีเช้าอ่อนตัวรับสภาสหรัฐคุมส่งออกชิปกดดัน แต่ได้กลุ่มแบงก์-พลังงานประคอง จับตาสัญญาณดอกเบี้ยกนง.",
@@ -16405,148 +16551,6 @@
    "stories": [
     "gold"
    ]
-  },
-  {
-   "id": "8eefd73bc11d",
-   "title": "Stocks are serving up a ‘fat pitch’ for investors right now, says Morgan Stanley’s top strategist",
-   "link": "https://www.marketwatch.com/story/stocks-are-serving-up-a-fat-pitch-for-investors-right-now-as-morgan-stanleys-top-strategist-19abe30a?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-23T09:40:00Z",
-   "summary": "Morgan Stanley points to trough Nasdaq valuations, implied earnings declines and a capitulation in both sentiment and positioning as reasons to be bullish.",
-   "image": "https://images.mktw.net/im-52248123",
-   "score": 5,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "7186237fb2f5",
-   "title": "ทุเรียนไทยส่งออกจีนพุ่ง 30% ทะลุ 4.6 พันล้านดอลลาร์ พิธีสารใหม่ลดเสี่ยงถูกกักด่าน",
-   "link": "https://www.prachachat.net/economic/news-2100838",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-23T08:57:13Z",
-   "summary": "พาณิชย์ชี้พิธีสารส่งออกทุเรียนสดไทย-จีนฉบับใหม่ เพิ่มโอกาสรักษาตลาดส่งออกหลัก หลัง 9 เดือนแรกปี 2569 ไทยส่งออกทุเรียนสดไปจีนมูลค่า 4,624.6 ล้านดอลลาร์ โต 30.4% แซงยอดทั้งปี 2568 หวังยกระดับระบบตรวจสอบย้อนกลับ ลดความเสี่ยงถูกกักสินค้าหน้าด่…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/S__121782290.jpg",
-   "score": 4,
-   "categories": [
-    "economy"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "0d020faafa3d",
-   "title": "สภาพัฒน์ชี้ Q3/69 อัตราการว่างงานเพิ่ม ด้านหนี้ครัวเรือน Q2 ลด หลังจีดีพีปรับตัวดีขึ้น",
-   "link": "https://www.prachachat.net/finance/news-2100682",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-23T06:19:08Z",
-   "summary": "สศช. ชี้ Q3/69 อัตราการว่างงานเพิ่ม ด้านหนี้ครัวเรือน Q2 ลด หลังจีดีพีปรับตัวดีขึ้น มองวิกฤตน้ำท่วมอาจเร่งหนี้ใหม่ซ้ำเติมหนี้เดิม แนะอย่าก่อหนี้หากไม่จำเป็น นายดนุชา พิชยนันท์ เลขาธิการสภาพัฒนาการเศรษฐกิจและสังคมแห่งชาติ (สศช.) หรือสภาพัฒน…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/09/debt.jpg",
-   "score": 10,
-   "categories": [
-    "economy",
-    "bank_property"
-   ],
-   "signals": [],
-   "stories": [
-    "thai-economy"
-   ]
-  },
-  {
-   "id": "e9fb920d3f29",
-   "title": "แบงก์ชาติต่อมาตรการผ่อนชำระหนี้บัตรเครดิตขั้นต่ำ 8% อีก 2 ปี ยาวจนถึงปี’71",
-   "link": "https://www.prachachat.net/finance/news-2100679",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-23T06:14:44Z",
-   "summary": "แบงก์ชาติขยายมาตรการผ่อนชำระหนี้บัตรเครดิตขั้นต่ำ 8% ยาวต่อเนื่องไปอีก 2 ปี ช่วยลูกหนี้ จนถึงสิ้นสุดปี 2571 จากแรงกดดันการฟื้นตัวของรายได้บางกลุ่มไม่เต็มที่ จากเดิมสิ้นสุดสิ้นปีนี้ นายวิทัย รัตนากร ผู้ว่าการธนาคารแห่งประเทศไทย (ธปท.) กล่าว…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/Cover-157.jpg",
-   "score": 3,
-   "categories": [
-    "monetary"
-   ],
-   "signals": [],
-   "stories": [
-    "bot"
-   ]
-  },
-  {
-   "id": "7a6ca689a469",
-   "title": "เปิดเส้นทางใหม่ผลไม้ไทยบุกจีน ท่าเรือโขงโต 16 เท่า เร่งสปีดด่านบก-ดันลำไยส่งออก 2 แสนตัน",
-   "link": "https://www.prachachat.net/economic/news-2100656",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-23T05:28:05Z",
-   "summary": "การส่งออกผลไม้ไทยไปจีนกำลังมีช่องทางใหม่เพิ่มขึ้น หลังเส้นทางเดินเรือแม่น้ำล้านช้าง-แม่น้ำโขง จากท่าเรือเชียงแสน จังหวัดเชียงราย สู่ท่าเรือกวนเหล่ย มณฑลยูนนาน กลายเป็นอีกเส้นทางขนส่งที่มีศักยภาพ โดยช่วง 9 เดือนแรกปี 2569 จีนมีการนำเข้าผลไม…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/Thai-Fruit-Export-at-Sunset-Port.png",
-   "score": 5,
-   "categories": [
-    "economy"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "e5149e5ac53d",
-   "title": "ประมงพื้นบ้านยื่น 4 ข้อใหญ่ จี้แก้น้ำมันแพง-อวนลาก ทบทวนแลนด์บริดจ์",
-   "link": "https://www.prachachat.net/economic/news-2100653",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-23T05:14:41Z",
-   "summary": "กรมประมงเปิดโต๊ะหารือสมาพันธ์ชาวประมงพื้นบ้านกว่า 200 คน รับข้อเสนอแก้ปัญหาปากท้องและฟื้นฟูทรัพยากรทะเล ครอบคลุม 4 วาระหลัก ทั้งผลักดันน้ำมันเขียวราคาถูก ปรับกฎหมายเรือประมง คุมเครื่องมือประมงผิดกฎหมาย เร่งคุ้มครองสัตว์น้ำวัยอ่อน พร้อมรับข…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/449847.jpg",
-   "score": 6,
-   "categories": [
-    "oil_energy"
-   ],
-   "signals": [
-    "oil_up"
-   ],
-   "stories": [
-    "oil-mideast"
-   ]
-  },
-  {
-   "id": "97481cc8d382",
-   "title": "จีนหั่นเกณฑ์มาร์จินเหลือ 80% ลดค่าธรรมเนียมเทรด เร่งพยุงตลาดหลังหุ้นเทคฯ ดิ่งกว่า 40%",
-   "link": "https://www.infoquest.co.th/2026/683707",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-23T02:30:13Z",
-   "summary": "ตลาดหลักทรัพย์สำคัญทั้ง 3 แห่งของจีน ได้แก่ เซี่ยงไฮ้ เซินเจิ้น และปักกิ่ง ประกาศมาตรการชุดใหญ่เพื่อเร่งพยุงตลาดหุ้นที่กำลังซบเซา โดยปรับลดอัตราส่วนหลักประกันขั้นต่ำ (Minimum Margin Ratio) ลงเหลือ The post จีนหั่นเกณฑ์มาร์จินเหลือ 80% ลดค่…",
-   "image": null,
-   "score": 5,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
   }
  ]
 }

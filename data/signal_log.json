@@ -33262,6 +33262,19 @@
   "x1": -3.96,
   "base_date": "2026-12-17"
  },
+ "oil_down|AAV|2026-12-23": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "AAV",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-23",
+  "news_title": "ตลาดหุ้นยุโรปเปิดบวก บรรยากาศฟื้นหลังราคาน้ำมันถูกลง",
+  "news_link": "https://www.infoquest.co.th/2026/697673",
+  "r1": 0.0,
+  "x1": 0.1,
+  "base_date": "2026-12-22"
+ },
  "oil_down|BCP|2020-10-02": {
   "signal": "oil_down",
   "signal_name": "น้ำมันลง",
@@ -42103,6 +42116,19 @@
   "r1": 0.0,
   "x1": -0.51,
   "base_date": "2026-12-17"
+ },
+ "oil_down|BCP|2026-12-23": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "BCP",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-23",
+  "news_title": "ตลาดหุ้นยุโรปเปิดบวก บรรยากาศฟื้นหลังราคาน้ำมันถูกลง",
+  "news_link": "https://www.infoquest.co.th/2026/697673",
+  "r1": -2.24,
+  "x1": -2.14,
+  "base_date": "2026-12-22"
  },
  "oil_down|COP|2020-10-02": {
   "signal": "oil_down",
@@ -50946,6 +50972,17 @@
   "x1": 0.4,
   "base_date": "2026-12-17"
  },
+ "oil_down|COP|2026-12-23": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "COP",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-23",
+  "news_title": "ตลาดหุ้นยุโรปเปิดบวก บรรยากาศฟื้นหลังราคาน้ำมันถูกลง",
+  "news_link": "https://www.infoquest.co.th/2026/697673",
+  "base_date": "2026-12-22"
+ },
  "oil_down|CVX|2020-10-02": {
   "signal": "oil_down",
   "signal_name": "น้ำมันลง",
@@ -59787,6 +59824,17 @@
   "r1": 1.49,
   "x1": 0.17,
   "base_date": "2026-12-17"
+ },
+ "oil_down|CVX|2026-12-23": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "CVX",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-23",
+  "news_title": "ตลาดหุ้นยุโรปเปิดบวก บรรยากาศฟื้นหลังราคาน้ำมันถูกลง",
+  "news_link": "https://www.infoquest.co.th/2026/697673",
+  "base_date": "2026-12-22"
  },
  "oil_down|DAL|2020-10-02": {
   "signal": "oil_down",
@@ -68630,6 +68678,17 @@
   "x1": 0.26,
   "base_date": "2026-12-17"
  },
+ "oil_down|DAL|2026-12-23": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "DAL",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-23",
+  "news_title": "ตลาดหุ้นยุโรปเปิดบวก บรรยากาศฟื้นหลังราคาน้ำมันถูกลง",
+  "news_link": "https://www.infoquest.co.th/2026/697673",
+  "base_date": "2026-12-22"
+ },
  "oil_down|PTTEP|2020-10-02": {
   "signal": "oil_down",
   "signal_name": "น้ำมันลง",
@@ -77471,6 +77530,19 @@
   "r1": 0.0,
   "x1": -0.51,
   "base_date": "2026-12-17"
+ },
+ "oil_down|PTTEP|2026-12-23": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "PTTEP",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-23",
+  "news_title": "ตลาดหุ้นยุโรปเปิดบวก บรรยากาศฟื้นหลังราคาน้ำมันถูกลง",
+  "news_link": "https://www.infoquest.co.th/2026/697673",
+  "r1": 0.35,
+  "x1": 0.45,
+  "base_date": "2026-12-22"
  },
  "oil_down|PTT|2020-10-02": {
   "signal": "oil_down",
@@ -86314,6 +86386,19 @@
   "x1": 0.29,
   "base_date": "2026-12-17"
  },
+ "oil_down|PTT|2026-12-23": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "PTT",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-23",
+  "news_title": "ตลาดหุ้นยุโรปเปิดบวก บรรยากาศฟื้นหลังราคาน้ำมันถูกลง",
+  "news_link": "https://www.infoquest.co.th/2026/697673",
+  "r1": 0.26,
+  "x1": 0.36,
+  "base_date": "2026-12-22"
+ },
  "oil_down|TOP|2020-10-02": {
   "signal": "oil_down",
   "signal_name": "น้ำมันลง",
@@ -95155,6 +95240,19 @@
   "r1": 1.42,
   "x1": 0.9,
   "base_date": "2026-12-17"
+ },
+ "oil_down|TOP|2026-12-23": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "TOP",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-23",
+  "news_title": "ตลาดหุ้นยุโรปเปิดบวก บรรยากาศฟื้นหลังราคาน้ำมันถูกลง",
+  "news_link": "https://www.infoquest.co.th/2026/697673",
+  "r1": -4.17,
+  "x1": -4.07,
+  "base_date": "2026-12-22"
  },
  "oil_down|UAL|2020-10-02": {
   "signal": "oil_down",
@@ -103998,6 +104096,17 @@
   "x1": -0.22,
   "base_date": "2026-12-17"
  },
+ "oil_down|UAL|2026-12-23": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "UAL",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-23",
+  "news_title": "ตลาดหุ้นยุโรปเปิดบวก บรรยากาศฟื้นหลังราคาน้ำมันถูกลง",
+  "news_link": "https://www.infoquest.co.th/2026/697673",
+  "base_date": "2026-12-22"
+ },
  "oil_down|XOM|2020-10-02": {
   "signal": "oil_down",
   "signal_name": "น้ำมันลง",
@@ -112839,6 +112948,17 @@
   "r1": 2.1,
   "x1": 0.77,
   "base_date": "2026-12-17"
+ },
+ "oil_down|XOM|2026-12-23": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "XOM",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-23",
+  "news_title": "ตลาดหุ้นยุโรปเปิดบวก บรรยากาศฟื้นหลังราคาน้ำมันถูกลง",
+  "news_link": "https://www.infoquest.co.th/2026/697673",
+  "base_date": "2026-12-22"
  },
  "oil_up|AAV|2020-10-06": {
   "signal": "oil_up",
