@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-23T09:51:05Z",
+  "generated_at": "2026-12-23T17:12:54Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -17,13 +17,13 @@
   "feeds_ok": 5,
   "feed_errors": [],
   "total_raw": 85,
-  "total_kept": 798
+  "total_kept": 800
  },
  "signals": [
   {
    "id": "rate_hike",
    "name": "ขึ้นดอกเบี้ย",
-   "count": 2,
+   "count": 3,
    "impacts": [
     {
      "effect": "ได้ประโยชน์",
@@ -64,16 +64,53 @@
    ],
    "evidence": [
     {
+     "title": "ดอลลาร์พุ่งใกล้นิวไฮ 21 เดือน เก็งเฟดขึ้นดอกเบี้ย หลังดัชนี PCE สูงเกินคาด",
+     "link": "https://www.infoquest.co.th/2026/697828",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-23T16:19:31Z"
+    },
+    {
+     "title": "ราคาทองโลกพลิกร่วง หลังสหรัฐเผยดัชนี PCE สูงเกินคาด หนุนเฟดขึ้นดอกเบี้ย",
+     "link": "https://www.infoquest.co.th/2026/697817",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-23T14:31:16Z"
+    },
+    {
      "title": "เม่าหนาวพร้อมลมหนาว! ทองดิ่งหลุด $3,600 ต่ำสุด 3 สัปดาห์ ผวาเฟดขึ้นดอกเบี้ย",
      "link": "https://www.infoquest.co.th/2026/697138",
      "source": "อินโฟเควสท์",
      "published": "2026-12-22T12:19:09Z"
-    },
+    }
+   ]
+  },
+  {
+   "id": "tariff",
+   "name": "ภาษีนำเข้า/สงครามการค้า",
+   "count": 1,
+   "impacts": [
     {
-     "title": "ราคาทองย่อตัว กังวลเฟดเดินหน้าขึ้นดอกเบี้ยสกัดเงินเฟ้อ",
-     "link": "https://www.infoquest.co.th/2026/696449",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-21T13:22:50Z"
+     "effect": "ต้องจับตา",
+     "sector": "ผู้ส่งออก/ห่วงโซ่อุปทานโลก",
+     "set": [
+      "DELTA",
+      "HANA",
+      "KCE",
+      "CPF",
+      "TU"
+     ],
+     "us": [
+      "AAPL",
+      "TSM"
+     ],
+     "why": "ภาษีและข้อจำกัดการค้ากระทบต้นทุนและความต้องการสินค้า"
+    }
+   ],
+   "evidence": [
+    {
+     "title": "Rare-earth stocks surge as China weighs banning critical-mineral exports, threatening new U.S. trade war",
+     "link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published": "2026-12-23T16:59:00Z"
     }
    ]
   },
@@ -119,64 +156,37 @@
      "published": "2026-12-23T09:18:12Z"
     }
    ]
-  },
-  {
-   "id": "oil_up",
-   "name": "น้ำมันขึ้น",
-   "count": 1,
-   "impacts": [
-    {
-     "effect": "ได้ประโยชน์",
-     "sector": "พลังงาน/ปิโตรเลียม",
-     "set": [
-      "PTT",
-      "PTTEP",
-      "TOP",
-      "BCP"
-     ],
-     "us": [
-      "XOM",
-      "CVX",
-      "COP"
-     ],
-     "why": "ราคาน้ำมันสูงขึ้นหนุนรายได้ผู้ผลิต (โรงกลั่นขึ้นกับส่วนต่างราคา ไม่ใช่ราคาน้ำมันอย่างเดียว)"
-    },
-    {
-     "effect": "ถูกกดดัน",
-     "sector": "สายการบิน/ขนส่ง",
-     "set": [
-      "AAV"
-     ],
-     "us": [
-      "DAL",
-      "UAL"
-     ],
-     "why": "ต้นทุนน้ำมันเครื่องบินสูงขึ้น"
-    }
-   ],
-   "evidence": [
-    {
-     "title": "ราคาน้ำมันโลกดีดตัว กังวลอิหร่าน-ฮูตียังคงโจมตีโครงสร้างพื้นฐานน้ำมัน",
-     "link": "https://www.infoquest.co.th/2026/696447",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-21T12:36:01Z"
-    }
-   ]
   }
  ],
  "stories": [
   {
    "id": "ai-chips",
    "name": "AI และชิป",
-   "count": 74,
+   "count": 73,
    "new_24h": 6,
    "latest": "2026-12-23T02:11:47Z",
    "latest_title": "ภาวะตลาดหุ้นไทย: แนวโน้มดัชนีเช้าอ่อนตัวรับสภาสหรัฐคุมส่งออกชิปกดดัน แต่ได้กลุ่มแบงก์-พลังงานประคอง จับตาสัญญาณดอกเบี้ยกนง."
   },
   {
+   "id": "fed",
+   "name": "เฟดและดอกเบี้ยสหรัฐ",
+   "count": 56,
+   "new_24h": 3,
+   "latest": "2026-12-23T16:19:31Z",
+   "latest_title": "ดอลลาร์พุ่งใกล้นิวไฮ 21 เดือน เก็งเฟดขึ้นดอกเบี้ย หลังดัชนี PCE สูงเกินคาด"
+  },
+  {
+   "id": "gold",
+   "name": "ราคาทองคำ",
+   "count": 47,
+   "new_24h": 3,
+   "latest": "2026-12-23T14:31:16Z",
+   "latest_title": "ราคาทองโลกพลิกร่วง หลังสหรัฐเผยดัชนี PCE สูงเกินคาด หนุนเฟดขึ้นดอกเบี้ย"
+  },
+  {
    "id": "oil-mideast",
    "name": "น้ำมันและตะวันออกกลาง",
-   "count": 55,
+   "count": 54,
    "new_24h": 2,
    "latest": "2026-12-23T09:18:12Z",
    "latest_title": "ตลาดหุ้นยุโรปเปิดบวก บรรยากาศฟื้นหลังราคาน้ำมันถูกลง"
@@ -184,18 +194,18 @@
   {
    "id": "thai-market",
    "name": "ตลาดหุ้นไทย",
-   "count": 39,
+   "count": 37,
    "new_24h": 2,
    "latest": "2026-12-23T08:45:59Z",
    "latest_title": "ตลท.แจงปมขายชอร์ต Zero Plus Tick ไม่ได้ทำหุ้นร่วง ยันอิงสถิติทุกมาตรการ เปิดไส้ในเฮียริ่ง 71 รายทั่วถึงทุกกลุ่มผู้เกี่ยวข้อง"
   },
   {
-   "id": "fed",
-   "name": "เฟดและดอกเบี้ยสหรัฐ",
-   "count": 54,
-   "new_24h": 2,
-   "latest": "2026-12-23T01:55:06Z",
-   "latest_title": "ตลาดหุ้นเอเชียเปิดผสมผสาน กังวลอเมริกาคุมส่งออกชิป จับตาดัชนี PCE ประเมินดบ.เฟด"
+   "id": "trade-war",
+   "name": "สงครามการค้า สหรัฐ-จีน",
+   "count": 19,
+   "new_24h": 1,
+   "latest": "2026-12-23T16:59:00Z",
+   "latest_title": "Rare-earth stocks surge as China weighs banning critical-mineral exports, threatening new U.S. trade war"
   },
   {
    "id": "bot",
@@ -204,14 +214,6 @@
    "new_24h": 1,
    "latest": "2026-12-23T02:11:47Z",
    "latest_title": "ภาวะตลาดหุ้นไทย: แนวโน้มดัชนีเช้าอ่อนตัวรับสภาสหรัฐคุมส่งออกชิปกดดัน แต่ได้กลุ่มแบงก์-พลังงานประคอง จับตาสัญญาณดอกเบี้ยกนง."
-  },
-  {
-   "id": "gold",
-   "name": "ราคาทองคำ",
-   "count": 46,
-   "new_24h": 1,
-   "latest": "2026-12-23T02:05:33Z",
-   "latest_title": "ราคาทองคำแท่งวันนี้ บาทละ 58,100 บาท"
   },
   {
    "id": "thai-economy",
@@ -224,21 +226,329 @@
   {
    "id": "baht",
    "name": "ทิศทางเงินบาท",
-   "count": 16,
+   "count": 14,
    "new_24h": 0,
    "latest": "2026-12-19T10:58:24Z",
    "latest_title": "KBANK คาดกรอบบาทสัปดาห์หน้า 33.80-34.50 จับตาประชุม กนง.-ราคาทอง-ตัวเลขเศรษฐกิจสหรัฐ"
-  },
-  {
-   "id": "trade-war",
-   "name": "สงครามการค้า สหรัฐ-จีน",
-   "count": 18,
-   "new_24h": 0,
-   "latest": "2026-12-19T02:52:34Z",
-   "latest_title": "แคนาดาจ่อปิดดีลสหรัฐฯ ลดภาษีนำเข้า ก่อนทรัมป์ขึ้นภาษีรถยนต์ 50% ม.ค.นี้"
   }
  ],
  "items": [
+  {
+   "id": "a0be0a94dd94",
+   "title": "Rare-earth stocks surge as China weighs banning critical-mineral exports, threatening new U.S. trade war",
+   "link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-23T16:59:00Z",
+   "summary": "China is reportedly threatening to curb its rare-earth sales in the wake of Washington’s move to restrict chip exports.",
+   "image": "https://images.mktw.net/im-19985744",
+   "score": 13,
+   "categories": [
+    "economy",
+    "trade_geo",
+    "stock_market"
+   ],
+   "signals": [
+    "tariff"
+   ],
+   "stories": [
+    "trade-war"
+   ]
+  },
+  {
+   "id": "6d45c5caf303",
+   "title": "AI is hungry for energy and debt — and individual investors could help feed it in 2027",
+   "link": "https://www.marketwatch.com/story/ai-is-hungry-for-energy-and-debt-and-individual-investors-could-help-feed-it-in-2027-fb6291e3?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-23T16:55:00Z",
+   "summary": "“Prepay” energy municipal bonds are a new frontier for AI funding.",
+   "image": "https://images.mktw.net/im-54292012",
+   "score": 4,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "420bc7e9aff4",
+   "title": "The AI investment boom drove the economy in 2026. Is it running out of steam?",
+   "link": "https://www.marketwatch.com/story/the-ai-investment-boom-drove-the-economy-in-2026-is-it-running-out-of-steam-c8f7725c?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-23T16:35:00Z",
+   "summary": "AI skepticism has pummeled the stock market in the past month.",
+   "image": "https://images.mktw.net/im-17983688",
+   "score": 8,
+   "categories": [
+    "tech_ai",
+    "economy"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "a3a18f1ff7d3",
+   "title": "ดอลลาร์พุ่งใกล้นิวไฮ 21 เดือน เก็งเฟดขึ้นดอกเบี้ย หลังดัชนี PCE สูงเกินคาด",
+   "link": "https://www.infoquest.co.th/2026/697828",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-23T16:19:31Z",
+   "summary": "ดอลลาร์พุ่งขึ้นใกล้ระดับสูงสุดในรอบ 21 เดือน หลังสหรัฐเปิดเผยดัชนีราคาการใช้จ่ายเพื่อการบริโภคส่วนบุคคล (PCE) ที่สูงเกินคาด ซึ่งจะเป็นปัจจัยหนุนการปรับขึ้นอัตราดอกเบี้ยของธนาคารกลางสหรัฐ (เฟด) ณ เวลา The post ดอลลาร์พุ่งใกล้นิวไฮ 21 เดือน…",
+   "image": null,
+   "score": 17,
+   "categories": [
+    "monetary",
+    "inflation",
+    "stock_market"
+   ],
+   "signals": [
+    "rate_hike"
+   ],
+   "stories": [
+    "fed"
+   ]
+  },
+  {
+   "id": "f50a218b3a90",
+   "title": "Home buyers may be stuck with 7% mortgage rates next year. Blame the AI borrowing spree.",
+   "link": "https://www.marketwatch.com/story/home-buyers-may-be-stuck-with-7-mortgage-rates-next-year-blame-the-ai-borrowing-spree-affb14c2?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-23T16:00:00Z",
+   "summary": "Americans’ financial lives are quickly getting tied to AI’s future — and all the challenges and opportunities of the technology.",
+   "image": "https://images.mktw.net/im-06067147",
+   "score": 7,
+   "categories": [
+    "tech_ai",
+    "bank_property"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "00cb9fde6f7a",
+   "title": "บอนด์ยีลด์ดีดเหนือ 5.02% หลังสหรัฐเผยดัชนี PCE สูงเกินคาด",
+   "link": "https://www.infoquest.co.th/2026/697826",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-23T15:51:07Z",
+   "summary": "อัตราผลตอบแทนพันธบัตรรัฐบาลสหรัฐอายุ 10 ปีดีดตัวขึ้นเหนือระดับ 5.02% ในวันนี้ หลังสหรัฐเปิดเผยดัชนีราคาการใช้จ่ายเพื่อการบริโภคส่วนบุคคล (PCE) ที่สูงเกินคาด ซึ่งจะเป็นปัจจัยหนุนการปรับขึ้นอัตราดอกเบี้ The post บอนด์ยีลด์ดีดเหนือ 5.02% หลัง…",
+   "image": null,
+   "score": 9,
+   "categories": [
+    "stock_market",
+    "inflation"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "5f654ea3e861",
+   "title": "SpaceX shares are landing in ‘Trump accounts.’ This is the best way to use that investment.",
+   "link": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-23T15:40:00Z",
+   "summary": "More than 70 million children have a “Trump account” in their name, and more than 30 million accounts have funds waiting to be claimed.",
+   "image": "https://images.mktw.net/im-77770215",
+   "score": 4,
+   "categories": [
+    "trade_geo"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "badda1b5f33f",
+   "title": "ดาวโจนส์/S&P 500/Nasdaq พร้อมใจบวก เมินเงินเฟ้อสหรัฐพุ่งเกินคาด",
+   "link": "https://www.infoquest.co.th/2026/697824",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-23T15:28:42Z",
+   "summary": "ดัชนีดาวโจนส์พุ่งขึ้นกว่า 100 จุด ขณะที่ดัชนี S&P 500 และ Nasdaq ดีดตัวขึ้นเช่นกัน แม้สหรัฐเปิดเผยดัชนีราคาการใช้จ่ายเพื่อการบริโภคส่วนบุคคล (PCE) ที่สูงเกินคาดในวันนี้ ตลาดหุ้นสหรัฐจะมีการซื้อขาย The post ดาวโจนส์/S&P 500/Nasdaq พร้อมใจบว…",
+   "image": null,
+   "score": 10,
+   "categories": [
+    "stock_market",
+    "inflation"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "212db82e56aa",
+   "title": "สหรัฐเผยตัวเลขผู้ขอสวัสดิการว่างงานต่ำกว่าคาด",
+   "link": "https://www.infoquest.co.th/2026/697822",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-23T15:03:54Z",
+   "summary": "กระทรวงแรงงานสหรัฐเปิดเผยตัวเลขผู้ยื่นขอสวัสดิการว่างงานครั้งแรก ทรงตัวที่ระดับ 181,000 รายในสัปดาห์ที่แล้ว และต่ำกว่าตัวเลขคาดการณ์ของนักวิเคราะห์ที่ระดับ 190,000 ราย ส่วนตัวเลขค่าเฉลี่ย 4 The post สหรัฐเผยตัวเลขผู้ขอสวัสดิการว่างงานต่ำกว…",
+   "image": null,
+   "score": 4,
+   "categories": [
+    "economy"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "42a3619069cd",
+   "title": "สหรัฐเผย GDP +4.3% ใน Q3/69 สอดคล้องคาดการณ์",
+   "link": "https://www.infoquest.co.th/2026/697819",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-23T14:52:18Z",
+   "summary": "กระทรวงพาณิชย์สหรัฐเปิดเผยตัวเลขประมาณการครั้งที่ 3 สำหรับผลิตภัณฑ์มวลรวมภายในประเทศ (GDP) ประจำไตรมาส 3/2569 ในวันนี้ โดยระบุว่า เศรษฐกิจสหรัฐขยายตัว 4.3% ในไตรมาสดังกล่าว สอดคล้องตัวเลขคาดการณ์ของนั The post สหรัฐเผย GDP +4.3% ใน Q3/69 ส…",
+   "image": null,
+   "score": 5,
+   "categories": [
+    "economy"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "f7bcb3b0809f",
+   "title": "ราคาทองโลกพลิกร่วง หลังสหรัฐเผยดัชนี PCE สูงเกินคาด หนุนเฟดขึ้นดอกเบี้ย",
+   "link": "https://www.infoquest.co.th/2026/697817",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-23T14:31:16Z",
+   "summary": "ราคาทองคำโลกพลิกปรับตัวลง หลังสหรัฐเปิดเผยดัชนีราคาการใช้จ่ายเพื่อการบริโภคส่วนบุคคล (PCE) ที่สูงกว่าคาด ซึ่งจะเป็นปัจจัยหนุนการปรับขึ้นอัตราดอกเบี้ยของธนาคารกลางสหรัฐ (เฟด) นอกจากนี้ The post ราคาทองโลกพลิกร่วง หลังสหรัฐเผยดัชนี PCE สูงเก…",
+   "image": null,
+   "score": 22,
+   "categories": [
+    "monetary",
+    "gold",
+    "inflation"
+   ],
+   "signals": [
+    "rate_hike"
+   ],
+   "stories": [
+    "fed",
+    "gold"
+   ]
+  },
+  {
+   "id": "0f7d995ba016",
+   "title": "💥*สหรัฐเผยดัชนี PCE +3.8% เดือนพ.ย. สูงกว่าคาดการณ์",
+   "link": "https://www.infoquest.co.th/2026/697813",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-23T14:04:36Z",
+   "summary": "กระทรวงพาณิชย์สหรัฐเปิดเผยว่า ดัชนีราคาการใช้จ่ายเพื่อการบริโภคส่วนบุคคลทั่วไป (Headline PCE) ซึ่งรวมหมวดอาหารและพลังงาน ปรับตัวขึ้น 3.8% ในเดือนพ.ย. เมื่อเทียบรายปี สูงกว่าที่นักวิเคราะห์คาดการณ์ที่ร The post 💥*สหรัฐเผยดัชนี PCE +3.8% เดื…",
+   "image": null,
+   "score": 9,
+   "categories": [
+    "inflation",
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "af6065be1b87",
+   "title": "บอนด์ยีลด์ปรับตัวแคบ นักลงทุนจับตาดัชนี PCE คืนนี้",
+   "link": "https://www.infoquest.co.th/2026/697810",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-23T13:22:32Z",
+   "summary": "อัตราผลตอบแทนพันธบัตรรัฐบาลสหรัฐปรับตัวแคบ ก่อนที่สหรัฐจะเปิดเผยดัชนีราคาการใช้จ่ายเพื่อการบริโภคส่วนบุคคล (PCE) ในวันนี้ ซึ่งจะเป็นปัจจัยบ่งชี้ทิศทางอัตราดอกเบี้ยของธนาคารกลางสหรัฐ (เฟด) ในปี 2570 ณ The post บอนด์ยีลด์ปรับตัวแคบ นักลงทุนจ…",
+   "image": null,
+   "score": 12,
+   "categories": [
+    "stock_market",
+    "inflation",
+    "monetary"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "08809bb14ca5",
+   "title": "ราคาทองแทบไม่ขยับ ซื้อขายระมัดระวัง ก่อนสหรัฐเผยตัวเลขเงินเฟ้อสำคัญคืนนี้",
+   "link": "https://www.infoquest.co.th/2026/697808",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-23T12:57:56Z",
+   "summary": "ราคาทองแทบไม่ขยับ ขณะที่นักลงทุนซื้อขายอย่างระมัดระวัง ก่อนที่สหรัฐจะเปิดเผยตัวเลขเงินเฟ้อสำคัญในคืนนี้ ณ เวลา 19.31 น.ตามเวลาไทย ราคาทองสปอต [GOLD.X] บวก 6.54 ดอลลาร์ หรือ 0.19% สู่ระดับ 3,596.91 The post ราคาทองแทบไม่ขยับ ซื้อขายระมัดระว…",
+   "image": null,
+   "score": 9,
+   "categories": [
+    "gold",
+    "inflation"
+   ],
+   "signals": [],
+   "stories": [
+    "gold"
+   ]
+  },
+  {
+   "id": "655e06983dec",
+   "title": "ดาวโจนส์ฟิวเจอร์พุ่งกว่า 100 จุด ก่อนสหรัฐเผยดัชนี PCE คืนนี้",
+   "link": "https://www.infoquest.co.th/2026/697798",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-23T12:24:08Z",
+   "summary": "ดัชนีดาวโจนส์ฟิวเจอร์พุ่งขึ้นกว่า 100 จุด ก่อนที่สหรัฐจะเปิดเผยดัชนีราคาการใช้จ่ายเพื่อการบริโภคส่วนบุคคล (PCE) ในวันนี้ ซึ่งจะเป็นปัจจัยบ่งชี้ทิศทางอัตราดอกเบี้ยของธนาคารกลางสหรัฐ (เฟด) ในปี 2570 ณ The post ดาวโจนส์ฟิวเจอร์พุ่งกว่า 100 จุ…",
+   "image": null,
+   "score": 11,
+   "categories": [
+    "inflation",
+    "stock_market",
+    "monetary"
+   ],
+   "signals": [],
+   "stories": []
+  },
   {
    "id": "70d193a34414",
    "title": "ญี่ปุ่นคาดเศรษฐกิจโต 1.4% ปีงบ 70 อานิสงส์ลดภาษีอาหาร หนุนการใช้จ่ายภาคครัวเรือน",
@@ -698,26 +1008,6 @@
    "stories": []
   },
   {
-   "id": "f50a218b3a90",
-   "title": "Home buyers may be stuck with 7% mortgage rates next year. Blame the AI borrowing spree.",
-   "link": "https://www.marketwatch.com/story/home-buyers-may-be-stuck-with-7-mortgage-rates-next-year-blame-the-ai-borrowing-spree-affb14c2?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-12-22T16:10:00Z",
-   "summary": "Americans’ financial lives are quickly getting tied to AI’s future — and all the challenges and opportunities of the technology.",
-   "image": "https://images.mktw.net/im-06067147",
-   "score": 7,
-   "categories": [
-    "tech_ai",
-    "bank_property"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
    "id": "57659237048b",
    "title": "ดาวโจนส์บวก สวนทาง Nasdaq ร่วง แรงขายหุ้นเทคฯ ฉุดตลาด",
    "link": "https://www.infoquest.co.th/2026/697148",
@@ -992,25 +1282,6 @@
     "fed",
     "gold"
    ]
-  },
-  {
-   "id": "5f654ea3e861",
-   "title": "SpaceX shares are landing in ‘Trump accounts.’ This is the best way to use that investment.",
-   "link": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-12-21T23:25:00Z",
-   "summary": "More than 70 million children have a Trump account in their name, and more than 30 million accounts have funds waiting to be claimed",
-   "image": "https://images.mktw.net/im-77770215",
-   "score": 4,
-   "categories": [
-    "trade_geo"
-   ],
-   "signals": [],
-   "stories": []
   },
   {
    "id": "d34bd1233643",
@@ -16318,238 +16589,6 @@
    "signals": [],
    "stories": [
     "ai-chips"
-   ]
-  },
-  {
-   "id": "0b1117d12e99",
-   "title": "Cybersecurity stocks have been hot — and now CrowdStrike inks deal to buy Zscaler",
-   "link": "https://www.marketwatch.com/story/cybersecurity-stocks-have-been-hot-and-now-crowdstrike-inks-deal-to-buy-zscaler-df8fd163?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-23T12:16:00Z",
-   "summary": "CrowdStrike on Monday said it will acquire Zscaler in an all-stock transaction that values the company at approximately $43.9 billion.",
-   "image": "https://images.mktw.net/im-00182443",
-   "score": 3,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "c605b91918fc",
-   "title": "ค่าเงินบาทปิดตลาดที่ระดับ 34.01 บาท/ดอลลาร์ฯ อ่อนค่าสุดรอบ 19 เดือนครั้งใหม่",
-   "link": "https://www.prachachat.net/finance/news-2100902",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-23T11:25:15Z",
-   "summary": "ศูนย์วิจัยกสิกรไทย ชี้เงินบาทปิดตลาดที่ระดับ 34.01 บาทต่อดอลลาร์ฯ อ่อนค่าสุดรอบ 19 เดือนครั้งใหม่ ระบุยังสอดคล้องกับสกุลเงินส่วนใหญ่ในเอเชีย ดร.กาญจนา โชคไพศาลศิลป์ ผู้บริหารงานวิจัย บริษัท ศูนย์วิจัยกสิกรไทย จำกัด เปิดเผยว่า เงินบาทอ่อนค่…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2025/06/bath.jpg",
-   "score": 8,
-   "categories": [
-    "fx"
-   ],
-   "signals": [
-    "baht_weak"
-   ],
-   "stories": [
-    "baht"
-   ]
-  },
-  {
-   "id": "e56492e3cd22",
-   "title": "ภาวะตลาดอนุพันธ์: รีบาวด์ระยะสั้น แรงซื้อกลับกลุ่มอิเล็กฯ แต่แนวโน้มยังลบอยู่",
-   "link": "https://www.infoquest.co.th/2026/684115",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-23T11:15:18Z",
-   "summary": "นายกิตติ บัวบึง, IAA นักวิเคราะห์กลยุทธ์ บล.พาย กล่าวว่า การซื้อขาย SET50 Index Futures วันนี้ดัชนีพยายามพยุงตัว โดยรีบาวด์ระยะสั้น จากหุ้นที่ปรับตัวลงก่อนหน้า อาทิ DELTA กลุ่มพลังงาน และกลุ่มธนาคาร The post ภาวะตลาดอนุพันธ์: รีบาวด์ระยะสั…",
-   "image": null,
-   "score": 4,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "8916edc329aa",
-   "title": "THAI ชู 3 กลยุทธ์หลักรักษาคุณภาพกำไร รับมือราคาน้ำมันพุ่ง-ทำ Fuel Hedging ปี 70 แล้ว 10%",
-   "link": "https://www.infoquest.co.th/2026/684092",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-23T11:10:57Z",
-   "summary": "นางเฉิดโฉม เทอดสถีรศักดิ์ ประธานเจ้าหน้าที่สายการเงินและการบัญชี บมจ.การบินไทย [THAI] กล่าวว่า ปี 70 ทิศทางธุรกิจยังคงรักษาผลการดำเนินงาน กำไรจากการดำเนินงาน ยังมีกลยุทธ์จัดการต้นทุนน้ำมัน The post THAI ชู 3 กลยุทธ์หลักรักษาคุณภาพกำไร รับม…",
-   "image": null,
-   "score": 10,
-   "categories": [
-    "oil_energy",
-    "earnings"
-   ],
-   "signals": [
-    "oil_up"
-   ],
-   "stories": [
-    "oil-mideast"
-   ]
-  },
-  {
-   "id": "04adfcdee90f",
-   "title": "ก.ล.ต. แจ้งเตือนผู้ถือหุ้นกู้ PRIME จำนวน 4 รุ่น ใช้สิทธิในการประชุมผู้ถือหุ้นกู้ ในวันที่ 25 พ.ย. 69",
-   "link": "https://www.infoquest.co.th/2026/684186",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-23T11:04:45Z",
-   "summary": "สำนักงานคณะกรรมการกำกับหลักทรัพย์และตลาดหลักทรัพย์ (ก.ล.ต) เปิดเผยว่า ตามที่บมจ.ไพร์ม โรด เพาเวอร์ [PRIME] ในฐานะผู้ออกหุ้นกู้ PRIME253A PRIME253B PRIME25DA และ PRIME25DB ได้จัดให้มีการประชุมผู้ถือหุ้ The post ก.ล.ต. แจ้งเตือนผู้ถือหุ้นกู้…",
-   "image": null,
-   "score": 4,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": [
-    "thai-market"
-   ]
-  },
-  {
-   "id": "8a61b3a4c57a",
-   "title": "ก.ล.ต. แจ้งเตือนผู้ถือหุ้นกู้ NWR จำนวน 2 รุ่น ยื่นคำขอรับชำระหนี้ในคดีฟื้นฟูกิจการ ภายในวันที่ 16 ธ.ค. 69",
-   "link": "https://www.infoquest.co.th/2026/684152",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-23T10:59:18Z",
-   "summary": "สำนักงานคณะกรรมการกำกับหลักทรัพย์และตลาดหลักทรัพย์ (ก.ล.ต.) เปิดเผยว่า ตามที่ศาลล้มละลายกลางมีคำสั่งเมื่อวันที่ 8 กันยายน 2569 ให้ฟื้นฟูกิจการของบมจ.เนาวรัตน์พัฒนาการ [NWR] และตั้ง NWR เป็นผู้ทำแผน The post ก.ล.ต. แจ้งเตือนผู้ถือหุ้นกู้ NW…",
-   "image": null,
-   "score": 4,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": [
-    "thai-market"
-   ]
-  },
-  {
-   "id": "39db412a2a08",
-   "title": "KTAM ส่ง KT-ASIAV คว้าโอกาสหุ้นเอเชียคุณภาพดี ผ่านกลยุทธ์ Value Investing เปิด IPO 23 -27 พ.ย. นี้",
-   "link": "https://www.infoquest.co.th/2026/684147",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-23T10:58:34Z",
-   "summary": "นางชวินดา หาญรัตนกูล กรรมการผู้จัดการ บลจ.กรุงไทย (KTAM) เปิดเผยว่า ตลาดหุ้นเอเชียยังคงเป็นหนึ่งในภูมิภาคที่มีศักยภาพการเติบโตโดดเด่น จากการขยายตัวของเศรษฐกิจ การเติบโตของการบริโภคภายในประเทศ The post KTAM ส่ง KT-ASIAV คว้าโอกาสหุ้นเอเชียค…",
-   "image": null,
-   "score": 6,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "a07664eb5a5f",
-   "title": "The U.S. may enter a recession if the Fed raises rates, hedge-fund manager Bill Ackman says",
-   "link": "https://www.marketwatch.com/story/the-u-s-may-enter-a-recession-if-the-fed-raises-rates-hedge-fund-manager-bill-ackman-says-16738971?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-23T10:57:00Z",
-   "summary": "The Pershing Square Capital Management CEO wrote in a post on X that he thinks financial conditions have already considerably tightened.",
-   "image": "https://images.mktw.net/im-55417356",
-   "score": 8,
-   "categories": [
-    "monetary",
-    "economy"
-   ],
-   "signals": [
-    "rate_hike"
-   ],
-   "stories": []
-  },
-  {
-   "id": "559598839ae4",
-   "title": "Nvidia stock bounces as Trump administration pushes for rehiring of Jensen Huang",
-   "link": "https://www.marketwatch.com/story/nvidia-stock-bounces-as-trump-administration-pushes-for-rehiring-of-jensen-huang-08057c29?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-23T10:56:00Z",
-   "summary": "Shares in Nvidia rose on Monday after a weekend of more developments, including the Trump administration pushing for the reinstatement of Jensen Huang to lead the company.",
-   "image": "https://images.mktw.net/im-56791397",
-   "score": 8,
-   "categories": [
-    "tech_ai",
-    "trade_geo"
-   ],
-   "signals": [],
-   "stories": [
-    "ai-chips"
-   ]
-  },
-  {
-   "id": "9066cb600dca",
-   "title": "ภาวะตลาดเงินบาท: ปิด 33.99 กลับมาแข็งค่ารับแรงขายดอลลาร์ แต่แนวโน้มยังอ่อนค่า",
-   "link": "https://www.infoquest.co.th/2026/684168",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-23T10:47:18Z",
-   "summary": "เงินบาท [USDTHB.X] ปิดตลาดเย็นนี้ อยู่ที่ระดับ 33.99 บาท/ดอลลาร์ จากช่วงเช้าที่เปิดตลาดที่ระดับ 34.01 บาท/ดอลลาร์ นักบริหารเงินจากธนาคารกรุงศรีอยุธยา ระบุว่า ระหว่างวันเงินบาทเคลื่อนไหวในกรอบ 33.95 The post ภาวะตลาดเงินบาท: ปิด 33.99 กลับม…",
-   "image": null,
-   "score": 5,
-   "categories": [
-    "fx"
-   ],
-   "signals": [],
-   "stories": [
-    "baht"
-   ]
-  },
-  {
-   "id": "213e3c05a8c0",
-   "title": "ราคาทองวันนี้ (23 พ.ย. 69) ปรับขึ้น 1,200 บาท ทองรูปพรรณบาทละ 59,150 บาท",
-   "link": "https://www.prachachat.net/finance/news-2100488",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-23T10:35:00Z",
-   "summary": "อัพเดตล่าสุด 23 พ.ย. 2569 เวลา 17.10 น. ราคาทองคำวันนี้ (23 พ.ย. 2569) ปรับขึ้น 1,200 บาท เมื่อเทียบกับราคาปิดวานนี้ ทองรูปพรรณขายออกที่บาทละ 59,150 บาท อ้างอิงข้อมูลล่าสุดจากสมาคมค้าทองคำ ที่เผยแพร่ผ่านทางเว็บไซต์ เมื่อเวลา 17.10 น. ที่ผ่…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/08/12-1gold.jpg",
-   "score": 5,
-   "categories": [
-    "gold"
-   ],
-   "signals": [],
-   "stories": [
-    "gold"
    ]
   }
  ]

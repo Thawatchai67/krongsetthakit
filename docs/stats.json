@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T11:03:57Z",
+ "generated_at": "2026-12-23T17:13:25Z",
  "since": "2020-01-04",
  "by_year": {
   "2020": {
@@ -33,27 +33,27 @@
    "avg_edge": -0.1
   },
   "2026": {
-   "evaluated": 3215,
-   "hit_rate": 51.8,
+   "evaluated": 3229,
+   "hit_rate": 51.7,
    "avg_edge": 0.25
   }
  },
  "backfill": 29585,
  "overall": {
-  "total": 30385,
-  "news": 3669,
+  "total": 30412,
+  "news": 3672,
   "d1": {
-   "evaluated": 23629,
+   "evaluated": 23649,
    "hit_rate": 50.9,
    "avg_edge": 0.14
   },
   "d5": {
-   "evaluated": 23542,
+   "evaluated": 23556,
    "hit_rate": 50.3,
    "avg_edge": 0.09
   },
   "d20": {
-   "evaluated": 23148,
+   "evaluated": 23157,
    "hit_rate": 49.4,
    "avg_edge": 0.11
   }
@@ -80,7 +80,7 @@
    "avg_edge": -0.55
   },
   "BAC": {
-   "evaluated": 900,
+   "evaluated": 901,
    "hit_rate": 46.1,
    "avg_edge": -0.2
   },
@@ -95,7 +95,7 @@
    "avg_edge": 0.29
   },
   "COP": {
-   "evaluated": 1233,
+   "evaluated": 1235,
    "hit_rate": 53.2,
    "avg_edge": 0.36
   },
@@ -110,12 +110,12 @@
    "avg_edge": -0.11
   },
   "CVX": {
-   "evaluated": 1233,
+   "evaluated": 1235,
    "hit_rate": 52.5,
    "avg_edge": 0.26
   },
   "DAL": {
-   "evaluated": 1233,
+   "evaluated": 1235,
    "hit_rate": 50.0,
    "avg_edge": -0.06
   },
@@ -135,8 +135,8 @@
    "avg_edge": 0.31
   },
   "JPM": {
-   "evaluated": 900,
-   "hit_rate": 45.2,
+   "evaluated": 901,
+   "hit_rate": 45.3,
    "avg_edge": -0.13
   },
   "KBANK": {
@@ -155,9 +155,9 @@
    "avg_edge": -0.13
   },
   "MSFT": {
-   "evaluated": 900,
+   "evaluated": 901,
    "hit_rate": 48.3,
-   "avg_edge": -0.18
+   "avg_edge": -0.19
   },
   "NEM": {
    "evaluated": 515,
@@ -165,8 +165,8 @@
    "avg_edge": -0.37
   },
   "NVDA": {
-   "evaluated": 1088,
-   "hit_rate": 50.6,
+   "evaluated": 1089,
+   "hit_rate": 50.5,
    "avg_edge": 0.05
   },
   "PTT": {
@@ -200,12 +200,12 @@
    "avg_edge": 2.19
   },
   "UAL": {
-   "evaluated": 1233,
+   "evaluated": 1235,
    "hit_rate": 51.3,
    "avg_edge": -0.14
   },
   "XOM": {
-   "evaluated": 1233,
+   "evaluated": 1235,
    "hit_rate": 53.4,
    "avg_edge": 0.31
   }
@@ -220,7 +220,7 @@
     "avg_edge": 0.18
    },
    "d5": {
-    "evaluated": 6675,
+    "evaluated": 6680,
     "hit_rate": 51.7,
     "avg_edge": 0.15
    },
@@ -233,8 +233,8 @@
    "name": "น้ำมันขึ้น"
   },
   {
-   "total": 6251,
-   "news": 893,
+   "total": 6258,
+   "news": 894,
    "d1": {
     "evaluated": 0,
     "hit_rate": null,
@@ -254,20 +254,20 @@
    "name": "ภาษีนำเข้า/สงครามการค้า"
   },
   {
-   "total": 5680,
-   "news": 568,
+   "total": 5690,
+   "news": 569,
    "d1": {
-    "evaluated": 5680,
+    "evaluated": 5690,
     "hit_rate": 54.0,
     "avg_edge": 0.25
    },
    "d5": {
-    "evaluated": 5665,
+    "evaluated": 5670,
     "hit_rate": 52.4,
     "avg_edge": 0.21
    },
    "d20": {
-    "evaluated": 5605,
+    "evaluated": 5610,
     "hit_rate": 50.9,
     "avg_edge": -0.18
    },
@@ -275,20 +275,20 @@
    "name": "น้ำมันลง"
   },
   {
-   "total": 5040,
-   "news": 504,
+   "total": 5050,
+   "news": 505,
    "d1": {
-    "evaluated": 4875,
+    "evaluated": 4885,
     "hit_rate": 48.4,
     "avg_edge": -0.02
    },
    "d5": {
-    "evaluated": 4831,
-    "hit_rate": 47.6,
+    "evaluated": 4835,
+    "hit_rate": 47.5,
     "avg_edge": -0.26
    },
    "d20": {
-    "evaluated": 4669,
+    "evaluated": 4673,
     "hit_rate": 46.7,
     "avg_edge": -0.9
    },

@@ -36633,6 +36633,19 @@
   "x1": -3.96,
   "base_date": "2026-12-17"
  },
+ "oil_down|AAV|2026-12-23": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "AAV",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-23",
+  "news_title": "ตลาดหุ้นยุโรปเปิดบวก บรรยากาศฟื้นหลังราคาน้ำมันถูกลง",
+  "news_link": "https://www.infoquest.co.th/2026/697673",
+  "r1": 0.0,
+  "x1": 0.2,
+  "base_date": "2026-12-22"
+ },
  "oil_down|BCP|2020-01-14": {
   "signal": "oil_down",
   "signal_name": "น้ำมันลง",
@@ -46825,6 +46838,19 @@
   "x1": -0.51,
   "base_date": "2026-12-17"
  },
+ "oil_down|BCP|2026-12-23": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "BCP",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-23",
+  "news_title": "ตลาดหุ้นยุโรปเปิดบวก บรรยากาศฟื้นหลังราคาน้ำมันถูกลง",
+  "news_link": "https://www.infoquest.co.th/2026/697673",
+  "r1": -2.24,
+  "x1": -2.04,
+  "base_date": "2026-12-22"
+ },
  "oil_down|COP|2020-01-14": {
   "signal": "oil_down",
   "signal_name": "น้ำมันลง",
@@ -56929,7 +56955,9 @@
   "r1": 0.46,
   "x1": 3.27,
   "r5": 5.57,
-  "x5": 2.73
+  "x5": 2.73,
+  "r20": 0.82,
+  "x20": -1.05
  },
  "oil_down|COP|2026-12-10": {
   "signal": "oil_down",
@@ -57002,7 +57030,9 @@
   "news_link": "https://www.infoquest.co.th/2026/694317",
   "base_date": "2026-12-16",
   "r1": 2.84,
-  "x1": -0.09
+  "x1": -0.09,
+  "r5": 9.88,
+  "x5": 4.69
  },
  "oil_down|COP|2026-12-18": {
   "signal": "oil_down",
@@ -57016,6 +57046,19 @@
   "r1": 1.72,
   "x1": 0.4,
   "base_date": "2026-12-17"
+ },
+ "oil_down|COP|2026-12-23": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "COP",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-23",
+  "news_title": "ตลาดหุ้นยุโรปเปิดบวก บรรยากาศฟื้นหลังราคาน้ำมันถูกลง",
+  "news_link": "https://www.infoquest.co.th/2026/697673",
+  "r1": 0.37,
+  "x1": 0.13,
+  "base_date": "2026-12-22"
  },
  "oil_down|CVX|2020-01-14": {
   "signal": "oil_down",
@@ -67121,7 +67164,9 @@
   "r1": 0.67,
   "x1": 3.48,
   "r5": 4.05,
-  "x5": 1.2
+  "x5": 1.2,
+  "r20": 0.16,
+  "x20": -1.71
  },
  "oil_down|CVX|2026-12-10": {
   "signal": "oil_down",
@@ -67194,7 +67239,9 @@
   "news_link": "https://www.infoquest.co.th/2026/694317",
   "base_date": "2026-12-16",
   "r1": 2.0,
-  "x1": -0.93
+  "x1": -0.93,
+  "r5": 8.43,
+  "x5": 3.24
  },
  "oil_down|CVX|2026-12-18": {
   "signal": "oil_down",
@@ -67208,6 +67255,19 @@
   "r1": 1.49,
   "x1": 0.17,
   "base_date": "2026-12-17"
+ },
+ "oil_down|CVX|2026-12-23": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "CVX",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-23",
+  "news_title": "ตลาดหุ้นยุโรปเปิดบวก บรรยากาศฟื้นหลังราคาน้ำมันถูกลง",
+  "news_link": "https://www.infoquest.co.th/2026/697673",
+  "r1": 0.37,
+  "x1": 0.13,
+  "base_date": "2026-12-22"
  },
  "oil_down|DAL|2020-01-14": {
   "signal": "oil_down",
@@ -77313,7 +77373,9 @@
   "r1": -4.94,
   "x1": -2.13,
   "r5": -1.98,
-  "x5": -4.83
+  "x5": -4.83,
+  "r20": -2.06,
+  "x20": -3.93
  },
  "oil_down|DAL|2026-12-10": {
   "signal": "oil_down",
@@ -77386,7 +77448,9 @@
   "news_link": "https://www.infoquest.co.th/2026/694317",
   "base_date": "2026-12-16",
   "r1": 0.72,
-  "x1": -2.21
+  "x1": -2.21,
+  "r5": 4.23,
+  "x5": -0.96
  },
  "oil_down|DAL|2026-12-18": {
   "signal": "oil_down",
@@ -77400,6 +77464,19 @@
   "r1": 1.59,
   "x1": 0.26,
   "base_date": "2026-12-17"
+ },
+ "oil_down|DAL|2026-12-23": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "DAL",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-23",
+  "news_title": "ตลาดหุ้นยุโรปเปิดบวก บรรยากาศฟื้นหลังราคาน้ำมันถูกลง",
+  "news_link": "https://www.infoquest.co.th/2026/697673",
+  "r1": 0.57,
+  "x1": 0.33,
+  "base_date": "2026-12-22"
  },
  "oil_down|PTTEP|2020-01-14": {
   "signal": "oil_down",
@@ -87593,6 +87670,19 @@
   "x1": -0.51,
   "base_date": "2026-12-17"
  },
+ "oil_down|PTTEP|2026-12-23": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "PTTEP",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-23",
+  "news_title": "ตลาดหุ้นยุโรปเปิดบวก บรรยากาศฟื้นหลังราคาน้ำมันถูกลง",
+  "news_link": "https://www.infoquest.co.th/2026/697673",
+  "r1": 0.0,
+  "x1": 0.2,
+  "base_date": "2026-12-22"
+ },
  "oil_down|PTT|2020-01-14": {
   "signal": "oil_down",
   "signal_name": "น้ำมันลง",
@@ -97784,6 +97874,19 @@
   "r1": 0.8,
   "x1": 0.29,
   "base_date": "2026-12-17"
+ },
+ "oil_down|PTT|2026-12-23": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "PTT",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-23",
+  "news_title": "ตลาดหุ้นยุโรปเปิดบวก บรรยากาศฟื้นหลังราคาน้ำมันถูกลง",
+  "news_link": "https://www.infoquest.co.th/2026/697673",
+  "r1": 0.0,
+  "x1": 0.2,
+  "base_date": "2026-12-22"
  },
  "oil_down|TOP|2020-01-14": {
   "signal": "oil_down",
@@ -107977,6 +108080,19 @@
   "x1": 0.9,
   "base_date": "2026-12-17"
  },
+ "oil_down|TOP|2026-12-23": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "TOP",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-23",
+  "news_title": "ตลาดหุ้นยุโรปเปิดบวก บรรยากาศฟื้นหลังราคาน้ำมันถูกลง",
+  "news_link": "https://www.infoquest.co.th/2026/697673",
+  "r1": -5.09,
+  "x1": -4.89,
+  "base_date": "2026-12-22"
+ },
  "oil_down|UAL|2020-01-14": {
   "signal": "oil_down",
   "signal_name": "น้ำมันลง",
@@ -118081,7 +118197,9 @@
   "r1": -5.61,
   "x1": -2.8,
   "r5": -1.23,
-  "x5": -4.08
+  "x5": -4.08,
+  "r20": -1.99,
+  "x20": -3.87
  },
  "oil_down|UAL|2026-12-10": {
   "signal": "oil_down",
@@ -118154,7 +118272,9 @@
   "news_link": "https://www.infoquest.co.th/2026/694317",
   "base_date": "2026-12-16",
   "r1": 0.47,
-  "x1": -2.46
+  "x1": -2.46,
+  "r5": 0.86,
+  "x5": -4.33
  },
  "oil_down|UAL|2026-12-18": {
   "signal": "oil_down",
@@ -118168,6 +118288,19 @@
   "r1": 1.1,
   "x1": -0.22,
   "base_date": "2026-12-17"
+ },
+ "oil_down|UAL|2026-12-23": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "UAL",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-23",
+  "news_title": "ตลาดหุ้นยุโรปเปิดบวก บรรยากาศฟื้นหลังราคาน้ำมันถูกลง",
+  "news_link": "https://www.infoquest.co.th/2026/697673",
+  "r1": 0.61,
+  "x1": 0.37,
+  "base_date": "2026-12-22"
  },
  "oil_down|XOM|2020-01-14": {
   "signal": "oil_down",
@@ -128273,7 +128406,9 @@
   "r1": 0.47,
   "x1": 3.28,
   "r5": 3.92,
-  "x5": 1.08
+  "x5": 1.08,
+  "r20": 0.78,
+  "x20": -1.09
  },
  "oil_down|XOM|2026-12-10": {
   "signal": "oil_down",
@@ -128346,7 +128481,9 @@
   "news_link": "https://www.infoquest.co.th/2026/694317",
   "base_date": "2026-12-16",
   "r1": 2.08,
-  "x1": -0.85
+  "x1": -0.85,
+  "r5": 8.56,
+  "x5": 3.37
  },
  "oil_down|XOM|2026-12-18": {
   "signal": "oil_down",
@@ -128360,6 +128497,19 @@
   "r1": 2.1,
   "x1": 0.77,
   "base_date": "2026-12-17"
+ },
+ "oil_down|XOM|2026-12-23": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "XOM",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-23",
+  "news_title": "ตลาดหุ้นยุโรปเปิดบวก บรรยากาศฟื้นหลังราคาน้ำมันถูกลง",
+  "news_link": "https://www.infoquest.co.th/2026/697673",
+  "r1": 0.5,
+  "x1": 0.26,
+  "base_date": "2026-12-22"
  },
  "oil_up|AAV|2020-01-04": {
   "signal": "oil_up",
@@ -164357,7 +164507,9 @@
   "news_link": "https://www.infoquest.co.th/2026/694317",
   "base_date": "2026-12-16",
   "r1": 2.84,
-  "x1": -0.09
+  "x1": -0.09,
+  "r5": 9.88,
+  "x5": 4.69
  },
  "oil_up|COP|2026-12-18": {
   "signal": "oil_up",
@@ -176365,7 +176517,9 @@
   "news_link": "https://www.infoquest.co.th/2026/694317",
   "base_date": "2026-12-16",
   "r1": 2.0,
-  "x1": -0.93
+  "x1": -0.93,
+  "r5": 8.43,
+  "x5": 3.24
  },
  "oil_up|CVX|2026-12-18": {
   "signal": "oil_up",
@@ -188373,7 +188527,9 @@
   "news_link": "https://www.infoquest.co.th/2026/694317",
   "base_date": "2026-12-16",
   "r1": 0.72,
-  "x1": -2.21
+  "x1": -2.21,
+  "r5": 4.23,
+  "x5": -0.96
  },
  "oil_up|DAL|2026-12-18": {
   "signal": "oil_up",
@@ -236405,7 +236561,9 @@
   "news_link": "https://www.infoquest.co.th/2026/694317",
   "base_date": "2026-12-16",
   "r1": 0.47,
-  "x1": -2.46
+  "x1": -2.46,
+  "r5": 0.86,
+  "x5": -4.33
  },
  "oil_up|UAL|2026-12-18": {
   "signal": "oil_up",
@@ -248413,7 +248571,9 @@
   "news_link": "https://www.infoquest.co.th/2026/694317",
   "base_date": "2026-12-16",
   "r1": 2.08,
-  "x1": -0.85
+  "x1": -0.85,
+  "r5": 8.56,
+  "x5": 3.37
  },
  "oil_up|XOM|2026-12-18": {
   "signal": "oil_up",
@@ -328754,7 +328914,9 @@
   "r1": -2.21,
   "x1": 0.6,
   "r5": 1.15,
-  "x5": -1.69
+  "x5": -1.69,
+  "r20": -3.73,
+  "x20": -5.6
  },
  "rate_hike|BAC|2026-11-26": {
   "signal": "rate_hike",
@@ -328977,7 +329139,9 @@
   "news_link": "https://www.infoquest.co.th/2026/694369",
   "base_date": "2026-12-16",
   "r1": 2.71,
-  "x1": -0.22
+  "x1": -0.22,
+  "r5": 4.4,
+  "x5": -0.79
  },
  "rate_hike|BAC|2026-12-18": {
   "signal": "rate_hike",
@@ -329030,6 +329194,19 @@
   "r1": -0.67,
   "x1": -0.03,
   "base_date": "2026-12-21"
+ },
+ "rate_hike|BAC|2026-12-23": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "BAC",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-23",
+  "news_title": "ดอลลาร์พุ่งใกล้นิวไฮ 21 เดือน เก็งเฟดขึ้นดอกเบี้ย หลังดัชนี PCE สูงเกินคาด",
+  "news_link": "https://www.infoquest.co.th/2026/697828",
+  "r1": 0.47,
+  "x1": 0.23,
+  "base_date": "2026-12-22"
  },
  "rate_hike|BBL|2020-06-12": {
   "signal": "rate_hike",
@@ -338025,6 +338202,19 @@
   "x1": 2.6,
   "base_date": "2026-12-21"
  },
+ "rate_hike|BBL|2026-12-23": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "BBL",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-23",
+  "news_title": "ดอลลาร์พุ่งใกล้นิวไฮ 21 เดือน เก็งเฟดขึ้นดอกเบี้ย หลังดัชนี PCE สูงเกินคาด",
+  "news_link": "https://www.infoquest.co.th/2026/697828",
+  "r1": 1.63,
+  "x1": 1.84,
+  "base_date": "2026-12-22"
+ },
  "rate_hike|CPN|2020-06-12": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -347018,6 +347208,19 @@
   "r1": 1.17,
   "x1": 0.97,
   "base_date": "2026-12-21"
+ },
+ "rate_hike|CPN|2026-12-23": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "CPN",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-23",
+  "news_title": "ดอลลาร์พุ่งใกล้นิวไฮ 21 เดือน เก็งเฟดขึ้นดอกเบี้ย หลังดัชนี PCE สูงเกินคาด",
+  "news_link": "https://www.infoquest.co.th/2026/697828",
+  "r1": -0.39,
+  "x1": -0.18,
+  "base_date": "2026-12-22"
  },
  "rate_hike|DELTA|2020-06-12": {
   "signal": "rate_hike",
@@ -356013,6 +356216,19 @@
   "x1": -2.14,
   "base_date": "2026-12-21"
  },
+ "rate_hike|DELTA|2026-12-23": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "DELTA",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-23",
+  "news_title": "ดอลลาร์พุ่งใกล้นิวไฮ 21 เดือน เก็งเฟดขึ้นดอกเบี้ย หลังดัชนี PCE สูงเกินคาด",
+  "news_link": "https://www.infoquest.co.th/2026/697828",
+  "r1": 0.85,
+  "x1": 1.05,
+  "base_date": "2026-12-22"
+ },
  "rate_hike|JPM|2020-06-12": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -364730,7 +364946,9 @@
   "r1": -2.02,
   "x1": 0.8,
   "r5": 3.32,
-  "x5": 0.47
+  "x5": 0.47,
+  "r20": -2.8,
+  "x20": -4.67
  },
  "rate_hike|JPM|2026-11-26": {
   "signal": "rate_hike",
@@ -364953,7 +365171,9 @@
   "news_link": "https://www.infoquest.co.th/2026/694369",
   "base_date": "2026-12-16",
   "r1": 3.06,
-  "x1": 0.13
+  "x1": 0.13,
+  "r5": 5.55,
+  "x5": 0.36
  },
  "rate_hike|JPM|2026-12-18": {
   "signal": "rate_hike",
@@ -365006,6 +365226,19 @@
   "r1": 0.28,
   "x1": 0.92,
   "base_date": "2026-12-21"
+ },
+ "rate_hike|JPM|2026-12-23": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "JPM",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-23",
+  "news_title": "ดอลลาร์พุ่งใกล้นิวไฮ 21 เดือน เก็งเฟดขึ้นดอกเบี้ย หลังดัชนี PCE สูงเกินคาด",
+  "news_link": "https://www.infoquest.co.th/2026/697828",
+  "r1": 0.23,
+  "x1": -0.01,
+  "base_date": "2026-12-22"
  },
  "rate_hike|KBANK|2020-06-12": {
   "signal": "rate_hike",
@@ -374001,6 +374234,19 @@
   "x1": 1.02,
   "base_date": "2026-12-21"
  },
+ "rate_hike|KBANK|2026-12-23": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "KBANK",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-23",
+  "news_title": "ดอลลาร์พุ่งใกล้นิวไฮ 21 เดือน เก็งเฟดขึ้นดอกเบี้ย หลังดัชนี PCE สูงเกินคาด",
+  "news_link": "https://www.infoquest.co.th/2026/697828",
+  "r1": 0.0,
+  "x1": 0.2,
+  "base_date": "2026-12-22"
+ },
  "rate_hike|LH|2020-06-12": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -382995,6 +383241,19 @@
   "x1": 0.89,
   "base_date": "2026-12-21"
  },
+ "rate_hike|LH|2026-12-23": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "LH",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-23",
+  "news_title": "ดอลลาร์พุ่งใกล้นิวไฮ 21 เดือน เก็งเฟดขึ้นดอกเบี้ย หลังดัชนี PCE สูงเกินคาด",
+  "news_link": "https://www.infoquest.co.th/2026/697828",
+  "r1": -1.08,
+  "x1": -0.88,
+  "base_date": "2026-12-22"
+ },
  "rate_hike|MSFT|2020-06-12": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -391712,7 +391971,9 @@
   "r1": -3.37,
   "x1": -0.56,
   "r5": -4.77,
-  "x5": -7.61
+  "x5": -7.61,
+  "r20": -7.74,
+  "x20": -9.61
  },
  "rate_hike|MSFT|2026-11-26": {
   "signal": "rate_hike",
@@ -391935,7 +392196,9 @@
   "news_link": "https://www.infoquest.co.th/2026/694369",
   "base_date": "2026-12-16",
   "r1": 4.44,
-  "x1": 1.51
+  "x1": 1.51,
+  "r5": 8.39,
+  "x5": 3.2
  },
  "rate_hike|MSFT|2026-12-18": {
   "signal": "rate_hike",
@@ -391988,6 +392251,19 @@
   "r1": -0.36,
   "x1": 0.29,
   "base_date": "2026-12-21"
+ },
+ "rate_hike|MSFT|2026-12-23": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "MSFT",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-23",
+  "news_title": "ดอลลาร์พุ่งใกล้นิวไฮ 21 เดือน เก็งเฟดขึ้นดอกเบี้ย หลังดัชนี PCE สูงเกินคาด",
+  "news_link": "https://www.infoquest.co.th/2026/697828",
+  "r1": -0.26,
+  "x1": -0.5,
+  "base_date": "2026-12-22"
  },
  "rate_hike|NVDA|2020-06-12": {
   "signal": "rate_hike",
@@ -400706,7 +400982,9 @@
   "r1": -8.48,
   "x1": -5.67,
   "r5": -2.75,
-  "x5": -5.6
+  "x5": -5.6,
+  "r20": -12.47,
+  "x20": -14.34
  },
  "rate_hike|NVDA|2026-11-26": {
   "signal": "rate_hike",
@@ -400929,7 +401207,9 @@
   "news_link": "https://www.infoquest.co.th/2026/694369",
   "base_date": "2026-12-16",
   "r1": 11.02,
-  "x1": 8.08
+  "x1": 8.08,
+  "r5": 10.32,
+  "x5": 5.13
  },
  "rate_hike|NVDA|2026-12-18": {
   "signal": "rate_hike",
@@ -400982,6 +401262,19 @@
   "r1": -4.33,
   "x1": -3.69,
   "base_date": "2026-12-21"
+ },
+ "rate_hike|NVDA|2026-12-23": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "NVDA",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-23",
+  "news_title": "ดอลลาร์พุ่งใกล้นิวไฮ 21 เดือน เก็งเฟดขึ้นดอกเบี้ย หลังดัชนี PCE สูงเกินคาด",
+  "news_link": "https://www.infoquest.co.th/2026/697828",
+  "r1": 0.79,
+  "x1": 0.55,
+  "base_date": "2026-12-22"
  },
  "rate_hike|SCB|2020-06-12": {
   "signal": "rate_hike",
@@ -408821,6 +409114,19 @@
   "r1": 0.98,
   "x1": 0.78,
   "base_date": "2026-12-21"
+ },
+ "rate_hike|SCB|2026-12-23": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "SCB",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-23",
+  "news_title": "ดอลลาร์พุ่งใกล้นิวไฮ 21 เดือน เก็งเฟดขึ้นดอกเบี้ย หลังดัชนี PCE สูงเกินคาด",
+  "news_link": "https://www.infoquest.co.th/2026/697828",
+  "r1": -0.32,
+  "x1": -0.12,
+  "base_date": "2026-12-22"
  },
  "tariff|AAPL|2020-04-04": {
   "signal": "tariff",
@@ -424721,7 +425027,9 @@
   "x1": 0.37,
   "base_date": "2026-11-24",
   "r5": -0.81,
-  "x5": -3.66
+  "x5": -3.66,
+  "r20": -3.46,
+  "x20": -5.33
  },
  "tariff|AAPL|2026-11-28": {
   "signal": "tariff",
@@ -424824,7 +425132,9 @@
   "news_link": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
   "r1": 0.94,
   "x1": -2.03,
-  "base_date": "2026-12-16"
+  "base_date": "2026-12-16",
+  "r5": 4.67,
+  "x5": -0.52
  },
  "tariff|AAPL|2026-12-18": {
   "signal": "tariff",
@@ -424851,6 +425161,19 @@
   "base_date": "2026-12-18",
   "r1": 1.15,
   "x1": 0.58
+ },
+ "tariff|AAPL|2026-12-23": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "AAPL",
+  "market": "US",
+  "effect": "watch",
+  "date": "2026-12-23",
+  "news_title": "Rare-earth stocks surge as China weighs banning critical-mineral exports, threatening new U.S. trade war",
+  "news_link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+  "r1": 0.08,
+  "x1": -0.16,
+  "base_date": "2026-12-22"
  },
  "tariff|CPF|2020-04-04": {
   "signal": "tariff",
@@ -440883,6 +441206,19 @@
   "r1": 0.26,
   "x1": -0.76
  },
+ "tariff|CPF|2026-12-23": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "CPF",
+  "market": "SET",
+  "effect": "watch",
+  "date": "2026-12-23",
+  "news_title": "Rare-earth stocks surge as China weighs banning critical-mineral exports, threatening new U.S. trade war",
+  "news_link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+  "r1": 0.26,
+  "x1": 0.46,
+  "base_date": "2026-12-22"
+ },
  "tariff|DELTA|2020-04-04": {
   "signal": "tariff",
   "signal_name": "ภาษีนำเข้า/สงครามการค้า",
@@ -456913,6 +457249,19 @@
   "base_date": "2026-12-18",
   "r1": 4.03,
   "x1": 3.01
+ },
+ "tariff|DELTA|2026-12-23": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "DELTA",
+  "market": "SET",
+  "effect": "watch",
+  "date": "2026-12-23",
+  "news_title": "Rare-earth stocks surge as China weighs banning critical-mineral exports, threatening new U.S. trade war",
+  "news_link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+  "r1": 0.85,
+  "x1": 1.05,
+  "base_date": "2026-12-22"
  },
  "tariff|HANA|2020-04-04": {
   "signal": "tariff",
@@ -472945,6 +473294,19 @@
   "r1": 1.11,
   "x1": 0.09
  },
+ "tariff|HANA|2026-12-23": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "HANA",
+  "market": "SET",
+  "effect": "watch",
+  "date": "2026-12-23",
+  "news_title": "Rare-earth stocks surge as China weighs banning critical-mineral exports, threatening new U.S. trade war",
+  "news_link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+  "r1": -1.09,
+  "x1": -0.89,
+  "base_date": "2026-12-22"
+ },
  "tariff|KCE|2020-04-04": {
   "signal": "tariff",
   "signal_name": "ภาษีนำเข้า/สงครามการค้า",
@@ -488976,6 +489338,19 @@
   "r1": 3.48,
   "x1": 2.46
  },
+ "tariff|KCE|2026-12-23": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "KCE",
+  "market": "SET",
+  "effect": "watch",
+  "date": "2026-12-23",
+  "news_title": "Rare-earth stocks surge as China weighs banning critical-mineral exports, threatening new U.S. trade war",
+  "news_link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+  "r1": 0.85,
+  "x1": 1.05,
+  "base_date": "2026-12-22"
+ },
  "tariff|TSM|2020-04-04": {
   "signal": "tariff",
   "signal_name": "ภาษีนำเข้า/สงครามการค้า",
@@ -504875,7 +505250,9 @@
   "x1": -4.1,
   "base_date": "2026-11-24",
   "r5": 5.95,
-  "x5": 3.1
+  "x5": 3.1,
+  "r20": -1.33,
+  "x20": -3.2
  },
  "tariff|TSM|2026-11-28": {
   "signal": "tariff",
@@ -504978,7 +505355,9 @@
   "news_link": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
   "r1": 6.54,
   "x1": 3.56,
-  "base_date": "2026-12-16"
+  "base_date": "2026-12-16",
+  "r5": 3.35,
+  "x5": -1.84
  },
  "tariff|TSM|2026-12-18": {
   "signal": "tariff",
@@ -505005,6 +505384,19 @@
   "base_date": "2026-12-18",
   "r1": 0.17,
   "x1": -0.39
+ },
+ "tariff|TSM|2026-12-23": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "TSM",
+  "market": "US",
+  "effect": "watch",
+  "date": "2026-12-23",
+  "news_title": "Rare-earth stocks surge as China weighs banning critical-mineral exports, threatening new U.S. trade war",
+  "news_link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+  "r1": -0.73,
+  "x1": -0.97,
+  "base_date": "2026-12-22"
  },
  "tariff|TU|2020-04-04": {
   "signal": "tariff",
@@ -521036,6 +521428,19 @@
   "base_date": "2026-12-18",
   "r1": -0.71,
   "x1": -1.74
+ },
+ "tariff|TU|2026-12-23": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "TU",
+  "market": "SET",
+  "effect": "watch",
+  "date": "2026-12-23",
+  "news_title": "Rare-earth stocks surge as China weighs banning critical-mineral exports, threatening new U.S. trade war",
+  "news_link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+  "r1": 0.0,
+  "x1": 0.2,
+  "base_date": "2026-12-22"
  },
  "tech_rally|AMD|2020-05-11": {
   "signal": "tech_rally",
