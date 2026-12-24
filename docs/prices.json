@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T18:41:03Z",
+ "generated_at": "2026-12-24T23:02:04Z",
  "source": "Yahoo Finance",
  "errors": [],
  "prices": {
@@ -44,16 +44,16 @@
    "symbol": "XOM"
   },
   "CVX": {
-   "price": 209.91,
-   "change_pct": 0.68,
+   "price": 209.73,
+   "change_pct": 0.59,
    "currency": "USD",
    "asof": "2026-12-24T18:02:37Z",
    "market": "US",
    "symbol": "CVX"
   },
   "COP": {
-   "price": 136.36,
-   "change_pct": 0.73,
+   "price": 136.24,
+   "change_pct": 0.64,
    "currency": "USD",
    "asof": "2026-12-24T18:00:02Z",
    "market": "US",
@@ -68,8 +68,8 @@
    "symbol": "AAV.BK"
   },
   "DAL": {
-   "price": 84.37,
-   "change_pct": 0.92,
+   "price": 84.25,
+   "change_pct": 0.78,
    "currency": "USD",
    "asof": "2026-12-24T18:00:02Z",
    "market": "US",
@@ -148,8 +148,8 @@
    "symbol": "BBL.BK"
   },
   "JPM": {
-   "price": 311.7,
-   "change_pct": 0.88,
+   "price": 311.5,
+   "change_pct": 0.81,
    "currency": "USD",
    "asof": "2026-12-24T18:00:02Z",
    "market": "US",
@@ -172,16 +172,16 @@
    "symbol": "AURA.BK"
   },
   "NEM": {
-   "price": 108.59,
-   "change_pct": 0.74,
+   "price": 108.69,
+   "change_pct": 0.83,
    "currency": "USD",
    "asof": "2026-12-24T18:00:02Z",
    "market": "US",
    "symbol": "NEM"
   },
   "GLD": {
-   "price": 332.6,
-   "change_pct": 0.39,
+   "price": 332.44,
+   "change_pct": 0.34,
    "currency": "USD",
    "asof": "2026-12-24T18:00:00Z",
    "market": "US",
@@ -255,7 +255,7 @@
    "price": 7430.93,
    "change_pct": 0.71,
    "currency": "USD",
-   "asof": "2026-12-24T18:20:01Z",
+   "asof": "2026-12-24T18:41:06Z",
    "market": "US",
    "symbol": "^GSPC"
   }
@@ -273,7 +273,7 @@
    "price": 7430.93,
    "change_pct": 0.71,
    "currency": "USD",
-   "asof": "2026-12-24T18:20:01Z",
+   "asof": "2026-12-24T18:41:06Z",
    "key": "SPX",
    "name": "S&P 500"
   },
@@ -281,15 +281,15 @@
    "price": 25187.15,
    "change_pct": 0.63,
    "currency": "USD",
-   "asof": "2026-12-24T18:40:58Z",
+   "asof": "2026-12-24T19:15:59Z",
    "key": "NDX",
    "name": "Nasdaq"
   },
   {
-   "price": 33.9,
-   "change_pct": -0.41,
+   "price": 33.88,
+   "change_pct": -0.47,
    "currency": "THB",
-   "asof": "2026-12-24T18:40:46Z",
+   "asof": "2026-12-24T23:01:38Z",
    "key": "USDTHB",
    "name": "ดอลลาร์/บาท"
   },
@@ -297,7 +297,7 @@
    "price": 3646.7,
    "change_pct": 0.78,
    "currency": "USD",
-   "asof": "2026-12-24T18:31:00Z",
+   "asof": "2026-12-24T18:44:57Z",
    "key": "GOLD",
    "name": "ทองคำ"
   },
@@ -305,7 +305,7 @@
    "price": 80.93,
    "change_pct": -0.44,
    "currency": "USD",
-   "asof": "2026-12-24T18:31:01Z",
+   "asof": "2026-12-24T18:44:59Z",
    "key": "OIL",
    "name": "น้ำมัน WTI"
   },
@@ -313,7 +313,7 @@
    "price": 5.03,
    "change_pct": 0.0,
    "currency": "USD",
-   "asof": "2026-12-24T18:25:54Z",
+   "asof": "2026-12-24T19:59:54Z",
    "key": "US10Y",
    "name": "บอนด์สหรัฐ 10 ปี"
   },
