@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-24T03:12:08Z",
+  "generated_at": "2026-12-24T11:24:05Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -17,7 +17,7 @@
   "feeds_ok": 5,
   "feed_errors": [],
   "total_raw": 85,
-  "total_kept": 799
+  "total_kept": 786
  },
  "signals": [
   {
@@ -172,14 +172,6 @@
  ],
  "stories": [
   {
-   "id": "oil-mideast",
-   "name": "น้ำมันและตะวันออกกลาง",
-   "count": 54,
-   "new_24h": 2,
-   "latest": "2026-12-23T17:41:24Z",
-   "latest_title": "EIA เผยสต็อกน้ำมันดิบสหรัฐเพิ่มขึ้น สวนทางคาดการณ์"
-  },
-  {
    "id": "fed",
    "name": "เฟดและดอกเบี้ยสหรัฐ",
    "count": 55,
@@ -190,31 +182,47 @@
   {
    "id": "gold",
    "name": "ราคาทองคำ",
-   "count": 45,
+   "count": 44,
    "new_24h": 2,
    "latest": "2026-12-23T14:31:16Z",
    "latest_title": "ราคาทองโลกพลิกร่วง หลังสหรัฐเผยดัชนี PCE สูงเกินคาด หนุนเฟดขึ้นดอกเบี้ย"
   },
   {
+   "id": "baht",
+   "name": "ทิศทางเงินบาท",
+   "count": 14,
+   "new_24h": 1,
+   "latest": "2026-12-24T10:35:51Z",
+   "latest_title": "ภาวะตลาดเงินบาท : ปิด 33.92 แข็งค่านำภูมิภาค หลังดอลลาร์อ่อน-ทองฟื้น คาดกรอบพรุ่งนี้ 33.85-34.10"
+  },
+  {
    "id": "ai-chips",
    "name": "AI และชิป",
-   "count": 70,
+   "count": 68,
    "new_24h": 1,
    "latest": "2026-12-24T03:00:38Z",
    "latest_title": "จีนเล็งคุมส่งออกแร่หายากรอบใหม่ ขู่ตอบโต้สหรัฐฯ จำกัดเทคโนโลยีชิป"
   },
   {
+   "id": "oil-mideast",
+   "name": "น้ำมันและตะวันออกกลาง",
+   "count": 54,
+   "new_24h": 1,
+   "latest": "2026-12-23T17:41:24Z",
+   "latest_title": "EIA เผยสต็อกน้ำมันดิบสหรัฐเพิ่มขึ้น สวนทางคาดการณ์"
+  },
+  {
    "id": "thai-market",
    "name": "ตลาดหุ้นไทย",
-   "count": 37,
-   "new_24h": 1,
+   "count": 35,
+   "new_24h": 0,
    "latest": "2026-12-23T08:45:59Z",
    "latest_title": "ตลท.แจงปมขายชอร์ต Zero Plus Tick ไม่ได้ทำหุ้นร่วง ยันอิงสถิติทุกมาตรการ เปิดไส้ในเฮียริ่ง 71 รายทั่วถึงทุกกลุ่มผู้เกี่ยวข้อง"
   },
   {
    "id": "bot",
    "name": "แบงก์ชาติและดอกเบี้ยไทย",
-   "count": 14,
+   "count": 12,
    "new_24h": 0,
    "latest": "2026-12-23T02:11:47Z",
    "latest_title": "ภาวะตลาดหุ้นไทย: แนวโน้มดัชนีเช้าอ่อนตัวรับสภาสหรัฐคุมส่งออกชิปกดดัน แต่ได้กลุ่มแบงก์-พลังงานประคอง จับตาสัญญาณดอกเบี้ยกนง."
@@ -222,18 +230,10 @@
   {
    "id": "thai-economy",
    "name": "เศรษฐกิจไทย",
-   "count": 20,
+   "count": 19,
    "new_24h": 0,
    "latest": "2026-12-22T08:39:20Z",
    "latest_title": "ครม. ไฟเขียวสินเชื่อดอกเบี้ยต่ำ 6 พันลบ. หนุน SMEs – รายย่อย 5 จังหวัดชายแดนใต้"
-  },
-  {
-   "id": "baht",
-   "name": "ทิศทางเงินบาท",
-   "count": 14,
-   "new_24h": 0,
-   "latest": "2026-12-19T10:58:24Z",
-   "latest_title": "KBANK คาดกรอบบาทสัปดาห์หน้า 33.80-34.50 จับตาประชุม กนง.-ราคาทอง-ตัวเลขเศรษฐกิจสหรัฐ"
   },
   {
    "id": "trade-war",
@@ -245,6 +245,84 @@
   }
  ],
  "items": [
+  {
+   "id": "d7164a6183ef",
+   "title": "ภาวะตลาดอนุพันธ์: เด้งขึ้นตามแรงซื้อกลุ่มแบงก์ -DELTA หลังหุ้นเทคฟื้น",
+   "link": "https://www.infoquest.co.th/2026/698325",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-24T11:07:05Z",
+   "summary": "นายกิตติ บัวบึง, IAA นักวิเคราะห์กลยุทธ์ บล.พาย กล่าวว่า การซื้อขาย SET50 Index Futures วันนี้ดัชนีปรับตัวขึ้น โดยได้แรงหนุนหลักจากหุ้นกลุ่มธนาคาร ได้แรงหนุนหลังจากที่ผลการประชุมคณะกรรมการนโยบายการเงิ The post ภาวะตลาดอนุพันธ์: เด้งขึ้นตาม…",
+   "image": null,
+   "score": 6,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "07423bb6c056",
+   "title": "This bullish set-up for gold and silver has only occurred twice in 27 years. Here’s what could trigger it.",
+   "link": "https://www.marketwatch.com/story/this-bullish-set-up-for-gold-and-silver-has-only-occurred-twice-in-27-years-heres-what-could-trigger-it-349e1d49?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-24T10:37:00Z",
+   "summary": "The Federal Reserve will lean dovish sooner than markets think. That’s bullish for precious metals",
+   "image": "https://images.mktw.net/im-94207343",
+   "score": 3,
+   "categories": [
+    "gold"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "e120efc05d24",
+   "title": "ภาวะตลาดเงินบาท : ปิด 33.92 แข็งค่านำภูมิภาค หลังดอลลาร์อ่อน-ทองฟื้น คาดกรอบพรุ่งนี้ 33.85-34.10",
+   "link": "https://www.infoquest.co.th/2026/698308",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-24T10:35:51Z",
+   "summary": "เงินบาท [USDTHB.X] ปิดตลาดเย็นนี้ อยู่ที่ระดับ 33.92 บาท/ดอลลาร์ แข็งค่าจากช่วงเช้า ที่เปิดตลาดที่ระดับ 34.07 บาท/ดอลลาร์ นักบริหารเงินจากธนาคารกรุงศรีอยุธยา เปิดเผยว่า ระหว่างวัน เงินบาทเคลื่อนไหวในก The post ภาวะตลาดเงินบาท : ปิด 33.92 แ…",
+   "image": null,
+   "score": 6,
+   "categories": [
+    "fx"
+   ],
+   "signals": [],
+   "stories": [
+    "baht"
+   ]
+  },
+  {
+   "id": "a0be0a94dd94",
+   "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
+   "link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-24T08:03:00Z",
+   "summary": "China is reportedly threatening to curb its rare-earth sales in the wake of Washington’s move to restrict chip exports.",
+   "image": "https://images.mktw.net/im-19985744",
+   "score": 5,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
   {
    "id": "ce3c741245d6",
    "title": "จีนเล็งคุมส่งออกแร่หายากรอบใหม่ ขู่ตอบโต้สหรัฐฯ จำกัดเทคโนโลยีชิป",
@@ -420,25 +498,6 @@
    "categories": [
     "trade_geo",
     "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "a0be0a94dd94",
-   "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
-   "link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-12-23T22:03:00Z",
-   "summary": "China is reportedly threatening to curb its rare-earth sales in the wake of Washington’s move to restrict chip exports.",
-   "image": "https://images.mktw.net/im-19985744",
-   "score": 5,
-   "categories": [
-    "tech_ai"
    ],
    "signals": [],
    "stories": []
@@ -16227,331 +16286,6 @@
    "score": 10,
    "categories": [
     "bank_property",
-    "economy"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "3e55f6edf17a",
-   "title": "BKIH กำไร 9 เดือนพุ่ง 24.8% แตะ 3,365 ล้าน เคาะปันผล 4.50 บาท จ่าย 11 ธ.ค.นี้",
-   "link": "https://www.prachachat.net/finance/news-2101623",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-24T10:45:20Z",
-   "summary": "บีเคไอ โฮลดิ้งส์ (BKIH) โชว์กำไรสุทธิ 9 เดือนแรกปี 2569 ที่ 3,365 ล้านบาท โต 24.8% รับแรงหนุนรายได้จากการลงทุนสุทธิพุ่ง 53% บอร์ดอนุมัติจ่ายปันผลไตรมาส 3 หุ้นละ 4.50 บาท ดันยอดปันผล 9 เดือนรวม 18 บาทต่อหุ้น ด้านกรุงเทพประกันภัย (BKI) ทำกำไ…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2024/06/Money-3.jpg",
-   "score": 5,
-   "categories": [
-    "earnings"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "b1a0c06fbbf3",
-   "title": "ภาวะตลาดเงินบาท: ปิด 33.92/93 แกว่งกรอบแคบ ไร้ปัจจัยใหม่หนุนทิศทาง รอลุ้นตัวเลข PCE สหรัฐ",
-   "link": "https://www.infoquest.co.th/2026/684818",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-24T10:37:54Z",
-   "summary": "เงินบาท [USDTHB.X] ปิดตลาดเย็นนี้ อยู่ที่ระดับ 33.92/93 บาท/ดอลลาร์ จากช่วงเช้าที่เปิดตลาดที่ระดับ 33.96/97 บาท/ดอลลาร์ นักบริหารเงินจากธนาคารกรุงเทพ ระบุว่า ระหว่างวันเงินบาทเคลื่อนไหวในกรอบ The post ภาวะตลาดเงินบาท: ปิด 33.92/93 แกว่งกรอ…",
-   "image": null,
-   "score": 8,
-   "categories": [
-    "fx",
-    "inflation"
-   ],
-   "signals": [],
-   "stories": [
-    "baht"
-   ]
-  },
-  {
-   "id": "c16892efdd8c",
-   "title": "TNL ชู“Oxygen Asset”ธุรกิจสินเชื่อระยะสั้นแบบมีหลักประกัน เชื่อมโยงเงินทุนกับโอกาสเติบโต",
-   "link": "https://www.prachachat.net/finance/news-2101607",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-24T10:32:56Z",
-   "summary": "ธนูลักษณ์ เจาะตลาดสินเชื่อบุคคลและนิติบุคคลผ่าน“ออกซิเจน แอสเซ็ท” ผู้ให้บริการสินเชื่อที่มีหลักประกัน สามารถนำที่ดินและอสังหาริมทรัพย์ที่มีเอกสารสิทธิ์เป็นหลักประกันในการเข้าถึงเงินทุน พร้อมช่วยประเมินผู้ขอสินเชื่อ และหาทางออกกรณีเกิดปัญหา…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/%E0%B8%9B%E0%B8%81-%E0%B8%97%E0%B8%B5%E0%B9%80%E0%B8%AD%E0%B9%87%E0%B8%99%E0%B9%81%E0%B8%AD%E0%B8%A5.jpg",
-   "score": 5,
-   "categories": [
-    "bank_property"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "ba3bd1bded0c",
-   "title": "กรุงเทพฯ สู่ฮับการเงินดิจิทัลเอเชีย Binance Blockchain Week 2026 ชู Stablecoin-Tokenization-AI พลิกโฉมโลกการเงิน",
-   "link": "https://www.prachachat.net/biz-movement/news-2101508",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-24T10:30:00Z",
-   "summary": "ใกล้เข้ามาแล้วสำหรับอีเวนต์ด้านเทคโนโลยีและการเงินระดับโลกอย่าง “Binance Blockchain Week Bangkok 2026 – Asia Edition, in partnership with Binance TH” ซึ่งมีกำหนดจัดขึ้นระหว่างวันที่ 28–29 พฤศจิกายน 2569 ณ ฮอลล์ 3 ศูนย์การประชุมแห่งชาติสิริ…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/TH_BBW-BKK-2026-banner-4x2_0-scaled.jpg",
-   "score": 3,
-   "categories": [
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "acab2ea107ab",
-   "title": "ครม. ไฟเขียวร่าง MOU โครงข่ายทางหลวงอาเซียน หนุนเชื่อมโยงการค้า-ขนส่งภูมิภาค",
-   "link": "https://www.infoquest.co.th/2026/684724",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-24T10:22:14Z",
-   "summary": "ครม. ไฟเขียวร่าง MOU พัฒนาโครงข่ายทางหลวงอาเซียน เตรียมพร้อมให้ รมว.คมนาคม ร่วมลงนามในการประชุมระดับรัฐมนตรีที่ฟิลิปปินส์ 3-4 ธ.ค. นี้ มุ่งยกระดับมาตรฐานเส้นทางคมนาคมขนส่งในภูมิภาคให้เป็นหนึ่งเดียว The post ครม. ไฟเขียวร่าง MOU โครงข่ายทาง…",
-   "image": null,
-   "score": 3,
-   "categories": [
-    "trade_geo"
-   ],
-   "signals": [],
-   "stories": [
-    "thai-economy"
-   ]
-  },
-  {
-   "id": "ace328c02bf1",
-   "title": "ภาวะตลาดหุ้นไทย:ปิดลบ 2.84 จุด แกว่งผันผวน ตลาดไร้ปัจจัยใหม่ จับตาตัวเลข PCE สหรัฐ",
-   "link": "https://www.infoquest.co.th/2026/684785",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-24T10:16:32Z",
-   "summary": "SET ปิดที่ 1,451.65 จุด ลดลง 2.84 จุด (-0.20%) มูลค่าซื้อขาย 71,163.72 ล้านบาท นักวิเคราะห์ฯ เผยตลาดหุ้นไทยวันนี้แกว่งตัวผันผวน ช่วงเช้าดีดตัวรับข่าวเจนเซน หวง กลับมาดำรงตำแหน่งซีอีโอ Nvidia The post ภาวะตลาดหุ้นไทย:ปิดลบ 2.84 จุด แกว่งผัน…",
-   "image": null,
-   "score": 10,
-   "categories": [
-    "stock_market",
-    "inflation"
-   ],
-   "signals": [],
-   "stories": [
-    "thai-market"
-   ]
-  },
-  {
-   "id": "1eb6b698c98d",
-   "title": "เคลียร์แล้ว ! ผู้ว่าฯ ธปท. คุยประธานบอร์ด นานกว่า 1 ชม. ยัน ‘ทุกอย่าง OK’",
-   "link": "https://www.prachachat.net/finance/news-2101595",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-24T10:07:34Z",
-   "summary": "วิทัย ผู้ว่าการ ธปท. เข้าพบหารือ สมชัย ประธาน ธปท. ใช้เวลากว่า 1 ชั่วโมง ทำความเข้าใจกรณีเกิดความเข้าใจคลาดเคลื่อนในบางประเด็น ก่อนออกจากห้องประชุมตอบสื่อสั้น ๆ ว่า “ทุกอย่างโอเค” ผู้สื่อข่าวรายงานว่า จากกรณีประเด็นร้อนใน ธนาคารแห่งประเทศไ…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2025/11/cover-2025-11-11T173925.939.jpg",
-   "score": 5,
-   "categories": [
-    "monetary"
-   ],
-   "signals": [],
-   "stories": [
-    "bot"
-   ]
-  },
-  {
-   "id": "85683e8cb8e8",
-   "title": "ผู้ว่าฯ ธปท. บอก “ทุกอย่างโอเค” หลังเข้าเคลียร์ใจ ปธ. บอร์ดแบงก์ชาติ นานกว่าชั่วโมง",
-   "link": "https://www.infoquest.co.th/2026/684816",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-24T10:05:55Z",
-   "summary": "ผู้สื่อข่าวรายงานจากธนาคารแห่งประเทศไทย (ธปท.) ว่า เมื่อเวลา 14.00 น. นายวิทัย รัตนากร ผู้ว่าการ ธปท. พร้อมด้วย น.ส.สุวรรณี เจษฎาศักดิ์ รองผู้ว่าการ ด้านเสถียรภาพสถาบันการเงิน ธปท. ได้เข้าพบกับ The post ผู้ว่าฯ ธปท. บอก “ทุกอย่างโอเค” หลัง…",
-   "image": null,
-   "score": 6,
-   "categories": [
-    "monetary"
-   ],
-   "signals": [],
-   "stories": [
-    "bot"
-   ]
-  },
-  {
-   "id": "d80020fc5385",
-   "title": "BIG LOT: รายการซื้อขายบิ๊กล็อตตลาดหุ้นไทยวันนี้ (By Time)",
-   "link": "https://www.infoquest.co.th/2026/684836",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-24T10:03:58Z",
-   "summary": "รายการซื้อขายบิ๊กล็อตในตลาดหุ้นไทยวันนี้ เรียงลำดับรายการตามเวลาการซื้อขาย หลักทรัพย์ จำนวนหุ้น มูลค่า (พันบาท) ราคาเฉลี่ย (บาท) เวลา KKP 2,500,000 287,500.00 115.00 10:08 ITNS 1,155,200 2,125.57 The post BIG LOT: รายการซื้อขายบิ๊กล็อตตลาด…",
-   "image": null,
-   "score": 6,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": [
-    "thai-market"
-   ]
-  },
-  {
-   "id": "2a5dd12fb62c",
-   "title": "ราคาทองวันนี้ (24 พ.ย. 69) ปรับลง 150 บาท ทองรูปพรรณบาทละ 59,000 บาท",
-   "link": "https://www.prachachat.net/finance/news-2101001",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-24T10:01:00Z",
-   "summary": "อัพเดตล่าสุด 24 พ.ย. 2569 เวลา 16.35 น. ราคาทองคำวันนี้ (24 พ.ย. 2569) ปรับลง 150 บาท เมื่อเทียบกับราคาปิดวานนี้ ทองรูปพรรณขายออกที่บาทละ 59,000 บาท อ้างอิงข้อมูลล่าสุดจากสมาคมค้าทองคำ ที่เผยแพร่ผ่านทางเว็บไซต์ เมื่อเวลา 16.35 น. ที่ผ่านมา…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/02/Gold-2.jpg",
-   "score": 5,
-   "categories": [
-    "gold"
-   ],
-   "signals": [],
-   "stories": [
-    "gold"
-   ]
-  },
-  {
-   "id": "bf8f26fc1c48",
-   "title": "The bull and bear surprises that could ambush investors next year, according to Bank of America",
-   "link": "https://www.marketwatch.com/story/the-bull-and-bear-surprises-that-could-ambush-investors-next-year-according-to-bank-of-america-1cf7dc26?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-24T09:58:00Z",
-   "summary": "Michael Hartnett’s tactical masterplan is to stay risk off until global rate hikes start to dry up next spring. Thereafter, modest earnings growth and the chance of looser financial conditions in the second half favor owning cyclicals and…",
-   "image": "https://images.mktw.net/im-70161917",
-   "score": 4,
-   "categories": [],
-   "signals": [
-    "rate_hike"
-   ],
-   "stories": []
-  },
-  {
-   "id": "6a8b2657566f",
-   "title": "WSJ เผยเบื้องหลัง หวง ยอมรับกับบอร์ด Nvidia ยังมีชู้มากกว่า 4 คน",
-   "link": "https://www.prachachat.net/tech/news-2101534",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-24T09:27:32Z",
-   "summary": "The Wall Street Journal เผย เจนเซน หวง ยอมรับกับบอร์ด Nvidia ว่ามีความสัมพันธ์นอกสมรสมากกว่าที่เคยปรากฏเป็นข่าว ระหว่างการประชุมลับหลายชั่วโมง ก่อนกรรมการมีมติเอกฉันท์คืนตำแหน่งซีอีโอ India Today รายงานว่า เจนเซน หวง ผู้ร่วมก่อตั้งและประธา…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/messageImage_1795512033188.jpg",
-   "score": 5,
-   "categories": [
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": [
-    "ai-chips"
-   ]
-  },
-  {
-   "id": "fc73ecbec81c",
-   "title": "สถาบันวิจัยเศรษฐกิจป๋วยฯ ชี้ครัวเรือน-เอสเอ็มอี กู้เงินนอกระบบมากถึง 1 ใน 3 ของสินเชื่อรวม ชง 3 แนวทางปลดล็อก",
-   "link": "https://www.prachachat.net/finance/news-2101552",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-24T09:20:58Z",
-   "summary": "สถาบันวิจัยเศรษฐกิจป๋วยฯ ชี้ธุรกิจนอกระบบมีจำนวนถึง 2.5 ล้านราย หรือ 78% ส่วนสินเชื่อนอกระบบครองสัดส่วนหนึ่งในสามของภาคครัวเรือน-เอสเอ็มอี อัตราดอกเบี้ยสูงเฉลี่ย 50% ต่อปี หรือบางกรณีสูงถึง 100-200% ต่อปี แรงงานนอกระบบมีถึง 65% เสนอ 3 ทางแ…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2025/09/money-1.jpg",
-   "score": 9,
-   "categories": [
-    "economy",
-    "bank_property"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "f8d53883f0f8",
-   "title": "สหรัฐฯ แบล็คลิสต์ Megaspeed-บริษัทในอาเซียนอีก 6 แห่ง สกัดลักลอบส่งชิป AI",
-   "link": "https://www.prachachat.net/tech/news-2101457",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-24T08:56:33Z",
-   "summary": "กระทรวงพาณิชย์สหรัฐฯ ได้ขึ้นบัญชีดำทางการค้ากับบริษัท ‘Megaspeed’ และนิติบุคคลในเครือและบริษัทในภูมิภาคอาเซียนรวมทั้งหมด 7 แห่ง ซึ่งมี Megaspeed (Thailand) และบริษัทในเครือ Alibaba สหรัฐฯอ้างเหตุผลด้านความมั่นคงของชาติ นโยบายต่างประเทศ และ…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/Megaspeed-Blacklisted.png",
-   "score": 5,
-   "categories": [
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": [
-    "ai-chips"
-   ]
-  },
-  {
-   "id": "402f587714d0",
-   "title": "บอร์ดโคนมเคาะนำเข้านมปี’70 กว่า 1.26 แสนตัน เร่งแก้วิกฤตน้ำนมดิบล้นตลาด",
-   "link": "https://www.prachachat.net/economic/news-2101530",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-24T08:42:14Z",
-   "summary": "บอร์ดโคนมไฟเขียวโควตาและปริมาณนำเข้าสินค้านมปี 2570 รวมกว่า 1.26 แสนตัน แบ่งนำเข้านมผงขาดมันเนยภายใต้ความตกลงไทย-ออสเตรเลีย และไทย-นิวซีแลนด์ 2 รอบ สัดส่วน 70 : 30 ด้านสหกรณ์เสนอชะลอนำเข้ารอบสองหากกระทบเกษตรกรไทย พร้อมเร่งใช้ Big Data จัดส…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/565427.jpg",
-   "score": 4,
-   "categories": [
-    "economy"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "346da2f935ee",
-   "title": "“สุริยะ” สั่งรับมือลำไยนอกฤดู 4.8 แสนตัน ตั้งมิสเตอร์ลำไย เร่งส่งออก-ระบายผลผลิต",
-   "link": "https://www.prachachat.net/economic/news-2101518",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-24T08:40:12Z",
-   "summary": "“สุริยะ” สั่งด่วนรับมือผลผลิตลำไยนอกฤดูภาคเหนือ-ตะวันออก รอเก็บเกี่ยวกว่า 4.8 แสนตัน จ่อออกสู่ตลาดมากช่วง ธ.ค. 2569-ม.ค. 2570 ตั้งอธิบดีกรมส่งเสริมการเกษตรเป็น “มิสเตอร์ลำไย” เรียกประชุม Fruit Board เร่งขยายตลาดส่งออกจีน-อินโดนีเซีย พร้อมร…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/Thai-Official-Discusses-Abundant-Longan-Harvest.png",
-   "score": 4,
-   "categories": [
     "economy"
    ],
    "signals": [],
