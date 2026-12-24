@@ -10349,6 +10349,19 @@
   "r5": -0.4,
   "x5": -2.36
  },
+ "gold_up|AURA|2026-12-24": {
+  "signal": "gold_up",
+  "signal_name": "ทองคำขึ้น",
+  "ticker": "AURA",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-24",
+  "news_title": "ทองโลกดีดตัววันนี้ แต่คาดจบปีนี้ไม่สวย ตอนนี้ทรุดกว่า 16% หนักสุดรอบ 13 ปี",
+  "news_link": "https://www.infoquest.co.th/2026/698408",
+  "r1": -1.63,
+  "x1": -2.44,
+  "base_date": "2026-12-23"
+ },
  "gold_up|GLD|2017-01-05": {
   "signal": "gold_up",
   "signal_name": "ทองคำขึ้น",
@@ -23617,6 +23630,19 @@
   "r5": -1.8,
   "x5": -5.07
  },
+ "gold_up|GLD|2026-12-24": {
+  "signal": "gold_up",
+  "signal_name": "ทองคำขึ้น",
+  "ticker": "GLD",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-24",
+  "news_title": "ทองโลกดีดตัววันนี้ แต่คาดจบปีนี้ไม่สวย ตอนนี้ทรุดกว่า 16% หนักสุดรอบ 13 ปี",
+  "news_link": "https://www.infoquest.co.th/2026/698408",
+  "r1": 0.39,
+  "x1": -0.32,
+  "base_date": "2026-12-23"
+ },
  "gold_up|NEM|2017-01-05": {
   "signal": "gold_up",
   "signal_name": "ทองคำขึ้น",
@@ -36884,6 +36910,19 @@
   "x1": -0.04,
   "r5": 3.81,
   "x5": 0.55
+ },
+ "gold_up|NEM|2026-12-24": {
+  "signal": "gold_up",
+  "signal_name": "ทองคำขึ้น",
+  "ticker": "NEM",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-24",
+  "news_title": "ทองโลกดีดตัววันนี้ แต่คาดจบปีนี้ไม่สวย ตอนนี้ทรุดกว่า 16% หนักสุดรอบ 13 ปี",
+  "news_link": "https://www.infoquest.co.th/2026/698408",
+  "r1": 0.74,
+  "x1": 0.03,
+  "base_date": "2026-12-23"
  },
  "oil_down|AAV|2017-01-05": {
   "signal": "oil_down",
@@ -51846,6 +51885,19 @@
   "x1": 0.2,
   "base_date": "2026-12-22"
  },
+ "oil_down|AAV|2026-12-24": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "AAV",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-24",
+  "news_title": "ราคาน้ำมันโลกร่วงต่อเนื่อง หลัง “ทรัมป์” ยืนยันไม่มีแผนโจมตีอิหร่าน",
+  "news_link": "https://www.infoquest.co.th/2026/698419",
+  "r1": 0.0,
+  "x1": -0.81,
+  "base_date": "2026-12-23"
+ },
  "oil_down|BCP|2017-01-05": {
   "signal": "oil_down",
   "signal_name": "น้ำมันลง",
@@ -66806,6 +66858,19 @@
   "r1": -2.24,
   "x1": -2.04,
   "base_date": "2026-12-22"
+ },
+ "oil_down|BCP|2026-12-24": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "BCP",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-24",
+  "news_title": "ราคาน้ำมันโลกร่วงต่อเนื่อง หลัง “ทรัมป์” ยืนยันไม่มีแผนโจมตีอิหร่าน",
+  "news_link": "https://www.infoquest.co.th/2026/698419",
+  "r1": 0.26,
+  "x1": -0.55,
+  "base_date": "2026-12-23"
  },
  "oil_down|COP|2017-01-05": {
   "signal": "oil_down",
@@ -81770,6 +81835,19 @@
   "x1": -0.23,
   "base_date": "2026-12-22"
  },
+ "oil_down|COP|2026-12-24": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "COP",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-24",
+  "news_title": "ราคาน้ำมันโลกร่วงต่อเนื่อง หลัง “ทรัมป์” ยืนยันไม่มีแผนโจมตีอิหร่าน",
+  "news_link": "https://www.infoquest.co.th/2026/698419",
+  "r1": 0.73,
+  "x1": 0.02,
+  "base_date": "2026-12-23"
+ },
  "oil_down|CVX|2017-01-05": {
   "signal": "oil_down",
   "signal_name": "น้ำมันลง",
@@ -96732,6 +96810,19 @@
   "r1": 0.18,
   "x1": -0.41,
   "base_date": "2026-12-22"
+ },
+ "oil_down|CVX|2026-12-24": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "CVX",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-24",
+  "news_title": "ราคาน้ำมันโลกร่วงต่อเนื่อง หลัง “ทรัมป์” ยืนยันไม่มีแผนโจมตีอิหร่าน",
+  "news_link": "https://www.infoquest.co.th/2026/698419",
+  "r1": 0.68,
+  "x1": -0.04,
+  "base_date": "2026-12-23"
  },
  "oil_down|DAL|2017-01-05": {
   "signal": "oil_down",
@@ -111696,6 +111787,19 @@
   "x1": 0.54,
   "base_date": "2026-12-22"
  },
+ "oil_down|DAL|2026-12-24": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "DAL",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-24",
+  "news_title": "ราคาน้ำมันโลกร่วงต่อเนื่อง หลัง “ทรัมป์” ยืนยันไม่มีแผนโจมตีอิหร่าน",
+  "news_link": "https://www.infoquest.co.th/2026/698419",
+  "r1": 0.92,
+  "x1": 0.21,
+  "base_date": "2026-12-23"
+ },
  "oil_down|PTTEP|2017-01-05": {
   "signal": "oil_down",
   "signal_name": "น้ำมันลง",
@@ -126656,6 +126760,19 @@
   "r1": 0.0,
   "x1": 0.2,
   "base_date": "2026-12-22"
+ },
+ "oil_down|PTTEP|2026-12-24": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "PTTEP",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-24",
+  "news_title": "ราคาน้ำมันโลกร่วงต่อเนื่อง หลัง “ทรัมป์” ยืนยันไม่มีแผนโจมตีอิหร่าน",
+  "news_link": "https://www.infoquest.co.th/2026/698419",
+  "r1": 0.0,
+  "x1": -0.81,
+  "base_date": "2026-12-23"
  },
  "oil_down|PTT|2017-01-05": {
   "signal": "oil_down",
@@ -141618,6 +141735,19 @@
   "x1": 0.2,
   "base_date": "2026-12-22"
  },
+ "oil_down|PTT|2026-12-24": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "PTT",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-24",
+  "news_title": "ราคาน้ำมันโลกร่วงต่อเนื่อง หลัง “ทรัมป์” ยืนยันไม่มีแผนโจมตีอิหร่าน",
+  "news_link": "https://www.infoquest.co.th/2026/698419",
+  "r1": -0.52,
+  "x1": -1.33,
+  "base_date": "2026-12-23"
+ },
  "oil_down|TOP|2017-01-05": {
   "signal": "oil_down",
   "signal_name": "น้ำมันลง",
@@ -156578,6 +156708,19 @@
   "r1": -5.09,
   "x1": -4.89,
   "base_date": "2026-12-22"
+ },
+ "oil_down|TOP|2026-12-24": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "TOP",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-24",
+  "news_title": "ราคาน้ำมันโลกร่วงต่อเนื่อง หลัง “ทรัมป์” ยืนยันไม่มีแผนโจมตีอิหร่าน",
+  "news_link": "https://www.infoquest.co.th/2026/698419",
+  "r1": 2.44,
+  "x1": 1.63,
+  "base_date": "2026-12-23"
  },
  "oil_down|UAL|2017-01-05": {
   "signal": "oil_down",
@@ -171542,6 +171685,19 @@
   "x1": 0.78,
   "base_date": "2026-12-22"
  },
+ "oil_down|UAL|2026-12-24": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "UAL",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-24",
+  "news_title": "ราคาน้ำมันโลกร่วงต่อเนื่อง หลัง “ทรัมป์” ยืนยันไม่มีแผนโจมตีอิหร่าน",
+  "news_link": "https://www.infoquest.co.th/2026/698419",
+  "r1": 0.92,
+  "x1": 0.21,
+  "base_date": "2026-12-23"
+ },
  "oil_down|XOM|2017-01-05": {
   "signal": "oil_down",
   "signal_name": "น้ำมันลง",
@@ -186504,6 +186660,19 @@
   "r1": 0.41,
   "x1": -0.19,
   "base_date": "2026-12-22"
+ },
+ "oil_down|XOM|2026-12-24": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "XOM",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-24",
+  "news_title": "ราคาน้ำมันโลกร่วงต่อเนื่อง หลัง “ทรัมป์” ยืนยันไม่มีแผนโจมตีอิหร่าน",
+  "news_link": "https://www.infoquest.co.th/2026/698419",
+  "r1": 0.62,
+  "x1": -0.1,
+  "base_date": "2026-12-23"
  },
  "oil_up|AAV|2017-01-03": {
   "signal": "oil_up",
@@ -476797,6 +476966,19 @@
   "x1": -0.05,
   "base_date": "2026-12-22"
  },
+ "rate_hike|BAC|2026-12-24": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "BAC",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-24",
+  "news_title": "ทรัมป์ฟาดเฟด! ไม่พอใจขึ้นดอกเบี้ย ชี้เป็นปัญหามากกว่าจีน",
+  "news_link": "https://www.infoquest.co.th/2026/698421",
+  "r1": 1.19,
+  "x1": 0.48,
+  "base_date": "2026-12-23"
+ },
  "rate_hike|BBL|2017-01-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -491855,6 +492037,19 @@
   "r1": 1.63,
   "x1": 1.84,
   "base_date": "2026-12-22"
+ },
+ "rate_hike|BBL|2026-12-24": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "BBL",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-24",
+  "news_title": "ทรัมป์ฟาดเฟด! ไม่พอใจขึ้นดอกเบี้ย ชี้เป็นปัญหามากกว่าจีน",
+  "news_link": "https://www.infoquest.co.th/2026/698421",
+  "r1": 0.54,
+  "x1": -0.27,
+  "base_date": "2026-12-23"
  },
  "rate_hike|CPN|2017-01-05": {
   "signal": "rate_hike",
@@ -506915,6 +507110,19 @@
   "x1": -0.18,
   "base_date": "2026-12-22"
  },
+ "rate_hike|CPN|2026-12-24": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "CPN",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-24",
+  "news_title": "ทรัมป์ฟาดเฟด! ไม่พอใจขึ้นดอกเบี้ย ชี้เป็นปัญหามากกว่าจีน",
+  "news_link": "https://www.infoquest.co.th/2026/698421",
+  "r1": 0.78,
+  "x1": -0.03,
+  "base_date": "2026-12-23"
+ },
  "rate_hike|DELTA|2017-01-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -521973,6 +522181,19 @@
   "r1": 0.85,
   "x1": 1.05,
   "base_date": "2026-12-22"
+ },
+ "rate_hike|DELTA|2026-12-24": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "DELTA",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-24",
+  "news_title": "ทรัมป์ฟาดเฟด! ไม่พอใจขึ้นดอกเบี้ย ชี้เป็นปัญหามากกว่าจีน",
+  "news_link": "https://www.infoquest.co.th/2026/698421",
+  "r1": 2.8,
+  "x1": 1.99,
+  "base_date": "2026-12-23"
  },
  "rate_hike|JPM|2017-01-05": {
   "signal": "rate_hike",
@@ -537037,6 +537258,19 @@
   "x1": -0.34,
   "base_date": "2026-12-22"
  },
+ "rate_hike|JPM|2026-12-24": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "JPM",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-24",
+  "news_title": "ทรัมป์ฟาดเฟด! ไม่พอใจขึ้นดอกเบี้ย ชี้เป็นปัญหามากกว่าจีน",
+  "news_link": "https://www.infoquest.co.th/2026/698421",
+  "r1": 0.88,
+  "x1": 0.17,
+  "base_date": "2026-12-23"
+ },
  "rate_hike|KBANK|2017-01-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -552096,6 +552330,19 @@
   "x1": 0.2,
   "base_date": "2026-12-22"
  },
+ "rate_hike|KBANK|2026-12-24": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "KBANK",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-24",
+  "news_title": "ทรัมป์ฟาดเฟด! ไม่พอใจขึ้นดอกเบี้ย ชี้เป็นปัญหามากกว่าจีน",
+  "news_link": "https://www.infoquest.co.th/2026/698421",
+  "r1": 1.21,
+  "x1": 0.4,
+  "base_date": "2026-12-23"
+ },
  "rate_hike|LH|2017-01-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -567154,6 +567401,19 @@
   "r1": -1.08,
   "x1": -0.88,
   "base_date": "2026-12-22"
+ },
+ "rate_hike|LH|2026-12-24": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "LH",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-24",
+  "news_title": "ทรัมป์ฟาดเฟด! ไม่พอใจขึ้นดอกเบี้ย ชี้เป็นปัญหามากกว่าจีน",
+  "news_link": "https://www.infoquest.co.th/2026/698421",
+  "r1": 1.09,
+  "x1": 0.28,
+  "base_date": "2026-12-23"
  },
  "rate_hike|MSFT|2017-01-05": {
   "signal": "rate_hike",
@@ -582218,6 +582478,19 @@
   "x1": -0.54,
   "base_date": "2026-12-22"
  },
+ "rate_hike|MSFT|2026-12-24": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "MSFT",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-24",
+  "news_title": "ทรัมป์ฟาดเฟด! ไม่พอใจขึ้นดอกเบี้ย ชี้เป็นปัญหามากกว่าจีน",
+  "news_link": "https://www.infoquest.co.th/2026/698421",
+  "r1": 1.4,
+  "x1": 0.68,
+  "base_date": "2026-12-23"
+ },
  "rate_hike|NVDA|2017-01-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -597281,6 +597554,19 @@
   "x1": 3.53,
   "base_date": "2026-12-22"
  },
+ "rate_hike|NVDA|2026-12-24": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "NVDA",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-24",
+  "news_title": "ทรัมป์ฟาดเฟด! ไม่พอใจขึ้นดอกเบี้ย ชี้เป็นปัญหามากกว่าจีน",
+  "news_link": "https://www.infoquest.co.th/2026/698421",
+  "r1": 0.72,
+  "x1": 0.01,
+  "base_date": "2026-12-23"
+ },
  "rate_hike|SCB|2017-01-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -608832,6 +609118,19 @@
   "r1": -0.32,
   "x1": -0.12,
   "base_date": "2026-12-22"
+ },
+ "rate_hike|SCB|2026-12-24": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "SCB",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-24",
+  "news_title": "ทรัมป์ฟาดเฟด! ไม่พอใจขึ้นดอกเบี้ย ชี้เป็นปัญหามากกว่าจีน",
+  "news_link": "https://www.infoquest.co.th/2026/698421",
+  "r1": 1.63,
+  "x1": 0.82,
+  "base_date": "2026-12-23"
  },
  "tariff|AAPL|2017-01-02": {
   "signal": "tariff",

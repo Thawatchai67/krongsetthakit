@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-24T11:24:05Z",
+  "generated_at": "2026-12-24T18:40:35Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -17,7 +17,7 @@
   "feeds_ok": 5,
   "feed_errors": [],
   "total_raw": 85,
-  "total_kept": 786
+  "total_kept": 791
  },
  "signals": [
   {
@@ -64,6 +64,12 @@
    ],
    "evidence": [
     {
+     "title": "ทรัมป์ฟาดเฟด! ไม่พอใจขึ้นดอกเบี้ย ชี้เป็นปัญหามากกว่าจีน",
+     "link": "https://www.infoquest.co.th/2026/698421",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-24T14:47:55Z"
+    },
+    {
      "title": "ดอลลาร์พุ่งใกล้นิวไฮ 21 เดือน เก็งเฟดขึ้นดอกเบี้ย หลังดัชนี PCE สูงเกินคาด",
      "link": "https://www.infoquest.co.th/2026/697828",
      "source": "อินโฟเควสท์",
@@ -74,12 +80,82 @@
      "link": "https://www.infoquest.co.th/2026/697817",
      "source": "อินโฟเควสท์",
      "published": "2026-12-23T14:31:16Z"
+    }
+   ]
+  },
+  {
+   "id": "oil_down",
+   "name": "น้ำมันลง",
+   "count": 2,
+   "impacts": [
+    {
+     "effect": "ถูกกดดัน",
+     "sector": "พลังงาน/ปิโตรเลียม",
+     "set": [
+      "PTT",
+      "PTTEP",
+      "TOP",
+      "BCP"
+     ],
+     "us": [
+      "XOM",
+      "CVX",
+      "COP"
+     ],
+     "why": "ราคาน้ำมันต่ำลงกดรายได้ผู้ผลิต"
     },
     {
-     "title": "เม่าหนาวพร้อมลมหนาว! ทองดิ่งหลุด $3,600 ต่ำสุด 3 สัปดาห์ ผวาเฟดขึ้นดอกเบี้ย",
-     "link": "https://www.infoquest.co.th/2026/697138",
+     "effect": "ได้ประโยชน์",
+     "sector": "สายการบิน/ขนส่ง",
+     "set": [
+      "AAV"
+     ],
+     "us": [
+      "DAL",
+      "UAL"
+     ],
+     "why": "ต้นทุนน้ำมันเครื่องบินลดลง"
+    }
+   ],
+   "evidence": [
+    {
+     "title": "ราคาน้ำมันโลกร่วงต่อเนื่อง หลัง “ทรัมป์” ยืนยันไม่มีแผนโจมตีอิหร่าน",
+     "link": "https://www.infoquest.co.th/2026/698419",
      "source": "อินโฟเควสท์",
-     "published": "2026-12-22T12:19:09Z"
+     "published": "2026-12-24T14:19:54Z"
+    },
+    {
+     "title": "ตลาดหุ้นยุโรปเปิดบวก บรรยากาศฟื้นหลังราคาน้ำมันถูกลง",
+     "link": "https://www.infoquest.co.th/2026/697673",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-23T09:18:12Z"
+    }
+   ]
+  },
+  {
+   "id": "gold_up",
+   "name": "ทองคำขึ้น",
+   "count": 1,
+   "impacts": [
+    {
+     "effect": "ได้ประโยชน์",
+     "sector": "ธุรกิจทอง/เหมืองทอง",
+     "set": [
+      "AURA"
+     ],
+     "us": [
+      "NEM",
+      "GLD"
+     ],
+     "why": "ราคาทองสูงขึ้นหนุนรายได้และมูลค่าสินทรัพย์ (GLD เป็นกองทุน ETF ทองคำ)"
+    }
+   ],
+   "evidence": [
+    {
+     "title": "ทองโลกดีดตัววันนี้ แต่คาดจบปีนี้ไม่สวย ตอนนี้ทรุดกว่า 16% หนักสุดรอบ 13 ปี",
+     "link": "https://www.infoquest.co.th/2026/698408",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-24T13:40:34Z"
     }
    ]
   },
@@ -125,67 +201,40 @@
      "published": "2026-12-23T17:41:24Z"
     }
    ]
-  },
-  {
-   "id": "oil_down",
-   "name": "น้ำมันลง",
-   "count": 1,
-   "impacts": [
-    {
-     "effect": "ถูกกดดัน",
-     "sector": "พลังงาน/ปิโตรเลียม",
-     "set": [
-      "PTT",
-      "PTTEP",
-      "TOP",
-      "BCP"
-     ],
-     "us": [
-      "XOM",
-      "CVX",
-      "COP"
-     ],
-     "why": "ราคาน้ำมันต่ำลงกดรายได้ผู้ผลิต"
-    },
-    {
-     "effect": "ได้ประโยชน์",
-     "sector": "สายการบิน/ขนส่ง",
-     "set": [
-      "AAV"
-     ],
-     "us": [
-      "DAL",
-      "UAL"
-     ],
-     "why": "ต้นทุนน้ำมันเครื่องบินลดลง"
-    }
-   ],
-   "evidence": [
-    {
-     "title": "ตลาดหุ้นยุโรปเปิดบวก บรรยากาศฟื้นหลังราคาน้ำมันถูกลง",
-     "link": "https://www.infoquest.co.th/2026/697673",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-23T09:18:12Z"
-    }
-   ]
   }
  ],
  "stories": [
   {
+   "id": "ai-chips",
+   "name": "AI และชิป",
+   "count": 69,
+   "new_24h": 2,
+   "latest": "2026-12-24T18:08:00Z",
+   "latest_title": "How Nvidia tumbled from its perch as the world’s most valuable company — in one chart"
+  },
+  {
    "id": "fed",
    "name": "เฟดและดอกเบี้ยสหรัฐ",
-   "count": 55,
-   "new_24h": 2,
-   "latest": "2026-12-23T16:19:31Z",
-   "latest_title": "ดอลลาร์พุ่งใกล้นิวไฮ 21 เดือน เก็งเฟดขึ้นดอกเบี้ย หลังดัชนี PCE สูงเกินคาด"
+   "count": 53,
+   "new_24h": 1,
+   "latest": "2026-12-24T14:47:55Z",
+   "latest_title": "ทรัมป์ฟาดเฟด! ไม่พอใจขึ้นดอกเบี้ย ชี้เป็นปัญหามากกว่าจีน"
+  },
+  {
+   "id": "oil-mideast",
+   "name": "น้ำมันและตะวันออกกลาง",
+   "count": 54,
+   "new_24h": 1,
+   "latest": "2026-12-24T14:19:54Z",
+   "latest_title": "ราคาน้ำมันโลกร่วงต่อเนื่อง หลัง “ทรัมป์” ยืนยันไม่มีแผนโจมตีอิหร่าน"
   },
   {
    "id": "gold",
    "name": "ราคาทองคำ",
    "count": 44,
-   "new_24h": 2,
-   "latest": "2026-12-23T14:31:16Z",
-   "latest_title": "ราคาทองโลกพลิกร่วง หลังสหรัฐเผยดัชนี PCE สูงเกินคาด หนุนเฟดขึ้นดอกเบี้ย"
+   "new_24h": 1,
+   "latest": "2026-12-24T13:40:34Z",
+   "latest_title": "ทองโลกดีดตัววันนี้ แต่คาดจบปีนี้ไม่สวย ตอนนี้ทรุดกว่า 16% หนักสุดรอบ 13 ปี"
   },
   {
    "id": "baht",
@@ -194,22 +243,6 @@
    "new_24h": 1,
    "latest": "2026-12-24T10:35:51Z",
    "latest_title": "ภาวะตลาดเงินบาท : ปิด 33.92 แข็งค่านำภูมิภาค หลังดอลลาร์อ่อน-ทองฟื้น คาดกรอบพรุ่งนี้ 33.85-34.10"
-  },
-  {
-   "id": "ai-chips",
-   "name": "AI และชิป",
-   "count": 68,
-   "new_24h": 1,
-   "latest": "2026-12-24T03:00:38Z",
-   "latest_title": "จีนเล็งคุมส่งออกแร่หายากรอบใหม่ ขู่ตอบโต้สหรัฐฯ จำกัดเทคโนโลยีชิป"
-  },
-  {
-   "id": "oil-mideast",
-   "name": "น้ำมันและตะวันออกกลาง",
-   "count": 54,
-   "new_24h": 1,
-   "latest": "2026-12-23T17:41:24Z",
-   "latest_title": "EIA เผยสต็อกน้ำมันดิบสหรัฐเพิ่มขึ้น สวนทางคาดการณ์"
   },
   {
    "id": "thai-market",
@@ -230,7 +263,7 @@
   {
    "id": "thai-economy",
    "name": "เศรษฐกิจไทย",
-   "count": 19,
+   "count": 18,
    "new_24h": 0,
    "latest": "2026-12-22T08:39:20Z",
    "latest_title": "ครม. ไฟเขียวสินเชื่อดอกเบี้ยต่ำ 6 พันลบ. หนุน SMEs – รายย่อย 5 จังหวัดชายแดนใต้"
@@ -238,13 +271,334 @@
   {
    "id": "trade-war",
    "name": "สงครามการค้า สหรัฐ-จีน",
-   "count": 18,
+   "count": 17,
    "new_24h": 0,
    "latest": "2026-12-19T02:52:34Z",
    "latest_title": "แคนาดาจ่อปิดดีลสหรัฐฯ ลดภาษีนำเข้า ก่อนทรัมป์ขึ้นภาษีรถยนต์ 50% ม.ค.นี้"
   }
  ],
  "items": [
+  {
+   "id": "9c639e95d2e9",
+   "title": "Sound smart at your holiday table with these conversation starters around AI, wealth and more",
+   "link": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-24T18:24:00Z",
+   "summary": "Worried about awkward silence? Make small talk with the best of MarketWatch.",
+   "image": "https://images.mktw.net/im-14624165",
+   "score": 3,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "154e42258c32",
+   "title": "How Nvidia tumbled from its perch as the world’s most valuable company — in one chart",
+   "link": "https://www.marketwatch.com/story/how-nvidia-tumbled-from-its-perch-as-americas-most-valuable-company-in-one-chart-b2a3c8ad?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-24T18:08:00Z",
+   "summary": "Here’s Nvidia’s stock action over the past two years, charted alongside key events.",
+   "image": "https://images.mktw.net/im-35907765",
+   "score": 4,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": [
+    "ai-chips"
+   ]
+  },
+  {
+   "id": "f5568d3fdd91",
+   "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
+   "link": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-24T18:00:00Z",
+   "summary": "OpenAI released comprehensive details and artwork of a recent episode in which advanced AI agents married one another, featuring 71 rings and a plea to stay together “FOREVER.”",
+   "image": "https://images.mktw.net/im-29429589",
+   "score": 4,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "b6cf2d489b27",
+   "title": "Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears",
+   "link": "https://www.marketwatch.com/story/diesel-drops-below-5-a-gallon-for-the-first-time-since-the-summer-easing-inflation-fears-f2ba2f20?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-24T17:59:00Z",
+   "summary": "The U.S. retail price for diesel dips amid increases for gasoline and diesel stockpiles.",
+   "image": "https://images.mktw.net/im-36129012",
+   "score": 3,
+   "categories": [
+    "inflation"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "89e842554fca",
+   "title": "Mortgage rates inch higher above 7%, offering no help for home buyers limping into 2027",
+   "link": "https://www.marketwatch.com/story/mortgage-rates-inch-higher-offering-no-help-for-home-buyers-limping-into-2027-736a25ec?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-24T17:53:00Z",
+   "summary": "Rates have been stuck in a narrow range and above 7% for several months.",
+   "image": "https://images.mktw.net/im-85477479",
+   "score": 3,
+   "categories": [
+    "bank_property"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "7382dd84b999",
+   "title": "“เซเลนสกี” เสนอรัสเซีย-ยูเครนหยุดยิงต่อเนื่องเป็นเวลา 2 สัปดาห์",
+   "link": "https://www.infoquest.co.th/2026/698433",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-24T17:33:56Z",
+   "summary": "ประธานาธิบดีโวโลดิเมียร์ เซเลนสกี ผู้นำยูเครน กล่าวในวันนี้ว่า ยูเครนเสนอให้การหยุดยิงกับรัสเซียดำเนินไปอย่างต่อเนื่องเป็นเวลา 2 สัปดาห์ หลังจากข้อตกลงหยุดยิงมีผลบังคับใช้ในช่วงค่ำวันพุธที่ผ่านมา The post “เซเลนสกี” เสนอรัสเซีย-ยูเครนหยุดย…",
+   "image": null,
+   "score": 4,
+   "categories": [
+    "trade_geo"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "043157ffec41",
+   "title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex ดิ่งกว่า 700 จุด แรงขายต่างชาติฉุดตลาด",
+   "link": "https://www.infoquest.co.th/2026/698431",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-24T16:57:33Z",
+   "summary": "ดัชนี Sensex ตลาดหุ้นอินเดีย ร่วงลงกว่า 700 จุด โดยได้รับผลกระทบจากแรงขายของนักลงทุนต่างชาติ และการพุ่งขึ้นของราคาน้ำมัน ซึ่งทำให้นักลงทุนมีความวิตกเกี่ยวกับเงินเฟ้อ ดัชนี S&P BSE Sensex [BSE.X] The post ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex ด…",
+   "image": null,
+   "score": 8,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "c5400f589b49",
+   "title": "Cyberattacks are driving the next big AI trade",
+   "link": "https://www.marketwatch.com/story/cyberattacks-are-driving-the-next-big-ai-trade-c839e3c0?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-24T16:45:00Z",
+   "summary": "Also in Weekend Reads: How AI affects mortgage borrowers, stocks with heavy insider buying, a present to brighten your child’s financial future and the Moneyist’s year-end roundup.",
+   "image": "https://images.mktw.net/im-82220010",
+   "score": 6,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "f72121bfa1ca",
+   "title": "ดอลลาร์อ่อนค่า ซื้อขายเบาบาง ก่อนวันหยุดคริสต์มาสพรุ่งนี้",
+   "link": "https://www.infoquest.co.th/2026/698429",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-24T16:39:57Z",
+   "summary": "ดอลลาร์อ่อนค่าเทียบสกุลเงินหลักในวันนี้ ท่ามกลางการซื้อขายที่เบาบางก่อนวันหยุดคริสต์มาสในวันศุกร์ โดยไม่มีการประกาศข้อมูลเศรษฐกิจที่สำคัญหรือเหตุการณ์อื่น ๆ ที่จะส่งผลต่อทิศทางตลาด ณ เวลา 23.05 The post ดอลลาร์อ่อนค่า ซื้อขายเบาบาง ก่อนวัน…",
+   "image": null,
+   "score": 5,
+   "categories": [
+    "fx"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "24c22d6e201f",
+   "title": "“ทรัมป์” ยินดีรัสเซีย-ยูเครนหยุดยิงช่วงคริสต์มาส หวังยุติสงครามถาวร",
+   "link": "https://www.infoquest.co.th/2026/698426",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-24T15:48:23Z",
+   "summary": "ประธานาธิบดีโดนัลด์ ทรัมป์ โพสต์ข้อความบน Truth Social ในวันนี้ แสดงความยินดีต่อการหยุดยิงระหว่างรัสเซียและยูเครนในช่วงเทศกาลคริสต์มาส นอกจากนี้ ปธน.ทรัมป์คาดหวังว่าทั้งสองฝ่ายจะทำการหยุดยิงในช่วงเทศก The post “ทรัมป์” ยินดีรัสเซีย-ยูเครนห…",
+   "image": null,
+   "score": 6,
+   "categories": [
+    "trade_geo"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "ff6f719be231",
+   "title": "ดาวโจนส์/S&P 500/Nasdaq พร้อมใจพุ่ง ประเดิมวันแรก SANTA RALLY",
+   "link": "https://www.infoquest.co.th/2026/698424",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-24T15:10:07Z",
+   "summary": "ดัชนีดาวโจนส์พุ่งขึ้นกว่า 200 จุด ขณะที่ดัชนี S&P 500 และ Nasdaq ดีดตัวขึ้นเช่นกันในวันนี้ ซึ่งเป็นวันแรกของปรากฎการณ์ ซานต้า แรลลี่ ตลาดหุ้นสหรัฐจะมีการซื้อขายเพียงครึ่งวันในวันนี้ The post ดาวโจนส์/S&P 500/Nasdaq พร้อมใจพุ่ง ประเดิมวันแร…",
+   "image": null,
+   "score": 6,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "05900e8b5e06",
+   "title": "ทรัมป์ฟาดเฟด! ไม่พอใจขึ้นดอกเบี้ย ชี้เป็นปัญหามากกว่าจีน",
+   "link": "https://www.infoquest.co.th/2026/698421",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-24T14:47:55Z",
+   "summary": "ประธานาธิบดีโดนัลด์ ทรัมป์ โพสต์ข้อความบน Truth Social แสดงความไม่พอใจต่อการปรับขึ้นอัตราดอกเบี้ยของธนาคารกลางสหรัฐ (เฟด) โดยระบุว่า:- “ปัญหาใหญ่ที่สุดที่เรากำลังเผชิญอยู่ไม่ใช่จีน แต่เป็นเฟด The post ทรัมป์ฟาดเฟด! ไม่พอใจขึ้นดอกเบี้ย ชี้เ…",
+   "image": null,
+   "score": 13,
+   "categories": [
+    "monetary",
+    "trade_geo"
+   ],
+   "signals": [
+    "rate_hike"
+   ],
+   "stories": [
+    "fed"
+   ]
+  },
+  {
+   "id": "9bbc7d9bd3dd",
+   "title": "ราคาน้ำมันโลกร่วงต่อเนื่อง หลัง “ทรัมป์” ยืนยันไม่มีแผนโจมตีอิหร่าน",
+   "link": "https://www.infoquest.co.th/2026/698419",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-24T14:19:54Z",
+   "summary": "ราคาน้ำมันดิบในตลาดโลกร่วงลงต่อเนื่องจากวานนี้ หลังประธานาธิบดีโดนัลด์ ทรัมป์ ยืนยันว่าสหรัฐไม่มีแผนการโจมตีอิหร่าน ทำให้นักลงทุนคลายความกังวลเกี่ยวกับการหยุดชะงักของอุปทานน้ำมันจากตะวันออกกลาง ณ The post ราคาน้ำมันโลกร่วงต่อเนื่อง หลัง “ท…",
+   "image": null,
+   "score": 11,
+   "categories": [
+    "trade_geo",
+    "oil_energy"
+   ],
+   "signals": [
+    "oil_down"
+   ],
+   "stories": [
+    "oil-mideast"
+   ]
+  },
+  {
+   "id": "7e62836a67b3",
+   "title": "ทองโลกดีดตัววันนี้ แต่คาดจบปีนี้ไม่สวย ตอนนี้ทรุดกว่า 16% หนักสุดรอบ 13 ปี",
+   "link": "https://www.infoquest.co.th/2026/698408",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-24T13:40:34Z",
+   "summary": "ราคาทองดีดตัวขึ้นในวันนี้ แต่มีแนวโน้มทรุดตัวลงในปีนี้ ท่ามกลางความกังวลเกี่ยวกับการปรับขึ้นอัตราดอกเบี้ยของธนาคารกลางสหรัฐ (เฟด) เพื่อสกัดเงินเฟ้อ ณ เวลา 19.58 น.ตามเวลาไทย ราคาทองสปอต [GOLD.X] บวก The post ทองโลกดีดตัววันนี้ แต่คาดจบปีนี…",
+   "image": null,
+   "score": 8,
+   "categories": [
+    "monetary",
+    "gold"
+   ],
+   "signals": [
+    "gold_up"
+   ],
+   "stories": [
+    "gold"
+   ]
+  },
+  {
+   "id": "fec37ca33d84",
+   "title": "ดาวโจนส์ฟิวเจอร์/Nasdaq/S&P 500 กอดคอพุ่ง นักลงทุนลุ้น SANTA RALLY หนุนตลาด",
+   "link": "https://www.infoquest.co.th/2026/698406",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-24T12:50:16Z",
+   "summary": "ดัชนีดาวโจนส์ฟิวเจอร์พุ่งขึ้นกว่า 100 จุด ขณะที่ดัชนี Nasdaq ฟิวเจอร์ และ S&P 500 ฟิวเจอร์ดีดตัวขึ้นเช่นกัน โดยนักลงทุนคาดหวังปรากฎการณ์ ซานต้า แรลลี่ จะช่วยขับเคลื่อนตลาดในช่วงสิ้นปีนี้ The post ดาวโจนส์ฟิวเจอร์/Nasdaq/S&P 500 กอดคอพุ่ง น…",
+   "image": null,
+   "score": 6,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "6087b6e177f0",
+   "title": "🎅*SANTA RALLY เริ่มวันนี้! นักลงทุนลุ้นหุ้นขึ้น หลังผิดหวัง 3 ปีติด",
+   "link": "https://www.infoquest.co.th/2026/698401",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-24T12:18:13Z",
+   "summary": "ซานตาคลอส แรลลี่ หรือที่เรียกสั้น ๆ ว่า ซานต้า แรลลี่ หมายถึง ปรากฏการณ์ที่ตลาดหุ้นวอลล์สตรีทมักปรับตัวขึ้นในช่วง 5 วันทำการสุดท้ายของเดือนธันวาคม และ 2 วันทำการแรกของเดือนมกราคมของปีถัดมา The post 🎅*SANTA RALLY เริ่มวันนี้! นักลงทุนลุ้นหุ…",
+   "image": null,
+   "score": 5,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
   {
    "id": "d7164a6183ef",
    "title": "ภาวะตลาดอนุพันธ์: เด้งขึ้นตามแรงซื้อกลุ่มแบงก์ -DELTA หลังหุ้นเทคฟื้น",
@@ -16056,240 +16410,6 @@
    "stories": [
     "ai-chips"
    ]
-  },
-  {
-   "id": "582089811a38",
-   "title": "💥*ด่วน!!! สหรัฐเตรียมเรียกเก็บ “ภาษีทรัมป์” รอบใหม่ ไทยโดนด้วย!",
-   "link": "https://www.infoquest.co.th/2026/684920",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-24T18:36:37Z",
-   "summary": "สำนักข่าวรอยเตอร์รายงานว่า รัฐบาลของประธานาธิบดีโดนัลด์ ทรัมป์ กำลังเตรียมเผยแพร่ผลการสอบสวนเกี่ยวกับกำลังการผลิตส่วนเกินในภาคอุตสาหกรรมของประเทศคู่ค้ารายใหญ่ของสหรัฐจำนวน 16 แห่ง โดยคาดว่าจะมีการเรีย The post 💥*ด่วน!!! สหรัฐเตรียมเรียกเก็…",
-   "image": null,
-   "score": 4,
-   "categories": [
-    "trade_geo"
-   ],
-   "signals": [],
-   "stories": [
-    "trade-war"
-   ]
-  },
-  {
-   "id": "003dcc8f0a7e",
-   "title": "บอนด์ยีลด์ร่วงหลุด 4.9% นักลงทุนจับตาถ้อยแถลงเจ้าหน้าที่เฟด",
-   "link": "https://www.infoquest.co.th/2026/684916",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-24T16:43:20Z",
-   "summary": "อัตราผลตอบแทนพันธบัตรรัฐบาลสหรัฐอายุ 10 ปีร่วงหลุดระดับ 4.9% ในวันนี้ ขณะที่นักลงทุนจับตาถ้อยแถลงของเจ้าหน้าที่ธนาคารกลางสหรัฐ (เฟด) ณ เวลา 23.34 น. ตามเวลาไทย อัตราผลตอบแทนพันธบัตรรัฐบาลอายุ 10 ปี The post บอนด์ยีลด์ร่วงหลุด 4.9% นักลงทุน…",
-   "image": null,
-   "score": 7,
-   "categories": [
-    "monetary"
-   ],
-   "signals": [],
-   "stories": [
-    "fed"
-   ]
-  },
-  {
-   "id": "0563bbe9e5e8",
-   "title": "ราคาน้ำมันโลกดีดตัว หลังเกิดเหตุโจมตีเรือบรรทุกน้ำมันในช่องแคบฮอร์มุซ",
-   "link": "https://www.infoquest.co.th/2026/684914",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-24T16:30:02Z",
-   "summary": "ราคาน้ำมันโลกดีดตัวขึ้นในวันนี้ โดยได้แรงหนุนจากการโจมตีเรือบรรทุกน้ำมันในช่องแคบฮอร์มุซที่ยังคงเกิดขึ้นอย่างต่อเนื่อง ณ เวลา 22.42 น.ตามเวลาไทย ราคาน้ำมันดิบเวสต์เท็กซัส (WTI) [WTI.X] The post ราคาน้ำมันโลกดีดตัว หลังเกิดเหตุโจมตีเรือบรรท…",
-   "image": null,
-   "score": 11,
-   "categories": [
-    "oil_energy",
-    "trade_geo"
-   ],
-   "signals": [
-    "oil_up"
-   ],
-   "stories": [
-    "oil-mideast"
-   ]
-  },
-  {
-   "id": "5c4ced90e8f6",
-   "title": "ราคาทองร่วงเกือบ 1% นลท.กังวลเฟดขึ้นดอกเบี้ย",
-   "link": "https://www.infoquest.co.th/2026/684910",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-24T14:37:48Z",
-   "summary": "ราคาทองร่วงลงเกือบ 1% ในวันนี้ โดยถูกกดดันจากการคาดการณ์เกี่ยวกับการปรับขึ้นอัตราดอกเบี้ยของธนาคารกลางสหรัฐ (เฟด) ณ เวลา 21.10 น.ตามเวลาไทย ราคาทองสปอต [GOLD.X] ลบ 35.60 ดอลลาร์ หรือ 0.97% สู่ระดับ The post ราคาทองร่วงเกือบ 1% นลท.กังวลเฟด…",
-   "image": null,
-   "score": 14,
-   "categories": [
-    "monetary",
-    "gold"
-   ],
-   "signals": [
-    "rate_hike"
-   ],
-   "stories": [
-    "fed",
-    "gold"
-   ]
-  },
-  {
-   "id": "0a66f87086d5",
-   "title": "คาดสหรัฐเผยดัชนี PCE +3.8% เดือนต.ค. จาก +3.6% เดือนก.ย.",
-   "link": "https://www.infoquest.co.th/2026/684908",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-24T14:14:22Z",
-   "summary": "นักลงทุนจับตาดัชนีราคาการใช้จ่ายเพื่อการบริโภคส่วนบุคคล (PCE) ที่จะมีการเปิดเผยในวันพรุ่งนี้ โดยดัชนี PCE เป็นมาตรวัดเงินเฟ้อที่ธนาคารกลางสหรัฐ (เฟด) ให้ความสำคัญ เนื่องจากสามารถตรวจจับการเปลี่ยนแปลงใ The post คาดสหรัฐเผยดัชนี PCE +3.8% เด…",
-   "image": null,
-   "score": 12,
-   "categories": [
-    "inflation",
-    "stock_market",
-    "monetary"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "b930cd7d458c",
-   "title": "“ทรัมป์” เตรียมไถ่ชีวิตไก่งวงคืนนี้ ฉลองเทศกาลขอบคุณพระเจ้า",
-   "link": "https://www.infoquest.co.th/2026/684905",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-24T13:49:10Z",
-   "summary": "ประธานาธิบดีโดนัลด์ ทรัมป์ จะร่วมเฉลิมฉลองเทศกาลขอบคุณพระเจ้า (Thanksgiving) โดยจะทำพิธีไถ่ชีวิตไก่งวงที่ทำเนียบขาวในวันนี้ (24 พ.ย.) เวลา 14.00 น.ตามเวลาสหรัฐ หรือตรงกับวันพุธที่ 25 พ.ย. เวลา 02.00 The post “ทรัมป์” เตรียมไถ่ชีวิตไก่งวงคื…",
-   "image": null,
-   "score": 4,
-   "categories": [
-    "trade_geo"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "764ff02c0620",
-   "title": "ดาวโจนส์ฟิวเจอร์/S&P 500/Nasdaq พร้อมใจร่วง ส่งสัญญาณวอลล์สตรีทพักฐาน หลังพุ่งแรงวานนี้",
-   "link": "https://www.infoquest.co.th/2026/684896",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-24T13:05:14Z",
-   "summary": "ดัชนีดาวโจนส์ฟิวเจอร์ร่วงลงกว่า 200 จุดในวันนี้ สอดคล้องดัชนี S&P 500 ฟิวเจอร์ และ Nasdaq ฟิวเจอร์ที่ปรับตัวลงเช่นกัน ส่งสัญญาณการพักฐานของตลาดหุ้นวอลล์สตรีท หลังจากพุ่งขึ้นอย่างมากในการซื้อขายวาน The post ดาวโจนส์ฟิวเจอร์/S&P 500/Nasdaq พ…",
-   "image": null,
-   "score": 6,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "4a0b586a3f0e",
-   "title": "ประธานเฟดนิวยอร์กส่งสัญญาณเดินหน้าขึ้นดอกเบี้ยเพื่อควบคุมเงินเฟ้อ",
-   "link": "https://www.infoquest.co.th/2026/684893",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-24T12:21:45Z",
-   "summary": "นายจอห์น วิลเลียมส์ ประธานธนาคารกลางสหรัฐ (เฟด) สาขานิวยอร์ก กล่าวว่า เฟดยังคงมีงานที่ต้องทำอีกมาก เพื่อควบคุมเงินเฟ้อให้อยู่ในระดับที่เหมาะสม ทั้งนี้ นายวิลเลียมส์แสดงความเชื่อมั่นว่า The post ประธานเฟดนิวยอร์กส่งสัญญาณเดินหน้าขึ้นดอกเบี้…",
-   "image": null,
-   "score": 13,
-   "categories": [
-    "monetary",
-    "inflation"
-   ],
-   "signals": [
-    "rate_hike"
-   ],
-   "stories": [
-    "fed"
-   ]
-  },
-  {
-   "id": "005f0c91f613",
-   "title": "“มาดามแป้ง” ซื้อหุ้น MTI เพิ่ม 75,500 หุ้น ดันยอดถือครองทะลุ 104 ล้านหุ้น",
-   "link": "https://www.prachachat.net/finance/news-2101715",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-24T12:17:11Z",
-   "summary": "นวลพรรณ ล่ำซำ” กรรมการและซีอีโอเมืองไทยประกันภัย (MTI) รายงาน ก.ล.ต. เข้าซื้อหุ้น MTI เพิ่มจำนวน 75,500 หุ้น ผ่านระบบซื้อขายของตลาดหลักทรัพย์ฯ ส่งผลให้ถือหุ้นเพิ่มเป็น 104,072,070 หุ้น ผู้สื่อข่าวรายงานว่า จากการตรวจสอบข้อมูลรายงานการเปลี่…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/10/Cover-94.jpg",
-   "score": 4,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "c0b7d58684d1",
-   "title": "อังกฤษเปิดทางเจรจา FTA ไทย-UK “ศุภจี” เร่งชงกรอบเจรจาเข้า ครม.",
-   "link": "https://www.prachachat.net/economic/news-2101710",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-24T12:10:13Z",
-   "summary": "สหราชอาณาจักรเปิดรับฟังความคิดเห็นภาคธุรกิจ เตรียมเปิดเจรจา FTA ไทย-UK “ศุภจี” ขานรับ เร่งประเมินผลกระทบ-จัดทำกรอบเจรจาเสนอ ครม. ชี้โอกาสขยายตลาดส่งออกไก่แปรรูป อาหารทะเล อัญมณี และยานยนต์ พร้อมดึงลงทุนพลังงานสะอาด-เศรษฐกิจสีเขียว ต่อยอดกา…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/514523.jpg",
-   "score": 3,
-   "categories": [
-    "economy"
-   ],
-   "signals": [],
-   "stories": [
-    "thai-economy"
-   ]
-  },
-  {
-   "id": "7a181648a8eb",
-   "title": "สถาบันวิจัยเศรษฐกิจป๋วยฯ เผย SMEs กู้ยาก-ครัวเรือนหนี้เกินตัวจี้รื้อระบบสินเชื่อ รวมศูนย์ข้อมูลเครดิต",
-   "link": "https://www.prachachat.net/finance/news-2101706",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-24T12:08:12Z",
-   "summary": "สถาบันวิจัยเศรษฐกิจป๋วยฯ เผย SMEs ไทย 2.9 ล้านราย เข้าถึงสินเชื่อในระบบเพียง 1 ใน 3 ขณะที่สินเชื่อวงเงินต่ำกว่า 1 แสนบาท 97% กระจุกอยู่กับ 4 ธนาคาร ส่วนครัวเรือน 40% มีหนี้เกินตัว เสนอเพิ่มการแข่งขันสินเชื่อรายเล็ก ยกระดับกำกับ Non-bank รว…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/messageImage_1795521327141.jpg",
-   "score": 10,
-   "categories": [
-    "bank_property",
-    "economy"
-   ],
-   "signals": [],
-   "stories": []
   }
  ]
 }
