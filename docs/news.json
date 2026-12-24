@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-23T22:51:06Z",
+  "generated_at": "2026-12-24T03:12:08Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -17,7 +17,7 @@
   "feeds_ok": 5,
   "feed_errors": [],
   "total_raw": 85,
-  "total_kept": 798
+  "total_kept": 799
  },
  "signals": [
   {
@@ -174,24 +174,24 @@
   {
    "id": "oil-mideast",
    "name": "น้ำมันและตะวันออกกลาง",
-   "count": 55,
-   "new_24h": 3,
+   "count": 54,
+   "new_24h": 2,
    "latest": "2026-12-23T17:41:24Z",
    "latest_title": "EIA เผยสต็อกน้ำมันดิบสหรัฐเพิ่มขึ้น สวนทางคาดการณ์"
   },
   {
    "id": "fed",
    "name": "เฟดและดอกเบี้ยสหรัฐ",
-   "count": 56,
-   "new_24h": 3,
+   "count": 55,
+   "new_24h": 2,
    "latest": "2026-12-23T16:19:31Z",
    "latest_title": "ดอลลาร์พุ่งใกล้นิวไฮ 21 เดือน เก็งเฟดขึ้นดอกเบี้ย หลังดัชนี PCE สูงเกินคาด"
   },
   {
    "id": "gold",
    "name": "ราคาทองคำ",
-   "count": 47,
-   "new_24h": 3,
+   "count": 45,
+   "new_24h": 2,
    "latest": "2026-12-23T14:31:16Z",
    "latest_title": "ราคาทองโลกพลิกร่วง หลังสหรัฐเผยดัชนี PCE สูงเกินคาด หนุนเฟดขึ้นดอกเบี้ย"
   },
@@ -199,15 +199,15 @@
    "id": "ai-chips",
    "name": "AI และชิป",
    "count": 70,
-   "new_24h": 3,
-   "latest": "2026-12-23T02:11:47Z",
-   "latest_title": "ภาวะตลาดหุ้นไทย: แนวโน้มดัชนีเช้าอ่อนตัวรับสภาสหรัฐคุมส่งออกชิปกดดัน แต่ได้กลุ่มแบงก์-พลังงานประคอง จับตาสัญญาณดอกเบี้ยกนง."
+   "new_24h": 1,
+   "latest": "2026-12-24T03:00:38Z",
+   "latest_title": "จีนเล็งคุมส่งออกแร่หายากรอบใหม่ ขู่ตอบโต้สหรัฐฯ จำกัดเทคโนโลยีชิป"
   },
   {
    "id": "thai-market",
    "name": "ตลาดหุ้นไทย",
    "count": 37,
-   "new_24h": 2,
+   "new_24h": 1,
    "latest": "2026-12-23T08:45:59Z",
    "latest_title": "ตลท.แจงปมขายชอร์ต Zero Plus Tick ไม่ได้ทำหุ้นร่วง ยันอิงสถิติทุกมาตรการ เปิดไส้ในเฮียริ่ง 71 รายทั่วถึงทุกกลุ่มผู้เกี่ยวข้อง"
   },
@@ -215,7 +215,7 @@
    "id": "bot",
    "name": "แบงก์ชาติและดอกเบี้ยไทย",
    "count": 14,
-   "new_24h": 1,
+   "new_24h": 0,
    "latest": "2026-12-23T02:11:47Z",
    "latest_title": "ภาวะตลาดหุ้นไทย: แนวโน้มดัชนีเช้าอ่อนตัวรับสภาสหรัฐคุมส่งออกชิปกดดัน แต่ได้กลุ่มแบงก์-พลังงานประคอง จับตาสัญญาณดอกเบี้ยกนง."
   },
@@ -245,6 +245,165 @@
   }
  ],
  "items": [
+  {
+   "id": "ce3c741245d6",
+   "title": "จีนเล็งคุมส่งออกแร่หายากรอบใหม่ ขู่ตอบโต้สหรัฐฯ จำกัดเทคโนโลยีชิป",
+   "link": "https://www.infoquest.co.th/2026/698006",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-24T03:00:38Z",
+   "summary": "จีนกำลังพิจารณาเพิ่มความเข้มงวดในการควบคุมการส่งออกแร่หายาก ซึ่งอาจรวมถึงการห้ามส่งออกโดยสิ้นเชิง เพื่อใช้ตอบโต้สหรัฐฯ หลังสภาคองเกรสสหรัฐฯ เห็นชอบร่างกฎหมายฉบับใหม่ที่มุ่งจำกัดความสามารถของจีนในการเข The post จีนเล็งคุมส่งออกแร่หายากรอบให…",
+   "image": null,
+   "score": 7,
+   "categories": [
+    "economy",
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": [
+    "ai-chips"
+   ]
+  },
+  {
+   "id": "56eddcc7f89b",
+   "title": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
+   "link": "https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-24T02:52:00Z",
+   "summary": "As a new Congress prepares to take over, the OpenAI CEO outlined his vision for a federal agency that “will have to place limits on how smart AI can be relative to people.”",
+   "image": "https://images.mktw.net/im-79369983",
+   "score": 4,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "333da9461f6e",
+   "title": "รายย่อยแห่เก็งกำไรหุ้น Xerox-Kodak รับกระแสภัยไซเบอร์ AI หนุนดีมานด์เอกสารกระดาษ-ไมโครฟิล์ม",
+   "link": "https://www.infoquest.co.th/2026/697984",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-24T02:48:54Z",
+   "summary": "นักลงทุนรายย่อยแห่เข้าซื้อหุ้นบริษัทเครื่องถ่ายเอกสาร Xerox และบริษัทผู้ผลิตฟิล์มและเคมีภัณฑ์เฉพาะทาง Eastman Kodak โดยคาดว่าภัยโจมตีทางไซเบอร์ที่ใช้ปัญญาประดิษฐ์ (AI) ซึ่งรุนแรงขึ้นทั่วโลก The post รายย่อยแห่เก็งกำไรหุ้น Xerox-Kodak รับกร…",
+   "image": null,
+   "score": 13,
+   "categories": [
+    "tech_ai",
+    "earnings",
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "a2679728763d",
+   "title": "AWC นับหนึ่งไฟลิ่งกองทรัสต์ AWR ขนาด 5.13 หมื่นล้าน ชูพอร์ตอสังหาริมทรัพย์ Freehold 100% ทำเลทอง",
+   "link": "https://www.infoquest.co.th/2026/697999",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-24T02:46:14Z",
+   "summary": "บมจ.แอสเสท เวิรด์ คอร์ป [AWC] และ บริษัท แอสเสท เวิรด์ คอร์ป รีทท์ จำกัด นับหนึ่งคำขอเสนอขายหน่วยทรัสต์ แบบแสดงรายการข้อมูลและร่างหนังสือชี้ชวนการเสนอขายหน่วยทรัสต์ (แบบไฟลิ่ง) จากสำนักงานคณะกรรมการกำ The post AWC นับหนึ่งไฟลิ่งกองทรัสต์ A…",
+   "image": null,
+   "score": 3,
+   "categories": [
+    "bank_property"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "1119062538d0",
+   "title": "หุ้น Nissan พุ่งเกือบ 15% รับข่าวเจรจา Toyota ร่วมมือด้านเครื่องยนต์",
+   "link": "https://www.infoquest.co.th/2026/697987",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-24T02:42:28Z",
+   "summary": "หุ้นนิสสัน มอเตอร์ (Nissan Motor) พุ่งขึ้นเกือบ 15% ในการซื้อขายวันนี้ (24 ธ.ค.) นับเป็นการปรับขึ้นมากที่สุดในรอบ 2 ปี หลังมีรายงานว่าโตโยต้า มอเตอร์ (Toyota Motor) เปิดเจรจากับนิสสันเพื่อร่วมมือด้านเ The post หุ้น Nissan พุ่งเกือบ 15% รับ…",
+   "image": null,
+   "score": 4,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "809342a86307",
+   "title": "ความเชื่อมั่นผู้บริโภคเกาหลีใต้ร่วง 3 เดือนติดในเดือนธ.ค. เหตุตลาดหุ้นซบเซา-วิตก AI",
+   "link": "https://www.infoquest.co.th/2026/697934",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-24T02:40:19Z",
+   "summary": "ธนาคารกลางเกาหลีใต้ (BOK) เปิดเผยในวันนี้ (24 ธ.ค.) ว่า ความเชื่อมั่นของผู้บริโภคลดลงต่อเนื่องเป็นเดือนที่ 3 ในเดือนธ.ค. โดยได้รับแรงกดดันจากตลาดหุ้นที่ซบเซา และความกังวลที่เพิ่มขึ้นเกี่ยวกับภาคธุรกิจ The post ความเชื่อมั่นผู้บริโภคเกาหลีใ…",
+   "image": null,
+   "score": 11,
+   "categories": [
+    "stock_market",
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "f19b823a1aa6",
+   "title": "STOCK FOCUS จับตาหุ้นเด่นวันนี้",
+   "link": "https://www.infoquest.co.th/2026/697977",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-24T02:39:27Z",
+   "summary": "*PTT -นสพ.รายงาน ปตท. เปิดเกมรุกตลาด LNG โลก เซ็นสัญญาซื้อก๊าซจากสหรัฐฯ 1 ล้านตันต่อปี ยาว 20 ปี ปูทางโกยกำไรระยะยาว เร่งขยายพอร์ตก๊าซธรรมชาติเหลว จาก 3-4 ล้านตัน สู่ระดับ 15 ล้านตันต่อปี ภายในปี 78 The post STOCK FOCUS จับตาหุ้นเด่นวันนี้…",
+   "image": null,
+   "score": 7,
+   "categories": [
+    "stock_market",
+    "oil_energy"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "a0d07b6ee396",
+   "title": "จีนกำหนดอัตราค่ากลางเงินหยวนแข็งค่าขึ้นวันนี้ที่ 6.7040 หยวนต่อดอลลาร์",
+   "link": "https://www.infoquest.co.th/2026/697980",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-24T02:33:30Z",
+   "summary": "China Foreign Exchange Trading System (CFETS) รายงานว่า อัตราค่ากลางสกุลเงินหยวนในวันนี้แข็งค่าขึ้น 0.0041 หยวน แตะที่ระดับ 6.7040 หยวนต่อดอลลาร์สหรัฐ สำนักข่าวซินหัวรายงานว่า ในตลาดปริวรรตเงินตราต่าง The post จีนกำหนดอัตราค่ากลางเงินหยวนแ…",
+   "image": null,
+   "score": 4,
+   "categories": [
+    "fx"
+   ],
+   "signals": [],
+   "stories": []
+  },
   {
    "id": "56cc57101dcd",
    "title": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
@@ -16394,162 +16553,6 @@
    "score": 4,
    "categories": [
     "economy"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "b9b6dd2913cf",
-   "title": "World Markets: สรุปภาวะตลาดหุ้น น้ำมัน ทองคำ และตลาดเงินต่างประเทศ",
-   "link": "https://www.infoquest.co.th/2026/684253",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-24T00:15:26Z",
-   "summary": "ดัชนีและภาวะตลาดหุ้น น้ำมัน ทองคำ และตลาดเงินต่างประเทศ ประจำวันที่ 23 พ.ย. 2569 ทั้งนี้ ดัชนีเฉลี่ยอุตสาหกรรมดาวโจนส์ [DJI.X] ปิดที่ 49,595.31 จุด เพิ่มขึ้น 1,447.98 จุด หรือ +3.01%, ดัชนี The post World Markets: สรุปภาวะตลาดหุ้น น้ำมัน ท…",
-   "image": null,
-   "score": 14,
-   "categories": [
-    "stock_market",
-    "oil_energy",
-    "gold"
-   ],
-   "signals": [],
-   "stories": [
-    "gold"
-   ]
-  },
-  {
-   "id": "7995ee435559",
-   "title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่า รับคาดการณ์เฟดขึ้นดอกเบี้ย-หุ้น AI ดีดแรง",
-   "link": "https://www.infoquest.co.th/2026/684211",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-24T00:12:20Z",
-   "summary": "สกุลเงินดอลลาร์สหรัฐแข็งค่าเมื่อเทียบกับสกุลเงินหลัก ๆ ในการซื้อขายที่ตลาดปริวรรตเงินตรานิวยอร์กในวันจันทร์ (23 พ.ย.) หลังจากบอร์ดบริหารของบริษัท Nvidia มีมติแต่งตั้งให้ เจนเซน หวง The post ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่า รับคาดการณ์เ…",
-   "image": null,
-   "score": 17,
-   "categories": [
-    "monetary",
-    "fx",
-    "tech_ai"
-   ],
-   "signals": [
-    "rate_hike"
-   ],
-   "stories": [
-    "fed"
-   ]
-  },
-  {
-   "id": "62be691c37fd",
-   "title": "ภาวะตลาดทองคำนิวยอร์ก: ทองปิดพุ่ง $136 นลท.ช้อนซื้อหลังราคาร่วงหนัก จับตาดัชนี PCE สหรัฐฯ",
-   "link": "https://www.infoquest.co.th/2026/684207",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-23T23:57:50Z",
-   "summary": "สัญญาทองคำตลาดนิวยอร์กปิดพุ่งขึ้นในวันจันทร์ (23 พ.ย.) โดยได้แรงหนุนจากการที่นักลงทุนเข้ามาช้อนซื้อ หลังจากราคาทองคำร่วงลงติดต่อกันหลายวันก่อนหน้านี้ ขณะที่นักลงทุนจับตาการเปิดเผยดัชนีราคาการใช้จ่ายเพ The post ภาวะตลาดทองคำนิวยอร์ก: ทองปิด…",
-   "image": null,
-   "score": 12,
-   "categories": [
-    "gold",
-    "stock_market",
-    "inflation"
-   ],
-   "signals": [],
-   "stories": [
-    "gold"
-   ]
-  },
-  {
-   "id": "c2df06a3f4dc",
-   "title": "ภาวะตลาดหุ้นลอนดอน: FTSE 100 ปิดพุ่ง 1.3% รับแรงซื้อหุ้นเทคโนโลยี",
-   "link": "https://www.infoquest.co.th/2026/684265",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-23T23:53:28Z",
-   "summary": "ตลาดหุ้นลอนดอนปิดพุ่งขึ้นในวันจันทร์ (23 พ.ย.) โดยนักลงทุนทั่วโลกกลับมาเปิดรับความเสี่ยงอีกครั้ง หลังมีรายงานข่าวว่า Nvidia บริษัทผู้ผลิตชิปรายใหญ่แต่งตั้ง เจนเซน หวง กลับมาดำรงตำแหน่งประธานเจ้าหน้าที The post ภาวะตลาดหุ้นลอนดอน: FTSE 100…",
-   "image": null,
-   "score": 8,
-   "categories": [
-    "stock_market",
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "cb11ed797353",
-   "title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดร่วง $3.24 หลังอุปทานน้ำมันตอ.กลางฟื้นตัว-ลิเบียกลับมาเปิดท่อส่ง",
-   "link": "https://www.infoquest.co.th/2026/684204",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-23T23:41:24Z",
-   "summary": "สัญญาน้ำมันดิบเวสต์เท็กซัส (WTI) ตลาดนิวยอร์กปิดร่วงลงในวันจันทร์ (23 พ.ย.) หลังมีรายงานว่าอุปทานน้ำมันจากตะวันออกกลางปรับตัวสูงขึ้นและท่อส่งน้ำมันในประเทศลิเบียกลับมาใช้งานได้อีกครั้ง ทั้งนี้ The post ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดร่วง $3…",
-   "image": null,
-   "score": 12,
-   "categories": [
-    "oil_energy",
-    "trade_geo"
-   ],
-   "signals": [
-    "oil_down"
-   ],
-   "stories": [
-    "oil-mideast"
-   ]
-  },
-  {
-   "id": "00749af42cdb",
-   "title": "ภาวะตลาดหุ้นยุโรป: หุ้นยุโรปปิดพุ่ง 1.8% รับข่าว Nvidia แต่งตั้งเจนเซน หวง กลับนั่งซีอีโอ คลายกังวลตลาด",
-   "link": "https://www.infoquest.co.th/2026/684256",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-23T23:39:04Z",
-   "summary": "ตลาดหุ้นยุโรปปิดบวกแข็งแกร่งที่สุดในรอบกว่า 6 เดือนในวันจันทร์ (23 พ.ย.) โดยได้รับแรงหนุนจากหุ้นกลุ่มเทคโนโลยี หลังบริษัท Nvidia แต่งตั้ง เจนเซน หวง กลับมาดำรงตำแหน่งประธานเจ้าหน้าที่บริหารอีกครั้ง The post ภาวะตลาดหุ้นยุโรป: หุ้นยุโรปปิดพ…",
-   "image": null,
-   "score": 10,
-   "categories": [
-    "stock_market",
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": [
-    "ai-chips"
-   ]
-  },
-  {
-   "id": "eca751c3cc22",
-   "title": "The newest addition to the S&P 500 is a maker of viral ice-cream machines",
-   "link": "https://www.marketwatch.com/story/the-newest-addition-to-the-s-p-500-is-a-maker-of-viral-ice-cream-machines-5c6e209a?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-23T23:18:00Z",
-   "summary": "SharkNinja will join the S&P 500, replacing AES.",
-   "image": "https://images.mktw.net/im-79339834",
-   "score": 4,
-   "categories": [
-    "stock_market"
    ],
    "signals": [],
    "stories": []
