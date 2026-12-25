@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-25T19:46:03Z",
+  "generated_at": "2026-12-25T23:54:19Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -17,7 +17,7 @@
   "feeds_ok": 5,
   "feed_errors": [],
   "total_raw": 85,
-  "total_kept": 762
+  "total_kept": 754
  },
  "signals": [
   {
@@ -170,7 +170,7 @@
   {
    "id": "ai-chips",
    "name": "AI และชิป",
-   "count": 67,
+   "count": 66,
    "new_24h": 1,
    "latest": "2026-12-25T04:38:04Z",
    "latest_title": "ตลาดหุ้นเอเชียปิดเช้าลบในวันคริสต์มาส จากแรงขายหุ้นชิป-กังวลสหรัฐฯ คุมส่งออก"
@@ -217,6 +217,25 @@
   }
  ],
  "items": [
+  {
+   "id": "b5613691af47",
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-25T20:30:00Z",
+   "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+   "image": "https://images.mktw.net/im-88436405",
+   "score": 4,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
   {
    "id": "0b39e8bc8e72",
    "title": "จีนขู่ตอบโต้สหรัฐ หาก “ทรัมป์” ลงนามร่างกฎหมายควบคุมการส่งออก",
@@ -1110,25 +1129,6 @@
    "categories": [
     "trade_geo",
     "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "b5613691af47",
-   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-12-23T21:30:00Z",
-   "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-   "image": "https://images.mktw.net/im-88436405",
-   "score": 4,
-   "categories": [
-    "tech_ai"
    ],
    "signals": [],
    "stories": []
@@ -15590,165 +15590,6 @@
    "stories": [
     "oil-mideast"
    ]
-  },
-  {
-   "id": "57a5f659d302",
-   "title": "ภาวะตลาดหุ้นนิวยอร์ก: ดาวโจนส์ปิดบวก 164.25 จุด นลท.ช้อนซื้อก่อนวันหยุด Thanksgiving",
-   "link": "https://www.infoquest.co.th/2026/685528",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-25T23:47:04Z",
-   "summary": "ดัชนีดาวโจนส์ตลาดหุ้นนิวยอร์กปิดบวกในวันพุธ (25 พ.ย.) ส่วนดัชนี S&P 500 และ Nasdaq แม้จะยังคงปิดในแดนลบ อันเนื่องมาจากแรงเทขายหุ้นกลุ่มปัญญาประดิษฐ์ (AI) แต่สามารถฟื้นตัวขึ้นมาจากระดับต่ำสุดของวัน The post ภาวะตลาดหุ้นนิวยอร์ก: ดาวโจนส์ปิด…",
-   "image": null,
-   "score": 8,
-   "categories": [
-    "stock_market",
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "1df736cad330",
-   "title": "ภาวะตลาดหุ้นลอนดอน: FTSE 100 ปิดลบ 0.4% แรงขายหุ้นเหมืองแร่-ธนาคารกดดันตลาด",
-   "link": "https://www.infoquest.co.th/2026/685569",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-25T23:43:11Z",
-   "summary": "ตลาดหุ้นลอนดอนปิดลดลงในวันพุธ (25 พ.ย.) โดยหุ้นกลุ่มเหมืองแร่และธนาคารเผชิญแรงขาย ท่ามกลางการเทขายหุ้นอย่างหนักในตลาดหุ้นสหรัฐฯ อย่างไรก็ตาม การปรับตัวขึ้นของหุ้นกลุ่มปลอดภัยช่วยจำกัดการปรับตัวลงของตล The post ภาวะตลาดหุ้นลอนดอน: FTSE 100…",
-   "image": null,
-   "score": 10,
-   "categories": [
-    "stock_market",
-    "bank_property"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "a716fa1a5af1",
-   "title": "ภาวะตลาดหุ้นยุโรป: หุ้นยุโรปปิดลบ 1% กังวลดอกเบี้ยขาขึ้น-นโยบายภาษีสหรัฐฯ ฉุดความเชื่อมั่น",
-   "link": "https://www.infoquest.co.th/2026/685564",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-25T23:34:31Z",
-   "summary": "ตลาดหุ้นยุโรปปิดลดลงในวันพุธ (25 พ.ย.) โดยหุ้นกลุ่มการเงินและเทคโนโลยีเป็นปัจจัยหลักที่ฉุดตลาด หลังนักลงทุนกังวลเกี่ยวกับแนวโน้มอัตราดอกเบี้ยที่สูงขึ้น ความไม่แน่นอนด้านนโยบายการค้าของสหรัฐฯ The post ภาวะตลาดหุ้นยุโรป: หุ้นยุโรปปิดลบ 1% กั…",
-   "image": null,
-   "score": 13,
-   "categories": [
-    "stock_market",
-    "monetary"
-   ],
-   "signals": [
-    "rate_hike"
-   ],
-   "stories": []
-  },
-  {
-   "id": "f98e8200ec5b",
-   "title": "Oracle, CoreWeave and other tech stocks bounce back after selloff",
-   "link": "https://www.marketwatch.com/story/oracles-stock-sinks-toward-a-3-year-low-as-the-ai-trade-continues-to-unravel-d4698d77?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-25T22:16:00Z",
-   "summary": "Oracle, CoreWeave and other technology stocks bounced back from early losses on Wednesday, after what appeared to be a major selloff eased ahead of the market’s close.",
-   "image": "https://images.mktw.net/im-37217183",
-   "score": 4,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "d540fe45c028",
-   "title": "Nvidia’s stock has given back a big chunk of Monday’s rally as dip buyers cash in",
-   "link": "https://www.marketwatch.com/story/nvidias-stock-is-giving-back-more-than-half-of-mondays-rally-as-dip-buyers-cash-in-ee4fa52c?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-25T22:11:00Z",
-   "summary": "Based on where retail investors bought Nvidia shares on the dip last week, their gains are now nearly all gone, according to Vanda Research.",
-   "image": "https://images.mktw.net/im-31262008",
-   "score": 4,
-   "categories": [
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": [
-    "ai-chips"
-   ]
-  },
-  {
-   "id": "19c7121dfc34",
-   "title": "Elon Musk and SpaceX to donate roughly $17.8 billion to ‘Trump accounts’",
-   "link": "https://www.marketwatch.com/story/elon-musk-and-spacex-to-donate-roughly-17-8-billion-to-trump-accounts-071c12e1?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-25T21:50:00Z",
-   "summary": "SpaceX to provide one newly issued Class A share to every active ‘Trump account,’ and CEO Musk will match that gift.",
-   "image": "https://images.mktw.net/im-21652349",
-   "score": 4,
-   "categories": [
-    "trade_geo"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "af7e86344eeb",
-   "title": "HP’s stock is a standout gainer in the tech selloff, as an earnings beat still matters",
-   "link": "https://www.marketwatch.com/story/hps-stock-is-a-standout-gainer-in-the-tech-rout-as-an-earnings-beat-still-matters-8f6c76ad?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-25T21:36:00Z",
-   "summary": "PC maker’s ‘low-quality’ beat is enough to propel its shares amid the tech rout.",
-   "image": "https://images.mktw.net/im-59545420",
-   "score": 3,
-   "categories": [
-    "earnings"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "7486b0f51365",
-   "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
-   "source": "Federal Reserve",
-   "feed": "fed",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": true,
-   "published": "2026-11-25T20:00:00Z",
-   "summary": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-   "image": null,
-   "score": 5,
-   "categories": [
-    "bank_property"
-   ],
-   "signals": [],
-   "stories": []
   }
  ]
 }
