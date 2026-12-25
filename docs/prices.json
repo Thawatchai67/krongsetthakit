@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T19:46:33Z",
+ "generated_at": "2026-12-25T23:01:45Z",
  "source": "Yahoo Finance",
  "errors": [],
  "prices": {
@@ -93,7 +93,7 @@
   },
   "CPN": {
    "price": 65.0,
-   "change_pct": 0.78,
+   "change_pct": 0.0,
    "currency": "THB",
    "asof": "2026-12-25T09:38:59Z",
    "market": "SET",
@@ -125,7 +125,7 @@
   },
   "KBANK": {
    "price": 251.0,
-   "change_pct": 1.21,
+   "change_pct": 0.0,
    "currency": "THB",
    "asof": "2026-12-25T09:38:59Z",
    "market": "SET",
@@ -133,7 +133,7 @@
   },
   "SCB": {
    "price": 156.0,
-   "change_pct": 1.63,
+   "change_pct": 0.0,
    "currency": "THB",
    "asof": "2026-12-25T09:38:59Z",
    "market": "SET",
@@ -189,7 +189,7 @@
   },
   "CPF": {
    "price": 19.4,
-   "change_pct": 0.26,
+   "change_pct": 0.0,
    "currency": "THB",
    "asof": "2026-12-25T09:38:59Z",
    "market": "SET",
@@ -197,7 +197,7 @@
   },
   "TU": {
    "price": 14.3,
-   "change_pct": 0.7,
+   "change_pct": -0.0,
    "currency": "THB",
    "asof": "2026-12-25T09:38:59Z",
    "market": "SET",
@@ -289,7 +289,7 @@
    "price": 34.02,
    "change_pct": -0.06,
    "currency": "THB",
-   "asof": "2026-12-25T19:46:09Z",
+   "asof": "2026-12-25T23:01:25Z",
    "key": "USDTHB",
    "name": "ดอลลาร์/บาท"
   },
