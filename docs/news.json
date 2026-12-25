@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-25T13:35:30Z",
+  "generated_at": "2026-12-25T19:46:03Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -17,13 +17,13 @@
   "feeds_ok": 5,
   "feed_errors": [],
   "total_raw": 85,
-  "total_kept": 766
+  "total_kept": 762
  },
  "signals": [
   {
    "id": "rate_hike",
    "name": "ขึ้นดอกเบี้ย",
-   "count": 3,
+   "count": 1,
    "impacts": [
     {
      "effect": "ได้ประโยชน์",
@@ -68,18 +68,6 @@
      "link": "https://www.infoquest.co.th/2026/698421",
      "source": "อินโฟเควสท์",
      "published": "2026-12-24T14:47:55Z"
-    },
-    {
-     "title": "ดอลลาร์พุ่งใกล้นิวไฮ 21 เดือน เก็งเฟดขึ้นดอกเบี้ย หลังดัชนี PCE สูงเกินคาด",
-     "link": "https://www.infoquest.co.th/2026/697828",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-23T16:19:31Z"
-    },
-    {
-     "title": "ราคาทองโลกพลิกร่วง หลังสหรัฐเผยดัชนี PCE สูงเกินคาด หนุนเฟดขึ้นดอกเบี้ย",
-     "link": "https://www.infoquest.co.th/2026/697817",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-23T14:31:16Z"
     }
    ]
   },
@@ -152,59 +140,16 @@
      "published": "2026-12-24T13:40:34Z"
     }
    ]
-  },
-  {
-   "id": "oil_up",
-   "name": "น้ำมันขึ้น",
-   "count": 1,
-   "impacts": [
-    {
-     "effect": "ได้ประโยชน์",
-     "sector": "พลังงาน/ปิโตรเลียม",
-     "set": [
-      "PTT",
-      "PTTEP",
-      "TOP",
-      "BCP"
-     ],
-     "us": [
-      "XOM",
-      "CVX",
-      "COP"
-     ],
-     "why": "ราคาน้ำมันสูงขึ้นหนุนรายได้ผู้ผลิต (โรงกลั่นขึ้นกับส่วนต่างราคา ไม่ใช่ราคาน้ำมันอย่างเดียว)"
-    },
-    {
-     "effect": "ถูกกดดัน",
-     "sector": "สายการบิน/ขนส่ง",
-     "set": [
-      "AAV"
-     ],
-     "us": [
-      "DAL",
-      "UAL"
-     ],
-     "why": "ต้นทุนน้ำมันเครื่องบินสูงขึ้น"
-    }
-   ],
-   "evidence": [
-    {
-     "title": "EIA เผยสต็อกน้ำมันดิบสหรัฐเพิ่มขึ้น สวนทางคาดการณ์",
-     "link": "https://www.infoquest.co.th/2026/697834",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-23T17:41:24Z"
-    }
-   ]
   }
  ],
  "stories": [
   {
-   "id": "ai-chips",
-   "name": "AI และชิป",
-   "count": 67,
-   "new_24h": 2,
-   "latest": "2026-12-25T04:38:04Z",
-   "latest_title": "ตลาดหุ้นเอเชียปิดเช้าลบในวันคริสต์มาส จากแรงขายหุ้นชิป-กังวลสหรัฐฯ คุมส่งออก"
+   "id": "gold",
+   "name": "ราคาทองคำ",
+   "count": 44,
+   "new_24h": 1,
+   "latest": "2026-12-25T15:17:44Z",
+   "latest_title": "🎄*หากคุณลงทุน 1,000 ดอลล์ในบิตคอยน์-ทองคำเมื่อคริสต์มาสปีที่แล้ว วันนี้จะเหลือมูลค่าเท่าไร?"
   },
   {
    "id": "baht",
@@ -223,6 +168,14 @@
    "latest_title": "BIG LOT: รายการซื้อขายบิ๊กล็อตตลาดหุ้นไทยเช้านี้ (By Time)"
   },
   {
+   "id": "ai-chips",
+   "name": "AI และชิป",
+   "count": 67,
+   "new_24h": 1,
+   "latest": "2026-12-25T04:38:04Z",
+   "latest_title": "ตลาดหุ้นเอเชียปิดเช้าลบในวันคริสต์มาส จากแรงขายหุ้นชิป-กังวลสหรัฐฯ คุมส่งออก"
+  },
+  {
    "id": "thai-economy",
    "name": "เศรษฐกิจไทย",
    "count": 18,
@@ -234,7 +187,7 @@
    "id": "fed",
    "name": "เฟดและดอกเบี้ยสหรัฐ",
    "count": 53,
-   "new_24h": 1,
+   "new_24h": 0,
    "latest": "2026-12-24T14:47:55Z",
    "latest_title": "ทรัมป์ฟาดเฟด! ไม่พอใจขึ้นดอกเบี้ย ชี้เป็นปัญหามากกว่าจีน"
   },
@@ -242,17 +195,9 @@
    "id": "oil-mideast",
    "name": "น้ำมันและตะวันออกกลาง",
    "count": 52,
-   "new_24h": 1,
+   "new_24h": 0,
    "latest": "2026-12-24T14:19:54Z",
    "latest_title": "ราคาน้ำมันโลกร่วงต่อเนื่อง หลัง “ทรัมป์” ยืนยันไม่มีแผนโจมตีอิหร่าน"
-  },
-  {
-   "id": "gold",
-   "name": "ราคาทองคำ",
-   "count": 43,
-   "new_24h": 1,
-   "latest": "2026-12-24T13:40:34Z",
-   "latest_title": "ทองโลกดีดตัววันนี้ แต่คาดจบปีนี้ไม่สวย ตอนนี้ทรุดกว่า 16% หนักสุดรอบ 13 ปี"
   },
   {
    "id": "bot",
@@ -265,13 +210,92 @@
   {
    "id": "trade-war",
    "name": "สงครามการค้า สหรัฐ-จีน",
-   "count": 14,
+   "count": 11,
    "new_24h": 0,
    "latest": "2026-12-19T02:52:34Z",
    "latest_title": "แคนาดาจ่อปิดดีลสหรัฐฯ ลดภาษีนำเข้า ก่อนทรัมป์ขึ้นภาษีรถยนต์ 50% ม.ค.นี้"
   }
  ],
  "items": [
+  {
+   "id": "0b39e8bc8e72",
+   "title": "จีนขู่ตอบโต้สหรัฐ หาก “ทรัมป์” ลงนามร่างกฎหมายควบคุมการส่งออก",
+   "link": "https://www.infoquest.co.th/2026/698954",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-25T17:54:16Z",
+   "summary": "กระทรวงพาณิชย์ของจีนแถลงในวันนี้ว่า จีนจะใช้มาตรการตอบโต้ที่เด็ดขาดอย่างแน่นอน หากร่างกฎหมายควบคุมการส่งออกของสหรัฐได้รับการประกาศใช้เป็นกฎหมาย แถลงการณ์ระบุว่า สหรัฐจะต้องรับผิดชอบอย่างเต็มที่ต่อผลกร The post จีนขู่ตอบโต้สหรัฐ หาก “ทรัมป์…",
+   "image": null,
+   "score": 8,
+   "categories": [
+    "economy",
+    "trade_geo"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "0a44b1169825",
+   "title": "รัสเซีย-ยูเครนต่างกล่าวหาแต่ละฝ่ายละเมิดข้อตกลงหยุดยิงช่วงคริสต์มาส",
+   "link": "https://www.infoquest.co.th/2026/698949",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-25T15:58:02Z",
+   "summary": "รัสเซียและยูเครนต่างกล่าวหาแต่ละฝ่ายว่าเป็นผู้ละเมิดข้อตกลงหยุดยิงระยะเวลา 48 ชั่วโมงในช่วงเทศกาลคริสต์มาส ซึ่งเริ่มมีผลบังคับใช้เมื่อเวลา 00.01 น. ของวันพฤหัสบดี ตามเวลามอสโก กระทรวงกลาโหมรัสเซียระบุ The post รัสเซีย-ยูเครนต่างกล่าวหาแต่ล…",
+   "image": null,
+   "score": 4,
+   "categories": [
+    "trade_geo"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "3fb1aa4d00a5",
+   "title": "🎄*หากคุณลงทุน 1,000 ดอลล์ในบิตคอยน์-ทองคำเมื่อคริสต์มาสปีที่แล้ว วันนี้จะเหลือมูลค่าเท่าไร?",
+   "link": "https://www.infoquest.co.th/2026/698946",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-25T15:17:44Z",
+   "summary": "วันนี้เป็นวันคริสต์มาส และมีความเป็นไปได้สูงที่ว่า อาหารมื้อค่ำกับครอบครัวของคุณในคืนนี้อาจกลายเป็นการสนทนาที่ยืดยาว เรื่องเงินทองเป็นหัวข้อที่มักจะถูกหยิบยกขึ้นมาพูดคุยบนโต๊ะอาหารกันอยู่เสมอ เช่น The post 🎄*หากคุณลงทุน 1,000 ดอลล์ในบิตคอย…",
+   "image": null,
+   "score": 3,
+   "categories": [
+    "gold"
+   ],
+   "signals": [],
+   "stories": [
+    "gold"
+   ]
+  },
+  {
+   "id": "60cc3ba774d3",
+   "title": "“ทรัมป์” เผยข้อตกลงกรีนแลนด์ ทำให้สหรัฐมีอำนาจควบคุมดินแดนอย่างเบ็ดเสร็จ",
+   "link": "https://www.infoquest.co.th/2026/698942",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-25T14:08:06Z",
+   "summary": "ประธานาธิบดีโดนัลด์ ทรัมป์ ผู้นำสหรัฐ กล่าวว่า ข้อตกลงอย่างถาวรเกี่ยวกับกรีนแลนด์ ทำให้สหรัฐมีอำนาจควบคุมดินแดนแห่งนี้อย่างเบ็ดเสร็จ “ตอนนี้เรามีอำนาจควบคุมทั้งหมดแล้ว คุณจะเรียกว่าการเป็นเจ้าขอ The post “ทรัมป์” เผยข้อตกลงกรีนแลนด์ ทำให้ส…",
+   "image": null,
+   "score": 4,
+   "categories": [
+    "trade_geo"
+   ],
+   "signals": [],
+   "stories": []
+  },
   {
    "id": "ec42507781ee",
    "title": "ตลาดหุ้นสหรัฐปิดทำการวันนี้ เนื่องในเทศกาลคริสต์มาส",
@@ -15725,174 +15749,6 @@
    ],
    "signals": [],
    "stories": []
-  },
-  {
-   "id": "1c9d4727e6ad",
-   "title": "ทรัมป์อ้างหุ้นตก เพราะรีพับลิกันแพ้เลือกตั้งกลางเทอม",
-   "link": "https://www.infoquest.co.th/2026/685558",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-25T18:24:49Z",
-   "summary": "ประธานาธิบดีโดนัลด์ ทรัมป์ ผู้นำสหรัฐ โพสต์ข้อความบน Truth Social ระบุว่า การที่ตลาดหุ้นทรุดตัวลงในวันนี้ มีสาเหตุมาจากการเลือกตั้งกลางเทอมในวันที่ 3 พ.ย. ซึ่งพรรครีพับลิกันพ่ายแพ้การเลือกตั้ง The post ทรัมป์อ้างหุ้นตก เพราะรีพับลิกันแพ้เล…",
-   "image": null,
-   "score": 9,
-   "categories": [
-    "stock_market",
-    "trade_geo"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "55abef45c0e7",
-   "title": "สหรัฐเผยดัชนี PCE +3.8% เดือนต.ค. สอดคล้องคาดการณ์",
-   "link": "https://www.infoquest.co.th/2026/685541",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-25T15:15:58Z",
-   "summary": "กระทรวงพาณิชย์สหรัฐเปิดเผยว่า ดัชนีราคาการใช้จ่ายเพื่อการบริโภคส่วนบุคคลทั่วไป (Headline PCE) ซึ่งรวมหมวดอาหารและพลังงาน ปรับตัวขึ้น 3.8% ในเดือนต.ค. เมื่อเทียบรายปี สอดคล้องตัวเลขคาดการณ์ของนักวิเครา The post สหรัฐเผยดัชนี PCE +3.8% เดือน…",
-   "image": null,
-   "score": 9,
-   "categories": [
-    "inflation",
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "b10d7353b2fc",
-   "title": "Inflation gets worse. Now the Fed no choice but to raise U.S. interest rates.",
-   "link": "https://www.marketwatch.com/story/inflation-gets-worse-now-the-fed-no-choice-but-to-raise-u-s-interest-rates-8b0c2c1f?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-25T15:08:00Z",
-   "summary": "The measure of inflation used by the Federal Reserve to influence U.S. interest rates rose again in October at an accelerated rate, virtually assuring the central bank will increase borrowing costs next month.",
-   "image": "https://images.mktw.net/im-57804808",
-   "score": 10,
-   "categories": [
-    "monetary",
-    "inflation"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "775d59acff99",
-   "title": "💥*ด่วน!!! สหรัฐประกาศภาษีทรัมป์แล้ว เวียดนามอ่วม 35% ไทย-มาเลย์-อินโดฯ 18%",
-   "link": "https://www.infoquest.co.th/2026/685536",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-25T14:49:36Z",
-   "summary": "สหรัฐได้เสนอเรียกเก็บภาษีศุลกากรครั้งใหม่ต่อประเทศคู่ค้า 14 ประเทศและเขตเศรษฐกิจในวันนี้ หลังทำการสอบสวนภายใต้มาตรา 301 ของกฎหมายการค้าปี 1974 เกี่ยวกับกำลังการผลิตส่วนเกินในภาคอุตสาหกรรมของประเทศคู่ค The post 💥*ด่วน!!! สหรัฐประกาศภาษีทรัม…",
-   "image": null,
-   "score": 8,
-   "categories": [
-    "trade_geo"
-   ],
-   "signals": [
-    "tariff"
-   ],
-   "stories": [
-    "trade-war"
-   ]
-  },
-  {
-   "id": "ef826dbdb9d6",
-   "title": "Third-quarter GDP already looked great. Now it looks even better.",
-   "link": "https://www.marketwatch.com/story/third-quarter-gdp-already-looked-great-now-it-looks-even-better-12057da5?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-25T14:47:00Z",
-   "summary": "The economy grew in the late spring and summer at the fastest pace in three years to set the U.S. up for a strong finish in 2026. Gross domestic product expanded at a 4.3% annual pace in the third quarter, up from an initial estimate of a…",
-   "image": "https://images.mktw.net/im-10770272",
-   "score": 4,
-   "categories": [
-    "economy"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "b8758a591ac7",
-   "title": "GameStop has been saved by trading cards and even Rolex watches, say Wall Street’s newest bulls",
-   "link": "https://www.marketwatch.com/story/gamestop-has-been-saved-by-trading-cards-and-even-rolex-watches-say-wall-streets-newest-bulls-a932d74c?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-25T14:32:00Z",
-   "summary": "GameStop’s base of fervent retail investors is still intact, but Needham analysts say more institutional investors should take note of the company’s transformation.",
-   "image": "https://images.mktw.net/im-796776",
-   "score": 3,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "8391905f2bb8",
-   "title": "U.S. proposes fresh tariffs on China and others as Trump doubles down on his favorite trade weapon",
-   "link": "https://www.marketwatch.com/story/u-s-proposes-fresh-tariffs-on-china-others-as-trump-doubles-down-on-his-favorite-trade-weapon-cd9a1df9?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-25T14:14:00Z",
-   "summary": "A plan for new levies comes after Supreme Court tossed broader Trump tariffs earlier this year.",
-   "image": "https://images.mktw.net/im-17174473",
-   "score": 8,
-   "categories": [
-    "trade_geo"
-   ],
-   "signals": [
-    "tariff"
-   ],
-   "stories": [
-    "trade-war"
-   ]
-  },
-  {
-   "id": "7c89bb9b8fa0",
-   "title": "ทรัมป์เสนอขึ้นภาษีนำเข้า 14 ชาติคู่ค้า ‘ไทย‘ อยู่ในรายชื่อ",
-   "link": "https://www.prachachat.net/world/news-2102222",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-25T14:12:31Z",
-   "summary": "รัฐบาลทรัมป์เสนอขึ้นภาษี 14 คู่ค้า รวมไทย จีนเจอภาษีใหม่สูงสุด 20% เปิดเกมการค้ารอบใหม่ เสนอจัดเก็บภาษีนำเข้าจาก 14 ประเทศและเขตเศรษฐกิจคู่ค้า รวมถึงไทย หลังสอบสวนปัญหากำลังการผลิตภาคอุตสาหกรรมส่วนเกินภายใต้มาตรา 301 ขณะที่จีนเผชิญข้อเสนอภ…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/IMG_2361.jpeg",
-   "score": 13,
-   "categories": [
-    "trade_geo",
-    "economy"
-   ],
-   "signals": [
-    "tariff"
-   ],
-   "stories": [
-    "trade-war"
-   ]
   }
  ]
 }
