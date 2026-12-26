@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-26T05:43:22Z",
+  "generated_at": "2026-12-26T12:52:55Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -17,7 +17,7 @@
   "feeds_ok": 5,
   "feed_errors": [],
   "total_raw": 85,
-  "total_kept": 758
+  "total_kept": 732
  },
  "signals": [
   {
@@ -144,9 +144,17 @@
  ],
  "stories": [
   {
+   "id": "ai-chips",
+   "name": "AI และชิป",
+   "count": 66,
+   "new_24h": 1,
+   "latest": "2026-12-26T08:31:39Z",
+   "latest_title": "SCB EIC คาดปี 69 ส่งออกโตเกิน 20%แต่นำเข้าเร่งตัวเสี่ยงขาดดุลหนัก เตือนปี 70 ชะลอ จับตาภาษี ม.301 และศึกชิป–แร่หายาก"
+  },
+  {
    "id": "oil-mideast",
    "name": "น้ำมันและตะวันออกกลาง",
-   "count": 52,
+   "count": 51,
    "new_24h": 1,
    "latest": "2026-12-26T03:34:38Z",
    "latest_title": "ผู้เชี่ยวชาญคาดค่าโดยสารเครื่องบินเอเชียแปซิฟิกยังสูงตลอดปี 2570 แม้ราคาน้ำมันลด"
@@ -162,31 +170,23 @@
   {
    "id": "baht",
    "name": "ทิศทางเงินบาท",
-   "count": 14,
-   "new_24h": 1,
+   "count": 13,
+   "new_24h": 0,
    "latest": "2026-12-25T10:45:32Z",
    "latest_title": "ภาวะตลาดเงินบาท : ปิด 34.00/05 ทรงตัวจากช่วงเช้า ธุรกรรมเบาบางช่วงเทศกาล"
   },
   {
    "id": "thai-market",
    "name": "ตลาดหุ้นไทย",
-   "count": 32,
+   "count": 29,
    "new_24h": 0,
    "latest": "2026-12-25T05:34:29Z",
    "latest_title": "BIG LOT: รายการซื้อขายบิ๊กล็อตตลาดหุ้นไทยเช้านี้ (By Time)"
   },
   {
-   "id": "ai-chips",
-   "name": "AI และชิป",
-   "count": 66,
-   "new_24h": 0,
-   "latest": "2026-12-25T04:38:04Z",
-   "latest_title": "ตลาดหุ้นเอเชียปิดเช้าลบในวันคริสต์มาส จากแรงขายหุ้นชิป-กังวลสหรัฐฯ คุมส่งออก"
-  },
-  {
    "id": "thai-economy",
    "name": "เศรษฐกิจไทย",
-   "count": 18,
+   "count": 17,
    "new_24h": 0,
    "latest": "2026-12-25T04:35:38Z",
    "latest_title": "ส่งออกไทยยังพุ่งแรง! พ.ย. เฉียด 30% จากตลาดคาด 26.7-30% อานิสงส์ลงทุน AI ขยายตัวสูง-สินค้าเกษตรสูงสุดรอบ 27 เดือน ดัน 11 เดือนบวก 21.3%"
@@ -202,7 +202,7 @@
   {
    "id": "bot",
    "name": "แบงก์ชาติและดอกเบี้ยไทย",
-   "count": 12,
+   "count": 10,
    "new_24h": 0,
    "latest": "2026-12-23T02:11:47Z",
    "latest_title": "ภาวะตลาดหุ้นไทย: แนวโน้มดัชนีเช้าอ่อนตัวรับสภาสหรัฐคุมส่งออกชิปกดดัน แต่ได้กลุ่มแบงก์-พลังงานประคอง จับตาสัญญาณดอกเบี้ยกนง."
@@ -210,13 +210,73 @@
   {
    "id": "trade-war",
    "name": "สงครามการค้า สหรัฐ-จีน",
-   "count": 11,
+   "count": 10,
    "new_24h": 0,
    "latest": "2026-12-19T02:52:34Z",
    "latest_title": "แคนาดาจ่อปิดดีลสหรัฐฯ ลดภาษีนำเข้า ก่อนทรัมป์ขึ้นภาษีรถยนต์ 50% ม.ค.นี้"
   }
  ],
  "items": [
+  {
+   "id": "c14cf91c52a4",
+   "title": "รัสเซียตั้งสภาประสานงานพัฒนาตลาดหุ้น มุ่งเพิ่มมูลค่าตลาด-กระตุ้นการลงทุน",
+   "link": "https://www.infoquest.co.th/2026/699055",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-26T09:23:45Z",
+   "summary": "รัฐบาลรัสเซียประกาศจัดตั้งสภาประสานงานเพื่อขับเคลื่อนการพัฒนาตลาดหุ้นของประเทศ หลังจาก มิคาอิล มิชูสติน นายกรัฐมนตรีรัสเซีย อนุมัติการจัดตั้งสภาดังกล่าวในวันนี้ (26 ธ.ค.) สภาประสานงานชุดนี้จะรับหน้าที The post รัสเซียตั้งสภาประสานงานพัฒนาต…",
+   "image": null,
+   "score": 6,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "9a0a5163a284",
+   "title": "กรุงเคียฟถูกโจมตีด้วยขีปนาวุธ หลังข้อตกลงหยุดยิงคริสต์มาสรัสเซีย-ยูเครนสิ้นสุด",
+   "link": "https://www.infoquest.co.th/2026/699042",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-26T08:44:51Z",
+   "summary": "กรุงเคียฟ เมืองหลวงของยูเครน เผชิญการโจมตีด้วยขีปนาวุธอีกครั้ง หลังข้อตกลงหยุดยิงช่วงเทศกาลคริสต์มาสเป็นเวลา 48 ชั่วโมงสิ้นสุดลง โดยนายกเทศมนตรีวิตาลี คลิตช์โก แจ้งเตือนประชาชนในวันนี้ (26 ธ.ค.) The post กรุงเคียฟถูกโจมตีด้วยขีปนาวุธ หลังข…",
+   "image": null,
+   "score": 4,
+   "categories": [
+    "trade_geo"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "c7b8d2406d87",
+   "title": "SCB EIC คาดปี 69 ส่งออกโตเกิน 20%แต่นำเข้าเร่งตัวเสี่ยงขาดดุลหนัก เตือนปี 70 ชะลอ จับตาภาษี ม.301 และศึกชิป–แร่หายาก",
+   "link": "https://www.infoquest.co.th/2026/699031",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-26T08:31:39Z",
+   "summary": "SCB EIC ประเมินการส่งออกปี 2026 ยังมีแนวโน้มขยายตัวสูงเกิน 20%หลังเดือนพ.ย.พุ่ง 29.7%สูงสุดในรอบ 5 ปีครึ่ง แต่การนำเข้ามีแนวโน้มเร่งตัวสูงกว่ามาก ส่งผลให้ภาพดุลการค้าของทั้งปีจะขาดดุลสูง ขณะที่ปี The post SCB EIC คาดปี 69 ส่งออกโตเกิน 20%แ…",
+   "image": null,
+   "score": 10,
+   "categories": [
+    "economy",
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": [
+    "ai-chips"
+   ]
+  },
   {
    "id": "b15c033db312",
    "title": "เกาหลีใต้เดินหน้าโครงการเรือดำน้ำพลังงานนิวเคลียร์ เสริมกำลังทางทะเลรับมือเกาหลีเหนือ",
@@ -15078,586 +15138,6 @@
    ],
    "signals": [],
    "stories": []
-  },
-  {
-   "id": "0328020c40c0",
-   "title": "“TDRI-คลัง-พาณิชย์” ตีโจทย์รับมือมรสุมเศรษฐกิจ-แก้เหลื่อมล้ำ “การดี” ชูปฏิรูปการศึกษา",
-   "link": "https://www.prachachat.net/finance/news-2102921",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-26T12:37:54Z",
-   "summary": "“TDRI-คลัง-พาณิชย์” ตีโจทย์รับมือมรสุมเศรษฐกิจ ภาษีสหรัฐฯ-แก้เหลื่อมล้ำ K-Shaped คุณภาพคน-คว้าโอกาสการลงทุนใหม่ ด้าน “การดี” ชูปฏิรูปการศึกษา ผู้สื่อข่าวรายงานว่า วันนี้ (26 พ.ย.) ภายในงานสัมมนาทิศทางเศรษฐกิจไทยประจำปี 2569 ใน … อ่านข่าวต้…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/S__42147987_0-1.jpg",
-   "score": 4,
-   "categories": [
-    "economy"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "3022f888ecfd",
-   "title": "“เอกนัฏ” ลงพื้นที่ สั่งชัตดาวน์ ’หอกลั่นบางจาก‘ คุมเข้มคลังน้ำมัน ตรวจสภาพมลพิษ จนกว่าจะปลอดภัย",
-   "link": "https://www.prachachat.net/economic/news-2102916",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-26T12:33:43Z",
-   "summary": "นายเอกนัฏ พร้อมพันธุ์ รัฐมนตรีว่าการกระทรวงพลังงาน ลงพื้นที่ทันทีเพื่อติดตามสถานการณ์เหตุเพลิงไหม้บริเวณหอกลั่นย่อยของบริษัท บางจาก คอร์ปอเรชั่น จำกัด (มหาชน) ซอยสุขุมวิท 62 และสั่งหยุดเดินเครื่องหอกลั่นที่เกี่ยวข้องทันที เพื่อป้องกันอุบัต…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/S__60235936-1.jpg",
-   "score": 4,
-   "categories": [
-    "oil_energy"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "6aed31652d71",
-   "title": "มองธุรกิจไทยรับมือโจทย์ใหญ่ ผู้ส่งออกฝ่าด่าน CBAM-ภาษีโลก A&M แนะเช็ก 4 จุดเปลี่ยนระบบภาษีในประเทศ",
-   "link": "https://www.prachachat.net/economic/news-2102919",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-26T12:18:00Z",
-   "summary": "ที่ปรึกษาภาษี ‘อัลวาเรซ แอนด์ มาร์ซาล’ เตือนธุรกิจไทยเตรียมรับมือจุดเปลี่ยนกติกาการค้าและภาษีปี 2570 ทั้งศึก CBAM ของสหภาพยุโรป การยื่นแบบภาษีขั้นต่ำโลก 15% ครั้งแรก และระบบ AI สรรพากรตรวจเข้มข้อมูลดิจิทัล แนะปรับแผนดึงเรื่องภาษีเป็นแกนวาง…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/1943.jpg",
-   "score": 5,
-   "categories": [
-    "economy"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "f7241cd5783c",
-   "title": "“ทรัมป์-รุตเตอ” เรียกร้องรัสเซียหลีกเลี่ยงขยายสงครามยูเครน",
-   "link": "https://www.infoquest.co.th/2026/686156",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-26T12:12:07Z",
-   "summary": "ประธานาธิบดีโดนัลด์ ทรัมป์ ผู้นำสหรัฐ และนายมาร์ก รุตเตอ เลขาธิการองค์การสนธิสัญญาป้องกันแอตแลนติกเหนือ (นาโต) ออกแถลงการณ์ร่วมกันในวันนี้ โดยเรียกร้องให้รัสเซียหลีกเลี่ยงการดำเนินการใด ๆ The post “ทรัมป์-รุตเตอ” เรียกร้องรัสเซียหลีกเลี่ยง…",
-   "image": null,
-   "score": 5,
-   "categories": [
-    "trade_geo"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "ac944f9e4b13",
-   "title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex พุ่งเกือบ 400 จุด ซื้อขายผันผวน",
-   "link": "https://www.infoquest.co.th/2026/686154",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-26T11:35:45Z",
-   "summary": "ดัชนี Sensex ตลาดหุ้นอินเดีย พุ่งขึ้นเกือบ 400 จุดในวันนี้ ท่ามกลางการซื้อขายที่ผันผวน หลังจากดัชนีทะยานกว่า 1,500 จุดวานนี้ ดัชนี S&P BSE Sensex [BSE.X] ปิดตลาดที่ 84,328.59 บวก 390.31 จุด หรือ The post ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex พ…",
-   "image": null,
-   "score": 6,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "d4b0b15b5c26",
-   "title": "DPU – Fastwork เปิดมุมมอง AI Agent เชื่อมการเรียนรู้สู่โลกการทำงานจริง",
-   "link": "https://www.prachachat.net/uncategorized/news-2102888",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-26T11:35:09Z",
-   "summary": "นิเทศศาสตร์ DPU จับมือ Fastwork เสริมศักยภาพนักศึกษา เปิดมุมมอง AI Agent เชื่อมการเรียนรู้สู่โลกการทำงานจริง คณะนิเทศศาสตร์ มหาวิทยาลัยธุรกิจบัณฑิตย์ (DPU) ร่วมกับ Fastwork จัดกิจกรรมบรรยายพิเศษหัวข้อ “ถ้าไม่อยากถูกทดแทนด้วย AI เปิดมุมมอง…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/1-3_2.jpg",
-   "score": 4,
-   "categories": [
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "c6d38e2b9652",
-   "title": "บจ. mai โชว์กำไร Q3 พุ่ง 117.9% ดัน 9 เดือนโกยเกือย 7 พันล้าน 6 กลุ่มอุตสาหกรรมกำไรฟื้น",
-   "link": "https://www.prachachat.net/finance/news-2102885",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-26T11:26:44Z",
-   "summary": "เปิดผลงาน บจ. mai ไตรมาส 3/2569 กำไรสุทธิโตก้าวกระโดด 117.9% แตะ 2,510 ล้านบาท หนุนกำไรสะสม 9 เดือนแรกเพิ่มขึ้น 35% พบ 6 จาก 8 กลุ่มอุตสาหกรรมมีกำไรดีขึ้น สวนทางกลุ่มสินค้าอุปโภคบริโภคและอสังหาริมทรัพย์–ก่อสร้าง นายประพันธ์ เจริญประวัติ ผู…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/03/stock-market-4.jpg",
-   "score": 5,
-   "categories": [
-    "earnings"
-   ],
-   "signals": [],
-   "stories": [
-    "thai-market"
-   ]
-  },
-  {
-   "id": "57cee7edeb26",
-   "title": "3 กูรูส่งสัญญาณเตือนเศรษฐกิจไทยโตต่ำศักยภาพ หนี้ครัวเรือนฉุด-แรงงานหด-เหลื่อมล้ำสูง",
-   "link": "https://www.infoquest.co.th/2026/686135",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-26T11:23:51Z",
-   "summary": "งานเสวนา “ถอดรหัส เข็มทิศ พลิกข้อเสนอสู่ทางรอด เราจะร่วมกันก้าวไปข้างหน้าอย่างไร” จัดโดยสมาคมเศรษฐศาสตร์ธรรมศาสตร์ ได้เสนอแนวทางแก้ไขปัญหาเชิงโครงสร้างด้านหนี้ครัวเรือนและวิกฤตประชากร TTB The post 3 กูรูส่งสัญญาณเตือนเศรษฐกิจไทยโตต่ำศักยภา…",
-   "image": null,
-   "score": 8,
-   "categories": [
-    "economy",
-    "bank_property"
-   ],
-   "signals": [],
-   "stories": [
-    "thai-economy"
-   ]
-  },
-  {
-   "id": "6552a5447d39",
-   "title": "บจ. SET โชว์ฟอร์มแกร่ง กวาดกำไร 1.18 ล้านล้าน พลังงาน–บริการรับแรงหนุน",
-   "link": "https://www.prachachat.net/finance/news-2102846",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-26T11:18:01Z",
-   "summary": "ตลาดหลักทรัพย์ฯ เปิดผลงาน บจ. 9 เดือนแรกปี 2569 พบกำไรสุทธิใน SET พุ่ง 29.6% แตะ 1.18 ล้านล้านบาท รับภาคการผลิต การบริโภค และการท่องเที่ยวฟื้นตัว ขณะที่กลุ่มพลังงาน–ปิโตรเคมีรับอานิสงส์ราคาน้ำมันและค่าการกลั่นสูงขึ้น ด้าน บจ. ใน mai กำไรโต…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2024/02/%E0%B8%9B%E0%B8%81%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87-14.jpg",
-   "score": 15,
-   "categories": [
-    "oil_energy",
-    "earnings",
-    "stock_market"
-   ],
-   "signals": [
-    "oil_up"
-   ],
-   "stories": [
-    "oil-mideast",
-    "thai-market"
-   ]
-  },
-  {
-   "id": "4643ddbf461b",
-   "title": "เปิดปมโรงงานขยะปราจีนบุรี ใบอนุญาตหมดอายุ พบเปลี่ยนผู้ถือหุ้นหลายครั้ง เร่งสอบนอมินี",
-   "link": "https://www.prachachat.net/economic/news-2102840",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-26T10:11:39Z",
-   "summary": "กรมพัฒนาธุรกิจการค้าผนึกมหาดไทย-ป.ป.ท.-กระทรวงทรัพยากรฯ ตรวจโรงงานคัดแยกขยะอุตสาหกรรม อ.ศรีมหาโพธิ จ.ปราจีนบุรี พบยังประกอบกิจการหลังใบอนุญาต รง.4 หมดอายุ ขณะที่โครงสร้างผู้ถือหุ้นไทย 51% จีน 49% มีการเปลี่ยนแปลงกรรมการและผู้ถือหุ้นหลายครั…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/151744.jpg",
-   "score": 6,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "f128530be4ab",
-   "title": "พาณิชย์ผนึก 4 ปั๊มน้ำมัน แจกฟรีลำไย 3 แสนถุง เร่งระบายผลผลิต 4 หมื่นตัน",
-   "link": "https://www.prachachat.net/economic/news-2102828",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-26T10:03:23Z",
-   "summary": "พาณิชย์จับมือ PTT Station-PT Station-บางจาก-ซัสโก้ ดูดซับลำไยกว่า 1 แสนกิโลกรัม แปรรูปแจกฟรี 3 แสนถุง เติมน้ำมัน E20 หรือ B20 ครบ 500 บาท รับฟรีทันที เริ่ม 26-29 พฤศจิกายน 2569 ครอบคลุม 1,550 สาขา ใน 67 จังหวัดทั่วประเทศ พร้อมกางแผนระบายลำ…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/S__258646057.jpg",
-   "score": 4,
-   "categories": [
-    "oil_energy"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "587bb2816f0d",
-   "title": "BKP ผนึก 3 คู่ค้ายกระดับน้ำมันปาล์มไทย รับกติกา EUDR ใช้ดาวเทียมตรวจสอบย้อนกลับ",
-   "link": "https://www.prachachat.net/business/news-2102822",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-26T09:57:25Z",
-   "summary": "กรุงเทพโปรดิ๊วส (BKP) ในเครือซีพี ผนึก 3 คู่ค้าพัฒนาห่วงโซ่อุปทานน้ำมันปาล์มดิบปลอดการทำลายป่า รับกติกาการค้า EUDR ของสหภาพยุโรป นำเทคโนโลยี GIS และภาพถ่ายดาวเทียมตรวจสอบพิกัดแปลงปลูก เชื่อมโยงข้อมูลตั้งแต่เกษตรกร ลานเท ถึงโรงงานสกัด สร้าง…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/564799_0.jpg",
-   "score": 5,
-   "categories": [
-    "oil_energy"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "b187265d1fb0",
-   "title": "ดร.พิพัฒน์ ประเมินภาษีทรัมป์รอบใหม่ 18% ผลกระทบส่งออกจำกัด จับตาจีน",
-   "link": "https://www.prachachat.net/finance/news-2102799",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-26T09:44:44Z",
-   "summary": "ดร.พิพัฒน์ ประเมินสหรัฐเสนอขึ้นภาษีมาตรา 301 ไทย 18% สินค้าส่งออกไทยไปสหรัฐกว่าครึ่งยังอยู่ในรายการยกเว้น คาดผลกระทบเศรษฐกิจจำกัดกว่าที่กังวล ย้ำต้องเจรจาขยายรายการสินค้ายกเว้น จับตาอัตราภาษีรวมของจีน หากส่วนต่างภาษีไทยกับจีนแคบลง อาจกระทบ…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2025/11/%E0%B8%94%E0%B8%A3.%E0%B8%9E%E0%B8%B4%E0%B8%9E%E0%B8%B1%E0%B8%92%E0%B8%99%E0%B9%8C-%E0%B9%80%E0%B8%AB%E0%B8%A5%E0%B8%B7%E0%B8%AD%E0%B8%87%E0%B8%99%E0%B8%A4%E0%B8%A1%E0%B8%B4%E0%B8%95%E0%B8%8A%E0%B8%B1%E0%B8%A2.jpg",
-   "score": 8,
-   "categories": [
-    "economy",
-    "trade_geo"
-   ],
-   "signals": [],
-   "stories": [
-    "trade-war"
-   ]
-  },
-  {
-   "id": "e19a468ba1ec",
-   "title": "BCP ร่วงหนัก! ระหว่างวันดิ่งกว่า 7% จับตารายงานไฟไหม้โรงกลั่นน้ำมันย่านสุขุมวิท",
-   "link": "https://www.prachachat.net/economic/news-2102780",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-26T09:23:15Z",
-   "summary": "BCP ร่วงหนัก! ระหว่างวันดิ่งกว่า 7% จับตารายงานไฟไหม้โรงกลั่นน้ำมันย่านสุขุมวิท ผู้สื่อข่าวรายงานว่า ความเคลื่อนไหวราคาหุ้น บริษัท บางจาก คอร์ปอเรชั่น จำกัด (มหาชน) หรือ BCP วันนี้ (26 พ.ย. 2569) ณ เวลา 16.04 น. อยู่ที่ระดับ 39.30 บาท ลดลง…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2025/12/BCP.jpg",
-   "score": 5,
-   "categories": [
-    "oil_energy"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "eabb9bb97a05",
-   "title": "ฝ่ามรสุมเศรษฐกิจโลก! แนะไทยเร่งยกระดับเครื่องยนต์เศรษฐกิจ-ปรับเกมลงทุน-การค้า",
-   "link": "https://www.infoquest.co.th/2026/685888",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-26T09:16:16Z",
-   "summary": "นายสันติธาร เสถียรไทย ผู้ช่วยรัฐมนตรีประจำกระทรวงการคลัง กล่าวเสวนาในหัวข้อ “ผ่ากลยุทธ์รับมือมรสุมเศรษฐกิจ” ภายในงานสัมมนาทิศทางเศรษฐกิจไทย ประจำปี 2569 ของสมาคมเศรษฐศาสตร์ธรรมศาสตร์ The post ฝ่ามรสุมเศรษฐกิจโลก! แนะไทยเร่งยกระดับเครื่องยน…",
-   "image": null,
-   "score": 7,
-   "categories": [
-    "economy",
-    "trade_geo"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "824e5c00e849",
-   "title": "“เอกนิติ” ปั้นลงทุนใหม่ขับเคลื่อนเศรษฐกิจ ดันไทยเข้าซัพพลายเชน AI-EV ก้าวสู่ Next Take-off",
-   "link": "https://www.infoquest.co.th/2026/686003",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-26T09:13:52Z",
-   "summary": "นายเอกนิติ นิติทัณฑ์ประภาศ รองนายกรัฐมนตรี และ รมว.คลัง กล่าวปาฐกถา หัวข้อ “พลวัตเศรษฐกิจไทยในอนาคต : เปลี่ยนผ่าน ท้าทาย ทางแพร่ง” ในงานสัมมนาทิศทางเศรษฐกิจไทย ประจำปี 2569 The post “เอกนิติ” ปั้นลงทุนใหม่ขับเคลื่อนเศรษฐกิจ ดันไทยเข้าซัพพล…",
-   "image": null,
-   "score": 7,
-   "categories": [
-    "economy",
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "0e49cb41d991",
-   "title": "WHA ชี้ภาษีสหรัฐ 18% ไทยยังได้เปรียบคู่แข่งหลายประเทศโดนด้วย ชี้ลงทุนต่อ Data Center ไม่สะดุด",
-   "link": "https://www.prachachat.net/economic/news-2102768",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-26T09:05:22Z",
-   "summary": "“จรีพร” CEO WHA ชี้ภาษีสหรัฐ 18% ยังไม่กระทบความสามารถแข่งขัน เหตุจีน-เวียดนามโดนด้วย นักลงทุนต่างชาติยังเดินหน้าปักฐานผลิตในไทย จับตา Data Center ลงทุนต่อเนื่องเร่งรัฐเคาะเกณฑ์ BOI-OSS หวั่นไทยเสียโอกาสให้คู่แข่ง พร้อมจี้ปราบนอมินี ดัน Lo…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/Cover-191.jpg",
-   "score": 4,
-   "categories": [
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": [
-    "ai-chips"
-   ]
-  },
-  {
-   "id": "2525c95d9b42",
-   "title": "ภาวะตลาดหุ้นฮ่องกง: ฮั่งเส็งปิดบวก 260.87 จุด รับแรงซื้อหุ้นเทคฯ",
-   "link": "https://www.infoquest.co.th/2026/686006",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-26T09:02:51Z",
-   "summary": "ดัชนีฮั่งเส็งตลาดหุ้นฮ่องกงปิดบวกในวันนี้ (26 พ.ย.) หลังจากปรับตัวลดลงหลายวันก่อนหน้านี้ โดยได้แรงหนุนจากการฟื้นตัวของตลาดหุ้นทั่วโลก รวมทั้งแรงซื้อที่ส่งเข้าหนุนหุ้นกลุ่มเทคโนโลยี ดัชนีฮั่งเส็ง The post ภาวะตลาดหุ้นฮ่องกง: ฮั่งเส็งปิดบวก…",
-   "image": null,
-   "score": 6,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "e8db1f371a42",
-   "title": "สิงคโปร์ไม่เห็นด้วยรายงานการค้าสหรัฐฯ ผิดหวังติดกลุ่มปท.ถูกเสนอเก็บภาษี",
-   "link": "https://www.infoquest.co.th/2026/685881",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-26T08:55:39Z",
-   "summary": "กระทรวงพลังงาน การค้า และอุตสาหกรรมของสิงคโปร์ (METI) ออกแถลงการณ์ระบุว่า สิงคโปร์ “ไม่เห็นด้วย” กับผลการสอบสวนของสำนักงานผู้แทนการค้าสหรัฐฯ (USTR) และรู้สึกผิดหวังอย่างยิ่งต่อการที่สหรัฐฯ The post สิงคโปร์ไม่เห็นด้วยรายงานการค้าสหรัฐฯ ผิด…",
-   "image": null,
-   "score": 5,
-   "categories": [
-    "trade_geo"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "c7822e3765ad",
-   "title": "สหรัฐฯ ไฟเขียว SpaceX ส่งดาวเทียม 1 ล้านดวง ตั้งศูนย์ข้อมูล AI ในอวกาศ",
-   "link": "https://www.infoquest.co.th/2026/685866",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-26T08:49:17Z",
-   "summary": "รัฐบาลสหรัฐอเมริกาอนุมัติเมื่อวันพุธ (25 พ.ย.) ให้บริษัท สเปซเอ็กซ์ (SpaceX) สามารถส่งดาวเทียมขึ้นสู่วงโคจรได้มากถึง 1 ล้านดวง เพื่อจัดตั้งศูนย์ข้อมูลปัญญาประดิษฐ์ (AI Data Center) ในอวกาศ The post สหรัฐฯ ไฟเขียว SpaceX ส่งดาวเทียม 1 ล้านด…",
-   "image": null,
-   "score": 5,
-   "categories": [
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "fdc46275a868",
-   "title": "ดัชนี SET ภาคบ่ายร่วง 10 จุด รับแรงขายหุ้นใหญ่กังวลปัจจัยทั้งใน-ตปท.",
-   "link": "https://www.infoquest.co.th/2026/685981",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-26T08:41:58Z",
-   "summary": "ตลาดหุ้นไทยภาคบ่ายพลิกมาร่วงกว่า 10 จุด รับแรงขายหุ้นใหญ่จากความกังวลปัจจัยทั้งในประเทศและต่างประเทศ โดยเฉพาะข่าว Nvidia จะระงับการส่งเซิร์ฟเวอร์ AI ให้กับประเทศในอาเซียน รวมถึงไทย The post ดัชนี SET ภาคบ่ายร่วง 10 จุด รับแรงขายหุ้นใหญ่กัง…",
-   "image": null,
-   "score": 8,
-   "categories": [
-    "stock_market",
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "684ba4851c14",
-   "title": "KKP มองหุ้นไทยไซด์เวย์ส่งท้ายปี ชูหุ้นแบงก์ปันผลสูง–Defensive",
-   "link": "https://www.prachachat.net/finance/news-2102753",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-26T08:32:14Z",
-   "summary": "KKP คาดหุ้นไทยเดือน ธ.ค. 2569 แกว่งไซด์เวย์ ต่างชาติบางส่วนอาจล็อกกำไรส่งท้ายปี หลังราคาหุ้นปรับขึ้นนำกำไร บจ. แนะเลือกลงทุนรายตัว ชูหุ้นแบงก์ปันผลสูง พร้อม BDMS-TU-ITC จับตาการเติบโตของกำไร บจ. เป็นกุญแจสำคัญหนุนตลาดหุ้นไทยไปต่อ นางสาวสรั…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/Untitled-Design-2026-11-26T153047.916.jpg",
-   "score": 7,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": [
-    "thai-market"
-   ]
-  },
-  {
-   "id": "5a028f4d3d9f",
-   "title": "จีนยินดี หลัง EU ถอดชื่อบริษัทจีนพ้นบัญชีคุมส่งออกโยงรัสเซีย หวังปลดล็อกเพิ่ม",
-   "link": "https://www.infoquest.co.th/2026/685893",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-26T08:30:25Z",
-   "summary": "จีนแสดงความยินดีต่อการตัดสินใจของสหภาพยุโรป (EU) ที่ถอดชื่อบริษัทจีนแห่งหนึ่งออกจากบัญชีควบคุมการส่งออกที่เกี่ยวข้องกับรัสเซีย โดยหวังว่า EU จะพิจารณาถอดชื่อบริษัทจีนรายอื่นออกจากบัญชีดังกล่าวเพิ่มเติ The post จีนยินดี หลัง EU ถอดชื่อบริษั…",
-   "image": null,
-   "score": 4,
-   "categories": [
-    "economy"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "4ff649462dac",
-   "title": "เอกนิติ จับมือเอกชน ใช้การลงทุนเป็นเข็มทิศ กู้เศรษฐกิจโตต่ำ",
-   "link": "https://www.prachachat.net/finance/news-2102751",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-26T08:22:08Z",
-   "summary": "เอกนิติ จับมือเอกชน ใช้การลงทุนเป็นเข็มทิศ กู้เศรษฐกิจโตต่ำ หวังทำ Second Take-Off ดึง SMEs เข้าซัพพลายเชน-เพิ่มทักษะแรงงาน ดร.เอกนิติ นิติทัณฑ์ประภาศ รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงการคลัง กล่าวปาฐกถาหัวข้อพลวัตเศรษฐกิจไทยในอนาคต:…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/09/Cover-28.jpg",
-   "score": 5,
-   "categories": [
-    "economy"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "1e42aa8cb20a",
-   "title": "แบงก์ชาติ เร่ง 3 มาตรการหนุน SME ปี’70 ดันสินเชื่อเติบโต",
-   "link": "https://www.prachachat.net/finance/news-2102738",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-26T08:08:44Z",
-   "summary": "แบงก์ชาติ เร่งขับเคลื่อน 3 กลไกฟื้นสินเชื่อ SME หลังสินเชื่อติดลบต่อเนื่อง 17 ไตรมาส หนี้เสียพุ่ง 9.3% ทั้ง SMEs Credit Boost ตั้งเป้าค้ำประกันสินเชื่อปีละ 1 แสนล้านบาท พร้อมเปิด SME Credit Portal เดือน ม.ค. 2570 และเชื่อมข้อมูลทางเลือก (A…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/04/sme10.jpg",
-   "score": 6,
-   "categories": [
-    "bank_property"
-   ],
-   "signals": [],
-   "stories": [
-    "bot"
-   ]
-  },
-  {
-   "id": "32b53fdfdec0",
-   "title": "Is the stock market open for Thanksgiving? The answer might surprise you.",
-   "link": "https://www.marketwatch.com/story/is-the-stock-market-open-for-thanksgiving-the-answer-might-surprise-you-e68114d4?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-26T07:16:00Z",
-   "summary": "The answer to the question of whether the stock market is open on Thanksgiving isn’t a simple yes or no, as the major exchanges are closed, but trading of equity futures is open for part of the day.",
-   "image": "https://images.mktw.net/im-62800122",
-   "score": 4,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "72b26625c5c0",
-   "title": "ธอส.เปิดปมสินเชื่อที่อยู่อาศัย ประกาศปรับ DNA-โปรดักต์ หนุน ‘คนมีบ้าน’",
-   "link": "https://www.prachachat.net/finance/news-2101383",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-26T06:45:55Z",
-   "summary": "ธนาคารอาคารสงเคราะห์ (ธอส.) โชว์ผลการดำเนินงานล่าสุด (ณ 18 พ.ย.) ปล่อยสินเชื่อใหม่ได้ 219,855 ล้านบาท เพิ่มขึ้นกว่า 9% เมื่อเทียบกับช่วงเดียวกันปีก่อน คิดเป็น 89% ของเป้าหมาย ซึ่งฝ่ายบริหารคาดว่าจะสามารถดำเนินงานได้ตามเป้าหมายที่กำหนดไว้ที…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/GHB.jpg",
-   "score": 5,
-   "categories": [
-    "bank_property"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "3b52b39bf351",
-   "title": "LivingInsider เปิดอินไซต์ 3.48 แสน อสังหาฯ ปี 2026 ชี้ดีมานด์ซื้อ-เช่าเปลี่ยน จับตาทำเล CBD นิยามใหม่",
-   "link": "https://www.prachachat.net/real-estate/news-2102607",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-26T06:33:19Z",
-   "summary": "LivingInsider เปิดข้อมูลตลาดอสังหาริมทรัพย์ปี 2026 บนเวที LivingInsider NEXT 9.0 เผยพฤติกรรมผู้บริโภค โดยคอนโดมิเนียมมีสัดส่วนความสนใจฝั่งเช่า 54% ขณะที่บ้านแนวราบมีสัดส่วนความสนใจฝั่งซื้อ 70% จับตาทำเลศักยภาพใจกลางเมือง ทั้งพร้อมพงษ์-หลัง…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/S__77676595_0.jpg",
-   "score": 4,
-   "categories": [
-    "bank_property"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "f752b763a014",
-   "title": "แบงก์ชาติ แจงค่าเงินบาทอ่อนค่าลง อยู่ในระดับที่จัดการได้",
-   "link": "https://www.prachachat.net/finance/news-2102589",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-26T06:00:12Z",
-   "summary": "แบงก์ชาติ ชี้แจงค่าเงินบาท 34 บาทอยู่ในระดับที่บริหารจัดการได้ เป็นผลดีต่อการส่งออก ติดตามดูแลใกล้ชิด นายวิทัย รัตนากร ผู้ว่าธนาคารแห่งประเทศไทย เปิดเผยถึง สถานการณ์ค่าเงินบาทในปัจจุบันที่อ่อนค่าลงว่า ค่าเงินบาทของไทยในปัจจุบันอ่อนค่าลงมาอ…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/withai.jpg",
-   "score": 11,
-   "categories": [
-    "fx"
-   ],
-   "signals": [
-    "baht_weak"
-   ],
-   "stories": [
-    "bot",
-    "baht"
-   ]
   }
  ]
 }
