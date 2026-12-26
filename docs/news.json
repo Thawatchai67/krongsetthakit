@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-26T12:52:55Z",
+  "generated_at": "2026-12-26T18:01:27Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -17,139 +17,17 @@
   "feeds_ok": 5,
   "feed_errors": [],
   "total_raw": 85,
-  "total_kept": 732
+  "total_kept": 730
  },
- "signals": [
-  {
-   "id": "rate_hike",
-   "name": "ขึ้นดอกเบี้ย",
-   "count": 1,
-   "impacts": [
-    {
-     "effect": "ได้ประโยชน์",
-     "sector": "ธนาคาร",
-     "set": [
-      "KBANK",
-      "SCB",
-      "BBL"
-     ],
-     "us": [
-      "JPM",
-      "BAC"
-     ],
-     "why": "ส่วนต่างดอกเบี้ย (NIM) มักกว้างขึ้น"
-    },
-    {
-     "effect": "ถูกกดดัน",
-     "sector": "อสังหาริมทรัพย์",
-     "set": [
-      "LH",
-      "CPN"
-     ],
-     "us": [],
-     "why": "ต้นทุนการเงินสูงขึ้น"
-    },
-    {
-     "effect": "ถูกกดดัน",
-     "sector": "หุ้นเติบโต/เทคโนโลยี",
-     "set": [
-      "DELTA"
-     ],
-     "us": [
-      "NVDA",
-      "MSFT"
-     ],
-     "why": "อัตราคิดลดสูงขึ้นกดมูลค่าหุ้นเติบโต"
-    }
-   ],
-   "evidence": [
-    {
-     "title": "ทรัมป์ฟาดเฟด! ไม่พอใจขึ้นดอกเบี้ย ชี้เป็นปัญหามากกว่าจีน",
-     "link": "https://www.infoquest.co.th/2026/698421",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-24T14:47:55Z"
-    }
-   ]
-  },
-  {
-   "id": "oil_down",
-   "name": "น้ำมันลง",
-   "count": 1,
-   "impacts": [
-    {
-     "effect": "ถูกกดดัน",
-     "sector": "พลังงาน/ปิโตรเลียม",
-     "set": [
-      "PTT",
-      "PTTEP",
-      "TOP",
-      "BCP"
-     ],
-     "us": [
-      "XOM",
-      "CVX",
-      "COP"
-     ],
-     "why": "ราคาน้ำมันต่ำลงกดรายได้ผู้ผลิต"
-    },
-    {
-     "effect": "ได้ประโยชน์",
-     "sector": "สายการบิน/ขนส่ง",
-     "set": [
-      "AAV"
-     ],
-     "us": [
-      "DAL",
-      "UAL"
-     ],
-     "why": "ต้นทุนน้ำมันเครื่องบินลดลง"
-    }
-   ],
-   "evidence": [
-    {
-     "title": "ราคาน้ำมันโลกร่วงต่อเนื่อง หลัง “ทรัมป์” ยืนยันไม่มีแผนโจมตีอิหร่าน",
-     "link": "https://www.infoquest.co.th/2026/698419",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-24T14:19:54Z"
-    }
-   ]
-  },
-  {
-   "id": "gold_up",
-   "name": "ทองคำขึ้น",
-   "count": 1,
-   "impacts": [
-    {
-     "effect": "ได้ประโยชน์",
-     "sector": "ธุรกิจทอง/เหมืองทอง",
-     "set": [
-      "AURA"
-     ],
-     "us": [
-      "NEM",
-      "GLD"
-     ],
-     "why": "ราคาทองสูงขึ้นหนุนรายได้และมูลค่าสินทรัพย์ (GLD เป็นกองทุน ETF ทองคำ)"
-    }
-   ],
-   "evidence": [
-    {
-     "title": "ทองโลกดีดตัววันนี้ แต่คาดจบปีนี้ไม่สวย ตอนนี้ทรุดกว่า 16% หนักสุดรอบ 13 ปี",
-     "link": "https://www.infoquest.co.th/2026/698408",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-24T13:40:34Z"
-    }
-   ]
-  }
- ],
+ "signals": [],
  "stories": [
   {
    "id": "ai-chips",
    "name": "AI และชิป",
    "count": 66,
-   "new_24h": 1,
-   "latest": "2026-12-26T08:31:39Z",
-   "latest_title": "SCB EIC คาดปี 69 ส่งออกโตเกิน 20%แต่นำเข้าเร่งตัวเสี่ยงขาดดุลหนัก เตือนปี 70 ชะลอ จับตาภาษี ม.301 และศึกชิป–แร่หายาก"
+   "new_24h": 2,
+   "latest": "2026-12-26T13:01:00Z",
+   "latest_title": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now"
   },
   {
    "id": "oil-mideast",
@@ -163,7 +41,7 @@
    "id": "gold",
    "name": "ราคาทองคำ",
    "count": 43,
-   "new_24h": 1,
+   "new_24h": 0,
    "latest": "2026-12-25T15:17:44Z",
    "latest_title": "🎄*หากคุณลงทุน 1,000 ดอลล์ในบิตคอยน์-ทองคำเมื่อคริสต์มาสปีที่แล้ว วันนี้จะเหลือมูลค่าเท่าไร?"
   },
@@ -217,6 +95,48 @@
   }
  ],
  "items": [
+  {
+   "id": "4c3a6dec5441",
+   "title": "3 reasons this is a great time to buy stocks — and 3 stocks that insiders love",
+   "link": "https://www.marketwatch.com/story/3-reasons-why-this-is-a-great-time-to-buy-stocks-and-3-stocks-that-insiders-love-e597b053?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-26T17:10:00Z",
+   "summary": "Corporate insiders are unusually bullish, and that’s a good sign for everyday investors.",
+   "image": "https://images.mktw.net/im-73090214",
+   "score": 3,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "9b02f2a2492d",
+   "title": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
+   "link": "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-26T13:01:00Z",
+   "summary": "Nvidia and Micron are poised to lift S&P 500 profit growth for one more year. Then come the tough questions.",
+   "image": "https://images.mktw.net/im-54187033",
+   "score": 12,
+   "categories": [
+    "earnings",
+    "tech_ai",
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": [
+    "ai-chips"
+   ]
+  },
   {
    "id": "c14cf91c52a4",
    "title": "รัสเซียตั้งสภาประสานงานพัฒนาตลาดหุ้น มุ่งเพิ่มมูลค่าตลาด-กระตุ้นการลงทุน",
@@ -15057,84 +14977,6 @@
    "score": 4,
    "categories": [
     "trade_geo"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "efc74e32bb6f",
-   "title": "BBC ยื่นอุทธรณ์ คัดค้านศาลเดินหน้าคดีทรัมป์ฟ้องเรียกค่าเสียหายกว่า 3 แสนล้านบาท",
-   "link": "https://www.infoquest.co.th/2026/686166",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-26T16:16:13Z",
-   "summary": "สำนักข่าว BBC ได้ยื่นอุทธรณ์อย่างเร่งด่วนต่อศาลสหรัฐ เพื่อคัดค้านคำตัดสินของศาลที่อนุญาตให้คดีฟ้องร้องเรียกค่าเสียหายมูลค่า 10,000 ล้านดอลลาร์ หรือราว 3.4 แสนล้านบาทของประธานาธิบดีโดนัลด์ ทรัมป์ The post BBC ยื่นอุทธรณ์ คัดค้านศาลเดินหน้าค…",
-   "image": null,
-   "score": 4,
-   "categories": [
-    "trade_geo"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "bd49117bdce7",
-   "title": "รูเปียห์ดิ่งนิวโลว์ กังวล MSCI ขู่หั่นอันดับตลาดหุ้นอินโดนีเซีย",
-   "link": "https://www.infoquest.co.th/2026/686160",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-26T14:34:52Z",
-   "summary": "ค่าเงินรูเปียห์ของอินโดนีเซียทำสถิติต่ำสุดเป็นประวัติการณ์ที่ 18,400 รูเปียห์ต่อดอลลาร์ในวันนี้ ท่ามกลางปัจจัยกดดันจากดอลลาร์ที่แข็งค่า ความกังวลเกี่ยวกับการที่ตลาดหุ้นอินโดนีเซียอาจถูกปรับลดสถานะของต The post รูเปียห์ดิ่งนิวโลว์ กังวล MSC…",
-   "image": null,
-   "score": 7,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "16076667d9c2",
-   "title": "Nvidia and the whole AI trade aren’t out of the woods — not by a long shot",
-   "link": "https://www.marketwatch.com/story/nvidia-and-the-whole-ai-trade-arent-out-of-the-woods-not-by-a-long-shot-bccc0025?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-26T14:00:00Z",
-   "summary": "The ‘Bank of AI’ faces a host of troubles ahead.",
-   "image": "https://images.mktw.net/im-40841215",
-   "score": 5,
-   "categories": [
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": [
-    "ai-chips"
-   ]
-  },
-  {
-   "id": "438eb0460449",
-   "title": "Futures point to Black Friday gains on Wall Street as global markets welcome U.S. resilience",
-   "link": "https://www.marketwatch.com/story/futures-point-to-black-friday-gains-for-wall-street-as-global-markets-welcome-u-s-resilience-ad6bcef2?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-26T13:41:00Z",
-   "summary": "A rebound off lows for the S&P 500 on Wednesday calms bourses after the tech washout.",
-   "image": "https://images.mktw.net/im-44727230",
-   "score": 4,
-   "categories": [
-    "stock_market"
    ],
    "signals": [],
    "stories": []
