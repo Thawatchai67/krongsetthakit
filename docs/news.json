@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-26T18:01:27Z",
+  "generated_at": "2026-12-26T21:43:02Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -17,7 +17,7 @@
   "feeds_ok": 5,
   "feed_errors": [],
   "total_raw": 85,
-  "total_kept": 730
+  "total_kept": 728
  },
  "signals": [],
  "stories": [
@@ -95,6 +95,44 @@
   }
  ],
  "items": [
+  {
+   "id": "b5613691af47",
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-26T18:45:00Z",
+   "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+   "image": "https://images.mktw.net/im-88436405",
+   "score": 4,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "f0c5592b8e9c",
+   "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
+   "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-26T18:30:00Z",
+   "summary": "“We’re both married, and over the decades we’ve raised children.”",
+   "image": "https://images.mktw.net/im-00924947",
+   "score": 3,
+   "categories": [
+    "bank_property"
+   ],
+   "signals": [],
+   "stories": []
+  },
   {
    "id": "4c3a6dec5441",
    "title": "3 reasons this is a great time to buy stocks — and 3 stocks that insiders love",
@@ -331,25 +369,6 @@
    "stories": [
     "oil-mideast"
    ]
-  },
-  {
-   "id": "b5613691af47",
-   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-12-25T20:30:00Z",
-   "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-   "image": "https://images.mktw.net/im-88436405",
-   "score": 4,
-   "categories": [
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": []
   },
   {
    "id": "0b39e8bc8e72",
@@ -1854,25 +1873,6 @@
    "categories": [
     "inflation",
     "earnings"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "f0c5592b8e9c",
-   "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
-   "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-12-23T00:16:00Z",
-   "summary": "“We’re both married, and over the decades we’ve raised children.”",
-   "image": "https://images.mktw.net/im-00924947",
-   "score": 3,
-   "categories": [
-    "bank_property"
    ],
    "signals": [],
    "stories": []
@@ -14939,44 +14939,6 @@
    "categories": [
     "economy",
     "bank_property"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "bd1cb8c6d5d0",
-   "title": "“ทรัมป์” หารือ “ปูติน” หวังรัสเซีย-ยูเครนบรรลุข้อตกลงสันติภาพ",
-   "link": "https://www.infoquest.co.th/2026/686173",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-26T18:40:48Z",
-   "summary": "ประธานาธิบดีโดนัลด์ ทรัมป์ ผู้นำสหรัฐ โพสต์ข้อความบน Truth Social ในวันนี้ (26 พ.ย.) ระบุว่า เขาได้สนทนากับประธานาธิบดีวลาดิเมียร์ ปูติน ผู้นำรัสเซีย ที่จีน เกี่ยวกับความต้องการที่อยากเห็นปธน.ปูตินยุต The post “ทรัมป์” หารือ “ปูติน” หวังรั…",
-   "image": null,
-   "score": 5,
-   "categories": [
-    "trade_geo"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "842614bf8cd6",
-   "title": "“ทรัมป์” ส่งสารอวยพรชาวอเมริกัน เนื่องในวันขอบคุณพระเจ้า",
-   "link": "https://www.infoquest.co.th/2026/686170",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-26T18:05:26Z",
-   "summary": "ประธานาธิบดีโดนัลด์ ทรัมป์ ผู้นำสหรัฐ โพสต์ข้อความบน Truth Social ในวันนี้ (26 พ.ย.) เพื่ออวยพรชาวอเมริกัน เนื่องในวันขอบคุณพระเจ้า นอกจากนี้ ปธน.ทรัมป์ยังได้เรียกร้องให้มีการตรวจสอบการเผยแพร่ตัวเลขผล The post “ทรัมป์” ส่งสารอวยพรชาวอเมริก…",
-   "image": null,
-   "score": 4,
-   "categories": [
-    "trade_geo"
    ],
    "signals": [],
    "stories": []

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T18:01:55Z",
+ "generated_at": "2026-12-26T21:43:30Z",
  "source": "Yahoo Finance",
  "errors": [],
  "prices": {
@@ -302,8 +302,8 @@
    "name": "ทองคำ"
   },
   {
-   "price": 80.93,
-   "change_pct": -0.44,
+   "price": 80.63,
+   "change_pct": -0.37,
    "currency": "USD",
    "asof": "2026-12-24T18:44:59Z",
    "key": "OIL",
