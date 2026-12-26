@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T23:54:46Z",
+ "generated_at": "2026-12-26T05:43:52Z",
  "source": "Yahoo Finance",
  "errors": [],
  "prices": {
@@ -289,7 +289,7 @@
    "price": 34.02,
    "change_pct": -0.06,
    "currency": "THB",
-   "asof": "2026-12-25T23:54:19Z",
+   "asof": "2026-12-26T04:31:18Z",
    "key": "USDTHB",
    "name": "ดอลลาร์/บาท"
   },
