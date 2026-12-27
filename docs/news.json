@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-27T01:26:48Z",
+  "generated_at": "2026-12-27T08:43:13Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -17,30 +17,30 @@
   "feeds_ok": 5,
   "feed_errors": [],
   "total_raw": 85,
-  "total_kept": 727
+  "total_kept": 718
  },
  "signals": [],
  "stories": [
   {
    "id": "ai-chips",
    "name": "AI และชิป",
-   "count": 66,
+   "count": 64,
    "new_24h": 2,
-   "latest": "2026-12-26T13:01:00Z",
-   "latest_title": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now"
+   "latest": "2026-12-27T07:42:09Z",
+   "latest_title": "SK Hynix เปิดสายการผลิตชิป HBM4E รุ่นใหม่ เร่งเกมชิงตลาด AI สู้ศึก Samsung"
   },
   {
    "id": "oil-mideast",
    "name": "น้ำมันและตะวันออกกลาง",
-   "count": 51,
-   "new_24h": 1,
+   "count": 49,
+   "new_24h": 0,
    "latest": "2026-12-26T03:34:38Z",
    "latest_title": "ผู้เชี่ยวชาญคาดค่าโดยสารเครื่องบินเอเชียแปซิฟิกยังสูงตลอดปี 2570 แม้ราคาน้ำมันลด"
   },
   {
    "id": "gold",
    "name": "ราคาทองคำ",
-   "count": 43,
+   "count": 42,
    "new_24h": 0,
    "latest": "2026-12-25T15:17:44Z",
    "latest_title": "🎄*หากคุณลงทุน 1,000 ดอลล์ในบิตคอยน์-ทองคำเมื่อคริสต์มาสปีที่แล้ว วันนี้จะเหลือมูลค่าเท่าไร?"
@@ -48,7 +48,7 @@
   {
    "id": "baht",
    "name": "ทิศทางเงินบาท",
-   "count": 13,
+   "count": 12,
    "new_24h": 0,
    "latest": "2026-12-25T10:45:32Z",
    "latest_title": "ภาวะตลาดเงินบาท : ปิด 34.00/05 ทรงตัวจากช่วงเช้า ธุรกรรมเบาบางช่วงเทศกาล"
@@ -56,7 +56,7 @@
   {
    "id": "thai-market",
    "name": "ตลาดหุ้นไทย",
-   "count": 29,
+   "count": 28,
    "new_24h": 0,
    "latest": "2026-12-25T05:34:29Z",
    "latest_title": "BIG LOT: รายการซื้อขายบิ๊กล็อตตลาดหุ้นไทยเช้านี้ (By Time)"
@@ -88,13 +88,113 @@
   {
    "id": "trade-war",
    "name": "สงครามการค้า สหรัฐ-จีน",
-   "count": 10,
+   "count": 9,
    "new_24h": 0,
    "latest": "2026-12-19T02:52:34Z",
    "latest_title": "แคนาดาจ่อปิดดีลสหรัฐฯ ลดภาษีนำเข้า ก่อนทรัมป์ขึ้นภาษีรถยนต์ 50% ม.ค.นี้"
   }
  ],
  "items": [
+  {
+   "id": "ab662727824b",
+   "title": "SK Hynix เปิดสายการผลิตชิป HBM4E รุ่นใหม่ เร่งเกมชิงตลาด AI สู้ศึก Samsung",
+   "link": "https://www.infoquest.co.th/2026/699123",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-27T07:42:09Z",
+   "summary": "เอสเค ไฮนิกซ์ (SK hynix) บริษัทผู้ผลิตชิปหน่วยความจำรายใหญ่ของเกาหลีใต้ ประกาศเริ่มผลิตชิปหน่วยความจำแบนด์วิดท์สูง (HBM) รุ่น HBM4E แบบ 8 ชั้นแล้วในวันนี้ (27 ธ.ค.) หวังรักษาความได้เปรียบในตลาดชิปสำหร The post SK Hynix เปิดสายการผลิตชิป HB…",
+   "image": null,
+   "score": 5,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": [
+    "ai-chips"
+   ]
+  },
+  {
+   "id": "1bcc72d99b1d",
+   "title": "โปแลนด์พบโดรนต้องสงสัยของรัสเซียตกใกล้ชายแดนยูเครน",
+   "link": "https://www.infoquest.co.th/2026/699114",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-27T06:05:58Z",
+   "summary": "วลาดิสลาฟ โคซิเนียก-คามิสซ์ รัฐมนตรีกลาโหมโปแลนด์ เปิดเผยว่า พบโดรนต้องสงสัยของรัสเซียตกในพื้นที่ทางตะวันออกเฉียงใต้ของโปแลนด์ ใกล้ชายแดนยูเครน เมื่อช่วงค่ำวันเสาร์ (26 ธ.ค.) หลังบินรุกล้ำเข้ามาในน่าน The post โปแลนด์พบโดรนต้องสงสัยของรัสเ…",
+   "image": null,
+   "score": 4,
+   "categories": [
+    "trade_geo"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "0e779f60b461",
+   "title": "ดัชนีการเมืองไทยส่งท้ายปีร่วงแตะ 3.43 เศรษฐกิจ-ปราบทุจริตดิ่งต่อเนื่อง ชู “ยศชนัน-รักชนก”เด่นสุด",
+   "link": "https://www.infoquest.co.th/2026/699109",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-27T05:43:12Z",
+   "summary": "“สวนดุสิตโพล” มหาวิทยาลัยสวนดุสิต สำรวจความคิดเห็นประชาชนทั่วประเทศ เรื่อง “ดัชนีการเมืองไทย ประจำเดือนธันวาคม 2569” กลุ่มตัวอย่าง จำนวน 2,152 คน (สำรวจทางออนไลน์และภาคสนาม) ระหว่างวันที่ 22-25 The post ดัชนีการเมืองไทยส่งท้ายปีร่วงแตะ 3.4…",
+   "image": null,
+   "score": 7,
+   "categories": [
+    "stock_market",
+    "economy"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "4c6810fa0145",
+   "title": "นายกฯ เยือนจีนประชุมผู้นำ MLC ครั้งที่ 5 ดันแก้ฝุ่นข้ามแดน-เศรษฐกิจ-AI-อาหาร พร้อมถกทวิภาคีจีน-เมียนมา",
+   "link": "https://www.infoquest.co.th/2026/699106",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-27T04:58:06Z",
+   "summary": "นายกฯ และคณะเดินทางเยือนเมืองกุ้ยหลิน สาธารณรัฐประชาชนจีน ร่วมประชุมผู้นำแม่โขง–ล้านช้าง (MLC) ครั้งที่ 5 ระหว่าง 27–29 ธ.ค. 69 ชูบทบาทประธานร่วม ดันแก้ปัญหามลพิษข้ามแดน ยกระดับเศรษฐกิจ-โลจิสติกส์ The post นายกฯ เยือนจีนประชุมผู้นำ MLC ครั…",
+   "image": null,
+   "score": 7,
+   "categories": [
+    "economy",
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "7152c5732c80",
+   "title": "นิด้าโพลเผยปี 69 คนไทยเหนื่อยหน่าย “เศรษฐกิจ-พลังงาน-การเมืองวุ่น” มากสุด",
+   "link": "https://www.infoquest.co.th/2026/699102",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-27T04:36:40Z",
+   "summary": "ศูนย์สำรวจความคิดเห็น “นิด้าโพล” สถาบันบัณฑิตพัฒนบริหารศาสตร์ (นิด้า) เปิดเผยผลการสำรวจเรื่อง “เหนื่อยหน่ายกับอะไรบ้าง ในปี 2569 ที่ผ่านมา” โดยทำการสำรวจระหว่างวันที่ 16-22 ธันวาคม 2569 The post นิด้าโพลเผยปี 69 คนไทยเหนื่อยหน่าย “เศรษฐกิจ…",
+   "image": null,
+   "score": 7,
+   "categories": [
+    "economy",
+    "oil_energy"
+   ],
+   "signals": [],
+   "stories": []
+  },
   {
    "id": "b5613691af47",
    "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
@@ -14622,303 +14722,6 @@
    "score": 4,
    "categories": [
     "tech_ai"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "0554dcf41080",
-   "title": "Is the stock market open on Black Friday?",
-   "link": "https://www.marketwatch.com/story/is-the-stock-market-open-on-black-friday-0a735c45?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-27T05:01:00Z",
-   "summary": "Here’s how the day after Thanksgiving will affect trading on Wall Street",
-   "image": "https://images.mktw.net/im-39655594",
-   "score": 4,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "a1580692f75b",
-   "title": "ราคาน้ำมันดิบปรับเพิ่ม จากความไม่แน่นอนของการเดินเรือผ่านช่องแคบฮอร์มุซ",
-   "link": "https://www.prachachat.net/economic/news-2103023",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-27T02:45:14Z",
-   "summary": "ราคาน้ำมันดิบปรับตัวเพิ่มขึ้น จากความไม่แน่นอนของการเดินเรือผ่านช่องแคบฮอร์มุซ ขณะที่สถานการณ์ความขัดแย้งระหว่างรัสเซียและยูเครนยังคงตึงเครียด หน่วยวิเคราะห์สถานการณ์ราคาน้ำมัน บมจ.ไทยออยล์ ระบุว่า ปัจจัยที่ส่งผลกระทบกับราคามีดังนี้ ราคาน้…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2025/05/Oil-2.jpg",
-   "score": 11,
-   "categories": [
-    "trade_geo",
-    "oil_energy"
-   ],
-   "signals": [
-    "oil_up"
-   ],
-   "stories": [
-    "oil-mideast"
-   ]
-  },
-  {
-   "id": "9b562789eef1",
-   "title": "ราคาทองดีดขึ้นบาทละ 650 รับบอนด์ยีลด์สหรัฐฯ ร่วง แม้ทองโลกย่อตัวตามดอลลาร์แข็งค่า",
-   "link": "https://www.infoquest.co.th/2026/686282",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-27T02:45:00Z",
-   "summary": "ราคาขายปลีกทองคำ (96.5%) ในประเทศ เปิดตลาดเช้านี้ เพิ่มขึ้นบาททองคำละ 650 บาท ได้แรงหนุนจากบอนด์ยีลด์สหรัฐฯ ที่ร่วงลงต่อเนื่อง ขณะที่ทองโลกย่อตัวเล็กน้อย กดดันจากดอลลาร์แข็งค่า-น้ำมันพุ่งรับศึกตะวันออ The post ราคาทองดีดขึ้นบาทละ 650 รับบอ…",
-   "image": null,
-   "score": 14,
-   "categories": [
-    "gold",
-    "fx"
-   ],
-   "signals": [
-    "oil_up",
-    "gold_up"
-   ],
-   "stories": [
-    "oil-mideast",
-    "gold"
-   ]
-  },
-  {
-   "id": "3aea8d806b9e",
-   "title": "ANALYST PICKS: หุ้นเด่นจากนักวิเคราะห์ วันที่ 27 พ.ย. 2569",
-   "link": "https://www.infoquest.co.th/2026/686318",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-27T02:43:41Z",
-   "summary": "หุ้นเด่นจากนักวิเคราะห์ (ANALYST PICKS) รวบรวมจากบทวิเคราะห์ของโบรกเกอร์ประจำวันนี้ ชื่อย่อหุ้น โบรกเกอร์ คำแนะนำ ราคาเป้าหมาย แนวรับ แนวต้าน Stop Loss 3BBIF KSS Neutral 6.70 – – – The post ANALYST PICKS: หุ้นเด่นจากนักวิเคราะห์ วันที่ 27…",
-   "image": null,
-   "score": 4,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "ef8295956d19",
-   "title": "‘กรุงศรี’ ลุ้น SET สร้างฐาน จับตาความเสี่ยงคุมส่งออกชิป ชู 3 ธีมหุ้นเด่นรับมือความผันผวน",
-   "link": "https://www.prachachat.net/finance/news-2102981",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-27T02:27:21Z",
-   "summary": "บล.กรุงศรี คาดตลาดหุ้นไทยวันนี้ เข้าสู่ช่วงสร้างฐาน แม้ยังเผชิญแรงกดดันจากมาตรการควบคุมการส่งออกชิปขั้นสูงของสหรัฐ แต่มองราคาหุ้นที่ปรับลงแรงสะท้อนความเสี่ยงไปแล้วระดับหนึ่ง พร้อมชู 3 ธีมลงทุน หุ้นส่งออก พลังงาน และภาคบริการรับปัจจัยฤดูกาล…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/stock-6.jpg",
-   "score": 15,
-   "categories": [
-    "stock_market",
-    "economy",
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": [
-    "ai-chips"
-   ]
-  },
-  {
-   "id": "a8d0359d622d",
-   "title": "ตลาดแรงงานสองขั้ว องค์กรคุมเงินเดือน แต่เปิดศึกแย่งคน AI-Data",
-   "link": "https://www.prachachat.net/sd/sdplus-hr/news-2102887",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-27T02:27:00Z",
-   "summary": "ดีลอยท์ ประเทศไทย เปิดผลสำรวจ HR Policy Survey 2026 จาก 151 องค์กร พบธุรกิจไทยคุมต้นทุนค่าตอบแทน อัตราขึ้นเงินเดือนเฉลี่ยลดเหลือ 4% โบนัสหดเหลือ 2.2 เดือน แต่ยังรักษาพนักงาน โดย 60% ไม่มีแผนลดกำลังคน ขณะที่ตลาดเผชิญสงครามแย่งชิงบุคลากรทักษ…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/HR-Policy.png",
-   "score": 3,
-   "categories": [
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "9ffdd6a8f1fd",
-   "title": "ภาวะตลาดเงินบาท: เงินบาทเปิด 34.05 ทรงตัวจากวานนี้ ตลาดสหรัฐฯปิด-จับตาดุลการค้าไทย",
-   "link": "https://www.infoquest.co.th/2026/686240",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-27T02:25:55Z",
-   "summary": "ค่าเงินบาท [USDTHB.X] เปิดตลาดอยู่ที่ระดับ 34.05 บาท/ดอลลาร์ ทรงตัวในระดับเดียวจากปิดตลาดเย็นวานนี้ (26 พ.ย.) นักบริหารเงินจากธนาคารกรุงศรีอยุธยา เปิดเผยว่า ค่าเงินบาทเช้านี้ทรงตัว The post ภาวะตลาดเงินบาท: เงินบาทเปิด 34.05 ทรงตัวจากวานนี…",
-   "image": null,
-   "score": 9,
-   "categories": [
-    "fx",
-    "trade_geo"
-   ],
-   "signals": [],
-   "stories": [
-    "baht"
-   ]
-  },
-  {
-   "id": "06a9c0bbfcf7",
-   "title": "“Altria-Japan Tobacco” เล็งเทกโอเวอร์ “Imperial Brands” ดันหุ้นบริษัทบุหรี่อังกฤษพุ่ง 13.8%",
-   "link": "https://www.infoquest.co.th/2026/686238",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-27T02:15:46Z",
-   "summary": "อุตสาหกรรมยาสูบโลกอาจเกิดดีลซื้อกิจการครั้งใหญ่ที่สุดดีลหนึ่งในประวัติศาสตร์ หลังออลเทรีย (Altria) กลุ่มบริษัทยาสูบสหรัฐฯ เปิดเผยว่ากำลังพิจารณายื่นข้อเสนอซื้อกิจการ อิมพีเรียล แบรนด์ส (Imperial The post “Altria-Japan Tobacco” เล็งเทกโอเวอ…",
-   "image": null,
-   "score": 3,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "b2ea3e31486f",
-   "title": "ภาวะตลาดหุ้นไทย: แนวโน้มดัชนีเช้าซึมต่อเซ่นพิษ Nvidia เบรกส่งชิป AI เสี่ยงลามกลุ่มแบงก์ ให้แนวรับ 1,400 น่าสะสม",
-   "link": "https://www.infoquest.co.th/2026/686268",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-27T02:15:14Z",
-   "summary": "นักวิเคราะห์ฯ ประเมินตลาดหุ้นไทยวันนี้ซึมตัว ยังคงรับปัจจัยลบจาก Nvidia เบรกส่งชิป AI ให้ 4 ชาติเอเชียรวมไทย กดดันหุ้นกลุ่มอิเล็กทรอนิกส์ รับเหมา โรงไฟฟ้า ICT และอาจลามไปถึงกลุ่มแบงก์ The post ภาวะตลาดหุ้นไทย: แนวโน้มดัชนีเช้าซึมต่อเซ่นพิษ…",
-   "image": null,
-   "score": 12,
-   "categories": [
-    "tech_ai",
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": [
-    "ai-chips",
-    "thai-market"
-   ]
-  },
-  {
-   "id": "945278f1007b",
-   "title": "ตลาดหุ้นเอเชียเปิดบวก ขานรับหุ้นโลกฟื้นตัว นลท.เมินภาษีทรัมป์",
-   "link": "https://www.infoquest.co.th/2026/686214",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-27T02:03:11Z",
-   "summary": "ตลาดหุ้นเอเชียเปิดบวกในวันนี้ (27 พ.ย.) โดยได้แรงหนุนจากตลาดหุ้นทั่วโลกที่เริ่มฟื้นตัว หลังจากที่ร่วงลงอย่างหนักอันเนื่องมาจากแรงขายหุ้นกลุ่มปัญญาประดิษฐ์ (AI) นอกจากนี้ ตลาดยังได้ปัจจัยบวกจากการที่นั The post ตลาดหุ้นเอเชียเปิดบวก ขานรับห…",
-   "image": null,
-   "score": 11,
-   "categories": [
-    "stock_market",
-    "trade_geo",
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": [
-    "trade-war"
-   ]
-  },
-  {
-   "id": "a4880b7ee3f9",
-   "title": "การเมือง สงคราม และ AI 3 โจทย์ใหญ่เศรษฐกิจการลงทุนปี 2027",
-   "link": "https://www.prachachat.net/columns/song-lok-mong-thai/news-2101399",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-27T02:03:00Z",
-   "summary": "คอลัมน์ : ส่องโลก มองไทยผู้เขียน : ดร.ปิยศักดิ์ มานะสันต์piyasak.manason@gmail.com ช่วงสัปดาห์เดียวกับที่ทั่วโลกจับตาผลการเลือกตั้งกลางเทอมสหรัฐ มีอีกข่าวหนึ่งที่คนนอกวงการเทคโนโลยีแทบไม่ได้สังเกต โมเดล AI ที่ยังไม่เปิดตัวของ OpenAI แก้โจท…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/financial.jpg",
-   "score": 7,
-   "categories": [
-    "tech_ai",
-    "economy"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "bee8ff622f27",
-   "title": "ภาวะตลาดหุ้นจีน: เซี่ยงไฮ้คอมโพสิตเปิดบวกเล็กน้อย จับตากำไรภาคอุตสาหกรรม",
-   "link": "https://www.infoquest.co.th/2026/686226",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-27T01:55:04Z",
-   "summary": "ดัชนีเซี่ยงไฮ้คอมโพสิตตลาดหุ้นจีนเปิดบวกในวันนี้ (27 พ.ย.) โดยปรับตัวตามทิศทางตลาดหุ้นเอเชียที่เปิดบวกเป็นส่วนใหญ่ ขณะที่นักลงทุนจับตาการเปิดเผยกำไรของภาคอุตสาหกรรมจีนประจำเดือนต.ค.ในวันนี้ The post ภาวะตลาดหุ้นจีน: เซี่ยงไฮ้คอมโพสิตเปิดบว…",
-   "image": null,
-   "score": 10,
-   "categories": [
-    "stock_market",
-    "earnings"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "a3a26bc96978",
-   "title": "จากองุ่นไชน์มัสแคตถึงเอ็นวิเดีย จารกรรมเขย่าโลกธุรกิจ",
-   "link": "https://www.prachachat.net/columns/news-2101035",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-27T01:44:00Z",
-   "summary": "เมื่อพูดถึงการจารกรรมผู้คนมักนึกถึงการขโมยความลับทางการทหาร เช่น ที่ตั้งกำลังพล แบบแปลนอาวุธมหาประลัย ฯลฯ ที่คุ้นตาในภาพยนตร์อย่างสายลับ 007 แต่ในวงการธุรกิจและเศรษฐกิจทั้งระดับเอกชนและระดับประเทศ ก็มีการจารกรรมเช่นเดียวกัน ซึ่งหลายเหตุการ…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/10-3-2.jpg",
-   "score": 4,
-   "categories": [
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": [
-    "ai-chips"
-   ]
-  },
-  {
-   "id": "f992914dc6a9",
-   "title": "อสังหา ปี’70 รีเทล-มิกซ์ยูสแข่งเดือด",
-   "link": "https://www.prachachat.net/real-estate/news-2101649",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-27T01:29:00Z",
-   "summary": "เกมตลาดอสังหาฯ ปี 2570 กำลังเปลี่ยนไป เมื่อนักลงทุนมองหาสินทรัพย์ที่ตอบโจทย์มากกว่าเดิม ทำให้ผู้ประกอบการต้องอ่านทิศทางตลาดให้ขาดตั้งแต่วันนี้ “กฤช ปิ่มหทัยวุฒิ” กรรมการผู้จัดการ และหัวหน้าหน่วยธุรกิจบริการด้านการลงทุน เจแอลแอล ประเทศไทย เ…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/6-2POK-3.jpg",
-   "score": 4,
-   "categories": [
-    "bank_property"
    ],
    "signals": [],
    "stories": []
