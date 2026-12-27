@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-27T16:03:30Z",
+  "generated_at": "2026-12-27T20:37:22Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -17,14 +17,14 @@
   "feeds_ok": 5,
   "feed_errors": [],
   "total_raw": 85,
-  "total_kept": 690
+  "total_kept": 687
  },
  "signals": [],
  "stories": [
   {
    "id": "ai-chips",
    "name": "AI และชิป",
-   "count": 64,
+   "count": 63,
    "new_24h": 2,
    "latest": "2026-12-27T09:52:35Z",
    "latest_title": "รัฐบาลเดินหน้าปี 70 ดัน Reinvent Thailand ลุยพลังงานสะอาด-EV คุมเข้มดาต้าเซ็นเตอร์รับลงทุน AI"
@@ -32,7 +32,7 @@
   {
    "id": "oil-mideast",
    "name": "น้ำมันและตะวันออกกลาง",
-   "count": 46,
+   "count": 45,
    "new_24h": 0,
    "latest": "2026-12-26T03:34:38Z",
    "latest_title": "ผู้เชี่ยวชาญคาดค่าโดยสารเครื่องบินเอเชียแปซิฟิกยังสูงตลอดปี 2570 แม้ราคาน้ำมันลด"
@@ -95,6 +95,25 @@
   }
  ],
  "items": [
+  {
+   "id": "8017b1d6586c",
+   "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
+   "link": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-27T18:29:00Z",
+   "summary": "Why I buy stocks when the VIX spikes above 30, even when the warning signs suggest more downside ahead",
+   "image": "https://images.mktw.net/im-70688151",
+   "score": 4,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
   {
    "id": "b5613691af47",
    "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
@@ -14071,92 +14090,6 @@
    "image": "https://www.prachachat.net/wp-content/uploads/2026/11/online-2-copy-2.jpg",
    "score": 3,
    "categories": [],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "c26728ea18ee",
-   "title": "These stocks soared the most during a wild week highlighted by Huang’s return to Nvidia",
-   "link": "https://www.marketwatch.com/story/these-stocks-soared-the-most-during-a-wild-week-highlighted-by-huangs-return-to-nvidia-578b3f9a?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-27T20:16:00Z",
-   "summary": "Nvidia’s stock soared this week, but was still down nearly 28% for November and 21% for 2026.",
-   "image": "https://images.mktw.net/im-70107432",
-   "score": 9,
-   "categories": [
-    "tech_ai",
-    "stock_market"
-   ],
-   "signals": [
-    "tech_rally"
-   ],
-   "stories": [
-    "ai-chips"
-   ]
-  },
-  {
-   "id": "ad97fcfc059d",
-   "title": "รัสเซียประกาศขยายเวลาแบนส่งออกเชื้อเพลิงอากาศยานจนถึงมี.ค.ปีหน้า",
-   "link": "https://www.infoquest.co.th/2026/686774",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-27T18:42:35Z",
-   "summary": "รัฐบาลรัสเซียประกาศขยายเวลาบังคับใช้มาตรการห้ามส่งออกเชื้อเพลิงอากาศยาน รวมถึงเชื้อเพลิงที่จัดซื้อผ่านตลาดซื้อขายอย่างเป็นทางการจนถึงเดือนมีนาคมปีหน้า แถลงการณ์ของรัฐบาลระบุว่า มาตรการขยายเวลาดังกล่าว The post รัสเซียประกาศขยายเวลาแบนส่งออ…",
-   "image": null,
-   "score": 4,
-   "categories": [
-    "economy"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "0185ab0fccf0",
-   "title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex ดิ่งเกือบ 1,000 จุด ราคาน้ำมันฉุดตลาด",
-   "link": "https://www.infoquest.co.th/2026/686770",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-27T17:32:25Z",
-   "summary": "ดัชนี Sensex ตลาดหุ้นอินเดีย ดิ่งลงเกือบ 1,000 จุด โดยถูกกดดันจากราคาน้ำมันที่พุ่งขึ้น และความตึงเครียดด้านภูมิรัฐศาสตร์ ดัชนี S&P BSE Sensex [BSE.X] ปิดตลาดที่ 83,339.26 ลบ 989.34 จุด หรือ 1.17% The post ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex…",
-   "image": null,
-   "score": 12,
-   "categories": [
-    "stock_market",
-    "oil_energy"
-   ],
-   "signals": [
-    "oil_up"
-   ],
-   "stories": [
-    "oil-mideast"
-   ]
-  },
-  {
-   "id": "f7ee92e8a0a7",
-   "title": "ดอลลาร์แข็งค่าใกล้นิวไฮ 22 เดือน ซื้อขายเบาบาง",
-   "link": "https://www.infoquest.co.th/2026/686768",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-27T17:20:39Z",
-   "summary": "ดอลลาร์ดีดตัวขึ้นใกล้ระดับสูงสุดในรอบ 22 เดือน ในการซื้อขายที่เบาบางเนื่องจากเป็นช่วงวันหยุดเทศกาลขอบคุณพระเจ้า (Thanksgiving) ณ เวลา 23.05 น.ตามเวลาไทย ดัชนีดอลลาร์ ซึ่งเป็นดัชนีวัดความเคลื่อนไหวของด The post ดอลลาร์แข็งค่าใกล้นิวไฮ 22 เด…",
-   "image": null,
-   "score": 6,
-   "categories": [
-    "fx"
-   ],
    "signals": [],
    "stories": []
   }
