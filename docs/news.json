@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-26T21:43:02Z",
+  "generated_at": "2026-12-27T01:26:48Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -17,7 +17,7 @@
   "feeds_ok": 5,
   "feed_errors": [],
   "total_raw": 85,
-  "total_kept": 728
+  "total_kept": 727
  },
  "signals": [],
  "stories": [
@@ -14918,26 +14918,6 @@
    "image": "https://www.prachachat.net/wp-content/uploads/2026/11/6-2POK-3.jpg",
    "score": 4,
    "categories": [
-    "bank_property"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "acaa3137aa67",
-   "title": "ชง 4 เครื่องยนต์เศรษฐกิจใหม่ ขับเคลื่อนฐานราก-ปลดล็อก SMEs",
-   "link": "https://www.prachachat.net/economic/news-2100928",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-27T00:13:00Z",
-   "summary": "ท่ามกลางความท้าทายของเศรษฐกิจไทยในปี 2570 การดึงดูดเม็ดเงินลงทุนจากต่างประเทศ (FDI) การเติบโตของอุตสาหกรรมเทคโนโลยีขั้นสูง และเศรษฐกิจสูงวัย อาจยังไม่เพียงพอที่จะขับเคลื่อนเศรษฐกิจฐานราก หากการลงทุนเหล่านี้ไม่สามารถเชื่อมโยงเข้าสู่ห่วงโซ่ก…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/3-1pok-1.jpg",
-   "score": 7,
-   "categories": [
-    "economy",
     "bank_property"
    ],
    "signals": [],
