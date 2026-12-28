@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T08:00:23Z",
+ "generated_at": "2026-12-28T18:56:37Z",
  "since": "2017-01-02",
  "by_year": {
   "2017": {
@@ -48,27 +48,27 @@
    "avg_edge": -0.1
   },
   "2026": {
-   "evaluated": 3285,
+   "evaluated": 3298,
    "hit_rate": 51.8,
    "avg_edge": 0.24
   }
  },
  "backfill": 45969,
  "overall": {
-  "total": 46832,
-  "news": 5644,
+  "total": 46852,
+  "news": 5646,
   "d1": {
-   "evaluated": 34701,
+   "evaluated": 34715,
    "hit_rate": 50.9,
    "avg_edge": 0.11
   },
   "d5": {
-   "evaluated": 34625,
+   "evaluated": 34638,
    "hit_rate": 50.4,
-   "avg_edge": 0.08
+   "avg_edge": 0.09
   },
   "d20": {
-   "evaluated": 34231,
+   "evaluated": 34250,
    "hit_rate": 49.8,
    "avg_edge": 0.12
   }
@@ -95,7 +95,7 @@
    "avg_edge": -0.56
   },
   "BAC": {
-   "evaluated": 1389,
+   "evaluated": 1391,
    "hit_rate": 48.0,
    "avg_edge": -0.07
   },
@@ -110,8 +110,8 @@
    "avg_edge": 0.23
   },
   "COP": {
-   "evaluated": 1819,
-   "hit_rate": 52.3,
+   "evaluated": 1820,
+   "hit_rate": 52.4,
    "avg_edge": 0.32
   },
   "CPF": {
@@ -125,12 +125,12 @@
    "avg_edge": -0.13
   },
   "CVX": {
-   "evaluated": 1819,
+   "evaluated": 1820,
    "hit_rate": 52.0,
    "avg_edge": 0.18
   },
   "DAL": {
-   "evaluated": 1819,
+   "evaluated": 1820,
    "hit_rate": 50.7,
    "avg_edge": -0.02
   },
@@ -150,8 +150,8 @@
    "avg_edge": 0.28
   },
   "JPM": {
-   "evaluated": 1389,
-   "hit_rate": 46.7,
+   "evaluated": 1391,
+   "hit_rate": 46.8,
    "avg_edge": -0.07
   },
   "KBANK": {
@@ -170,9 +170,9 @@
    "avg_edge": -0.11
   },
   "MSFT": {
-   "evaluated": 1389,
-   "hit_rate": 48.4,
-   "avg_edge": -0.13
+   "evaluated": 1391,
+   "hit_rate": 48.3,
+   "avg_edge": -0.14
   },
   "NEM": {
    "evaluated": 738,
@@ -180,7 +180,7 @@
    "avg_edge": -0.2
   },
   "NVDA": {
-   "evaluated": 1638,
+   "evaluated": 1640,
    "hit_rate": 50.2,
    "avg_edge": 0.08
   },
@@ -215,13 +215,13 @@
    "avg_edge": 2.19
   },
   "UAL": {
-   "evaluated": 1819,
+   "evaluated": 1820,
    "hit_rate": 50.5,
    "avg_edge": -0.08
   },
   "XOM": {
-   "evaluated": 1819,
-   "hit_rate": 51.3,
+   "evaluated": 1820,
+   "hit_rate": 51.4,
    "avg_edge": 0.19
   }
  },
@@ -256,12 +256,12 @@
     "avg_edge": 0.15
    },
    "d5": {
-    "evaluated": 9875,
-    "hit_rate": 51.0,
-    "avg_edge": 0.13
+    "evaluated": 9880,
+    "hit_rate": 51.1,
+    "avg_edge": 0.14
    },
    "d20": {
-    "evaluated": 9755,
+    "evaluated": 9765,
     "hit_rate": 50.0,
     "avg_edge": 0.25
    },
@@ -269,20 +269,20 @@
    "name": "น้ำมันขึ้น"
   },
   {
-   "total": 8420,
-   "news": 842,
+   "total": 8430,
+   "news": 843,
    "d1": {
-    "evaluated": 7919,
+    "evaluated": 7929,
     "hit_rate": 48.7,
     "avg_edge": -0.02
    },
    "d5": {
-    "evaluated": 7887,
+    "evaluated": 7895,
     "hit_rate": 48.1,
-    "avg_edge": -0.19
+    "avg_edge": -0.18
    },
    "d20": {
-    "evaluated": 7719,
+    "evaluated": 7723,
     "hit_rate": 46.1,
     "avg_edge": -0.69
    },
@@ -290,8 +290,8 @@
    "name": "ขึ้นดอกเบี้ย"
   },
   {
-   "total": 8340,
-   "news": 834,
+   "total": 8350,
+   "news": 835,
    "d1": {
     "evaluated": 8340,
     "hit_rate": 53.5,
@@ -314,7 +314,7 @@
    "total": 5530,
    "news": 553,
    "d1": {
-    "evaluated": 5293,
+    "evaluated": 5297,
     "hit_rate": 47.3,
     "avg_edge": 0.03
    },
@@ -345,7 +345,7 @@
     "avg_edge": -0.15
    },
    "d20": {
-    "evaluated": 1718,
+    "evaluated": 1720,
     "hit_rate": 45.1,
     "avg_edge": -0.2
    },
@@ -366,7 +366,7 @@
     "avg_edge": 0.73
    },
    "d20": {
-    "evaluated": 1476,
+    "evaluated": 1479,
     "hit_rate": 53.7,
     "avg_edge": 2.36
    },

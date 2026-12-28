@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-28T07:59:47Z",
+  "generated_at": "2026-12-28T18:56:05Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -17,13 +17,13 @@
   "feeds_ok": 5,
   "feed_errors": [],
   "total_raw": 85,
-  "total_kept": 677
+  "total_kept": 675
  },
  "signals": [
   {
    "id": "rate_cut",
    "name": "ลดดอกเบี้ย",
-   "count": 1,
+   "count": 2,
    "impacts": [
     {
      "effect": "ได้ประโยชน์",
@@ -64,10 +64,110 @@
    ],
    "evidence": [
     {
+     "title": "Two Fed hikes, then a surprise cut? Here’s Goldman Sachs’s new 2027 playbook.",
+     "link": "https://www.marketwatch.com/story/two-fed-hikes-then-a-surprise-cut-heres-goldman-sachss-new-2027-playbook-06ca0f1c?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published": "2026-12-28T15:01:00Z"
+    },
+    {
      "title": "ทรัมป์โจมตีเฟด ชี้เป็นศัตรูอันตรายที่สุดของสหรัฐฯ จี้เร่งลดดอกเบี้ย",
      "link": "https://www.infoquest.co.th/2026/699459",
      "source": "อินโฟเควสท์",
      "published": "2026-12-28T06:21:26Z"
+    }
+   ]
+  },
+  {
+   "id": "oil_down",
+   "name": "น้ำมันลง",
+   "count": 1,
+   "impacts": [
+    {
+     "effect": "ถูกกดดัน",
+     "sector": "พลังงาน/ปิโตรเลียม",
+     "set": [
+      "PTT",
+      "PTTEP",
+      "TOP",
+      "BCP"
+     ],
+     "us": [
+      "XOM",
+      "CVX",
+      "COP"
+     ],
+     "why": "ราคาน้ำมันต่ำลงกดรายได้ผู้ผลิต"
+    },
+    {
+     "effect": "ได้ประโยชน์",
+     "sector": "สายการบิน/ขนส่ง",
+     "set": [
+      "AAV"
+     ],
+     "us": [
+      "DAL",
+      "UAL"
+     ],
+     "why": "ต้นทุนน้ำมันเครื่องบินลดลง"
+    }
+   ],
+   "evidence": [
+    {
+     "title": "ราคาน้ำมันโลกร่วง หลังดีดตัวช่วงแรก รับข่าวสหรัฐโจมตีคิวบา",
+     "link": "https://www.infoquest.co.th/2026/699735",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-28T17:08:04Z"
+    }
+   ]
+  },
+  {
+   "id": "rate_hike",
+   "name": "ขึ้นดอกเบี้ย",
+   "count": 1,
+   "impacts": [
+    {
+     "effect": "ได้ประโยชน์",
+     "sector": "ธนาคาร",
+     "set": [
+      "KBANK",
+      "SCB",
+      "BBL"
+     ],
+     "us": [
+      "JPM",
+      "BAC"
+     ],
+     "why": "ส่วนต่างดอกเบี้ย (NIM) มักกว้างขึ้น"
+    },
+    {
+     "effect": "ถูกกดดัน",
+     "sector": "อสังหาริมทรัพย์",
+     "set": [
+      "LH",
+      "CPN"
+     ],
+     "us": [],
+     "why": "ต้นทุนการเงินสูงขึ้น"
+    },
+    {
+     "effect": "ถูกกดดัน",
+     "sector": "หุ้นเติบโต/เทคโนโลยี",
+     "set": [
+      "DELTA"
+     ],
+     "us": [
+      "NVDA",
+      "MSFT"
+     ],
+     "why": "อัตราคิดลดสูงขึ้นกดมูลค่าหุ้นเติบโต"
+    }
+   ],
+   "evidence": [
+    {
+     "title": "ทองโลกร่วงหลุด $3,600 ดอลล์แข็ง, เก็งเฟดขึ้นดอกเบี้ยทุบตลาด",
+     "link": "https://www.infoquest.co.th/2026/699733",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-28T16:34:15Z"
     }
    ]
   }
@@ -76,31 +176,31 @@
   {
    "id": "ai-chips",
    "name": "AI และชิป",
-   "count": 66,
-   "new_24h": 4,
+   "count": 65,
+   "new_24h": 3,
    "latest": "2026-12-28T07:50:15Z",
    "latest_title": "ภาวะตลาดหุ้นจีน: เซี่ยงไฮ้คอมโพสิตปิดลบ 0.11% กังวลสหรัฐฯ คุมส่งออกชิปไปจีน"
   },
   {
    "id": "fed",
    "name": "เฟดและดอกเบี้ยสหรัฐ",
-   "count": 52,
-   "new_24h": 1,
-   "latest": "2026-12-28T06:21:26Z",
-   "latest_title": "ทรัมป์โจมตีเฟด ชี้เป็นศัตรูอันตรายที่สุดของสหรัฐฯ จี้เร่งลดดอกเบี้ย"
+   "count": 53,
+   "new_24h": 2,
+   "latest": "2026-12-28T16:34:15Z",
+   "latest_title": "ทองโลกร่วงหลุด $3,600 ดอลล์แข็ง, เก็งเฟดขึ้นดอกเบี้ยทุบตลาด"
   },
   {
    "id": "oil-mideast",
    "name": "น้ำมันและตะวันออกกลาง",
    "count": 45,
-   "new_24h": 0,
-   "latest": "2026-12-26T03:34:38Z",
-   "latest_title": "ผู้เชี่ยวชาญคาดค่าโดยสารเครื่องบินเอเชียแปซิฟิกยังสูงตลอดปี 2570 แม้ราคาน้ำมันลด"
+   "new_24h": 1,
+   "latest": "2026-12-28T17:08:04Z",
+   "latest_title": "ราคาน้ำมันโลกร่วง หลังดีดตัวช่วงแรก รับข่าวสหรัฐโจมตีคิวบา"
   },
   {
    "id": "gold",
    "name": "ราคาทองคำ",
-   "count": 37,
+   "count": 36,
    "new_24h": 0,
    "latest": "2026-12-25T15:17:44Z",
    "latest_title": "🎄*หากคุณลงทุน 1,000 ดอลล์ในบิตคอยน์-ทองคำเมื่อคริสต์มาสปีที่แล้ว วันนี้จะเหลือมูลค่าเท่าไร?"
@@ -108,7 +208,7 @@
   {
    "id": "baht",
    "name": "ทิศทางเงินบาท",
-   "count": 11,
+   "count": 10,
    "new_24h": 0,
    "latest": "2026-12-25T10:45:32Z",
    "latest_title": "ภาวะตลาดเงินบาท : ปิด 34.00/05 ทรงตัวจากช่วงเช้า ธุรกรรมเบาบางช่วงเทศกาล"
@@ -116,7 +216,7 @@
   {
    "id": "thai-market",
    "name": "ตลาดหุ้นไทย",
-   "count": 26,
+   "count": 23,
    "new_24h": 0,
    "latest": "2026-12-25T05:34:29Z",
    "latest_title": "BIG LOT: รายการซื้อขายบิ๊กล็อตตลาดหุ้นไทยเช้านี้ (By Time)"
@@ -147,6 +247,189 @@
   }
  ],
  "items": [
+  {
+   "id": "39a1b62b9a65",
+   "title": "It’s not just chips — how new controls on exports to China could hit the broader AI trade",
+   "link": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-28T18:13:00Z",
+   "summary": "Optical stocks are falling and rare earth stocks are rallying as Trump’s comments about the bill to restrict AI chip exports could spark retaliation from China.",
+   "image": "https://images.mktw.net/im-38330495",
+   "score": 12,
+   "categories": [
+    "tech_ai",
+    "economy"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "f072a7f3df0c",
+   "title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex บวกกว่า 300 จุด ซื้อขายซบเซา",
+   "link": "https://www.infoquest.co.th/2026/699737",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-28T17:16:45Z",
+   "summary": "ดัชนี Sensex ตลาดหุ้นอินเดีย ดีดตัวขึ้นกว่า 300 จุดในวันนี้ ท่ามกลางการซื้อขายที่ซบเซาในช่วงเทศกาลวันหยุด ดัชนี S&P BSE Sensex [BSE.X] ปิดตลาดที่ 82,519.08 บวก 339.88 จุด หรือ 0.41% The post ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex บวกกว่า 300 จุ…",
+   "image": null,
+   "score": 6,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "eaf54f742815",
+   "title": "ราคาน้ำมันโลกร่วง หลังดีดตัวช่วงแรก รับข่าวสหรัฐโจมตีคิวบา",
+   "link": "https://www.infoquest.co.th/2026/699735",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-28T17:08:04Z",
+   "summary": "ราคาน้ำมันดิบในตลาดโลกร่วงลงในวันนี้ หลังดีดตัวขึ้นในช่วงแรก รับข่าวสหรัฐทำการโจมตีคิวบา ณ เวลา 23.35 น.ตามเวลาไทย ราคาน้ำมันดิบเวสต์เท็กซัส (WTI) [WTI.X] ส่งมอบเดือนก.พ. ลบ 1.26 ดอลลาร์ หรือ 1.56% The post ราคาน้ำมันโลกร่วง หลังดีดตัวช่วง…",
+   "image": null,
+   "score": 7,
+   "categories": [
+    "oil_energy"
+   ],
+   "signals": [
+    "oil_down"
+   ],
+   "stories": [
+    "oil-mideast"
+   ]
+  },
+  {
+   "id": "6545784e18bc",
+   "title": "ทองโลกร่วงหลุด $3,600 ดอลล์แข็ง, เก็งเฟดขึ้นดอกเบี้ยทุบตลาด",
+   "link": "https://www.infoquest.co.th/2026/699733",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-28T16:34:15Z",
+   "summary": "ราคาทองคำโลกปรับตัวลงหลุดระดับ 3,600 ดอลลาร์ในวันนี้ โดยได้รับผลกระทบจากการคาดการณ์ที่ว่า ธนาคารกลางสหรัฐ (เฟด) จะเดินหน้าปรับขึ้นอัตราดอกเบี้ยเพื่อควบคุมเงินเฟ้อ ขณะที่ดอลลาร์ที่แข็งค่า The post ทองโลกร่วงหลุด $3,600 ดอลล์แข็ง, เก็งเฟดขึ้…",
+   "image": null,
+   "score": 12,
+   "categories": [
+    "monetary",
+    "gold"
+   ],
+   "signals": [
+    "rate_hike"
+   ],
+   "stories": [
+    "fed"
+   ]
+  },
+  {
+   "id": "ff3e1a44baaf",
+   "title": "“ทรัมป์” ย้ำพร้อมถล่มคิวบาอย่างหนัก หากคิดตอบโต้สหรัฐ",
+   "link": "https://www.infoquest.co.th/2026/699730",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-28T16:01:56Z",
+   "summary": "ประธานาธิบดีโดนัลด์ ทรัมป์ ผู้นำสหรัฐ ขู่ว่าจะทำการโจมตีคิวบาอย่างรุนแรง หากคิวบาตอบโต้การใช้ปฏิบัติการทางทหารของสหรัฐในวันนี้ “ผมต้องการพูดอย่างชัดเจนกับรัฐบาลคิวบาว่า สิ่งโง่เขลาที่สุดที่พวกเขาจะทำก The post “ทรัมป์” ย้ำพร้อมถล่มคิวบาอย่…",
+   "image": null,
+   "score": 4,
+   "categories": [
+    "trade_geo"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "1d0078f8a441",
+   "title": "ดาวโจนส์ดิ่งกว่า 200 จุด สหรัฐบอมบ์คิวบา, แรงขายหุ้นเทคฯ กดดันตลาด",
+   "link": "https://www.infoquest.co.th/2026/699728",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-28T15:19:50Z",
+   "summary": "ดัชนีดาวโจนส์ดิ่งลงกว่า 200 จุด หลังจากสหรัฐเปิดฉากทำการโจมตีคิวบา ทำให้นักลงทุนมีความกังวลเกี่ยวกับความตึงเครียดทางการเมือง ก่อนเข้าสู่สัปดาห์สุดท้ายของการซื้อขายในปีนี้ นอกจากนี้ The post ดาวโจนส์ดิ่งกว่า 200 จุด สหรัฐบอมบ์คิวบา, แรงขายห…",
+   "image": null,
+   "score": 4,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "e3cc5c5b2aa8",
+   "title": "Two Fed hikes, then a surprise cut? Here’s Goldman Sachs’s new 2027 playbook.",
+   "link": "https://www.marketwatch.com/story/two-fed-hikes-then-a-surprise-cut-heres-goldman-sachss-new-2027-playbook-06ca0f1c?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-28T15:01:00Z",
+   "summary": "Goldman Sachs expects the Fed will squeeze in a rate cut by the end of 2027, but the bank is less cheery about the labor and housing markets.",
+   "image": "https://images.mktw.net/im-80434440",
+   "score": 8,
+   "categories": [
+    "monetary"
+   ],
+   "signals": [
+    "rate_cut"
+   ],
+   "stories": []
+  },
+  {
+   "id": "b5613691af47",
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-28T15:00:00Z",
+   "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+   "image": "https://images.mktw.net/im-88436405",
+   "score": 4,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "606e6e76ed7e",
+   "title": "“ทรัมป์” เตรียมแถลงข่าวเกี่ยวกับคิวบา คืนนี้ 21.30 น.",
+   "link": "https://www.infoquest.co.th/2026/699722",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-28T14:29:47Z",
+   "summary": "ประธานาธิบดีโดนัลด์ ทรัมป์ โพสต์ข้อความบน Truth Social ในวันนี้ ระบุว่า เขาจะจัดการแถลงข่าวที่คฤหาสน์และรีสอร์ต Mar-a-Lago ของเขาในรัฐฟลอริดาเกี่ยวกับปฏิบัติการทางทหารของสหรัฐต่อประเทศคิวบา The post “ทรัมป์” เตรียมแถลงข่าวเกี่ยวกับคิวบา คื…",
+   "image": null,
+   "score": 4,
+   "categories": [
+    "trade_geo"
+   ],
+   "signals": [],
+   "stories": []
+  },
   {
    "id": "81a91c3772eb",
    "title": "แฮ็กเกอร์ใช้ AI เจาะระบบบริษัทรับชำระเงินจีนกว่า 50 แห่ง สูญเงินหลายล้านหยวน",
@@ -316,25 +599,6 @@
    "stories": [
     "ai-chips"
    ]
-  },
-  {
-   "id": "b5613691af47",
-   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-12-28T00:30:00Z",
-   "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-   "image": "https://images.mktw.net/im-88436405",
-   "score": 4,
-   "categories": [
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": []
   },
   {
    "id": "ccd381b0ee81",
@@ -13738,215 +14002,6 @@
    "score": 4,
    "categories": [
     "tech_ai"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "aed167976779",
-   "title": "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance",
-   "link": "https://www.marketwatch.com/story/we-are-living-in-perilous-times-if-nvidias-jensen-huang-dictates-your-401-k-balance-e0942d1e?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-28T16:00:00Z",
-   "summary": "Why did a futurist with Huang’s prescient vision build a company where all roads lead to him?",
-   "image": "https://images.mktw.net/im-58425830",
-   "score": 3,
-   "categories": [
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": [
-    "ai-chips"
-   ]
-  },
-  {
-   "id": "82a337625c7f",
-   "title": "These tech stocks may let you play defense without giving up on AI",
-   "link": "https://www.marketwatch.com/story/these-tech-stocks-may-let-you-play-defense-without-giving-up-on-ai-523ce26d?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-28T12:30:00Z",
-   "summary": "Amphenol, CDW, Sensata Technologies and TE Connectivity stood out when an Evercore analyst did a stress test of the hardware-related stocks he covers.",
-   "image": "https://images.mktw.net/im-13138384",
-   "score": 7,
-   "categories": [
-    "stock_market",
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "5007e23e1b58",
-   "title": "โบรกฯ มองบวก Uptick Rule คัมแบ็ก! ลุ้นลดแรงกดดันหุ้นไทย แต่ไม่การันตีแรงซื้อคืน",
-   "link": "https://www.prachachat.net/finance/news-2103973",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-28T12:22:19Z",
-   "summary": "CGSI มองบวก ตลท. ดึง Uptick Rule กลับมาใช้ หลังแรงขายชอร์ตหุ้นใหญ่กดดัน SET หลุด 1,450 จุด จับตา 1 เดือนมาตรการจะลดแรงขายและความผันผวนได้แค่ไหน พร้อมเตือนชอร์ตหนักไม่ได้การันตีว่าจะเกิดแรงซื้อคืน (Short Covering) นักวิเคราะห์บริษัทหลักทรัพ…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/01/12-2-concept-financial-investment-stock-market-businessmen-are-using-tablets-buying-selling-stocks-funds-cards-gold.jpg",
-   "score": 6,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": [
-    "thai-market"
-   ]
-  },
-  {
-   "id": "2e7d156b7179",
-   "title": "พาณิชย์ดึงผู้นำเข้าข้าวฮ่องกง 26 บริษัท โชว์ศักยภาพข้าวไทย รักษาแชมป์ส่วนแบ่งตลาดกว่า 50%",
-   "link": "https://www.prachachat.net/economic/news-2103963",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-28T11:30:46Z",
-   "summary": "กรมการค้าต่างประเทศนำคณะผู้นำเข้าข้าวฮ่องกง 26 บริษัท กว่า 30 คน เยือนเชียงใหม่ โชว์ศักยภาพการผลิตและนวัตกรรมข้าวคุณภาพสูง รักษาส่วนแบ่งตลาดข้าวอันดับ 1 ในฮ่องกงกว่า 50% หลังส่งออก 9 เดือนแรกปี 2569 กว่า 104,146 ตัน พร้อมชูโอกาสขยายตลาดข้า…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/S__75571308.jpg",
-   "score": 6,
-   "categories": [
-    "economy"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "260e5bfd93f3",
-   "title": "ไทยรับไม้ต่อประธาน ACMECS เสนอ 5 ประเทศ แก้มลพิษข้ามแดน–เชื่อมเศรษฐกิจ",
-   "link": "https://www.prachachat.net/politics/news-2103954",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-28T11:23:42Z",
-   "summary": "ไทย รับไม้ต่อเมียนมา เป็นประธาน ACMECS ‘อนุทิน’ เสนอเวทีผู้นำยุทธศาสตร์ความร่วมมือฃเศรษฐกิจอิรวดี–เจ้าพระยา–แม่โขง ผนึก 5 ประเทศ แก้มลพิษข้ามแดน–ปราบสแกมเมอร์ เดินหน้าเชื่อมโยงเศรษฐกิจ ที่เวียดนาม นายอนุทิน ชาญวีรกูล นายกรัฐมนตรี และรัฐมนต…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/S__68124691.jpg",
-   "score": 4,
-   "categories": [
-    "economy"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "cadc11f088bf",
-   "title": "KBANK คาดกรอบบาทสัปดาห์หน้า 33.70-34.20 จับตาทิศทางราคาทอง-เม็ดเงินต่างชาติ",
-   "link": "https://www.infoquest.co.th/2026/686838",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-28T10:55:12Z",
-   "summary": "ธนาคารกสิกรไทย (KBANK) มองกรอบค่าเงินบาทสัปดาห์หน้า (30 พ.ย.-4 ธ.ค.)ที่ 33.70-34.20 บาท/ดอลลาร์ จากปิดตลาดวันศุกร์ที่ 27 พ.ย.ที่ 33.91 บาท/ดอลลาร์ ในช่วงต้นถึงกลางสัปดาห์ เงินบาททยอยอ่อนค่าลงสอดคล้องก The post KBANK คาดกรอบบาทสัปดาห์หน้า 3…",
-   "image": null,
-   "score": 11,
-   "categories": [
-    "fx",
-    "gold"
-   ],
-   "signals": [
-    "baht_weak"
-   ],
-   "stories": [
-    "baht",
-    "gold"
-   ]
-  },
-  {
-   "id": "abd127ade38f",
-   "title": "ตลท.ใช้เกณฑ์ Uptick กับทุกหลักทรัพย์ที่ขายชอร์ตได้เป็นการชั่วคราว เริ่ม 30 พ.ย. -30 ธ.ค.นี้ ลดผันผวนตลาดหุ้นไทย",
-   "link": "https://www.infoquest.co.th/2026/686850",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-28T10:14:11Z",
-   "summary": "สืบเนื่องจากตลาดหุ้นทั่วโลกผันผวนสูงจากแรงขายหุ้นที่เกี่ยวข้องกับเทคโนโลยีปัญญาประดิษฐ์ (AI) ในวงกว้างทั่วโลก (Global Sell-off) ประกอบกับความไม่แน่นอนของปัจจัยต่างประเทศอื่น ๆ ส่งผลให้ดัชนีตลาดหลักทรั The post ตลท.ใช้เกณฑ์ Uptick กับทุกหลั…",
-   "image": null,
-   "score": 8,
-   "categories": [
-    "stock_market",
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": [
-    "thai-market"
-   ]
-  },
-  {
-   "id": "ef8c621dccd2",
-   "title": "ตลท. ดึงเบรกชอร์ตเซลล์ งัด Uptick Rule คุมหุ้นไทย 30 พ.ย.-30 ธ.ค. 69",
-   "link": "https://www.prachachat.net/finance/news-2103950",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-28T10:07:41Z",
-   "summary": "บอร์ด ตลท. มีมติคืนชีพเกณฑ์ Uptick Rule ชั่วคราว ครอบคลุมทุกหลักทรัพย์ที่อนุญาตให้ขายชอร์ต ยกเว้นคำสั่ง Market Maker หลังตลาดหุ้นผันผวนหนักจากแรงเทขายหุ้น AI ทั่วโลก เริ่ม 30 พ.ย. ถึง 30 ธ.ค. 2569 พร้อมเปิดทางยกเลิกมาตรการก่อนกำหนดหากสถานก…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2023/03/%E0%B8%94%E0%B8%B5%E0%B9%84%E0%B8%8B%E0%B8%99%E0%B9%8C%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B8%A1%E0%B8%B5%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD-2023-03-16T154104.195.jpg",
-   "score": 7,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": [
-    "thai-market"
-   ]
-  },
-  {
-   "id": "9ff6ab67c64b",
-   "title": "ตึงเครียดช่องแคบฮอร์มุซปะทุ สหรัฐฯ เพิ่มมาตรการปิดล้อม หวั่นกระทบอุปทานพลังงานโลก",
-   "link": "https://www.infoquest.co.th/2026/686846",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-28T09:34:41Z",
-   "summary": "สถานการณ์ความตึงเครียดในตะวันออกกลางทวีความรุนแรงขึ้นในวันนี้ (28 พ.ย.) หลังอิหร่านรายงานเหตุเรือบรรทุกน้ำมันเกิดไฟไหม้ 2 ลำจากเหตุทุ่นระเบิดทางทะเล ขณะที่สหรัฐฯ เดินหน้าเสริมมาตรการปิดล้อมทางทะเลต่ออ The post ตึงเครียดช่องแคบฮอร์มุซปะทุ ส…",
-   "image": null,
-   "score": 9,
-   "categories": [
-    "trade_geo",
-    "oil_energy"
-   ],
-   "signals": [],
-   "stories": [
-    "oil-mideast"
-   ]
-  },
-  {
-   "id": "23c45f23d978",
-   "title": "แบงก์ใหญ่สหรัฐฯ เตรียมจ่าย 400 ล้านดอลลาร์ ยุติคดีฮั้วกำหนดราคาพันธบัตรเทศบาล",
-   "link": "https://www.infoquest.co.th/2026/686837",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-28T08:55:25Z",
-   "summary": "บริษัทการเงินในย่านวอลล์สตรีท รวมถึงธนาคารรายใหญ่หลายแห่ง เตรียมจ่ายเงินมากกว่า 400 ล้านดอลลาร์สหรัฐ เพื่อยุติคดีฟ้องร้องที่กล่าวหาว่าร่วมกันสมคบคิดกำหนดราคาในตลาดพันธบัตรเทศบาล (Municipal Bonds) The post แบงก์ใหญ่สหรัฐฯ เตรียมจ่าย 400 ล้า…",
-   "image": null,
-   "score": 5,
-   "categories": [
-    "stock_market"
    ],
    "signals": [],
    "stories": []

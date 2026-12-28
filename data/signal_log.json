@@ -23576,7 +23576,9 @@
   "r1": -0.67,
   "x1": -1.32,
   "r5": 3.21,
-  "x5": 3.21
+  "x5": 3.21,
+  "r20": -1.82,
+  "x20": -3.4
  },
  "gold_up|GLD|2026-12-02": {
   "signal": "gold_up",
@@ -36857,7 +36859,9 @@
   "r1": -1.23,
   "x1": -1.87,
   "r5": 6.83,
-  "x5": 6.83
+  "x5": 6.83,
+  "r20": 0.88,
+  "x20": -0.71
  },
  "gold_up|NEM|2026-12-02": {
   "signal": "gold_up",
@@ -51908,6 +51912,17 @@
   "x1": -0.81,
   "base_date": "2026-12-23"
  },
+ "oil_down|AAV|2026-12-29": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "AAV",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-29",
+  "news_title": "ราคาน้ำมันโลกร่วง หลังดีดตัวช่วงแรก รับข่าวสหรัฐโจมตีคิวบา",
+  "news_link": "https://www.infoquest.co.th/2026/699735",
+  "base_date": "2026-12-28"
+ },
  "oil_down|BCP|2017-01-05": {
   "signal": "oil_down",
   "signal_name": "น้ำมันลง",
@@ -66883,6 +66898,17 @@
   "r1": 0.26,
   "x1": -0.55,
   "base_date": "2026-12-23"
+ },
+ "oil_down|BCP|2026-12-29": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "BCP",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-29",
+  "news_title": "ราคาน้ำมันโลกร่วง หลังดีดตัวช่วงแรก รับข่าวสหรัฐโจมตีคิวบา",
+  "news_link": "https://www.infoquest.co.th/2026/699735",
+  "base_date": "2026-12-28"
  },
  "oil_down|COP|2017-01-05": {
   "signal": "oil_down",
@@ -81860,6 +81886,17 @@
   "x1": 0.02,
   "base_date": "2026-12-23"
  },
+ "oil_down|COP|2026-12-29": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "COP",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-29",
+  "news_title": "ราคาน้ำมันโลกร่วง หลังดีดตัวช่วงแรก รับข่าวสหรัฐโจมตีคิวบา",
+  "news_link": "https://www.infoquest.co.th/2026/699735",
+  "base_date": "2026-12-28"
+ },
  "oil_down|CVX|2017-01-05": {
   "signal": "oil_down",
   "signal_name": "น้ำมันลง",
@@ -96835,6 +96872,17 @@
   "r1": 0.68,
   "x1": -0.04,
   "base_date": "2026-12-23"
+ },
+ "oil_down|CVX|2026-12-29": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "CVX",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-29",
+  "news_title": "ราคาน้ำมันโลกร่วง หลังดีดตัวช่วงแรก รับข่าวสหรัฐโจมตีคิวบา",
+  "news_link": "https://www.infoquest.co.th/2026/699735",
+  "base_date": "2026-12-28"
  },
  "oil_down|DAL|2017-01-05": {
   "signal": "oil_down",
@@ -111812,6 +111860,17 @@
   "x1": 0.21,
   "base_date": "2026-12-23"
  },
+ "oil_down|DAL|2026-12-29": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "DAL",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-29",
+  "news_title": "ราคาน้ำมันโลกร่วง หลังดีดตัวช่วงแรก รับข่าวสหรัฐโจมตีคิวบา",
+  "news_link": "https://www.infoquest.co.th/2026/699735",
+  "base_date": "2026-12-28"
+ },
  "oil_down|PTTEP|2017-01-05": {
   "signal": "oil_down",
   "signal_name": "น้ำมันลง",
@@ -126787,6 +126846,17 @@
   "r1": 0.0,
   "x1": -0.81,
   "base_date": "2026-12-23"
+ },
+ "oil_down|PTTEP|2026-12-29": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "PTTEP",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-29",
+  "news_title": "ราคาน้ำมันโลกร่วง หลังดีดตัวช่วงแรก รับข่าวสหรัฐโจมตีคิวบา",
+  "news_link": "https://www.infoquest.co.th/2026/699735",
+  "base_date": "2026-12-28"
  },
  "oil_down|PTT|2017-01-05": {
   "signal": "oil_down",
@@ -141764,6 +141834,17 @@
   "x1": -1.33,
   "base_date": "2026-12-23"
  },
+ "oil_down|PTT|2026-12-29": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "PTT",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-29",
+  "news_title": "ราคาน้ำมันโลกร่วง หลังดีดตัวช่วงแรก รับข่าวสหรัฐโจมตีคิวบา",
+  "news_link": "https://www.infoquest.co.th/2026/699735",
+  "base_date": "2026-12-28"
+ },
  "oil_down|TOP|2017-01-05": {
   "signal": "oil_down",
   "signal_name": "น้ำมันลง",
@@ -156739,6 +156820,17 @@
   "r1": 2.44,
   "x1": 1.63,
   "base_date": "2026-12-23"
+ },
+ "oil_down|TOP|2026-12-29": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "TOP",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-29",
+  "news_title": "ราคาน้ำมันโลกร่วง หลังดีดตัวช่วงแรก รับข่าวสหรัฐโจมตีคิวบา",
+  "news_link": "https://www.infoquest.co.th/2026/699735",
+  "base_date": "2026-12-28"
  },
  "oil_down|UAL|2017-01-05": {
   "signal": "oil_down",
@@ -171716,6 +171808,17 @@
   "x1": 0.21,
   "base_date": "2026-12-23"
  },
+ "oil_down|UAL|2026-12-29": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "UAL",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-29",
+  "news_title": "ราคาน้ำมันโลกร่วง หลังดีดตัวช่วงแรก รับข่าวสหรัฐโจมตีคิวบา",
+  "news_link": "https://www.infoquest.co.th/2026/699735",
+  "base_date": "2026-12-28"
+ },
  "oil_down|XOM|2017-01-05": {
   "signal": "oil_down",
   "signal_name": "น้ำมันลง",
@@ -186691,6 +186794,17 @@
   "r1": 0.62,
   "x1": -0.1,
   "base_date": "2026-12-23"
+ },
+ "oil_down|XOM|2026-12-29": {
+  "signal": "oil_down",
+  "signal_name": "น้ำมันลง",
+  "ticker": "XOM",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-29",
+  "news_title": "ราคาน้ำมันโลกร่วง หลังดีดตัวช่วงแรก รับข่าวสหรัฐโจมตีคิวบา",
+  "news_link": "https://www.infoquest.co.th/2026/699735",
+  "base_date": "2026-12-28"
  },
  "oil_up|AAV|2017-01-03": {
   "signal": "oil_up",
@@ -239773,7 +239887,9 @@
   "r1": 1.23,
   "x1": 0.58,
   "r5": 0.34,
-  "x5": 0.34
+  "x5": 0.34,
+  "r20": 0.2,
+  "x20": -1.39
  },
  "oil_up|COP|2026-11-30": {
   "signal": "oil_up",
@@ -239788,7 +239904,9 @@
   "r1": 1.23,
   "x1": 0.58,
   "r5": 0.34,
-  "x5": 0.34
+  "x5": 0.34,
+  "r20": 0.2,
+  "x20": -1.39
  },
  "oil_up|COP|2026-12-01": {
   "signal": "oil_up",
@@ -239936,7 +240054,9 @@
   "news_link": "https://www.infoquest.co.th/2026/696447",
   "r1": 1.77,
   "x1": 1.26,
-  "base_date": "2026-12-18"
+  "base_date": "2026-12-18",
+  "r5": 5.59,
+  "x5": 4.06
  },
  "oil_up|COP|2026-12-24": {
   "signal": "oil_up",
@@ -257526,7 +257646,9 @@
   "r1": -0.22,
   "x1": -0.86,
   "r5": -0.26,
-  "x5": -0.26
+  "x5": -0.26,
+  "r20": 0.03,
+  "x20": -1.55
  },
  "oil_up|CVX|2026-11-30": {
   "signal": "oil_up",
@@ -257541,7 +257663,9 @@
   "r1": -0.22,
   "x1": -0.86,
   "r5": -0.26,
-  "x5": -0.26
+  "x5": -0.26,
+  "r20": 0.03,
+  "x20": -1.55
  },
  "oil_up|CVX|2026-12-01": {
   "signal": "oil_up",
@@ -257689,7 +257813,9 @@
   "news_link": "https://www.infoquest.co.th/2026/696447",
   "r1": 1.6,
   "x1": 1.09,
-  "base_date": "2026-12-18"
+  "base_date": "2026-12-18",
+  "r5": 5.96,
+  "x5": 4.43
  },
  "oil_up|CVX|2026-12-24": {
   "signal": "oil_up",
@@ -275279,7 +275405,9 @@
   "r1": -1.17,
   "x1": -1.81,
   "r5": -1.58,
-  "x5": -1.58
+  "x5": -1.58,
+  "r20": -1.37,
+  "x20": -2.95
  },
  "oil_up|DAL|2026-11-30": {
   "signal": "oil_up",
@@ -275294,7 +275422,9 @@
   "r1": -1.17,
   "x1": -1.81,
   "r5": -1.58,
-  "x5": -1.58
+  "x5": -1.58,
+  "r20": -1.37,
+  "x20": -2.95
  },
  "oil_up|DAL|2026-12-01": {
   "signal": "oil_up",
@@ -275442,7 +275572,9 @@
   "news_link": "https://www.infoquest.co.th/2026/696447",
   "r1": 0.28,
   "x1": -0.24,
-  "base_date": "2026-12-18"
+  "base_date": "2026-12-18",
+  "r5": 2.46,
+  "x5": 0.93
  },
  "oil_up|DAL|2026-12-24": {
   "signal": "oil_up",
@@ -346291,7 +346423,9 @@
   "r1": -1.2,
   "x1": -1.85,
   "r5": -0.02,
-  "x5": -0.02
+  "x5": -0.02,
+  "r20": -0.02,
+  "x20": -1.6
  },
  "oil_up|UAL|2026-11-30": {
   "signal": "oil_up",
@@ -346306,7 +346440,9 @@
   "r1": -1.2,
   "x1": -1.85,
   "r5": -0.02,
-  "x5": -0.02
+  "x5": -0.02,
+  "r20": -0.02,
+  "x20": -1.6
  },
  "oil_up|UAL|2026-12-01": {
   "signal": "oil_up",
@@ -346454,7 +346590,9 @@
   "news_link": "https://www.infoquest.co.th/2026/696447",
   "r1": -0.68,
   "x1": -1.2,
-  "base_date": "2026-12-18"
+  "base_date": "2026-12-18",
+  "r5": 1.17,
+  "x5": -0.36
  },
  "oil_up|UAL|2026-12-24": {
   "signal": "oil_up",
@@ -364044,7 +364182,9 @@
   "r1": 0.82,
   "x1": 0.18,
   "r5": 1.01,
-  "x5": 1.01
+  "x5": 1.01,
+  "r20": 0.58,
+  "x20": -1.0
  },
  "oil_up|XOM|2026-11-30": {
   "signal": "oil_up",
@@ -364059,7 +364199,9 @@
   "r1": 0.82,
   "x1": 0.18,
   "r5": 1.01,
-  "x5": 1.01
+  "x5": 1.01,
+  "r20": 0.58,
+  "x20": -1.0
  },
  "oil_up|XOM|2026-12-01": {
   "signal": "oil_up",
@@ -364207,7 +364349,9 @@
   "news_link": "https://www.infoquest.co.th/2026/696447",
   "r1": 0.96,
   "x1": 0.45,
-  "base_date": "2026-12-18"
+  "base_date": "2026-12-18",
+  "r5": 4.41,
+  "x5": 2.88
  },
  "oil_up|XOM|2026-12-24": {
   "signal": "oil_up",
@@ -374166,7 +374310,9 @@
   "date": "2026-12-28",
   "news_title": "ทรัมป์โจมตีเฟด ชี้เป็นศัตรูอันตรายที่สุดของสหรัฐฯ จี้เร่งลดดอกเบี้ย",
   "news_link": "https://www.infoquest.co.th/2026/699459",
-  "base_date": "2026-12-24"
+  "base_date": "2026-12-24",
+  "r1": -0.58,
+  "x1": -0.34
  },
  "rate_cut|BBL|2017-01-06": {
   "signal": "rate_cut",
@@ -413956,7 +414102,9 @@
   "date": "2026-12-28",
   "news_title": "ทรัมป์โจมตีเฟด ชี้เป็นศัตรูอันตรายที่สุดของสหรัฐฯ จี้เร่งลดดอกเบี้ย",
   "news_link": "https://www.infoquest.co.th/2026/699459",
-  "base_date": "2026-12-24"
+  "base_date": "2026-12-24",
+  "r1": -0.02,
+  "x1": 0.22
  },
  "rate_cut|KBANK|2017-01-06": {
   "signal": "rate_cut",
@@ -443798,7 +443946,9 @@
   "date": "2026-12-28",
   "news_title": "ทรัมป์โจมตีเฟด ชี้เป็นศัตรูอันตรายที่สุดของสหรัฐฯ จี้เร่งลดดอกเบี้ย",
   "news_link": "https://www.infoquest.co.th/2026/699459",
-  "base_date": "2026-12-24"
+  "base_date": "2026-12-24",
+  "r1": -0.33,
+  "x1": -0.1
  },
  "rate_cut|NVDA|2017-01-06": {
   "signal": "rate_cut",
@@ -453744,7 +453894,9 @@
   "date": "2026-12-28",
   "news_title": "ทรัมป์โจมตีเฟด ชี้เป็นศัตรูอันตรายที่สุดของสหรัฐฯ จี้เร่งลดดอกเบี้ย",
   "news_link": "https://www.infoquest.co.th/2026/699459",
-  "base_date": "2026-12-24"
+  "base_date": "2026-12-24",
+  "r1": -1.0,
+  "x1": -0.76
  },
  "rate_cut|SCB|2017-01-06": {
   "signal": "rate_cut",
@@ -476862,7 +477014,9 @@
   "r1": -0.88,
   "x1": -1.52,
   "r5": -5.1,
-  "x5": -5.1
+  "x5": -5.1,
+  "r20": -3.86,
+  "x20": -5.45
  },
  "rate_hike|BAC|2026-12-01": {
   "signal": "rate_hike",
@@ -477085,7 +477239,9 @@
   "news_link": "https://www.infoquest.co.th/2026/695652",
   "base_date": "2026-12-18",
   "r1": 0.89,
-  "x1": 0.32
+  "x1": 0.32,
+  "r5": 1.32,
+  "x5": -0.21
  },
  "rate_hike|BAC|2026-12-21": {
   "signal": "rate_hike",
@@ -477098,7 +477254,9 @@
   "news_link": "https://www.infoquest.co.th/2026/696449",
   "r1": 0.73,
   "x1": 0.08,
-  "base_date": "2026-12-18"
+  "base_date": "2026-12-18",
+  "r5": 1.32,
+  "x5": -0.21
  },
  "rate_hike|BAC|2026-12-22": {
   "signal": "rate_hike",
@@ -477138,6 +477296,19 @@
   "r1": 1.19,
   "x1": 0.48,
   "base_date": "2026-12-23"
+ },
+ "rate_hike|BAC|2026-12-28": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "BAC",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-28",
+  "news_title": "ทองโลกร่วงหลุด $3,600 ดอลล์แข็ง, เก็งเฟดขึ้นดอกเบี้ยทุบตลาด",
+  "news_link": "https://www.infoquest.co.th/2026/699733",
+  "r1": -0.58,
+  "x1": -0.34,
+  "base_date": "2026-12-24"
  },
  "rate_hike|BBL|2017-01-05": {
   "signal": "rate_hike",
@@ -492221,6 +492392,19 @@
   "x1": -0.27,
   "base_date": "2026-12-23"
  },
+ "rate_hike|BBL|2026-12-28": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "BBL",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-28",
+  "news_title": "ทองโลกร่วงหลุด $3,600 ดอลล์แข็ง, เก็งเฟดขึ้นดอกเบี้ยทุบตลาด",
+  "news_link": "https://www.infoquest.co.th/2026/699733",
+  "r1": -0.27,
+  "x1": -0.06,
+  "base_date": "2026-12-25"
+ },
  "rate_hike|CPN|2017-01-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -507302,6 +507486,19 @@
   "r1": 0.78,
   "x1": -0.03,
   "base_date": "2026-12-23"
+ },
+ "rate_hike|CPN|2026-12-28": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "CPN",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-28",
+  "news_title": "ทองโลกร่วงหลุด $3,600 ดอลล์แข็ง, เก็งเฟดขึ้นดอกเบี้ยทุบตลาด",
+  "news_link": "https://www.infoquest.co.th/2026/699733",
+  "r1": 1.15,
+  "x1": 1.35,
+  "base_date": "2026-12-25"
  },
  "rate_hike|DELTA|2017-01-05": {
   "signal": "rate_hike",
@@ -522385,6 +522582,19 @@
   "x1": 1.99,
   "base_date": "2026-12-23"
  },
+ "rate_hike|DELTA|2026-12-28": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "DELTA",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-28",
+  "news_title": "ทองโลกร่วงหลุด $3,600 ดอลล์แข็ง, เก็งเฟดขึ้นดอกเบี้ยทุบตลาด",
+  "news_link": "https://www.infoquest.co.th/2026/699733",
+  "r1": -0.79,
+  "x1": -0.59,
+  "base_date": "2026-12-25"
+ },
  "rate_hike|JPM|2017-01-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -537184,7 +537394,9 @@
   "r1": -0.2,
   "x1": -0.85,
   "r5": -1.39,
-  "x5": -1.39
+  "x5": -1.39,
+  "r20": -3.57,
+  "x20": -5.15
  },
  "rate_hike|JPM|2026-12-01": {
   "signal": "rate_hike",
@@ -537407,7 +537619,9 @@
   "news_link": "https://www.infoquest.co.th/2026/695652",
   "base_date": "2026-12-18",
   "r1": 0.56,
-  "x1": -0.01
+  "x1": -0.01,
+  "r5": 2.37,
+  "x5": 0.84
  },
  "rate_hike|JPM|2026-12-21": {
   "signal": "rate_hike",
@@ -537420,7 +537634,9 @@
   "news_link": "https://www.infoquest.co.th/2026/696449",
   "r1": 0.56,
   "x1": -0.1,
-  "base_date": "2026-12-18"
+  "base_date": "2026-12-18",
+  "r5": 2.37,
+  "x5": 0.84
  },
  "rate_hike|JPM|2026-12-22": {
   "signal": "rate_hike",
@@ -537460,6 +537676,19 @@
   "r1": 0.88,
   "x1": 0.17,
   "base_date": "2026-12-23"
+ },
+ "rate_hike|JPM|2026-12-28": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "JPM",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-28",
+  "news_title": "ทองโลกร่วงหลุด $3,600 ดอลล์แข็ง, เก็งเฟดขึ้นดอกเบี้ยทุบตลาด",
+  "news_link": "https://www.infoquest.co.th/2026/699733",
+  "r1": -0.02,
+  "x1": 0.22,
+  "base_date": "2026-12-24"
  },
  "rate_hike|KBANK|2017-01-05": {
   "signal": "rate_hike",
@@ -552543,6 +552772,19 @@
   "x1": 0.4,
   "base_date": "2026-12-23"
  },
+ "rate_hike|KBANK|2026-12-28": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "KBANK",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-28",
+  "news_title": "ทองโลกร่วงหลุด $3,600 ดอลล์แข็ง, เก็งเฟดขึ้นดอกเบี้ยทุบตลาด",
+  "news_link": "https://www.infoquest.co.th/2026/699733",
+  "r1": -0.8,
+  "x1": -0.6,
+  "base_date": "2026-12-25"
+ },
  "rate_hike|LH|2017-01-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -567625,6 +567867,19 @@
   "x1": 0.28,
   "base_date": "2026-12-23"
  },
+ "rate_hike|LH|2026-12-28": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "LH",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-28",
+  "news_title": "ทองโลกร่วงหลุด $3,600 ดอลล์แข็ง, เก็งเฟดขึ้นดอกเบี้ยทุบตลาด",
+  "news_link": "https://www.infoquest.co.th/2026/699733",
+  "r1": -0.54,
+  "x1": -0.34,
+  "base_date": "2026-12-25"
+ },
  "rate_hike|MSFT|2017-01-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -582424,7 +582679,9 @@
   "r1": -1.15,
   "x1": -1.79,
   "r5": -9.07,
-  "x5": -9.06
+  "x5": -9.06,
+  "r20": -5.64,
+  "x20": -7.22
  },
  "rate_hike|MSFT|2026-12-01": {
   "signal": "rate_hike",
@@ -582647,7 +582904,9 @@
   "news_link": "https://www.infoquest.co.th/2026/695652",
   "base_date": "2026-12-18",
   "r1": 1.6,
-  "x1": 1.03
+  "x1": 1.03,
+  "r5": 2.86,
+  "x5": 1.33
  },
  "rate_hike|MSFT|2026-12-21": {
   "signal": "rate_hike",
@@ -582660,7 +582919,9 @@
   "news_link": "https://www.infoquest.co.th/2026/696449",
   "r1": 1.46,
   "x1": 0.81,
-  "base_date": "2026-12-18"
+  "base_date": "2026-12-18",
+  "r5": 2.86,
+  "x5": 1.33
  },
  "rate_hike|MSFT|2026-12-22": {
   "signal": "rate_hike",
@@ -582700,6 +582961,19 @@
   "r1": 1.4,
   "x1": 0.68,
   "base_date": "2026-12-23"
+ },
+ "rate_hike|MSFT|2026-12-28": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "MSFT",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-28",
+  "news_title": "ทองโลกร่วงหลุด $3,600 ดอลล์แข็ง, เก็งเฟดขึ้นดอกเบี้ยทุบตลาด",
+  "news_link": "https://www.infoquest.co.th/2026/699733",
+  "r1": -0.33,
+  "x1": -0.1,
+  "base_date": "2026-12-24"
  },
  "rate_hike|NVDA|2017-01-05": {
   "signal": "rate_hike",
@@ -597500,7 +597774,9 @@
   "r1": 1.37,
   "x1": 0.72,
   "r5": -7.62,
-  "x5": -7.61
+  "x5": -7.61,
+  "r20": -6.7,
+  "x20": -8.28
  },
  "rate_hike|NVDA|2026-12-01": {
   "signal": "rate_hike",
@@ -597723,7 +597999,9 @@
   "news_link": "https://www.infoquest.co.th/2026/695652",
   "base_date": "2026-12-18",
   "r1": -0.08,
-  "x1": -0.65
+  "x1": -0.65,
+  "r5": -0.57,
+  "x5": -2.11
  },
  "rate_hike|NVDA|2026-12-21": {
   "signal": "rate_hike",
@@ -597736,7 +598014,9 @@
   "news_link": "https://www.infoquest.co.th/2026/696449",
   "r1": 0.16,
   "x1": -0.5,
-  "base_date": "2026-12-18"
+  "base_date": "2026-12-18",
+  "r5": -0.57,
+  "x5": -2.11
  },
  "rate_hike|NVDA|2026-12-22": {
   "signal": "rate_hike",
@@ -597776,6 +598056,19 @@
   "r1": 0.72,
   "x1": 0.01,
   "base_date": "2026-12-23"
+ },
+ "rate_hike|NVDA|2026-12-28": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "NVDA",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-28",
+  "news_title": "ทองโลกร่วงหลุด $3,600 ดอลล์แข็ง, เก็งเฟดขึ้นดอกเบี้ยทุบตลาด",
+  "news_link": "https://www.infoquest.co.th/2026/699733",
+  "r1": -1.0,
+  "x1": -0.76,
+  "base_date": "2026-12-24"
  },
  "rate_hike|SCB|2017-01-05": {
   "signal": "rate_hike",
@@ -609351,6 +609644,19 @@
   "r1": 1.63,
   "x1": 0.82,
   "base_date": "2026-12-23"
+ },
+ "rate_hike|SCB|2026-12-28": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "SCB",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-28",
+  "news_title": "ทองโลกร่วงหลุด $3,600 ดอลล์แข็ง, เก็งเฟดขึ้นดอกเบี้ยทุบตลาด",
+  "news_link": "https://www.infoquest.co.th/2026/699733",
+  "r1": -0.32,
+  "x1": -0.12,
+  "base_date": "2026-12-25"
  },
  "tariff|AAPL|2017-01-02": {
   "signal": "tariff",
@@ -637256,7 +637562,9 @@
   "r1": -1.27,
   "x1": -1.91,
   "r5": -3.49,
-  "x5": -3.49
+  "x5": -3.49,
+  "r20": -3.94,
+  "x20": -5.52
  },
  "tariff|AAPL|2026-12-01": {
   "signal": "tariff",
@@ -637374,7 +637682,9 @@
   "news_link": "https://www.infoquest.co.th/2026/695668",
   "base_date": "2026-12-18",
   "r1": 1.15,
-  "x1": 0.58
+  "x1": 0.58,
+  "r5": 1.97,
+  "x5": 0.44
  },
  "tariff|CPF|2017-01-02": {
   "signal": "tariff",
@@ -777380,7 +777690,9 @@
   "r1": 3.4,
   "x1": 2.76,
   "r5": 1.92,
-  "x5": 1.92
+  "x5": 1.92,
+  "r20": -2.33,
+  "x20": -3.91
  },
  "tariff|TSM|2026-12-01": {
   "signal": "tariff",
@@ -777498,7 +777810,9 @@
   "news_link": "https://www.infoquest.co.th/2026/695668",
   "base_date": "2026-12-18",
   "r1": 0.17,
-  "x1": -0.39
+  "x1": -0.39,
+  "r5": -2.8,
+  "x5": -4.33
  },
  "tariff|TU|2017-01-02": {
   "signal": "tariff",
@@ -809966,7 +810280,9 @@
   "r1": 0.76,
   "x1": 0.12,
   "r5": 6.2,
-  "x5": 6.2
+  "x5": 6.2,
+  "r20": 11.88,
+  "x20": 10.29
  },
  "tech_rally|AMD|2026-12-09": {
   "signal": "tech_rally",
@@ -827858,7 +828174,9 @@
   "r1": 1.37,
   "x1": 0.72,
   "r5": -7.62,
-  "x5": -7.61
+  "x5": -7.61,
+  "r20": -6.7,
+  "x20": -8.28
  },
  "tech_rally|NVDA|2026-12-09": {
   "signal": "tech_rally",
@@ -832331,7 +832649,9 @@
   "r1": 3.4,
   "x1": 2.76,
   "r5": 1.92,
-  "x5": 1.92
+  "x5": 1.92,
+  "r20": -2.33,
+  "x20": -3.91
  },
  "tech_rally|TSM|2026-12-09": {
   "signal": "tech_rally",
