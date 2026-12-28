@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-27T20:37:22Z",
+  "generated_at": "2026-12-28T00:58:07Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -24,10 +24,10 @@
   {
    "id": "ai-chips",
    "name": "AI และชิป",
-   "count": 63,
-   "new_24h": 2,
-   "latest": "2026-12-27T09:52:35Z",
-   "latest_title": "รัฐบาลเดินหน้าปี 70 ดัน Reinvent Thailand ลุยพลังงานสะอาด-EV คุมเข้มดาต้าเซ็นเตอร์รับลงทุน AI"
+   "count": 64,
+   "new_24h": 3,
+   "latest": "2026-12-28T00:39:25Z",
+   "latest_title": "ทรัมป์จะปล่อยให้กฎหมายควบคุมการส่งออกชิปมีผลบังคับใช้โดยไม่ลงนาม"
   },
   {
    "id": "oil-mideast",
@@ -40,7 +40,7 @@
   {
    "id": "gold",
    "name": "ราคาทองคำ",
-   "count": 39,
+   "count": 38,
    "new_24h": 0,
    "latest": "2026-12-25T15:17:44Z",
    "latest_title": "🎄*หากคุณลงทุน 1,000 ดอลล์ในบิตคอยน์-ทองคำเมื่อคริสต์มาสปีที่แล้ว วันนี้จะเหลือมูลค่าเท่าไร?"
@@ -72,7 +72,7 @@
   {
    "id": "fed",
    "name": "เฟดและดอกเบี้ยสหรัฐ",
-   "count": 52,
+   "count": 51,
    "new_24h": 0,
    "latest": "2026-12-24T14:47:55Z",
    "latest_title": "ทรัมป์ฟาดเฟด! ไม่พอใจขึ้นดอกเบี้ย ชี้เป็นปัญหามากกว่าจีน"
@@ -96,6 +96,86 @@
  ],
  "items": [
   {
+   "id": "893b1fb0591d",
+   "title": "World Today: ประเด็นข่าวต่างประเทศน่าติดตามวันนี้",
+   "link": "https://www.infoquest.co.th/2026/699180",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-28T00:54:02Z",
+   "summary": "ทั้งนี้ ดัชนีดาวโจนส์ฟิวเจอร์ปรับตัวลง 0.1% ขณะที่ S&P 500 ฟิวเจอร์ลดลง 0.11% และดัชนี Nasdaq-100 ปรับตัวลง 0.26% ในโพสต์ดังกล่าว ปธน.ทรัมป์เรียกกฎหมายควบคุมการส่งออกฉบับนี้ว่าเป็นมาตรการที่ไม่จำเ The post World Today: ประเด็นข่าวต่างประเท…",
+   "image": null,
+   "score": 4,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "f7470a923b31",
+   "title": "ทรัมป์จะปล่อยให้กฎหมายควบคุมการส่งออกชิปมีผลบังคับใช้โดยไม่ลงนาม",
+   "link": "https://www.infoquest.co.th/2026/699174",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-28T00:39:25Z",
+   "summary": "ประธานาธิบดีโดนัลด์ ทรัมป์ ผู้นำสหรัฐฯ ได้โพสต์ข้อความบนแพลตฟอร์ม Truth Social ในวันอาทิตย์ (27 ธ.ค.) ว่า เขาจะปล่อยให้ร่างกฎหมายควบคุมการส่งออกชิปซึ่งที่มีวัตถุประสงค์เพื่อสกัดกั้นความสามารถของจีนในก The post ทรัมป์จะปล่อยให้กฎหมายควบคุมก…",
+   "image": null,
+   "score": 12,
+   "categories": [
+    "economy",
+    "tech_ai",
+    "trade_geo"
+   ],
+   "signals": [],
+   "stories": [
+    "ai-chips"
+   ]
+  },
+  {
+   "id": "b5613691af47",
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-28T00:30:00Z",
+   "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+   "image": "https://images.mktw.net/im-88436405",
+   "score": 4,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "ccd381b0ee81",
+   "title": "จีนปิดฉากสอบสวนปมอุปสรรคการค้าของสหรัฐฯ เตรียมเผยผลสอบสวนในเวลาเหมาะสม",
+   "link": "https://www.infoquest.co.th/2026/699157",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-27T23:53:49Z",
+   "summary": "กระทรวงพาณิชย์จีนเปิดเผยในวันอาทิตย์ (27 ธ.ค.) ว่า จีนได้เสร็จสิ้นการสอบสวนกรณีอุปสรรคทางการค้าจำนวน 2 กรณีต่อสหรัฐอเมริกา ได้แก่ การดำเนินการของสหรัฐฯ ที่จีนมองว่าเป็นการบ่อนทำลายห่วงโซ่การผลิตและอุป The post จีนปิดฉากสอบสวนปมอุปสรรคการค้…",
+   "image": null,
+   "score": 4,
+   "categories": [
+    "trade_geo"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
    "id": "8017b1d6586c",
    "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
    "link": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
@@ -110,25 +190,6 @@
    "score": 4,
    "categories": [
     "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "b5613691af47",
-   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-12-27T15:30:00Z",
-   "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-   "image": "https://images.mktw.net/im-88436405",
-   "score": 4,
-   "categories": [
-    "tech_ai"
    ],
    "signals": [],
    "stories": []
@@ -14024,72 +14085,6 @@
    "categories": [
     "stock_market"
    ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "8813eb59c29b",
-   "title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่า รับคาดการณ์เฟดขึ้นดอกเบี้ย แม้ตลาดหุ้นฟื้นหนุนสินทรัพย์เสี่ยง",
-   "link": "https://www.infoquest.co.th/2026/686784",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-28T00:43:58Z",
-   "summary": "ดอลลาร์สหรัฐแข็งค่าขึ้นเมื่อเทียบกับสกุลเงินหลักต่าง ๆ ในการซื้อขายที่ตลาดปริวรรตเงินตรานิวยอร์กในวันศุกร์ (27 พ.ย.) และปรับตัวขึ้น 0.2% ในรอบสัปดาห์นี้ แม้ตลาดหุ้นวอลล์สตรีทฟื้นตัวและช่วยหนุนความต้อง The post ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์…",
-   "image": null,
-   "score": 15,
-   "categories": [
-    "stock_market",
-    "monetary",
-    "fx"
-   ],
-   "signals": [
-    "rate_hike"
-   ],
-   "stories": [
-    "fed"
-   ]
-  },
-  {
-   "id": "0e40ea349f0c",
-   "title": "ภาวะตลาดทองคำนิวยอร์ก: ทองคำปิดพุ่ง 2.9% จากแรงซื้อเก็งกำไร",
-   "link": "https://www.infoquest.co.th/2026/686782",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-28T00:12:05Z",
-   "summary": "สัญญาทองคำตลาดนิวยอร์กปิดพุ่งขึ้นในวันศุกร์ (27 พ.ย.) แต่ลดลงจากระดับสูงสุดในระหว่างการซื้อขาย เนื่องจากดอลลาร์สหรัฐที่แข็งค่า อัตราผลตอบแทนพันธบัตรรัฐบาลสหรัฐฯ ที่ปรับตัวขึ้น และแนวโน้มการดำเนินนโยบา The post ภาวะตลาดทองคำนิวยอร์ก: ทองคำป…",
-   "image": null,
-   "score": 10,
-   "categories": [
-    "gold",
-    "earnings"
-   ],
-   "signals": [
-    "gold_up"
-   ],
-   "stories": [
-    "gold"
-   ]
-  },
-  {
-   "id": "b0b85febba1f",
-   "title": "ธุรกิจใหญ่ถอนทัพกัมพูชา เซเว่น-มาม่าปิดหมด-OR ยอดหด 70%",
-   "link": "https://www.prachachat.net/no1/news-2103744",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-28T00:05:00Z",
-   "summary": "ธุรกิจเอกชนยักษ์ใหญ่-ปั๊มน้ำมัน ร้านค้าปลีก ทยอยถอยทัพจากกัมพูชา ร้านสะดวกซื้อ 7-Eleven ประกาศยุติการดำเนินธุรกิจทั้งหมด ธ.ค. นี้ “มาม่า” ทนพิษกระแสต้านไม่ไหวปิดฉากโรงงาน 20 ปี เฉือนกำไรหาย 2% OR-เหลือบริการปั๊ม ปตท. ร้านค้าปลีกไม่ถึงครึ่ง…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/online-2-copy-2.jpg",
-   "score": 3,
-   "categories": [],
    "signals": [],
    "stories": []
   }
