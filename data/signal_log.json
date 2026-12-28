@@ -374157,6 +374157,17 @@
   "r20": -12.77,
   "x20": -5.81
  },
+ "rate_cut|BAC|2026-12-28": {
+  "signal": "rate_cut",
+  "signal_name": "ลดดอกเบี้ย",
+  "ticker": "BAC",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-28",
+  "news_title": "ทรัมป์โจมตีเฟด ชี้เป็นศัตรูอันตรายที่สุดของสหรัฐฯ จี้เร่งลดดอกเบี้ย",
+  "news_link": "https://www.infoquest.co.th/2026/699459",
+  "base_date": "2026-12-24"
+ },
  "rate_cut|BBL|2017-01-06": {
   "signal": "rate_cut",
   "signal_name": "ลดดอกเบี้ย",
@@ -384091,6 +384102,19 @@
   "x5": 0.71,
   "r20": -3.77,
   "x20": 0.05
+ },
+ "rate_cut|BBL|2026-12-28": {
+  "signal": "rate_cut",
+  "signal_name": "ลดดอกเบี้ย",
+  "ticker": "BBL",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-28",
+  "news_title": "ทรัมป์โจมตีเฟด ชี้เป็นศัตรูอันตรายที่สุดของสหรัฐฯ จี้เร่งลดดอกเบี้ย",
+  "news_link": "https://www.infoquest.co.th/2026/699459",
+  "r1": -0.27,
+  "x1": -0.06,
+  "base_date": "2026-12-25"
  },
  "rate_cut|CPN|2017-01-06": {
   "signal": "rate_cut",
@@ -394027,6 +394051,19 @@
   "r20": -2.26,
   "x20": 1.56
  },
+ "rate_cut|CPN|2026-12-28": {
+  "signal": "rate_cut",
+  "signal_name": "ลดดอกเบี้ย",
+  "ticker": "CPN",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-28",
+  "news_title": "ทรัมป์โจมตีเฟด ชี้เป็นศัตรูอันตรายที่สุดของสหรัฐฯ จี้เร่งลดดอกเบี้ย",
+  "news_link": "https://www.infoquest.co.th/2026/699459",
+  "r1": 1.15,
+  "x1": 1.35,
+  "base_date": "2026-12-25"
+ },
  "rate_cut|DELTA|2017-01-06": {
   "signal": "rate_cut",
   "signal_name": "ลดดอกเบี้ย",
@@ -403961,6 +403998,19 @@
   "x5": -5.55,
   "r20": -11.05,
   "x20": -7.23
+ },
+ "rate_cut|DELTA|2026-12-28": {
+  "signal": "rate_cut",
+  "signal_name": "ลดดอกเบี้ย",
+  "ticker": "DELTA",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-28",
+  "news_title": "ทรัมป์โจมตีเฟด ชี้เป็นศัตรูอันตรายที่สุดของสหรัฐฯ จี้เร่งลดดอกเบี้ย",
+  "news_link": "https://www.infoquest.co.th/2026/699459",
+  "r1": -0.79,
+  "x1": -0.59,
+  "base_date": "2026-12-25"
  },
  "rate_cut|JPM|2017-01-06": {
   "signal": "rate_cut",
@@ -413897,6 +413947,17 @@
   "r20": -14.5,
   "x20": -7.54
  },
+ "rate_cut|JPM|2026-12-28": {
+  "signal": "rate_cut",
+  "signal_name": "ลดดอกเบี้ย",
+  "ticker": "JPM",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-28",
+  "news_title": "ทรัมป์โจมตีเฟด ชี้เป็นศัตรูอันตรายที่สุดของสหรัฐฯ จี้เร่งลดดอกเบี้ย",
+  "news_link": "https://www.infoquest.co.th/2026/699459",
+  "base_date": "2026-12-24"
+ },
  "rate_cut|KBANK|2017-01-06": {
   "signal": "rate_cut",
   "signal_name": "ลดดอกเบี้ย",
@@ -423831,6 +423892,19 @@
   "x5": 1.17,
   "r20": -4.33,
   "x20": -0.51
+ },
+ "rate_cut|KBANK|2026-12-28": {
+  "signal": "rate_cut",
+  "signal_name": "ลดดอกเบี้ย",
+  "ticker": "KBANK",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-28",
+  "news_title": "ทรัมป์โจมตีเฟด ชี้เป็นศัตรูอันตรายที่สุดของสหรัฐฯ จี้เร่งลดดอกเบี้ย",
+  "news_link": "https://www.infoquest.co.th/2026/699459",
+  "r1": -0.8,
+  "x1": -0.6,
+  "base_date": "2026-12-25"
  },
  "rate_cut|LH|2017-01-06": {
   "signal": "rate_cut",
@@ -433767,6 +433841,19 @@
   "r20": 1.69,
   "x20": 5.51
  },
+ "rate_cut|LH|2026-12-28": {
+  "signal": "rate_cut",
+  "signal_name": "ลดดอกเบี้ย",
+  "ticker": "LH",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-28",
+  "news_title": "ทรัมป์โจมตีเฟด ชี้เป็นศัตรูอันตรายที่สุดของสหรัฐฯ จี้เร่งลดดอกเบี้ย",
+  "news_link": "https://www.infoquest.co.th/2026/699459",
+  "r1": -0.54,
+  "x1": -0.34,
+  "base_date": "2026-12-25"
+ },
  "rate_cut|MSFT|2017-01-06": {
   "signal": "rate_cut",
   "signal_name": "ลดดอกเบี้ย",
@@ -443701,6 +443788,17 @@
   "x5": 0.87,
   "r20": -17.47,
   "x20": -10.51
+ },
+ "rate_cut|MSFT|2026-12-28": {
+  "signal": "rate_cut",
+  "signal_name": "ลดดอกเบี้ย",
+  "ticker": "MSFT",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-28",
+  "news_title": "ทรัมป์โจมตีเฟด ชี้เป็นศัตรูอันตรายที่สุดของสหรัฐฯ จี้เร่งลดดอกเบี้ย",
+  "news_link": "https://www.infoquest.co.th/2026/699459",
+  "base_date": "2026-12-24"
  },
  "rate_cut|NVDA|2017-01-06": {
   "signal": "rate_cut",
@@ -453637,6 +453735,17 @@
   "r20": -22.53,
   "x20": -15.57
  },
+ "rate_cut|NVDA|2026-12-28": {
+  "signal": "rate_cut",
+  "signal_name": "ลดดอกเบี้ย",
+  "ticker": "NVDA",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-28",
+  "news_title": "ทรัมป์โจมตีเฟด ชี้เป็นศัตรูอันตรายที่สุดของสหรัฐฯ จี้เร่งลดดอกเบี้ย",
+  "news_link": "https://www.infoquest.co.th/2026/699459",
+  "base_date": "2026-12-24"
+ },
  "rate_cut|SCB|2017-01-06": {
   "signal": "rate_cut",
   "signal_name": "ลดดอกเบี้ย",
@@ -461940,6 +462049,19 @@
   "x5": 1.84,
   "r20": -2.27,
   "x20": 1.56
+ },
+ "rate_cut|SCB|2026-12-28": {
+  "signal": "rate_cut",
+  "signal_name": "ลดดอกเบี้ย",
+  "ticker": "SCB",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-28",
+  "news_title": "ทรัมป์โจมตีเฟด ชี้เป็นศัตรูอันตรายที่สุดของสหรัฐฯ จี้เร่งลดดอกเบี้ย",
+  "news_link": "https://www.infoquest.co.th/2026/699459",
+  "r1": -0.32,
+  "x1": -0.12,
+  "base_date": "2026-12-25"
  },
  "rate_hike|BAC|2017-01-05": {
   "signal": "rate_hike",
