@@ -477310,6 +477310,17 @@
   "x1": -0.34,
   "base_date": "2026-12-24"
  },
+ "rate_hike|BAC|2026-12-29": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "BAC",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-29",
+  "news_title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+  "news_link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+  "base_date": "2026-12-28"
+ },
  "rate_hike|BBL|2017-01-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -492404,6 +492415,17 @@
   "r1": -0.27,
   "x1": -0.06,
   "base_date": "2026-12-25"
+ },
+ "rate_hike|BBL|2026-12-29": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "BBL",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-29",
+  "news_title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+  "news_link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+  "base_date": "2026-12-28"
  },
  "rate_hike|CPN|2017-01-05": {
   "signal": "rate_hike",
@@ -507500,6 +507522,17 @@
   "x1": 1.35,
   "base_date": "2026-12-25"
  },
+ "rate_hike|CPN|2026-12-29": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "CPN",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-29",
+  "news_title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+  "news_link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+  "base_date": "2026-12-28"
+ },
  "rate_hike|DELTA|2017-01-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -522594,6 +522627,17 @@
   "r1": -0.79,
   "x1": -0.59,
   "base_date": "2026-12-25"
+ },
+ "rate_hike|DELTA|2026-12-29": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "DELTA",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-29",
+  "news_title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+  "news_link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+  "base_date": "2026-12-28"
  },
  "rate_hike|JPM|2017-01-05": {
   "signal": "rate_hike",
@@ -537690,6 +537734,17 @@
   "x1": 0.22,
   "base_date": "2026-12-24"
  },
+ "rate_hike|JPM|2026-12-29": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "JPM",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-29",
+  "news_title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+  "news_link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+  "base_date": "2026-12-28"
+ },
  "rate_hike|KBANK|2017-01-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -552784,6 +552839,17 @@
   "r1": -0.8,
   "x1": -0.6,
   "base_date": "2026-12-25"
+ },
+ "rate_hike|KBANK|2026-12-29": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "KBANK",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-29",
+  "news_title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+  "news_link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+  "base_date": "2026-12-28"
  },
  "rate_hike|LH|2017-01-05": {
   "signal": "rate_hike",
@@ -567880,6 +567946,17 @@
   "x1": -0.34,
   "base_date": "2026-12-25"
  },
+ "rate_hike|LH|2026-12-29": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "LH",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-29",
+  "news_title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+  "news_link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+  "base_date": "2026-12-28"
+ },
  "rate_hike|MSFT|2017-01-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -582974,6 +583051,17 @@
   "r1": -0.33,
   "x1": -0.1,
   "base_date": "2026-12-24"
+ },
+ "rate_hike|MSFT|2026-12-29": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "MSFT",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-29",
+  "news_title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+  "news_link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+  "base_date": "2026-12-28"
  },
  "rate_hike|NVDA|2017-01-05": {
   "signal": "rate_hike",
@@ -598070,6 +598158,17 @@
   "x1": -0.76,
   "base_date": "2026-12-24"
  },
+ "rate_hike|NVDA|2026-12-29": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "NVDA",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-29",
+  "news_title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+  "news_link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+  "base_date": "2026-12-28"
+ },
  "rate_hike|SCB|2017-01-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -609657,6 +609756,17 @@
   "r1": -0.32,
   "x1": -0.12,
   "base_date": "2026-12-25"
+ },
+ "rate_hike|SCB|2026-12-29": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "SCB",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-29",
+  "news_title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+  "news_link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+  "base_date": "2026-12-28"
  },
  "tariff|AAPL|2017-01-02": {
   "signal": "tariff",

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-28T18:56:05Z",
+  "generated_at": "2026-12-29T02:20:49Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -17,9 +17,66 @@
   "feeds_ok": 5,
   "feed_errors": [],
   "total_raw": 85,
-  "total_kept": 675
+  "total_kept": 679
  },
  "signals": [
+  {
+   "id": "rate_hike",
+   "name": "ขึ้นดอกเบี้ย",
+   "count": 2,
+   "impacts": [
+    {
+     "effect": "ได้ประโยชน์",
+     "sector": "ธนาคาร",
+     "set": [
+      "KBANK",
+      "SCB",
+      "BBL"
+     ],
+     "us": [
+      "JPM",
+      "BAC"
+     ],
+     "why": "ส่วนต่างดอกเบี้ย (NIM) มักกว้างขึ้น"
+    },
+    {
+     "effect": "ถูกกดดัน",
+     "sector": "อสังหาริมทรัพย์",
+     "set": [
+      "LH",
+      "CPN"
+     ],
+     "us": [],
+     "why": "ต้นทุนการเงินสูงขึ้น"
+    },
+    {
+     "effect": "ถูกกดดัน",
+     "sector": "หุ้นเติบโต/เทคโนโลยี",
+     "set": [
+      "DELTA"
+     ],
+     "us": [
+      "NVDA",
+      "MSFT"
+     ],
+     "why": "อัตราคิดลดสูงขึ้นกดมูลค่าหุ้นเติบโต"
+    }
+   ],
+   "evidence": [
+    {
+     "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+     "link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published": "2026-12-28T20:59:00Z"
+    },
+    {
+     "title": "ทองโลกร่วงหลุด $3,600 ดอลล์แข็ง, เก็งเฟดขึ้นดอกเบี้ยทุบตลาด",
+     "link": "https://www.infoquest.co.th/2026/699733",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-28T16:34:15Z"
+    }
+   ]
+  },
   {
    "id": "rate_cut",
    "name": "ลดดอกเบี้ย",
@@ -119,80 +176,37 @@
      "published": "2026-12-28T17:08:04Z"
     }
    ]
-  },
-  {
-   "id": "rate_hike",
-   "name": "ขึ้นดอกเบี้ย",
-   "count": 1,
-   "impacts": [
-    {
-     "effect": "ได้ประโยชน์",
-     "sector": "ธนาคาร",
-     "set": [
-      "KBANK",
-      "SCB",
-      "BBL"
-     ],
-     "us": [
-      "JPM",
-      "BAC"
-     ],
-     "why": "ส่วนต่างดอกเบี้ย (NIM) มักกว้างขึ้น"
-    },
-    {
-     "effect": "ถูกกดดัน",
-     "sector": "อสังหาริมทรัพย์",
-     "set": [
-      "LH",
-      "CPN"
-     ],
-     "us": [],
-     "why": "ต้นทุนการเงินสูงขึ้น"
-    },
-    {
-     "effect": "ถูกกดดัน",
-     "sector": "หุ้นเติบโต/เทคโนโลยี",
-     "set": [
-      "DELTA"
-     ],
-     "us": [
-      "NVDA",
-      "MSFT"
-     ],
-     "why": "อัตราคิดลดสูงขึ้นกดมูลค่าหุ้นเติบโต"
-    }
-   ],
-   "evidence": [
-    {
-     "title": "ทองโลกร่วงหลุด $3,600 ดอลล์แข็ง, เก็งเฟดขึ้นดอกเบี้ยทุบตลาด",
-     "link": "https://www.infoquest.co.th/2026/699733",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-28T16:34:15Z"
-    }
-   ]
   }
  ],
  "stories": [
   {
    "id": "ai-chips",
    "name": "AI และชิป",
-   "count": 65,
-   "new_24h": 3,
-   "latest": "2026-12-28T07:50:15Z",
-   "latest_title": "ภาวะตลาดหุ้นจีน: เซี่ยงไฮ้คอมโพสิตปิดลบ 0.11% กังวลสหรัฐฯ คุมส่งออกชิปไปจีน"
+   "count": 67,
+   "new_24h": 4,
+   "latest": "2026-12-29T02:00:17Z",
+   "latest_title": "ภาวะตลาดหุ้นไทย: แนวโน้มดัชนีเช้าลุ้นแกว่งขึ้นรับ Window dressing ส่งท้ายปี แม้ปมสหรัฐโจมตีคิวบา-คุมส่งออกชิปยังถ่วง"
   },
   {
    "id": "fed",
    "name": "เฟดและดอกเบี้ยสหรัฐ",
-   "count": 53,
-   "new_24h": 2,
-   "latest": "2026-12-28T16:34:15Z",
-   "latest_title": "ทองโลกร่วงหลุด $3,600 ดอลล์แข็ง, เก็งเฟดขึ้นดอกเบี้ยทุบตลาด"
+   "count": 54,
+   "new_24h": 3,
+   "latest": "2026-12-29T02:09:48Z",
+   "latest_title": "ตลาดหุ้นเอเชียเปิดบวก รับแรงซื้อหุ้นเทคฯ นลท.จับตารายงานประชุมเฟด"
+  },
+  {
+   "id": "thai-market",
+   "name": "ตลาดหุ้นไทย",
+   "count": 24,
+   "new_24h": 1,
+   "latest": "2026-12-29T02:00:17Z",
+   "latest_title": "ภาวะตลาดหุ้นไทย: แนวโน้มดัชนีเช้าลุ้นแกว่งขึ้นรับ Window dressing ส่งท้ายปี แม้ปมสหรัฐโจมตีคิวบา-คุมส่งออกชิปยังถ่วง"
   },
   {
    "id": "oil-mideast",
    "name": "น้ำมันและตะวันออกกลาง",
-   "count": 45,
+   "count": 44,
    "new_24h": 1,
    "latest": "2026-12-28T17:08:04Z",
    "latest_title": "ราคาน้ำมันโลกร่วง หลังดีดตัวช่วงแรก รับข่าวสหรัฐโจมตีคิวบา"
@@ -212,14 +226,6 @@
    "new_24h": 0,
    "latest": "2026-12-25T10:45:32Z",
    "latest_title": "ภาวะตลาดเงินบาท : ปิด 34.00/05 ทรงตัวจากช่วงเช้า ธุรกรรมเบาบางช่วงเทศกาล"
-  },
-  {
-   "id": "thai-market",
-   "name": "ตลาดหุ้นไทย",
-   "count": 23,
-   "new_24h": 0,
-   "latest": "2026-12-25T05:34:29Z",
-   "latest_title": "BIG LOT: รายการซื้อขายบิ๊กล็อตตลาดหุ้นไทยเช้านี้ (By Time)"
   },
   {
    "id": "thai-economy",
@@ -247,6 +253,192 @@
   }
  ],
  "items": [
+  {
+   "id": "8d8b180cbe1c",
+   "title": "ตลาดหุ้นเอเชียเปิดบวก รับแรงซื้อหุ้นเทคฯ นลท.จับตารายงานประชุมเฟด",
+   "link": "https://www.infoquest.co.th/2026/699788",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-29T02:09:48Z",
+   "summary": "ตลาดหุ้นเอเชียเปิดบวกในวันนี้ (29 ธ.ค.) โดยได้รับแรงหนุนจากการพุ่งขึ้นของบริษัทเทคโนโลยี และจากการที่นักลงทุนเริ่มคลายความกังวลเกี่ยวกับผลกระทบจากการที่สหรัฐอเมริกาเปิดปฏิบัติการโจมตีทางอากาศต่อคิวบา The post ตลาดหุ้นเอเชียเปิดบวก รับแรงซื…",
+   "image": null,
+   "score": 9,
+   "categories": [
+    "stock_market",
+    "monetary"
+   ],
+   "signals": [],
+   "stories": [
+    "fed"
+   ]
+  },
+  {
+   "id": "98fbcee5ae5f",
+   "title": "ภาวะตลาดหุ้นไทย: แนวโน้มดัชนีเช้าลุ้นแกว่งขึ้นรับ Window dressing ส่งท้ายปี แม้ปมสหรัฐโจมตีคิวบา-คุมส่งออกชิปยังถ่วง",
+   "link": "https://www.infoquest.co.th/2026/699830",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-29T02:00:17Z",
+   "summary": "นักวิเคราะห์ฯ คาดตลาดหุ้นไทยวันนี้แกว่งไซด์เวย์มีลุ้นแกว่งตัวขึ้นรับโอกาสทำ Window dressing ช่วงใกล้วันทำการสุดท้านของปี แม้มูลค่าซื้อขายอาจไม่คึกคัก และมีแรงกดดันจากปัจจัยต่างประเทศ The post ภาวะตลาดหุ้นไทย: แนวโน้มดัชนีเช้าลุ้นแกว่งขึ้นร…",
+   "image": null,
+   "score": 12,
+   "categories": [
+    "stock_market",
+    "economy",
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": [
+    "ai-chips",
+    "thai-market"
+   ]
+  },
+  {
+   "id": "6ba4e8d4bf57",
+   "title": "ภาวะตลาดสินค้าโภคภัณฑ์ CBOT: ถั่วเหลืองปิดลบ กังวลกม.คุมชิป-สหรัฐฯ โจมตีคิวบากระทบสัมพันธ์การค้า",
+   "link": "https://www.infoquest.co.th/2026/699809",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-29T01:58:23Z",
+   "summary": "ภาวะตลาดสินค้าโภคภัณฑ์ CBOT ในวันจันทร์ (28 ธ.ค.) สัญญาถั่วเหลืองปิดร่วงนำตลาดธัญพืช จากความกังวลว่าความสัมพันธ์ทางการค้าที่ตึงเครียดขึ้นอาจฉุดยอดส่งออกสินค้าเกษตรสหรัฐฯ หลังกฎหมายคุมเข้มการส่งออกชิปไ The post ภาวะตลาดสินค้าโภคภัณฑ์ CBOT:…",
+   "image": null,
+   "score": 9,
+   "categories": [
+    "tech_ai",
+    "trade_geo"
+   ],
+   "signals": [],
+   "stories": [
+    "ai-chips"
+   ]
+  },
+  {
+   "id": "7e6d0e837ab7",
+   "title": "ภาวะตลาดหุ้นจีน: เซี่ยงไฮ้คอมโพสิตเปิดบวกเล็กน้อย ตามทิศทางหุ้นเอเชีย",
+   "link": "https://www.infoquest.co.th/2026/699791",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-29T01:52:51Z",
+   "summary": "ดัชนีเซี่ยงไฮ้คอมโพสิตตลาดหุ้นจีนเปิดบวกเล็กน้อยในวันนี้ (29 ธ.ค.) โดยปรับตัวตามทิศทางตลาดหุ้นเอเชียที่เปิดบวกเป็นส่วนใหญ่ เนื่องจากนักลงทุนรุกซื้อหุ้นกลุ่มเทคโนโลยี ดัชนีเซี่ยงไฮ้คอมโพสิต [SSE.X] The post ภาวะตลาดหุ้นจีน: เซี่ยงไฮ้คอมโพสิ…",
+   "image": null,
+   "score": 6,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "e82bcaf3e9ba",
+   "title": "FAA สั่งห้ามเที่ยวบินสหรัฐฯ บินผ่านน่านฟ้าคิวบา หลังทรัมป์สั่งโจมตี เร่งเปลี่ยนเส้นทางบิน",
+   "link": "https://www.infoquest.co.th/2026/699799",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-29T01:47:39Z",
+   "summary": "สำนักงานบริหารการบินแห่งชาติสหรัฐฯ (FAA) มีคำสั่งห้ามเที่ยวบินพาณิชย์ของสหรัฐฯ บินผ่านน่านฟ้าคิวบา โดยคำสั่งดังกล่าวมีขึ้นในวันจันทร์ (28 ธ.ค.) หลังจากประธานาธิบดีโดนัลด์ ทรัมป์ ได้สั่งให้กองทัพสหรัฐฯ The post FAA สั่งห้ามเที่ยวบินสหรัฐฯ บ…",
+   "image": null,
+   "score": 4,
+   "categories": [
+    "trade_geo"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "7d836f10ee84",
+   "title": "ภาวะตลาดหุ้นฮ่องกง: ฮั่งเส็งเปิดบวก 168.61 จุด ฟื้นตัวหลังร่วงหนักวานนี้",
+   "link": "https://www.infoquest.co.th/2026/699794",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-29T01:44:46Z",
+   "summary": "ดัชนีฮั่งเส็งตลาดหุ้นฮ่องกงเปิดบวกในวันนี้ (29 ธ.ค.) โดยดัชนีฟื้นตัวหลังจากที่ปิดร่วงลงกว่า 300 จุดเมื่อวานนี้ (28 ธ.ค.) อันเนื่องมาจากความกังวลที่ว่าสหรัฐอเมริกาอาจบังคับใช้กฎหมายควบคุมการส่งออกชิปซึ The post ภาวะตลาดหุ้นฮ่องกง: ฮั่งเส็งเ…",
+   "image": null,
+   "score": 8,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "9c639e95d2e9",
+   "title": "Sound smart this holiday season with these conversation starters around AI, wealth and more",
+   "link": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-29T00:50:00Z",
+   "summary": "Worried about awkward silence? Make small talk with the best of MarketWatch.",
+   "image": "https://images.mktw.net/im-14624165",
+   "score": 3,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "f3b43f834e19",
+   "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+   "link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-28T20:59:00Z",
+   "summary": "President Donald Trump says the biggest danger to the U.S. is the Federal Reserve. But is anyone listening? Wall Street has tuned out the president’s attacks, and Democrats are vowing to block any Trump moves to exert influence.",
+   "image": "https://images.mktw.net/im-02068231",
+   "score": 11,
+   "categories": [
+    "monetary",
+    "trade_geo"
+   ],
+   "signals": [
+    "rate_hike"
+   ],
+   "stories": []
+  },
+  {
+   "id": "477a8ba0e33a",
+   "title": "The ‘Dogs of the Dow’ have lagged the S&P 500 for years. This blue-chip strategy does better.",
+   "link": "https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-28T19:31:00Z",
+   "summary": "When picking dividend stocks, look beyond simply the yield",
+   "image": "https://images.mktw.net/im-63298659",
+   "score": 7,
+   "categories": [
+    "stock_market",
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
   {
    "id": "39a1b62b9a65",
    "title": "It’s not just chips — how new controls on exports to China could hit the broader AI trade",
@@ -1387,25 +1579,6 @@
    "score": 7,
    "categories": [
     "stock_market",
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "9c639e95d2e9",
-   "title": "Sound smart at your holiday table with these conversation starters around AI, wealth and more",
-   "link": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-12-24T18:24:00Z",
-   "summary": "Worried about awkward silence? Make small talk with the best of MarketWatch.",
-   "image": "https://images.mktw.net/im-14624165",
-   "score": 3,
-   "categories": [
     "tech_ai"
    ],
    "signals": [],
@@ -13924,82 +14097,6 @@
    "summary": "เทคโนโลยีปัญญาประดิษฐ์ (AI) เข้ามาเปลี่ยนโฉมหน้าภาคธุรกิจหลายด้าน “ธนาคาร” เป็นหนึ่งในผู้ที่ทุ่มเงินกับเทคโนโลยีใหม่มากที่สุด และเผชิญความเสี่ยงสูงสุดจากเทคโนโลยีเหล่านั้น ท่ามกลางคลื่น “ทรานส์ฟอร์ม” ธุรกิจธนาคาร โดยเฉพาะการเปลี่ยนแปลง Cor…",
    "image": "https://www.prachachat.net/wp-content/uploads/2026/11/15-1POK-5.jpg",
    "score": 6,
-   "categories": [
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "84e60d6e3b89",
-   "title": "รื้อสูตรราคาน้ำมัน ถอดต้นทุนทิพย์ลดภาระประชาชน",
-   "link": "https://www.prachachat.net/economic/news-2103692",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-29T02:12:11Z",
-   "summary": "โครงสร้างราคานํ้ามันที่อ้างอิงตลาดสิงคโปร์มายาวนานกว่า 22 ปี สู่การทบทวนสูตรต้นทุนที่ไม่สอดคล้องกับค่าใช้จ่ายจริง และการใช้กลไกทางกฎหมายด้านพลังงานดึงผลประโยชน์ส่วนเกินกลับมาชดเชยช่วยเหลือประชาชนในช่วงนํ้ามันแพง ถือเป็นก้าวสำคัญของการปฏิรู…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/5-1POK-5.jpg",
-   "score": 4,
-   "categories": [
-    "oil_energy"
-   ],
-   "signals": [],
-   "stories": [
-    "oil-mideast"
-   ]
-  },
-  {
-   "id": "a47ccf732b7b",
-   "title": "เปิดมุมมอง 2 นักเศรษฐศาสตร์ เตือนรับมือความเสี่ยงเศรษฐกิจปีหน้า",
-   "link": "https://www.prachachat.net/finance/news-2103632",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-29T01:32:17Z",
-   "summary": "เศรษฐกิจไทยปี 2570 ถูกนิยามกันว่าฟื้นตัวแบบ K-shape ไม่ทั่วถึง ไม่เท่าเทียม โดยมีมุมมองของ 2 นักเศรษฐศาสตร์ในเวทีสัมมนาของ “สมาคมเศรษฐศาสตร์ธรรมศาสตร์” ล่าสุดได้สะท้อนปัจจัยเสี่ยงที่น่าสนใจเอาไว้ เริ่มจาก ดร.อมรเทพ จาวะลา ผู้ช่วยกรรมการผู้…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/economy.jpg",
-   "score": 4,
-   "categories": [
-    "economy"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "64b981242a64",
-   "title": "ส.อ.ท. ค้านค่าไฟ 2 ราคา TDRI ห่วงเรตอุตฯ แพงเกิน",
-   "link": "https://www.prachachat.net/economic/news-2103717",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-29T01:24:52Z",
-   "summary": "ส.อ.ท. ค้านสูตรค่าไฟงวด ม.ค.-เม.ย. 70 ที่กำหนด 2 อัตรา โวยผลักภาระให้ภาคธุรกิจหนุนค่าไฟครัวเรือน จี้ กพช.-กกพ. ทบทวนโครงสร้างค่าไฟ แยกภาระต้นทุนธุรกิจเดิมกับธุรกิจใหม่ ดัน Data Center รับภาระ LNG นำเข้า ด้านทีดีอาร์ไอห่วงค่าไฟ 4.73 บาทต่อห…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/3-2POK-1.jpg",
-   "score": 3,
-   "categories": [],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "93b89b403e43",
-   "title": "เจียงซีนำ AI ยกระดับอุตสาหกรรมสิ่งทอ ตรวจจับเส้นด้ายขาดแม่นยำ 99.99%",
-   "link": "https://www.prachachat.net/biz-movement/public-relations/news-2102814",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-29T01:00:00Z",
-   "summary": "ระบบ AI ตรวจจับเส้นด้ายขาดแบบเรียลไทม์ในโรงงานอัจฉริยะของอู๋ซีอีเหมียน ซึ่งผลิตเส้นด้ายเบอร์สูงพิเศษด้วยเทคนิคการปั่นแบบคอมแพกต์ (ภาพโดย อวี๋หยาง ผู้สื่อข่าว People’s Daily Online) มณฑลเจียงซู ทางตะวันออกของจีน กำลังผลักดันการนำเทคโนโลยีปั…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/%E0%B8%9B%E0%B8%81-prachachat-728x520px-2-1.jpg",
-   "score": 4,
    "categories": [
     "tech_ai"
    ],
