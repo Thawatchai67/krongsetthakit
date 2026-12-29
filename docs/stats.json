@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T07:18:03Z",
+ "generated_at": "2026-12-29T10:48:49Z",
  "since": "2017-01-02",
  "by_year": {
   "2017": {
@@ -55,10 +55,10 @@
  },
  "backfill": 45969,
  "overall": {
-  "total": 46862,
-  "news": 5647,
+  "total": 46866,
+  "news": 5648,
   "d1": {
-   "evaluated": 34726,
+   "evaluated": 34730,
    "hit_rate": 50.9,
    "avg_edge": 0.11
   },
@@ -382,27 +382,6 @@
     "avg_edge": 0.78
    },
    "d5": {
-    "evaluated": 16,
-    "hit_rate": 81.2,
-    "avg_edge": 3.08
-   },
-   "d20": {
-    "evaluated": 12,
-    "hit_rate": 75.0,
-    "avg_edge": 7.76
-   },
-   "id": "baht_weak",
-   "name": "บาทอ่อน"
-  },
-  {
-   "total": 12,
-   "news": 3,
-   "d1": {
-    "evaluated": 12,
-    "hit_rate": 58.3,
-    "avg_edge": 0.85
-   },
-   "d5": {
     "evaluated": 12,
     "hit_rate": 50.0,
     "avg_edge": -1.46
@@ -414,6 +393,27 @@
    },
    "id": "baht_strong",
    "name": "บาทแข็ง"
+  },
+  {
+   "total": 16,
+   "news": 4,
+   "d1": {
+    "evaluated": 16,
+    "hit_rate": 68.8,
+    "avg_edge": 0.78
+   },
+   "d5": {
+    "evaluated": 16,
+    "hit_rate": 81.2,
+    "avg_edge": 3.08
+   },
+   "d20": {
+    "evaluated": 12,
+    "hit_rate": 75.0,
+    "avg_edge": 7.76
+   },
+   "id": "baht_weak",
+   "name": "บาทอ่อน"
   }
  ]
 }

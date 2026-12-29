@@ -48,6 +48,19 @@
   "r5": 0.0,
   "x5": -1.02
  },
+ "baht_strong|AAV|2026-12-29": {
+  "signal": "baht_strong",
+  "signal_name": "บาทแข็ง",
+  "ticker": "AAV",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-29",
+  "news_title": "ภาวะตลาดหุ้นไทย: ปิดพุ่ง 16.89 จุดรับแรงซื้อหุ้นใหญ่จากกองทุน-Window dressing ลุ้น THISA-บาทแข็ง-คลายกังวลคิวบา",
+  "news_link": "https://www.infoquest.co.th/2026/700203",
+  "r1": 1.79,
+  "x1": 0.28,
+  "base_date": "2026-12-28"
+ },
  "baht_strong|CPF|2026-11-14": {
   "signal": "baht_strong",
   "signal_name": "บาทแข็ง",
@@ -96,6 +109,19 @@
   "x1": 0.15,
   "r5": -1.79,
   "x5": -2.81
+ },
+ "baht_strong|CPF|2026-12-29": {
+  "signal": "baht_strong",
+  "signal_name": "บาทแข็ง",
+  "ticker": "CPF",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-29",
+  "news_title": "ภาวะตลาดหุ้นไทย: ปิดพุ่ง 16.89 จุดรับแรงซื้อหุ้นใหญ่จากกองทุน-Window dressing ลุ้น THISA-บาทแข็ง-คลายกังวลคิวบา",
+  "news_link": "https://www.infoquest.co.th/2026/700203",
+  "r1": 1.02,
+  "x1": -0.49,
+  "base_date": "2026-12-28"
  },
  "baht_strong|DELTA|2026-11-14": {
   "signal": "baht_strong",
@@ -146,6 +172,19 @@
   "r5": 6.8,
   "x5": 5.78
  },
+ "baht_strong|DELTA|2026-12-29": {
+  "signal": "baht_strong",
+  "signal_name": "บาทแข็ง",
+  "ticker": "DELTA",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-29",
+  "news_title": "ภาวะตลาดหุ้นไทย: ปิดพุ่ง 16.89 จุดรับแรงซื้อหุ้นใหญ่จากกองทุน-Window dressing ลุ้น THISA-บาทแข็ง-คลายกังวลคิวบา",
+  "news_link": "https://www.infoquest.co.th/2026/700203",
+  "r1": 0.52,
+  "x1": -0.99,
+  "base_date": "2026-12-28"
+ },
  "baht_strong|TU|2026-11-14": {
   "signal": "baht_strong",
   "signal_name": "บาทแข็ง",
@@ -194,6 +233,19 @@
   "x1": 0.09,
   "r5": -2.8,
   "x5": -3.82
+ },
+ "baht_strong|TU|2026-12-29": {
+  "signal": "baht_strong",
+  "signal_name": "บาทแข็ง",
+  "ticker": "TU",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-29",
+  "news_title": "ภาวะตลาดหุ้นไทย: ปิดพุ่ง 16.89 จุดรับแรงซื้อหุ้นใหญ่จากกองทุน-Window dressing ลุ้น THISA-บาทแข็ง-คลายกังวลคิวบา",
+  "news_link": "https://www.infoquest.co.th/2026/700203",
+  "r1": 1.03,
+  "x1": -0.47,
+  "base_date": "2026-12-28"
  },
  "baht_weak|AAV|2026-11-19": {
   "signal": "baht_weak",
