@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-29T10:48:22Z",
+  "generated_at": "2026-12-29T18:46:19Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -17,7 +17,7 @@
   "feeds_ok": 5,
   "feed_errors": [],
   "total_raw": 85,
-  "total_kept": 674
+  "total_kept": 677
  },
  "signals": [
   {
@@ -215,6 +215,22 @@
  ],
  "stories": [
   {
+   "id": "fed",
+   "name": "เฟดและดอกเบี้ยสหรัฐ",
+   "count": 56,
+   "new_24h": 3,
+   "latest": "2026-12-29T16:35:08Z",
+   "latest_title": "บอนด์ยีลด์ดีดเหนือ 5.06% จับตาการประมูลพันธบัตร, รายงานประชุมเฟด"
+  },
+  {
+   "id": "oil-mideast",
+   "name": "น้ำมันและตะวันออกกลาง",
+   "count": 46,
+   "new_24h": 2,
+   "latest": "2026-12-29T18:34:44Z",
+   "latest_title": "“ทรัมป์” กล่าวโทษเดโมแครตเป็นสาเหตุทำให้สหรัฐยังไม่สามารถบรรลุข้อตกลงกับอิหร่าน"
+  },
+  {
    "id": "baht",
    "name": "ทิศทางเงินบาท",
    "count": 12,
@@ -231,14 +247,6 @@
    "latest_title": "ภาวะตลาดหุ้นไทย: ปิดพุ่ง 16.89 จุดรับแรงซื้อหุ้นใหญ่จากกองทุน-Window dressing ลุ้น THISA-บาทแข็ง-คลายกังวลคิวบา"
   },
   {
-   "id": "fed",
-   "name": "เฟดและดอกเบี้ยสหรัฐ",
-   "count": 54,
-   "new_24h": 2,
-   "latest": "2026-12-29T02:09:48Z",
-   "latest_title": "ตลาดหุ้นเอเชียเปิดบวก รับแรงซื้อหุ้นเทคฯ นลท.จับตารายงานประชุมเฟด"
-  },
-  {
    "id": "ai-chips",
    "name": "AI และชิป",
    "count": 66,
@@ -247,20 +255,12 @@
    "latest_title": "ภาวะตลาดหุ้นไทย: แนวโน้มดัชนีเช้าลุ้นแกว่งขึ้นรับ Window dressing ส่งท้ายปี แม้ปมสหรัฐโจมตีคิวบา-คุมส่งออกชิปยังถ่วง"
   },
   {
-   "id": "oil-mideast",
-   "name": "น้ำมันและตะวันออกกลาง",
-   "count": 44,
-   "new_24h": 1,
-   "latest": "2026-12-28T17:08:04Z",
-   "latest_title": "ราคาน้ำมันโลกร่วง หลังดีดตัวช่วงแรก รับข่าวสหรัฐโจมตีคิวบา"
-  },
-  {
    "id": "gold",
    "name": "ราคาทองคำ",
-   "count": 36,
-   "new_24h": 0,
-   "latest": "2026-12-25T15:17:44Z",
-   "latest_title": "🎄*หากคุณลงทุน 1,000 ดอลล์ในบิตคอยน์-ทองคำเมื่อคริสต์มาสปีที่แล้ว วันนี้จะเหลือมูลค่าเท่าไร?"
+   "count": 37,
+   "new_24h": 1,
+   "latest": "2026-12-29T13:00:51Z",
+   "latest_title": "ราคาทองนิ่ง ซื้อขายระมัดระวัง ก่อนเผยรายงานประชุมเฟด"
   },
   {
    "id": "thai-economy",
@@ -288,6 +288,150 @@
   }
  ],
  "items": [
+  {
+   "id": "c897bc79aad0",
+   "title": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
+   "link": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-29T18:43:00Z",
+   "summary": "After ripping off the fastest pace of growth in three years, the U.S. economy appears due for a big letdown in the waning months of 2026: potentially no growth at all.",
+   "image": "https://images.mktw.net/im-73287394",
+   "score": 5,
+   "categories": [
+    "economy"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "a9c6ebcb986b",
+   "title": "“ทรัมป์” กล่าวโทษเดโมแครตเป็นสาเหตุทำให้สหรัฐยังไม่สามารถบรรลุข้อตกลงกับอิหร่าน",
+   "link": "https://www.infoquest.co.th/2026/700334",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-29T18:34:44Z",
+   "summary": "ประธานาธิบดีโดนัลด์ ทรัมป์ ผู้นำสหรัฐ โพสต์ข้อความบน Truth Social กล่าวโทษพรรคเดโมแครตว่าเป็นสาเหตุที่ทำให้สหรัฐยังคงไม่สามารถบรรลุข้อตกลงกับอิหร่าน ปธน.ทรัมป์ระบุว่า หากพรรคเดโมแครตแสดงความเป็นเอกภาพ The post “ทรัมป์” กล่าวโทษเดโมแครตเป็น…",
+   "image": null,
+   "score": 4,
+   "categories": [
+    "trade_geo"
+   ],
+   "signals": [],
+   "stories": [
+    "oil-mideast"
+   ]
+  },
+  {
+   "id": "8ee65c6c4584",
+   "title": "Aptiv investors get more bad news. Wall Street still thinks the stock can take off.",
+   "link": "https://www.marketwatch.com/story/aptiv-investors-get-more-bad-news-wall-street-still-thinks-the-stock-can-take-off-99089c4d?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-29T17:26:00Z",
+   "summary": "Aptiv’s stock selloff this year just got it booted from the S&P 500 — it is going all the way down to the S&P SmallCap 600.",
+   "image": "https://images.mktw.net/im-22117393",
+   "score": 4,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "dcae6c6ba9ff",
+   "title": "บอนด์ยีลด์ดีดเหนือ 5.06% จับตาการประมูลพันธบัตร, รายงานประชุมเฟด",
+   "link": "https://www.infoquest.co.th/2026/700327",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-29T16:35:08Z",
+   "summary": "อัตราผลตอบแทนพันธบัตรรัฐบาลสหรัฐอายุ 10 ปีดีดตัวขึ้นเหนือระดับ 5.06% ในวันนี้ ขณะที่นักลงทุนจับตาการประมูลพันธบัตรรัฐบาลสหรัฐ รวมทั้งรายงานการประชุมนโยบายการเงินของธนาคารกลางสหรัฐ (เฟด) ณ เวลา 23.09 The post บอนด์ยีลด์ดีดเหนือ 5.06% จับตาก…",
+   "image": null,
+   "score": 10,
+   "categories": [
+    "monetary",
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": [
+    "fed"
+   ]
+  },
+  {
+   "id": "bf02222c6d63",
+   "title": "“ทรัมป์” ยินดีรัสเซีย-ยูเครนแลกเปลี่ยนเชลยศึก หวังมาตรการหยุดยิงหนุนสันติภาพถาวร",
+   "link": "https://www.infoquest.co.th/2026/700320",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-29T15:08:45Z",
+   "summary": "ประธานาธิบดีโดนัลด์ ทรัมป์ ผู้นำสหรัฐ โพสต์ข้อความบน Truth Social ในวันนี้ แสดงความยินดีต่อการแลกเปลี่ยนเชลยศึกรอบสุดท้ายระหว่างรัสเซียและยูเครน นอกจากนี้ ปธน.ทรัมป์คาดหวังว่าทั้งสองฝ่ายจะปฏิบัติตามข้ The post “ทรัมป์” ยินดีรัสเซีย-ยูเครนแ…",
+   "image": null,
+   "score": 6,
+   "categories": [
+    "trade_geo"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "0c7203745af8",
+   "title": "ราคาน้ำมันโลกปรับตัวแคบ ซื้อขายเบาบาง ก่อนถึงวันหยุดปีใหม่",
+   "link": "https://www.infoquest.co.th/2026/700316",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-29T13:38:46Z",
+   "summary": "ราคาน้ำมันดิบในตลาดโลกปรับตัวแคบในวันนี้ ขณะที่การซื้อขายเบาบาง ก่อนถึงวันหยุดในช่วงเทศกาลปีใหม่ ณ เวลา 20.01 น.ตามเวลาไทย ราคาน้ำมันดิบเวสต์เท็กซัส (WTI) [WTI.X] ส่งมอบเดือนก.พ. ลบ 0.08 ดอลลาร์ หรือ The post ราคาน้ำมันโลกปรับตัวแคบ ซื้อขา…",
+   "image": null,
+   "score": 5,
+   "categories": [
+    "oil_energy"
+   ],
+   "signals": [],
+   "stories": [
+    "oil-mideast"
+   ]
+  },
+  {
+   "id": "c1047f2ee4a7",
+   "title": "ราคาทองนิ่ง ซื้อขายระมัดระวัง ก่อนเผยรายงานประชุมเฟด",
+   "link": "https://www.infoquest.co.th/2026/700309",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-29T13:00:51Z",
+   "summary": "ราคาทองแทบไม่ขยับ ขณะที่นักลงทุนซื้อขายอย่างระมัดระวัง ก่อนการเปิดเผยรายงานการประชุมประจำวันที่ 8-9 ธันวาคมของคณะกรรมการกำหนดนโยบายการเงินของธนาคารกลางสหรัฐ (FOMC) ในวันพุธ ซึ่งจะบ่งชี้ทิศทางนโยบายการ The post ราคาทองนิ่ง ซื้อขายระมัดระวัง…",
+   "image": null,
+   "score": 10,
+   "categories": [
+    "monetary",
+    "gold"
+   ],
+   "signals": [],
+   "stories": [
+    "fed",
+    "gold"
+   ]
+  },
   {
    "id": "112da2ba6854",
    "title": "ภาวะตลาดเงินบาท : ปิด 33.95 แข็งค่าจากช่วงเช้าสอดคล้องทิศทางภูมิภาค เคลื่อนไหวตาม Flow ช่วงสิ้นเดือน",
@@ -13963,84 +14107,6 @@
    "stories": [
     "ai-chips"
    ]
-  },
-  {
-   "id": "231eb5d336c6",
-   "title": "A stock-market bottom could be forming — but the Fed remains a wild card",
-   "link": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-29T14:00:00Z",
-   "summary": "Stock-market rebounds tend to give way to lower lows if they happen while the Fed is raising interest rates.",
-   "image": "https://images.mktw.net/im-40700576",
-   "score": 5,
-   "categories": [
-    "monetary"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "f8e4a0f8d822",
-   "title": "How to spot online shopping scams like ‘bogus boutiques’ and AI-generated product images",
-   "link": "https://www.marketwatch.com/story/how-to-spot-bogus-boutiques-and-other-black-friday-shopping-scams-86cc182d?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-29T12:36:00Z",
-   "summary": "AI tools have made it even easier for scammers to create fake storefronts and misleading product listings this holiday shopping season.",
-   "image": "https://images.mktw.net/im-85895280",
-   "score": 4,
-   "categories": [
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "165274b9e7e5",
-   "title": "Salesforce earnings will give a status check on how software stocks are coping with AI turmoil",
-   "link": "https://www.marketwatch.com/story/salesforce-earnings-will-give-a-status-check-on-how-software-stocks-are-coping-with-ai-turmoil-fcd62871?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-29T12:26:00Z",
-   "summary": "A good quarter from Adobe and Salesforce could show investors that the tech sector is about more than just artificial intelligence, analyst says.",
-   "image": "https://images.mktw.net/im-89518427",
-   "score": 9,
-   "categories": [
-    "earnings",
-    "tech_ai",
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "be05ce5a632e",
-   "title": "FETCO-กรุงศรี หนุนคุมเข้มชอร์ต! เบรกหุ้นขาลง ลุ้นปลดล็อกปัจจัยลบ",
-   "link": "https://www.prachachat.net/uncategorized/news-2104087",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-29T10:51:01Z",
-   "summary": "FETCO-บล.กรุงศรี หนุน ตลท. นำเกณฑ์ Uptick Rule กลับมาใช้ชั่วคราว 1 เดือน รับมือแรงขายชอร์ตผิดปกติ ท่ามกลางปัจจัยลบรุมเร้าตลาดหุ้นไทย ชี้เป็นมาตรการที่สอดคล้องกับหลักปฏิบัติสากลและช่วยลดแรงกดดันจากการเก็งกำไร แต่ไม่ใช่ปัจจัยที่จะพลิกตลาดเป็…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2021/05/FETCO-Investor-Confidence-Index.jpg",
-   "score": 6,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
   }
  ]
 }

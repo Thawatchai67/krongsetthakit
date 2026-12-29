@@ -81965,7 +81965,9 @@
   "date": "2026-12-29",
   "news_title": "ราคาน้ำมันโลกร่วง หลังดีดตัวช่วงแรก รับข่าวสหรัฐโจมตีคิวบา",
   "news_link": "https://www.infoquest.co.th/2026/699735",
-  "base_date": "2026-12-28"
+  "base_date": "2026-12-28",
+  "r1": 1.24,
+  "x1": 1.75
  },
  "oil_down|CVX|2017-01-05": {
   "signal": "oil_down",
@@ -96952,7 +96954,9 @@
   "date": "2026-12-29",
   "news_title": "ราคาน้ำมันโลกร่วง หลังดีดตัวช่วงแรก รับข่าวสหรัฐโจมตีคิวบา",
   "news_link": "https://www.infoquest.co.th/2026/699735",
-  "base_date": "2026-12-28"
+  "base_date": "2026-12-28",
+  "r1": 0.83,
+  "x1": 1.34
  },
  "oil_down|DAL|2017-01-05": {
   "signal": "oil_down",
@@ -111939,7 +111943,9 @@
   "date": "2026-12-29",
   "news_title": "ราคาน้ำมันโลกร่วง หลังดีดตัวช่วงแรก รับข่าวสหรัฐโจมตีคิวบา",
   "news_link": "https://www.infoquest.co.th/2026/699735",
-  "base_date": "2026-12-28"
+  "base_date": "2026-12-28",
+  "r1": -1.01,
+  "x1": -0.49
  },
  "oil_down|PTTEP|2017-01-05": {
   "signal": "oil_down",
@@ -171899,7 +171905,9 @@
   "date": "2026-12-29",
   "news_title": "ราคาน้ำมันโลกร่วง หลังดีดตัวช่วงแรก รับข่าวสหรัฐโจมตีคิวบา",
   "news_link": "https://www.infoquest.co.th/2026/699735",
-  "base_date": "2026-12-28"
+  "base_date": "2026-12-28",
+  "r1": -1.02,
+  "x1": -0.51
  },
  "oil_down|XOM|2017-01-05": {
   "signal": "oil_down",
@@ -186886,7 +186894,9 @@
   "date": "2026-12-29",
   "news_title": "ราคาน้ำมันโลกร่วง หลังดีดตัวช่วงแรก รับข่าวสหรัฐโจมตีคิวบา",
   "news_link": "https://www.infoquest.co.th/2026/699735",
-  "base_date": "2026-12-28"
+  "base_date": "2026-12-28",
+  "r1": 0.99,
+  "x1": 1.51
  },
  "oil_up|AAV|2017-01-03": {
   "signal": "oil_up",
@@ -240007,7 +240017,9 @@
   "x1": 0.69,
   "base_date": "2026-11-30",
   "r5": -1.78,
-  "x5": -0.12
+  "x5": -0.12,
+  "r20": 0.62,
+  "x20": 0.13
  },
  "oil_up|COP|2026-12-02": {
   "signal": "oil_up",
@@ -257766,7 +257778,9 @@
   "x1": -0.15,
   "base_date": "2026-11-30",
   "r5": 0.01,
-  "x5": 1.68
+  "x5": 1.68,
+  "r20": 1.41,
+  "x20": 0.92
  },
  "oil_up|CVX|2026-12-02": {
   "signal": "oil_up",
@@ -275525,7 +275539,9 @@
   "x1": -1.87,
   "base_date": "2026-11-30",
   "r5": -3.84,
-  "x5": -2.18
+  "x5": -2.18,
+  "r20": -1.3,
+  "x20": -1.79
  },
  "oil_up|DAL|2026-12-02": {
   "signal": "oil_up",
@@ -346549,7 +346565,9 @@
   "x1": -0.6,
   "base_date": "2026-11-30",
   "r5": -4.49,
-  "x5": -2.82
+  "x5": -2.82,
+  "r20": 0.2,
+  "x20": -0.3
  },
  "oil_up|UAL|2026-12-02": {
   "signal": "oil_up",
@@ -364308,7 +364326,9 @@
   "x1": -0.21,
   "base_date": "2026-11-30",
   "r5": 0.4,
-  "x5": 2.07
+  "x5": 2.07,
+  "r20": 0.93,
+  "x20": 0.44
  },
  "oil_up|XOM|2026-12-02": {
   "signal": "oil_up",
@@ -477123,7 +477143,9 @@
   "r1": 0.45,
   "x1": -0.4,
   "r5": -4.32,
-  "x5": -2.65
+  "x5": -2.65,
+  "r20": -3.13,
+  "x20": -3.62
  },
  "rate_hike|BAC|2026-12-02": {
   "signal": "rate_hike",
@@ -477361,7 +477383,9 @@
   "news_link": "https://www.infoquest.co.th/2026/697138",
   "r1": -0.67,
   "x1": -0.03,
-  "base_date": "2026-12-21"
+  "base_date": "2026-12-21",
+  "r5": 0.47,
+  "x5": 0.04
  },
  "rate_hike|BAC|2026-12-23": {
   "signal": "rate_hike",
@@ -477411,7 +477435,9 @@
   "date": "2026-12-29",
   "news_title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
   "news_link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
-  "base_date": "2026-12-28"
+  "base_date": "2026-12-28",
+  "r1": -0.23,
+  "x1": 0.28
  },
  "rate_hike|BBL|2017-01-05": {
   "signal": "rate_hike",
@@ -537559,7 +537585,9 @@
   "r1": 1.03,
   "x1": 0.18,
   "r5": -2.34,
-  "x5": -0.67
+  "x5": -0.67,
+  "r20": -3.58,
+  "x20": -4.07
  },
  "rate_hike|JPM|2026-12-02": {
   "signal": "rate_hike",
@@ -537797,7 +537825,9 @@
   "news_link": "https://www.infoquest.co.th/2026/697138",
   "r1": 0.28,
   "x1": 0.92,
-  "base_date": "2026-12-21"
+  "base_date": "2026-12-21",
+  "r5": 1.59,
+  "x5": 1.15
  },
  "rate_hike|JPM|2026-12-23": {
   "signal": "rate_hike",
@@ -537847,7 +537877,9 @@
   "date": "2026-12-29",
   "news_title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
   "news_link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
-  "base_date": "2026-12-28"
+  "base_date": "2026-12-28",
+  "r1": -0.21,
+  "x1": 0.31
  },
  "rate_hike|KBANK|2017-01-05": {
   "signal": "rate_hike",
@@ -582885,7 +582917,9 @@
   "r1": -2.2,
   "x1": -3.05,
   "r5": -5.88,
-  "x5": -4.21
+  "x5": -4.21,
+  "r20": -5.51,
+  "x20": -6.01
  },
  "rate_hike|MSFT|2026-12-02": {
   "signal": "rate_hike",
@@ -583123,7 +583157,9 @@
   "news_link": "https://www.infoquest.co.th/2026/697138",
   "r1": -0.36,
   "x1": 0.29,
-  "base_date": "2026-12-21"
+  "base_date": "2026-12-21",
+  "r5": 0.35,
+  "x5": -0.09
  },
  "rate_hike|MSFT|2026-12-23": {
   "signal": "rate_hike",
@@ -583173,7 +583209,9 @@
   "date": "2026-12-29",
   "news_title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
   "news_link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
-  "base_date": "2026-12-28"
+  "base_date": "2026-12-28",
+  "r1": -0.73,
+  "x1": -0.22
  },
  "rate_hike|NVDA|2017-01-05": {
   "signal": "rate_hike",
@@ -597991,7 +598029,9 @@
   "r1": 2.37,
   "x1": 1.52,
   "r5": -14.21,
-  "x5": -12.55
+  "x5": -12.55,
+  "r20": -8.46,
+  "x20": -8.95
  },
  "rate_hike|NVDA|2026-12-02": {
   "signal": "rate_hike",
@@ -598229,7 +598269,9 @@
   "news_link": "https://www.infoquest.co.th/2026/697138",
   "r1": -4.33,
   "x1": -3.69,
-  "base_date": "2026-12-21"
+  "base_date": "2026-12-21",
+  "r5": -1.27,
+  "x5": -1.7
  },
  "rate_hike|NVDA|2026-12-23": {
   "signal": "rate_hike",
@@ -598279,7 +598321,9 @@
   "date": "2026-12-29",
   "news_title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
   "news_link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
-  "base_date": "2026-12-28"
+  "base_date": "2026-12-28",
+  "r1": -1.55,
+  "x1": -1.04
  },
  "rate_hike|SCB|2017-01-05": {
   "signal": "rate_hike",
@@ -637805,7 +637849,9 @@
   "x1": -1.78,
   "base_date": "2026-11-30",
   "r5": -1.28,
-  "x5": 0.38
+  "x5": 0.38,
+  "r20": -3.1,
+  "x20": -3.6
  },
  "tariff|AAPL|2026-12-02": {
   "signal": "tariff",
@@ -777933,7 +777979,9 @@
   "x1": 2.86,
   "base_date": "2026-11-30",
   "r5": -6.72,
-  "x5": -5.06
+  "x5": -5.06,
+  "r20": -6.02,
+  "x20": -6.52
  },
  "tariff|TSM|2026-12-02": {
   "signal": "tariff",

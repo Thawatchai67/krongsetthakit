@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T10:48:49Z",
+ "generated_at": "2026-12-29T18:46:46Z",
  "since": "2017-01-02",
  "by_year": {
   "2017": {
@@ -48,7 +48,7 @@
    "avg_edge": -0.1
   },
   "2026": {
-   "evaluated": 3309,
+   "evaluated": 3313,
    "hit_rate": 51.9,
    "avg_edge": 0.24
   }
@@ -58,17 +58,17 @@
   "total": 46866,
   "news": 5648,
   "d1": {
-   "evaluated": 34730,
+   "evaluated": 34739,
    "hit_rate": 50.9,
    "avg_edge": 0.11
   },
   "d5": {
-   "evaluated": 34649,
+   "evaluated": 34653,
    "hit_rate": 50.4,
    "avg_edge": 0.09
   },
   "d20": {
-   "evaluated": 34260,
+   "evaluated": 34269,
    "hit_rate": 49.8,
    "avg_edge": 0.12
   }
@@ -95,7 +95,7 @@
    "avg_edge": -0.56
   },
   "BAC": {
-   "evaluated": 1391,
+   "evaluated": 1392,
    "hit_rate": 48.0,
    "avg_edge": -0.07
   },
@@ -150,7 +150,7 @@
    "avg_edge": 0.28
   },
   "JPM": {
-   "evaluated": 1391,
+   "evaluated": 1392,
    "hit_rate": 46.8,
    "avg_edge": -0.07
   },
@@ -170,7 +170,7 @@
    "avg_edge": -0.11
   },
   "MSFT": {
-   "evaluated": 1391,
+   "evaluated": 1392,
    "hit_rate": 48.3,
    "avg_edge": -0.14
   },
@@ -180,9 +180,9 @@
    "avg_edge": -0.2
   },
   "NVDA": {
-   "evaluated": 1640,
-   "hit_rate": 50.2,
-   "avg_edge": 0.08
+   "evaluated": 1641,
+   "hit_rate": 50.3,
+   "avg_edge": 0.09
   },
   "PTT": {
    "evaluated": 1821,
@@ -261,7 +261,7 @@
     "avg_edge": 0.14
    },
    "d20": {
-    "evaluated": 9770,
+    "evaluated": 9775,
     "hit_rate": 50.0,
     "avg_edge": 0.25
    },
@@ -272,17 +272,17 @@
    "total": 8440,
    "news": 844,
    "d1": {
-    "evaluated": 7935,
+    "evaluated": 7939,
     "hit_rate": 48.7,
     "avg_edge": -0.02
    },
    "d5": {
-    "evaluated": 7901,
+    "evaluated": 7905,
     "hit_rate": 48.1,
-    "avg_edge": -0.19
+    "avg_edge": -0.18
    },
    "d20": {
-    "evaluated": 7723,
+    "evaluated": 7727,
     "hit_rate": 46.1,
     "avg_edge": -0.69
    },
@@ -293,7 +293,7 @@
    "total": 8350,
    "news": 835,
    "d1": {
-    "evaluated": 8345,
+    "evaluated": 8350,
     "hit_rate": 53.5,
     "avg_edge": 0.19
    },
