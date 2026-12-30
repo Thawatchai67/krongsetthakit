@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-30T16:00:05Z",
+  "generated_at": "2026-12-30T22:00:19Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -17,7 +17,7 @@
   "feeds_ok": 5,
   "feed_errors": [],
   "total_raw": 85,
-  "total_kept": 677
+  "total_kept": 683
  },
  "signals": [
   {
@@ -64,22 +64,22 @@
    ],
    "evidence": [
     {
+     "title": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
+     "link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published": "2026-12-30T19:42:00Z"
+    },
+    {
+     "title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex ดิ่งกว่า 600 จุด กังวลเฟดขึ้นดอกเบี้ย",
+     "link": "https://www.infoquest.co.th/2026/700892",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-30T16:41:00Z"
+    },
+    {
      "title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่า รับคาดการณ์เฟดรุกขึ้นดอกเบี้ยปีหน้า",
      "link": "https://www.infoquest.co.th/2026/700314",
      "source": "อินโฟเควสท์",
      "published": "2026-12-30T00:10:17Z"
-    },
-    {
-     "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
-     "link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
-     "source": "MarketWatch",
-     "published": "2026-12-28T20:59:00Z"
-    },
-    {
-     "title": "ทองโลกร่วงหลุด $3,600 ดอลล์แข็ง, เก็งเฟดขึ้นดอกเบี้ยทุบตลาด",
-     "link": "https://www.infoquest.co.th/2026/699733",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-28T16:34:15Z"
     }
    ]
   },
@@ -135,7 +135,7 @@
   {
    "id": "oil_down",
    "name": "น้ำมันลง",
-   "count": 2,
+   "count": 1,
    "impacts": [
     {
      "effect": "ถูกกดดัน",
@@ -172,12 +172,6 @@
      "link": "https://www.infoquest.co.th/2026/700877",
      "source": "อินโฟเควสท์",
      "published": "2026-12-30T13:53:04Z"
-    },
-    {
-     "title": "ราคาน้ำมันโลกร่วง หลังดีดตัวช่วงแรก รับข่าวสหรัฐโจมตีคิวบา",
-     "link": "https://www.infoquest.co.th/2026/699735",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-28T17:08:04Z"
     }
    ]
   },
@@ -221,18 +215,10 @@
   {
    "id": "fed",
    "name": "เฟดและดอกเบี้ยสหรัฐ",
-   "count": 61,
-   "new_24h": 7,
-   "latest": "2026-12-30T15:11:27Z",
-   "latest_title": "ดาวโจนส์ร่วง บอนด์ยีลด์พุ่งกดดันตลาด ก่อนเฟดเผยรายงานประชุม"
-  },
-  {
-   "id": "oil-mideast",
-   "name": "น้ำมันและตะวันออกกลาง",
-   "count": 47,
-   "new_24h": 4,
-   "latest": "2026-12-30T13:53:04Z",
-   "latest_title": "ราคาน้ำมันโลกดิ่งกว่า 2% หลังสหรัฐเผยสต็อกน้ำมันดิบเพิ่มขึ้นสัปดาห์ที่แล้ว"
+   "count": 65,
+   "new_24h": 10,
+   "latest": "2026-12-30T19:41:00Z",
+   "latest_title": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed."
   },
   {
    "id": "gold",
@@ -241,6 +227,14 @@
    "new_24h": 3,
    "latest": "2026-12-30T14:13:51Z",
    "latest_title": "ราคาทองโลกร่วง ดอลล์แข็ง, บอนด์ยีลด์พุ่งฉุดตลาด"
+  },
+  {
+   "id": "oil-mideast",
+   "name": "น้ำมันและตะวันออกกลาง",
+   "count": 47,
+   "new_24h": 3,
+   "latest": "2026-12-30T13:53:04Z",
+   "latest_title": "ราคาน้ำมันโลกดิ่งกว่า 2% หลังสหรัฐเผยสต็อกน้ำมันดิบเพิ่มขึ้นสัปดาห์ที่แล้ว"
   },
   {
    "id": "baht",
@@ -292,6 +286,211 @@
   }
  ],
  "items": [
+  {
+   "id": "4aec915a3e03",
+   "title": "Stocks got cheaper in 2026 without falling. But don’t get too excited yet.",
+   "link": "https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-30T20:21:00Z",
+   "summary": "Surprisingly, the stock market became more overvalued this year despite posting a decent gain",
+   "image": "https://images.mktw.net/im-17569855",
+   "score": 4,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "66c2f89b8b31",
+   "title": "Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says",
+   "link": "https://www.marketwatch.com/story/palantir-deepens-u-s-defense-ties-with-pentagon-ai-revenue-set-to-double-in-2027-analyst-says-dafd1550?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-30T20:11:00Z",
+   "summary": "Annualized revenue run-rate for Palantir’s Mavin AI battlefield-management system has crossed $1 billion, and will likely reach $2 billion next year, says William Blair’s Louie DiPalma.",
+   "image": "https://images.mktw.net/im-80329667",
+   "score": 8,
+   "categories": [
+    "earnings",
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "528fcd14aa24",
+   "title": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
+   "link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-30T19:42:00Z",
+   "summary": "The Federal Reserve was so worried about unyielding U.S. inflation in early December that top officials signaled they were willing to raise interest rates more aggressively to send a clear message to the public they were determined to slow…",
+   "image": "https://images.mktw.net/im-92840448",
+   "score": 11,
+   "categories": [
+    "monetary",
+    "inflation"
+   ],
+   "signals": [
+    "rate_hike"
+   ],
+   "stories": []
+  },
+  {
+   "id": "7992357fe121",
+   "title": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed.",
+   "link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-30T19:41:00Z",
+   "summary": "10-year and 30-year Treasurys have seen an usually long stretch of rising yields this month.",
+   "image": "https://images.mktw.net/im-12363987",
+   "score": 5,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": [
+    "fed"
+   ]
+  },
+  {
+   "id": "b5613691af47",
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-30T19:30:00Z",
+   "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+   "image": "https://images.mktw.net/im-88436405",
+   "score": 4,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "a02a4d4db1bb",
+   "title": "The VIX is at its lowest level since October — and that could spell trouble for stocks in the new year",
+   "link": "https://www.marketwatch.com/story/the-vix-is-at-its-lowest-level-since-october-and-that-could-spell-trouble-for-stocks-in-the-new-year-40d5743f?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-30T19:01:00Z",
+   "summary": "Wall Street’s ‘fear index’ is flashing complacency just as a flood of economic data approaches",
+   "image": "https://images.mktw.net/im-44501139",
+   "score": 5,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "8655541140e0",
+   "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+   "source": "Federal Reserve",
+   "feed": "fed",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": true,
+   "published": "2026-12-30T19:00:00Z",
+   "summary": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+   "image": null,
+   "score": 5,
+   "categories": [
+    "monetary"
+   ],
+   "signals": [],
+   "stories": [
+    "fed"
+   ]
+  },
+  {
+   "id": "79ca6974ce79",
+   "title": "“เนทันยาฮู” ยันไม่เคยแจ้ง “ทรัมป์” เกี่ยวกับภัยคุกคามจากคิวบา",
+   "link": "https://www.infoquest.co.th/2026/700896",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-30T18:16:46Z",
+   "summary": "สำนักงานของนายเบนจามิน เนทันยาฮู อดีตนายกรัฐมนตรีอิสราเอล ออกแถลงการณ์ยืนยันว่า นายเนทันยาฮูไม่เคยพูดคุยกับประธานาธิบดีโดนัลด์ ทรัมป์ ผู้นำสหรัฐ เกี่ยวกับภัยคุกคามใด ๆ จากคิวบา และตัวเขาเองก็ไม่เคยรับ The post “เนทันยาฮู” ยันไม่เคยแจ้ง “ทร…",
+   "image": null,
+   "score": 4,
+   "categories": [
+    "trade_geo"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "afb15c231769",
+   "title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex ดิ่งกว่า 600 จุด กังวลเฟดขึ้นดอกเบี้ย",
+   "link": "https://www.infoquest.co.th/2026/700892",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-30T16:41:00Z",
+   "summary": "ดัชนี Sensex ตลาดหุ้นอินเดียร่วงลงกว่า 600 จุด โดยได้รับผลกระทบจากความกังวลเกี่ยวกับการปรับขึ้นอัตราดอกเบี้ยของธนาคารกลางสหรัฐ (เฟด), การอ่อนค่าของรูปี และการดีดตัวขึ้นของอัตราผลตอบแทนพันธบัตรรัฐบาลสห The post ภาวะตลาดหุ้นอินเดีย: ดัชนี Se…",
+   "image": null,
+   "score": 15,
+   "categories": [
+    "monetary",
+    "stock_market"
+   ],
+   "signals": [
+    "rate_hike"
+   ],
+   "stories": [
+    "fed"
+   ]
+  },
+  {
+   "id": "c34beb0b48fa",
+   "title": "ดอลลาร์พุ่งนิวไฮ 22 เดือน ก่อนเผยรายงานประชุมเฟด",
+   "link": "https://www.infoquest.co.th/2026/700890",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-30T16:32:36Z",
+   "summary": "ดอลลาร์แข็งค่าเทียบสกุลเงินหลักในวันนี้ โดยดีดตัวขึ้นใกล้ระดับสูงสุดในรอบ 22 เดือน ก่อนการเปิดเผยรายงานการประชุมนโยบายการเงินของธนาคารกลางสหรัฐ (เฟด) ซึ่งจะบ่งชี้ทิศทางอัตราดอกเบี้ยของเฟดในปี 2570 ณ The post ดอลลาร์พุ่งนิวไฮ 22 เดือน ก่อนเ…",
+   "image": null,
+   "score": 7,
+   "categories": [
+    "monetary"
+   ],
+   "signals": [],
+   "stories": [
+    "fed"
+   ]
+  },
   {
    "id": "0d84d54c25ef",
    "title": "“ทรัมป์” เชื่อ “ปูติน” ต้องการสันติภาพ เตรียมแลกเปลี่ยนเชลยยูเครนก่อนปีใหม่",
@@ -1019,25 +1218,6 @@
     "baht",
     "thai-market"
    ]
-  },
-  {
-   "id": "b5613691af47",
-   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-12-29T04:25:00Z",
-   "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-   "image": "https://images.mktw.net/im-88436405",
-   "score": 4,
-   "categories": [
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": []
   },
   {
    "id": "8d8b180cbe1c",
@@ -14063,64 +14243,6 @@
    "summary": "December is typically a good month for stocks, but the S&P 500 has declined that last two Decembers — it has never fallen for the month in three straight years.",
    "image": "https://images.mktw.net/im-451418",
    "score": 6,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "a14ddbfeacf0",
-   "title": "These were the worst-performing stocks during a November marked by market mood swings",
-   "link": "https://www.marketwatch.com/story/these-were-the-worst-performing-stocks-during-a-november-marked-by-market-mood-swings-31df505f?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-30T21:56:00Z",
-   "summary": "The month also had its share of winners among the S&P 500, led by AppLovin’s 79% gain.",
-   "image": "https://images.mktw.net/im-43077979",
-   "score": 4,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "573bd511caa3",
-   "title": "Has AI cracked digital encryption? Cybersecurity stocks are soaring, but the situation isn’t so clear.",
-   "link": "https://www.marketwatch.com/story/has-ai-cracked-digital-encryption-cybersecurity-stocks-are-soaring-but-the-situation-isnt-so-clear-c38c4743?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-30T21:50:00Z",
-   "summary": "Rumors of a massive AI encryption breakthrough may be premature, analysts say, but there are other big drivers of Monday’s cybersecurity rally.",
-   "image": "https://images.mktw.net/im-787371",
-   "score": 7,
-   "categories": [
-    "tech_ai",
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "1b64dfa90fb6",
-   "title": "The S&P 500’s 200-day moving average used to predict bear markets. Not anymore — here’s what broke it.",
-   "link": "https://www.marketwatch.com/story/the-s-p-500s-200-day-moving-average-used-to-predict-bear-markets-not-anymore-heres-what-broke-it-6a89be34?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-30T21:48:00Z",
-   "summary": "There are many good reasons to worry that the bull market has come to an end. But the S&P 500 trading below its 200-day moving average is not one of them.",
-   "image": "https://images.mktw.net/im-89074943",
-   "score": 4,
    "categories": [
     "stock_market"
    ],

@@ -477792,6 +477792,17 @@
   "r1": -0.77,
   "x1": -0.41
  },
+ "rate_hike|BAC|2026-12-31": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "BAC",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-31",
+  "news_title": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
+  "news_link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
+  "base_date": "2026-12-30"
+ },
  "rate_hike|BBL|2017-01-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -492918,6 +492929,17 @@
   "base_date": "2026-12-29",
   "r1": 0.52,
   "x1": 0.52
+ },
+ "rate_hike|BBL|2026-12-31": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "BBL",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-31",
+  "news_title": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
+  "news_link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
+  "base_date": "2026-12-30"
  },
  "rate_hike|CPN|2017-01-05": {
   "signal": "rate_hike",
@@ -508046,6 +508068,17 @@
   "r1": 0.0,
   "x1": 0.0
  },
+ "rate_hike|CPN|2026-12-31": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "CPN",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-31",
+  "news_title": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
+  "news_link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
+  "base_date": "2026-12-30"
+ },
  "rate_hike|DELTA|2017-01-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -523172,6 +523205,17 @@
   "base_date": "2026-12-29",
   "r1": 0.26,
   "x1": 0.26
+ },
+ "rate_hike|DELTA|2026-12-31": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "DELTA",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-31",
+  "news_title": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
+  "news_link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
+  "base_date": "2026-12-30"
  },
  "rate_hike|JPM|2017-01-05": {
   "signal": "rate_hike",
@@ -538302,6 +538346,17 @@
   "r1": -0.59,
   "x1": -0.23
  },
+ "rate_hike|JPM|2026-12-31": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "JPM",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-31",
+  "news_title": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
+  "news_link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
+  "base_date": "2026-12-30"
+ },
  "rate_hike|KBANK|2017-01-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -553429,6 +553484,17 @@
   "r1": 0.0,
   "x1": 0.0
  },
+ "rate_hike|KBANK|2026-12-31": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "KBANK",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-31",
+  "news_title": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
+  "news_link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
+  "base_date": "2026-12-30"
+ },
  "rate_hike|LH|2017-01-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -568555,6 +568621,17 @@
   "base_date": "2026-12-29",
   "r1": -1.07,
   "x1": -1.07
+ },
+ "rate_hike|LH|2026-12-31": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "LH",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-31",
+  "news_title": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
+  "news_link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
+  "base_date": "2026-12-30"
  },
  "rate_hike|MSFT|2017-01-05": {
   "signal": "rate_hike",
@@ -583685,6 +583762,17 @@
   "r1": 0.41,
   "x1": 0.78
  },
+ "rate_hike|MSFT|2026-12-31": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "MSFT",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-31",
+  "news_title": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
+  "news_link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
+  "base_date": "2026-12-30"
+ },
  "rate_hike|NVDA|2017-01-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -598814,6 +598902,17 @@
   "r1": -1.78,
   "x1": -1.41
  },
+ "rate_hike|NVDA|2026-12-31": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "NVDA",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-31",
+  "news_title": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
+  "news_link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
+  "base_date": "2026-12-30"
+ },
  "rate_hike|SCB|2017-01-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -610433,6 +610532,17 @@
   "base_date": "2026-12-29",
   "r1": 0.0,
   "x1": 0.0
+ },
+ "rate_hike|SCB|2026-12-31": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "SCB",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-31",
+  "news_title": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
+  "news_link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
+  "base_date": "2026-12-30"
  },
  "tariff|AAPL|2017-01-02": {
   "signal": "tariff",
