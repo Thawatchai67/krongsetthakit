@@ -204653,6 +204653,17 @@
   "r1": 0.0,
   "x1": -0.4
  },
+ "oil_up|AAV|2026-12-30": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "AAV",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-30",
+  "news_title": "ภาวะตลาดหุ้นลอนดอน: FTSE 100 ปิดบวกเล็กน้อย ลุ้นทำสถิติปรับขึ้นรายปีติดต่อกัน 6 ปี",
+  "news_link": "https://www.infoquest.co.th/2026/700365",
+  "base_date": "2026-12-29"
+ },
  "oil_up|BCP|2017-01-03": {
   "signal": "oil_up",
   "signal_name": "น้ำมันขึ้น",
@@ -222407,6 +222418,17 @@
   "base_date": "2026-12-23",
   "r1": 0.0,
   "x1": -0.4
+ },
+ "oil_up|BCP|2026-12-30": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "BCP",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-30",
+  "news_title": "ภาวะตลาดหุ้นลอนดอน: FTSE 100 ปิดบวกเล็กน้อย ลุ้นทำสถิติปรับขึ้นรายปีติดต่อกัน 6 ปี",
+  "news_link": "https://www.infoquest.co.th/2026/700365",
+  "base_date": "2026-12-29"
  },
  "oil_up|COP|2017-01-03": {
   "signal": "oil_up",
@@ -240169,6 +240191,17 @@
   "r1": 0.96,
   "x1": 0.24
  },
+ "oil_up|COP|2026-12-30": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "COP",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-30",
+  "news_title": "ภาวะตลาดหุ้นลอนดอน: FTSE 100 ปิดบวกเล็กน้อย ลุ้นทำสถิติปรับขึ้นรายปีติดต่อกัน 6 ปี",
+  "news_link": "https://www.infoquest.co.th/2026/700365",
+  "base_date": "2026-12-29"
+ },
  "oil_up|CVX|2017-01-03": {
   "signal": "oil_up",
   "signal_name": "น้ำมันขึ้น",
@@ -257929,6 +257962,17 @@
   "base_date": "2026-12-23",
   "r1": 0.72,
   "x1": 0.01
+ },
+ "oil_up|CVX|2026-12-30": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "CVX",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-30",
+  "news_title": "ภาวะตลาดหุ้นลอนดอน: FTSE 100 ปิดบวกเล็กน้อย ลุ้นทำสถิติปรับขึ้นรายปีติดต่อกัน 6 ปี",
+  "news_link": "https://www.infoquest.co.th/2026/700365",
+  "base_date": "2026-12-29"
  },
  "oil_up|DAL|2017-01-03": {
   "signal": "oil_up",
@@ -275691,6 +275735,17 @@
   "r1": 0.71,
   "x1": -0.01
  },
+ "oil_up|DAL|2026-12-30": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "DAL",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-30",
+  "news_title": "ภาวะตลาดหุ้นลอนดอน: FTSE 100 ปิดบวกเล็กน้อย ลุ้นทำสถิติปรับขึ้นรายปีติดต่อกัน 6 ปี",
+  "news_link": "https://www.infoquest.co.th/2026/700365",
+  "base_date": "2026-12-29"
+ },
  "oil_up|PTTEP|2017-01-03": {
   "signal": "oil_up",
   "signal_name": "น้ำมันขึ้น",
@@ -293445,6 +293500,17 @@
   "base_date": "2026-12-23",
   "r1": 0.35,
   "x1": -0.05
+ },
+ "oil_up|PTTEP|2026-12-30": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "PTTEP",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-30",
+  "news_title": "ภาวะตลาดหุ้นลอนดอน: FTSE 100 ปิดบวกเล็กน้อย ลุ้นทำสถิติปรับขึ้นรายปีติดต่อกัน 6 ปี",
+  "news_link": "https://www.infoquest.co.th/2026/700365",
+  "base_date": "2026-12-29"
  },
  "oil_up|PTT|2017-01-03": {
   "signal": "oil_up",
@@ -311201,6 +311267,17 @@
   "r1": -0.26,
   "x1": -0.67
  },
+ "oil_up|PTT|2026-12-30": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "PTT",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-30",
+  "news_title": "ภาวะตลาดหุ้นลอนดอน: FTSE 100 ปิดบวกเล็กน้อย ลุ้นทำสถิติปรับขึ้นรายปีติดต่อกัน 6 ปี",
+  "news_link": "https://www.infoquest.co.th/2026/700365",
+  "base_date": "2026-12-29"
+ },
  "oil_up|TOP|2017-01-03": {
   "signal": "oil_up",
   "signal_name": "น้ำมันขึ้น",
@@ -328955,6 +329032,17 @@
   "base_date": "2026-12-23",
   "r1": 1.95,
   "x1": 1.55
+ },
+ "oil_up|TOP|2026-12-30": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "TOP",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-30",
+  "news_title": "ภาวะตลาดหุ้นลอนดอน: FTSE 100 ปิดบวกเล็กน้อย ลุ้นทำสถิติปรับขึ้นรายปีติดต่อกัน 6 ปี",
+  "news_link": "https://www.infoquest.co.th/2026/700365",
+  "base_date": "2026-12-29"
  },
  "oil_up|UAL|2017-01-03": {
   "signal": "oil_up",
@@ -346717,6 +346805,17 @@
   "r1": 0.8,
   "x1": 0.08
  },
+ "oil_up|UAL|2026-12-30": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "UAL",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-30",
+  "news_title": "ภาวะตลาดหุ้นลอนดอน: FTSE 100 ปิดบวกเล็กน้อย ลุ้นทำสถิติปรับขึ้นรายปีติดต่อกัน 6 ปี",
+  "news_link": "https://www.infoquest.co.th/2026/700365",
+  "base_date": "2026-12-29"
+ },
  "oil_up|XOM|2017-01-03": {
   "signal": "oil_up",
   "signal_name": "น้ำมันขึ้น",
@@ -364477,6 +364576,17 @@
   "base_date": "2026-12-23",
   "r1": 0.43,
   "x1": -0.29
+ },
+ "oil_up|XOM|2026-12-30": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "XOM",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-30",
+  "news_title": "ภาวะตลาดหุ้นลอนดอน: FTSE 100 ปิดบวกเล็กน้อย ลุ้นทำสถิติปรับขึ้นรายปีติดต่อกัน 6 ปี",
+  "news_link": "https://www.infoquest.co.th/2026/700365",
+  "base_date": "2026-12-29"
  },
  "rate_cut|BAC|2017-01-06": {
   "signal": "rate_cut",
@@ -477439,6 +477549,17 @@
   "r1": -0.23,
   "x1": 0.28
  },
+ "rate_hike|BAC|2026-12-30": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "BAC",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-30",
+  "news_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่า รับคาดการณ์เฟดรุกขึ้นดอกเบี้ยปีหน้า",
+  "news_link": "https://www.infoquest.co.th/2026/700314",
+  "base_date": "2026-12-29"
+ },
  "rate_hike|BBL|2017-01-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -492548,6 +492669,17 @@
   "base_date": "2026-12-28",
   "r1": 1.06,
   "x1": -0.55
+ },
+ "rate_hike|BBL|2026-12-30": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "BBL",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-30",
+  "news_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่า รับคาดการณ์เฟดรุกขึ้นดอกเบี้ยปีหน้า",
+  "news_link": "https://www.infoquest.co.th/2026/700314",
+  "base_date": "2026-12-29"
  },
  "rate_hike|CPN|2017-01-05": {
   "signal": "rate_hike",
@@ -507659,6 +507791,17 @@
   "r1": 0.38,
   "x1": -1.23
  },
+ "rate_hike|CPN|2026-12-30": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "CPN",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-30",
+  "news_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่า รับคาดการณ์เฟดรุกขึ้นดอกเบี้ยปีหน้า",
+  "news_link": "https://www.infoquest.co.th/2026/700314",
+  "base_date": "2026-12-29"
+ },
  "rate_hike|DELTA|2017-01-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -522768,6 +522911,17 @@
   "base_date": "2026-12-28",
   "r1": 1.05,
   "x1": -0.56
+ },
+ "rate_hike|DELTA|2026-12-30": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "DELTA",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-30",
+  "news_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่า รับคาดการณ์เฟดรุกขึ้นดอกเบี้ยปีหน้า",
+  "news_link": "https://www.infoquest.co.th/2026/700314",
+  "base_date": "2026-12-29"
  },
  "rate_hike|JPM|2017-01-05": {
   "signal": "rate_hike",
@@ -537881,6 +538035,17 @@
   "r1": -0.21,
   "x1": 0.31
  },
+ "rate_hike|JPM|2026-12-30": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "JPM",
+  "market": "US",
+  "effect": "up",
+  "date": "2026-12-30",
+  "news_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่า รับคาดการณ์เฟดรุกขึ้นดอกเบี้ยปีหน้า",
+  "news_link": "https://www.infoquest.co.th/2026/700314",
+  "base_date": "2026-12-29"
+ },
  "rate_hike|KBANK|2017-01-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -552991,6 +553156,17 @@
   "r1": 1.61,
   "x1": -0.0
  },
+ "rate_hike|KBANK|2026-12-30": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "KBANK",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-30",
+  "news_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่า รับคาดการณ์เฟดรุกขึ้นดอกเบี้ยปีหน้า",
+  "news_link": "https://www.infoquest.co.th/2026/700314",
+  "base_date": "2026-12-29"
+ },
  "rate_hike|LH|2017-01-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -568100,6 +568276,17 @@
   "base_date": "2026-12-28",
   "r1": 0.0,
   "x1": -1.61
+ },
+ "rate_hike|LH|2026-12-30": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "LH",
+  "market": "SET",
+  "effect": "down",
+  "date": "2026-12-30",
+  "news_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่า รับคาดการณ์เฟดรุกขึ้นดอกเบี้ยปีหน้า",
+  "news_link": "https://www.infoquest.co.th/2026/700314",
+  "base_date": "2026-12-29"
  },
  "rate_hike|MSFT|2017-01-05": {
   "signal": "rate_hike",
@@ -583213,6 +583400,17 @@
   "r1": -0.73,
   "x1": -0.22
  },
+ "rate_hike|MSFT|2026-12-30": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "MSFT",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-30",
+  "news_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่า รับคาดการณ์เฟดรุกขึ้นดอกเบี้ยปีหน้า",
+  "news_link": "https://www.infoquest.co.th/2026/700314",
+  "base_date": "2026-12-29"
+ },
  "rate_hike|NVDA|2017-01-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -598325,6 +598523,17 @@
   "r1": -1.55,
   "x1": -1.04
  },
+ "rate_hike|NVDA|2026-12-30": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "NVDA",
+  "market": "US",
+  "effect": "down",
+  "date": "2026-12-30",
+  "news_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่า รับคาดการณ์เฟดรุกขึ้นดอกเบี้ยปีหน้า",
+  "news_link": "https://www.infoquest.co.th/2026/700314",
+  "base_date": "2026-12-29"
+ },
  "rate_hike|SCB|2017-01-05": {
   "signal": "rate_hike",
   "signal_name": "ขึ้นดอกเบี้ย",
@@ -609927,6 +610136,17 @@
   "base_date": "2026-12-28",
   "r1": 0.96,
   "x1": -0.65
+ },
+ "rate_hike|SCB|2026-12-30": {
+  "signal": "rate_hike",
+  "signal_name": "ขึ้นดอกเบี้ย",
+  "ticker": "SCB",
+  "market": "SET",
+  "effect": "up",
+  "date": "2026-12-30",
+  "news_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่า รับคาดการณ์เฟดรุกขึ้นดอกเบี้ยปีหน้า",
+  "news_link": "https://www.infoquest.co.th/2026/700314",
+  "base_date": "2026-12-29"
  },
  "tariff|AAPL|2017-01-02": {
   "signal": "tariff",

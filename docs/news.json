@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-29T18:46:19Z",
+  "generated_at": "2026-12-30T00:29:44Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -17,13 +17,13 @@
   "feeds_ok": 5,
   "feed_errors": [],
   "total_raw": 85,
-  "total_kept": 677
+  "total_kept": 682
  },
  "signals": [
   {
    "id": "rate_hike",
    "name": "ขึ้นดอกเบี้ย",
-   "count": 2,
+   "count": 3,
    "impacts": [
     {
      "effect": "ได้ประโยชน์",
@@ -63,6 +63,12 @@
     }
    ],
    "evidence": [
+    {
+     "title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่า รับคาดการณ์เฟดรุกขึ้นดอกเบี้ยปีหน้า",
+     "link": "https://www.infoquest.co.th/2026/700314",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-30T00:10:17Z"
+    },
     {
      "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
      "link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
@@ -131,6 +137,49 @@
      "link": "https://www.infoquest.co.th/2026/699459",
      "source": "อินโฟเควสท์",
      "published": "2026-12-28T06:21:26Z"
+    }
+   ]
+  },
+  {
+   "id": "oil_up",
+   "name": "น้ำมันขึ้น",
+   "count": 1,
+   "impacts": [
+    {
+     "effect": "ได้ประโยชน์",
+     "sector": "พลังงาน/ปิโตรเลียม",
+     "set": [
+      "PTT",
+      "PTTEP",
+      "TOP",
+      "BCP"
+     ],
+     "us": [
+      "XOM",
+      "CVX",
+      "COP"
+     ],
+     "why": "ราคาน้ำมันสูงขึ้นหนุนรายได้ผู้ผลิต (โรงกลั่นขึ้นกับส่วนต่างราคา ไม่ใช่ราคาน้ำมันอย่างเดียว)"
+    },
+    {
+     "effect": "ถูกกดดัน",
+     "sector": "สายการบิน/ขนส่ง",
+     "set": [
+      "AAV"
+     ],
+     "us": [
+      "DAL",
+      "UAL"
+     ],
+     "why": "ต้นทุนน้ำมันเครื่องบินสูงขึ้น"
+    }
+   ],
+   "evidence": [
+    {
+     "title": "ภาวะตลาดหุ้นลอนดอน: FTSE 100 ปิดบวกเล็กน้อย ลุ้นทำสถิติปรับขึ้นรายปีติดต่อกัน 6 ปี",
+     "link": "https://www.infoquest.co.th/2026/700365",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-29T23:48:49Z"
     }
    ]
   },
@@ -217,18 +266,26 @@
   {
    "id": "fed",
    "name": "เฟดและดอกเบี้ยสหรัฐ",
-   "count": 56,
-   "new_24h": 3,
-   "latest": "2026-12-29T16:35:08Z",
-   "latest_title": "บอนด์ยีลด์ดีดเหนือ 5.06% จับตาการประมูลพันธบัตร, รายงานประชุมเฟด"
+   "count": 57,
+   "new_24h": 4,
+   "latest": "2026-12-30T00:10:17Z",
+   "latest_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่า รับคาดการณ์เฟดรุกขึ้นดอกเบี้ยปีหน้า"
   },
   {
    "id": "oil-mideast",
    "name": "น้ำมันและตะวันออกกลาง",
-   "count": 46,
-   "new_24h": 2,
-   "latest": "2026-12-29T18:34:44Z",
-   "latest_title": "“ทรัมป์” กล่าวโทษเดโมแครตเป็นสาเหตุทำให้สหรัฐยังไม่สามารถบรรลุข้อตกลงกับอิหร่าน"
+   "count": 47,
+   "new_24h": 4,
+   "latest": "2026-12-29T23:48:49Z",
+   "latest_title": "ภาวะตลาดหุ้นลอนดอน: FTSE 100 ปิดบวกเล็กน้อย ลุ้นทำสถิติปรับขึ้นรายปีติดต่อกัน 6 ปี"
+  },
+  {
+   "id": "gold",
+   "name": "ราคาทองคำ",
+   "count": 39,
+   "new_24h": 3,
+   "latest": "2026-12-30T00:11:48Z",
+   "latest_title": "World Markets: สรุปภาวะตลาดหุ้น น้ำมัน ทองคำ และตลาดเงินต่างประเทศ"
   },
   {
    "id": "baht",
@@ -249,18 +306,10 @@
   {
    "id": "ai-chips",
    "name": "AI และชิป",
-   "count": 66,
+   "count": 65,
    "new_24h": 2,
    "latest": "2026-12-29T02:00:17Z",
    "latest_title": "ภาวะตลาดหุ้นไทย: แนวโน้มดัชนีเช้าลุ้นแกว่งขึ้นรับ Window dressing ส่งท้ายปี แม้ปมสหรัฐโจมตีคิวบา-คุมส่งออกชิปยังถ่วง"
-  },
-  {
-   "id": "gold",
-   "name": "ราคาทองคำ",
-   "count": 37,
-   "new_24h": 1,
-   "latest": "2026-12-29T13:00:51Z",
-   "latest_title": "ราคาทองนิ่ง ซื้อขายระมัดระวัง ก่อนเผยรายงานประชุมเฟด"
   },
   {
    "id": "thai-economy",
@@ -288,6 +337,179 @@
   }
  ],
  "items": [
+  {
+   "id": "0f3af761a295",
+   "title": "World Markets: สรุปภาวะตลาดหุ้น น้ำมัน ทองคำ และตลาดเงินต่างประเทศ",
+   "link": "https://www.infoquest.co.th/2026/700350",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-30T00:11:48Z",
+   "summary": "ดัชนีและภาวะตลาดหุ้น น้ำมัน ทองคำ และตลาดเงินต่างประเทศ ประจำวันที่ 29 ธ.ค. 2569 ทั้งนี้ ดัชนีเฉลี่ยอุตสาหกรรมดาวโจนส์ [DJI.X] ปิดที่ 50,455.94 จุด ลดลง 25.98 จุด หรือ -0.05%, ดัชนี S&P500 The post World Markets: สรุปภาวะตลาดหุ้น น้ำมัน ทอ…",
+   "image": null,
+   "score": 14,
+   "categories": [
+    "stock_market",
+    "oil_energy",
+    "gold"
+   ],
+   "signals": [],
+   "stories": [
+    "gold"
+   ]
+  },
+  {
+   "id": "9861038faeaf",
+   "title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่า รับคาดการณ์เฟดรุกขึ้นดอกเบี้ยปีหน้า",
+   "link": "https://www.infoquest.co.th/2026/700314",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-30T00:10:17Z",
+   "summary": "ดอลลาร์สหรัฐแข็งค่าเมื่อเทียบกับสกุลเงินหลัก ๆ ในการซื้อขายที่ตลาดปริวรรตเงินตรานิวยอร์กในวันอังคาร (29 ธ.ค.) โดยได้ปัจจัยหนุนจากการคาดการณ์ที่ว่าธนาคารกลางสหรัฐฯ (เฟด) จะเดินหน้าปรับขึ้นอัตราดอกเบี้ย The post ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์…",
+   "image": null,
+   "score": 12,
+   "categories": [
+    "monetary",
+    "fx"
+   ],
+   "signals": [
+    "rate_hike"
+   ],
+   "stories": [
+    "fed"
+   ]
+  },
+  {
+   "id": "1d0384571709",
+   "title": "ภาวะตลาดทองคำนิวยอร์ก: ทองปิดลบ $38.90 บอนด์ยีลด์พุ่ง-ดอลล์แข็งฉุดตลาด",
+   "link": "https://www.infoquest.co.th/2026/700312",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-29T23:51:30Z",
+   "summary": "สัญญาทองคำตลาดนิวยอร์กปิดลบในวันอังคาร (29 ธ.ค.) เนื่องจากการแข็งค่าของสกุลเงินดอลลาร์และการพุ่งขึ้นของอัตราผลตอบแทนพันธบัตรสหรัฐฯ เป็นปัจจัยฉุดตลาด ขณะที่นักลงทุนจับตารายงานการประชุมประจำเดือนธ.ค.ของ The post ภาวะตลาดทองคำนิวยอร์ก: ทองปิด…",
+   "image": null,
+   "score": 5,
+   "categories": [
+    "gold"
+   ],
+   "signals": [],
+   "stories": [
+    "gold"
+   ]
+  },
+  {
+   "id": "a013664263d0",
+   "title": "ภาวะตลาดหุ้นลอนดอน: FTSE 100 ปิดบวกเล็กน้อย ลุ้นทำสถิติปรับขึ้นรายปีติดต่อกัน 6 ปี",
+   "link": "https://www.infoquest.co.th/2026/700365",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-29T23:48:49Z",
+   "summary": "ตลาดหุ้นลอนดอนปิดแทบไม่เปลี่ยนแปลงในวันอังคาร (29 ธ.ค.) ท่ามกลางปริมาณการซื้อขายที่เบาบาง โดยแรงซื้อหุ้นกลุ่มพลังงานจากราคาน้ำมันที่ปรับตัวสูงขึ้นและความตึงเครียดในภูมิภาคอ่าวเปอร์เซีย The post ภาวะตลาดหุ้นลอนดอน: FTSE 100 ปิดบวกเล็กน้อย ล…",
+   "image": null,
+   "score": 10,
+   "categories": [
+    "stock_market",
+    "oil_energy"
+   ],
+   "signals": [
+    "oil_up"
+   ],
+   "stories": [
+    "oil-mideast"
+   ]
+  },
+  {
+   "id": "dba01909445b",
+   "title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดลบ 96 เซนต์ จับตาเหตุโจมตีเรือในฮอร์มุซ, เจรจาอิหร่าน-สหรัฐฯ",
+   "link": "https://www.infoquest.co.th/2026/700308",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-29T23:44:12Z",
+   "summary": "สัญญาน้ำมันดิบเวสต์เท็กซัส (WTI) ตลาดนิวยอร์กปิดลบในวันอังคาร (29 ธ.ค.) ท่ามกลางการซื้อขายที่เบาบางในช่วงสัปดาห์สุดท้ายของปี ขณะที่นักลงทุนจับตาสถานการณ์ในตะวันออกกลาง ซึ่งรวมถึงเหตุการณ์โจมตีเรือบรรท The post ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิ…",
+   "image": null,
+   "score": 10,
+   "categories": [
+    "oil_energy",
+    "trade_geo"
+   ],
+   "signals": [],
+   "stories": [
+    "oil-mideast"
+   ]
+  },
+  {
+   "id": "efc4e69cdd7a",
+   "title": "ภาวะตลาดหุ้นยุโรป: หุ้นยุโรปปิดบวกต่อเนื่อง 8 วัน นานสุดในรอบ 19 เดือน รับแรงหนุนหุ้นพลังงาน-ธนาคาร",
+   "link": "https://www.infoquest.co.th/2026/700352",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-29T23:40:14Z",
+   "summary": "ตลาดหุ้นยุโรปปิดบวกเล็กน้อยในวันอังคาร (29 ธ.ค.) โดยดัชนี STOXX 600 ปรับตัวขึ้นต่อเนื่องยาวนานที่สุดในรอบ 19 เดือน หลังหุ้นกลุ่มพลังงานและธนาคารปรับตัวขึ้น ช่วยชดเชยแรงกดดันจากหุ้นกลุ่มปลอดภัย The post ภาวะตลาดหุ้นยุโรป: หุ้นยุโรปปิดบวกต่อ…",
+   "image": null,
+   "score": 14,
+   "categories": [
+    "stock_market",
+    "oil_energy",
+    "bank_property"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "349674d7857b",
+   "title": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
+   "link": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-29T23:11:00Z",
+   "summary": "Some experts see the coming hearings as just ‘political theater,’ while others say new AI safety regulations could actually help Big Tech by raising costs for their rivals.",
+   "image": "https://images.mktw.net/im-22719879",
+   "score": 4,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "39663d5b101b",
+   "title": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
+   "link": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-29T21:12:00Z",
+   "summary": "The ‘death cross’ is more often than not a lagging indicator. But it is still worth watching, analysts say.",
+   "image": "https://images.mktw.net/im-01060620",
+   "score": 3,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
   {
    "id": "c897bc79aad0",
    "title": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
@@ -14046,67 +14268,6 @@
    ],
    "signals": [],
    "stories": []
-  },
-  {
-   "id": "a0da5a5e942b",
-   "title": "โอเปกพลัสคว้าน้ำเหลวลงมติกำหนดเป้าหมายการผลิตปี 70 เหตุสมาชิกขัดแย้งปมโควตาการผลิต",
-   "link": "https://www.infoquest.co.th/2026/686957",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-30T00:03:58Z",
-   "summary": "กลุ่มประเทศผู้ส่งออกน้ำมัน (โอเปก) และชาติพันธมิตร หรือโอเปกพลัส ไม่สามารถบรรลุข้อตกลงเกี่ยวกับการกำหนดเป้าหมายการผลิตสำหรับปี 2570 ในการประชุมเมื่อวันอาทิตย์ที่ผ่านมา (29 พ.ย.) หลังจากอิรักได้เรียกร้ The post โอเปกพลัสคว้าน้ำเหลวลงมติกำหน…",
-   "image": null,
-   "score": 6,
-   "categories": [
-    "oil_energy"
-   ],
-   "signals": [],
-   "stories": [
-    "oil-mideast"
-   ]
-  },
-  {
-   "id": "c94d8cc0604c",
-   "title": "ภาวะตลาดสินค้าโภคภัณฑ์ CBOT: ธัญพืชปิดบวกทั้งกระดาน ขานรับส่งออกสดใส",
-   "link": "https://www.infoquest.co.th/2026/686934",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-29T23:47:01Z",
-   "summary": "ภาวะตลาดสินค้าโภคภัณฑ์ CBOT ในวันศุกร์ (27 พ.ย.) สัญญาธัญพืชปิดบวกทั้งกระดาน โดยตลาดยังคงได้รับแรงหนุนจากรายงานการส่งออกที่แข็งแกร่งของสหรัฐฯ รวมทั้งแนวโน้มการส่งออกที่สดใสของยุโรป กระทรวงเกษตรสหรัฐฯ The post ภาวะตลาดสินค้าโภคภัณฑ์ CBOT: ธ…",
-   "image": null,
-   "score": 4,
-   "categories": [
-    "economy"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "3b1d5c3b8f8f",
-   "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
-   "link": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-29T19:00:00Z",
-   "summary": "Doing nothing and maintaining an even temperament is often the work of gods.",
-   "image": "https://images.mktw.net/im-78896707",
-   "score": 3,
-   "categories": [
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": [
-    "ai-chips"
-   ]
   }
  ]
 }

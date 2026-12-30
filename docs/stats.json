@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T20:04:40Z",
+ "generated_at": "2026-12-30T00:30:14Z",
  "since": "2017-01-02",
  "by_year": {
   "2017": {
@@ -55,8 +55,8 @@
  },
  "backfill": 45969,
  "overall": {
-  "total": 46866,
-  "news": 5648,
+  "total": 46886,
+  "news": 5650,
   "d1": {
    "evaluated": 34739,
    "hit_rate": 50.9,
@@ -248,8 +248,8 @@
    "name": "ภาษีนำเข้า/สงครามการค้า"
   },
   {
-   "total": 9890,
-   "news": 989,
+   "total": 9900,
+   "news": 990,
    "d1": {
     "evaluated": 9890,
     "hit_rate": 52.3,
@@ -269,8 +269,8 @@
    "name": "น้ำมันขึ้น"
   },
   {
-   "total": 8440,
-   "news": 844,
+   "total": 8450,
+   "news": 845,
    "d1": {
     "evaluated": 7939,
     "hit_rate": 48.7,
