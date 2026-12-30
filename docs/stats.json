@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T00:30:14Z",
+ "generated_at": "2026-12-30T06:42:24Z",
  "since": "2017-01-02",
  "by_year": {
   "2017": {
@@ -48,7 +48,7 @@
    "avg_edge": -0.1
   },
   "2026": {
-   "evaluated": 3313,
+   "evaluated": 3330,
    "hit_rate": 51.9,
    "avg_edge": 0.24
   }
@@ -58,17 +58,17 @@
   "total": 46886,
   "news": 5650,
   "d1": {
-   "evaluated": 34739,
+   "evaluated": 34750,
    "hit_rate": 50.9,
    "avg_edge": 0.11
   },
   "d5": {
-   "evaluated": 34653,
+   "evaluated": 34670,
    "hit_rate": 50.4,
    "avg_edge": 0.09
   },
   "d20": {
-   "evaluated": 34269,
+   "evaluated": 34293,
    "hit_rate": 49.8,
    "avg_edge": 0.12
   }
@@ -80,7 +80,7 @@
    "avg_edge": null
   },
   "AAV": {
-   "evaluated": 1828,
+   "evaluated": 1830,
    "hit_rate": 50.8,
    "avg_edge": 0.08
   },
@@ -90,8 +90,8 @@
    "avg_edge": 0.99
   },
   "AURA": {
-   "evaluated": 258,
-   "hit_rate": 43.4,
+   "evaluated": 259,
+   "hit_rate": 43.2,
    "avg_edge": -0.56
   },
   "BAC": {
@@ -100,12 +100,12 @@
    "avg_edge": -0.07
   },
   "BBL": {
-   "evaluated": 1393,
-   "hit_rate": 51.5,
+   "evaluated": 1394,
+   "hit_rate": 51.6,
    "avg_edge": 0.15
   },
   "BCP": {
-   "evaluated": 1821,
+   "evaluated": 1823,
    "hit_rate": 52.2,
    "avg_edge": 0.23
   },
@@ -120,7 +120,7 @@
    "avg_edge": 1.14
   },
   "CPN": {
-   "evaluated": 1393,
+   "evaluated": 1394,
    "hit_rate": 48.1,
    "avg_edge": -0.13
   },
@@ -135,7 +135,7 @@
    "avg_edge": -0.02
   },
   "DELTA": {
-   "evaluated": 1649,
+   "evaluated": 1650,
    "hit_rate": 52.1,
    "avg_edge": 0.06
   },
@@ -155,7 +155,7 @@
    "avg_edge": -0.07
   },
   "KBANK": {
-   "evaluated": 1393,
+   "evaluated": 1394,
    "hit_rate": 49.2,
    "avg_edge": 0.03
   },
@@ -165,9 +165,9 @@
    "avg_edge": 0.42
   },
   "LH": {
-   "evaluated": 1393,
+   "evaluated": 1394,
    "hit_rate": 48.9,
-   "avg_edge": -0.11
+   "avg_edge": -0.1
   },
   "MSFT": {
    "evaluated": 1392,
@@ -185,22 +185,22 @@
    "avg_edge": 0.09
   },
   "PTT": {
-   "evaluated": 1821,
+   "evaluated": 1823,
    "hit_rate": 52.5,
    "avg_edge": 0.14
   },
   "PTTEP": {
-   "evaluated": 1821,
+   "evaluated": 1823,
    "hit_rate": 53.5,
    "avg_edge": 0.35
   },
   "SCB": {
-   "evaluated": 659,
-   "hit_rate": 47.5,
+   "evaluated": 660,
+   "hit_rate": 47.6,
    "avg_edge": 0.25
   },
   "TOP": {
-   "evaluated": 1821,
+   "evaluated": 1823,
    "hit_rate": 50.2,
    "avg_edge": 0.1
   },
@@ -251,17 +251,17 @@
    "total": 9900,
    "news": 990,
    "d1": {
-    "evaluated": 9890,
+    "evaluated": 9895,
     "hit_rate": 52.3,
     "avg_edge": 0.15
    },
    "d5": {
-    "evaluated": 9880,
+    "evaluated": 9885,
     "hit_rate": 51.1,
-    "avg_edge": 0.14
+    "avg_edge": 0.13
    },
    "d20": {
-    "evaluated": 9775,
+    "evaluated": 9785,
     "hit_rate": 50.0,
     "avg_edge": 0.25
    },
@@ -272,17 +272,17 @@
    "total": 8450,
    "news": 845,
    "d1": {
-    "evaluated": 7939,
+    "evaluated": 7945,
     "hit_rate": 48.7,
     "avg_edge": -0.02
    },
    "d5": {
-    "evaluated": 7905,
+    "evaluated": 7911,
     "hit_rate": 48.1,
     "avg_edge": -0.18
    },
    "d20": {
-    "evaluated": 7727,
+    "evaluated": 7733,
     "hit_rate": 46.1,
     "avg_edge": -0.69
    },
@@ -298,7 +298,7 @@
     "avg_edge": 0.19
    },
    "d5": {
-    "evaluated": 8325,
+    "evaluated": 8330,
     "hit_rate": 52.3,
     "avg_edge": 0.17
    },
@@ -340,12 +340,12 @@
     "avg_edge": 0.15
    },
    "d5": {
-    "evaluated": 1734,
-    "hit_rate": 47.5,
+    "evaluated": 1735,
+    "hit_rate": 47.4,
     "avg_edge": -0.15
    },
    "d20": {
-    "evaluated": 1721,
+    "evaluated": 1722,
     "hit_rate": 45.0,
     "avg_edge": -0.21
    },
@@ -366,7 +366,7 @@
     "avg_edge": 0.73
    },
    "d20": {
-    "evaluated": 1479,
+    "evaluated": 1482,
     "hit_rate": 53.7,
     "avg_edge": 2.36
    },
@@ -408,9 +408,9 @@
     "avg_edge": 3.08
    },
    "d20": {
-    "evaluated": 12,
+    "evaluated": 16,
     "hit_rate": 75.0,
-    "avg_edge": 7.76
+    "avg_edge": 7.89
    },
    "id": "baht_weak",
    "name": "บาทอ่อน"
