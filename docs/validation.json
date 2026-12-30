@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T07:51:26Z",
+ "generated_at": "2026-12-30T16:00:35Z",
  "horizon_days": 5,
  "min_events": 30,
  "rules": [
@@ -12,12 +12,12 @@
    "status": "confirmed",
    "events": 439,
    "since": "2016-11-28",
-   "hit_after": 58.3,
-   "edge_after": 0.55,
-   "hit_week": 65.4,
+   "hit_after": 58.5,
+   "edge_after": 0.56,
+   "hit_week": 65.6,
    "ci": [
-    54.4,
-    62.1
+    54.6,
+    62.3
    ]
   },
   {
@@ -29,12 +29,12 @@
    "status": "unclear",
    "events": 439,
    "since": "2016-11-28",
-   "hit_after": 51.9,
-   "edge_after": -0.2,
-   "hit_week": 53.1,
+   "hit_after": 51.7,
+   "edge_after": -0.21,
+   "hit_week": 52.8,
    "ci": [
-    48.0,
-    55.8
+    47.8,
+    55.6
    ]
   },
   {

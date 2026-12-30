@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-30T07:50:52Z",
+  "generated_at": "2026-12-30T16:00:05Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -17,7 +17,7 @@
   "feeds_ok": 5,
   "feed_errors": [],
   "total_raw": 85,
-  "total_kept": 680
+  "total_kept": 677
  },
  "signals": [
   {
@@ -86,7 +86,7 @@
   {
    "id": "oil_up",
    "name": "น้ำมันขึ้น",
-   "count": 1,
+   "count": 2,
    "impacts": [
     {
      "effect": "ได้ประโยชน์",
@@ -119,10 +119,65 @@
    ],
    "evidence": [
     {
+     "title": "ราคาน้ำมันโลกดิ่งกว่า 2% หลังสหรัฐเผยสต็อกน้ำมันดิบเพิ่มขึ้นสัปดาห์ที่แล้ว",
+     "link": "https://www.infoquest.co.th/2026/700877",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-30T13:53:04Z"
+    },
+    {
      "title": "ภาวะตลาดหุ้นลอนดอน: FTSE 100 ปิดบวกเล็กน้อย ลุ้นทำสถิติปรับขึ้นรายปีติดต่อกัน 6 ปี",
      "link": "https://www.infoquest.co.th/2026/700365",
      "source": "อินโฟเควสท์",
      "published": "2026-12-29T23:48:49Z"
+    }
+   ]
+  },
+  {
+   "id": "oil_down",
+   "name": "น้ำมันลง",
+   "count": 2,
+   "impacts": [
+    {
+     "effect": "ถูกกดดัน",
+     "sector": "พลังงาน/ปิโตรเลียม",
+     "set": [
+      "PTT",
+      "PTTEP",
+      "TOP",
+      "BCP"
+     ],
+     "us": [
+      "XOM",
+      "CVX",
+      "COP"
+     ],
+     "why": "ราคาน้ำมันต่ำลงกดรายได้ผู้ผลิต"
+    },
+    {
+     "effect": "ได้ประโยชน์",
+     "sector": "สายการบิน/ขนส่ง",
+     "set": [
+      "AAV"
+     ],
+     "us": [
+      "DAL",
+      "UAL"
+     ],
+     "why": "ต้นทุนน้ำมันเครื่องบินลดลง"
+    }
+   ],
+   "evidence": [
+    {
+     "title": "ราคาน้ำมันโลกดิ่งกว่า 2% หลังสหรัฐเผยสต็อกน้ำมันดิบเพิ่มขึ้นสัปดาห์ที่แล้ว",
+     "link": "https://www.infoquest.co.th/2026/700877",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-30T13:53:04Z"
+    },
+    {
+     "title": "ราคาน้ำมันโลกร่วง หลังดีดตัวช่วงแรก รับข่าวสหรัฐโจมตีคิวบา",
+     "link": "https://www.infoquest.co.th/2026/699735",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-28T17:08:04Z"
     }
    ]
   },
@@ -160,140 +215,46 @@
      "published": "2026-12-29T10:13:42Z"
     }
    ]
-  },
-  {
-   "id": "oil_down",
-   "name": "น้ำมันลง",
-   "count": 1,
-   "impacts": [
-    {
-     "effect": "ถูกกดดัน",
-     "sector": "พลังงาน/ปิโตรเลียม",
-     "set": [
-      "PTT",
-      "PTTEP",
-      "TOP",
-      "BCP"
-     ],
-     "us": [
-      "XOM",
-      "CVX",
-      "COP"
-     ],
-     "why": "ราคาน้ำมันต่ำลงกดรายได้ผู้ผลิต"
-    },
-    {
-     "effect": "ได้ประโยชน์",
-     "sector": "สายการบิน/ขนส่ง",
-     "set": [
-      "AAV"
-     ],
-     "us": [
-      "DAL",
-      "UAL"
-     ],
-     "why": "ต้นทุนน้ำมันเครื่องบินลดลง"
-    }
-   ],
-   "evidence": [
-    {
-     "title": "ราคาน้ำมันโลกร่วง หลังดีดตัวช่วงแรก รับข่าวสหรัฐโจมตีคิวบา",
-     "link": "https://www.infoquest.co.th/2026/699735",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-28T17:08:04Z"
-    }
-   ]
-  },
-  {
-   "id": "rate_cut",
-   "name": "ลดดอกเบี้ย",
-   "count": 1,
-   "impacts": [
-    {
-     "effect": "ได้ประโยชน์",
-     "sector": "อสังหาริมทรัพย์",
-     "set": [
-      "LH",
-      "CPN"
-     ],
-     "us": [],
-     "why": "ต้นทุนการเงินและดอกเบี้ยสินเชื่อบ้านลดลง"
-    },
-    {
-     "effect": "ได้ประโยชน์",
-     "sector": "หุ้นเติบโต/เทคโนโลยี",
-     "set": [
-      "DELTA"
-     ],
-     "us": [
-      "NVDA",
-      "MSFT"
-     ],
-     "why": "อัตราคิดลดต่ำลงหนุนมูลค่าหุ้นเติบโต"
-    },
-    {
-     "effect": "ถูกกดดัน",
-     "sector": "ธนาคาร",
-     "set": [
-      "KBANK",
-      "SCB",
-      "BBL"
-     ],
-     "us": [
-      "JPM",
-      "BAC"
-     ],
-     "why": "ส่วนต่างดอกเบี้ย (NIM) อาจแคบลง"
-    }
-   ],
-   "evidence": [
-    {
-     "title": "Two Fed hikes, then a surprise cut? Here’s Goldman Sachs’s new 2027 playbook.",
-     "link": "https://www.marketwatch.com/story/two-fed-hikes-then-a-surprise-cut-heres-goldman-sachss-new-2027-playbook-06ca0f1c?mod=mw_rss_topstories",
-     "source": "MarketWatch",
-     "published": "2026-12-28T15:01:00Z"
-    }
-   ]
   }
  ],
  "stories": [
   {
+   "id": "fed",
+   "name": "เฟดและดอกเบี้ยสหรัฐ",
+   "count": 61,
+   "new_24h": 7,
+   "latest": "2026-12-30T15:11:27Z",
+   "latest_title": "ดาวโจนส์ร่วง บอนด์ยีลด์พุ่งกดดันตลาด ก่อนเฟดเผยรายงานประชุม"
+  },
+  {
    "id": "oil-mideast",
    "name": "น้ำมันและตะวันออกกลาง",
-   "count": 46,
+   "count": 47,
    "new_24h": 4,
-   "latest": "2026-12-29T23:48:49Z",
-   "latest_title": "ภาวะตลาดหุ้นลอนดอน: FTSE 100 ปิดบวกเล็กน้อย ลุ้นทำสถิติปรับขึ้นรายปีติดต่อกัน 6 ปี"
+   "latest": "2026-12-30T13:53:04Z",
+   "latest_title": "ราคาน้ำมันโลกดิ่งกว่า 2% หลังสหรัฐเผยสต็อกน้ำมันดิบเพิ่มขึ้นสัปดาห์ที่แล้ว"
   },
   {
    "id": "gold",
    "name": "ราคาทองคำ",
-   "count": 39,
+   "count": 40,
    "new_24h": 3,
-   "latest": "2026-12-30T00:11:48Z",
-   "latest_title": "World Markets: สรุปภาวะตลาดหุ้น น้ำมัน ทองคำ และตลาดเงินต่างประเทศ"
-  },
-  {
-   "id": "fed",
-   "name": "เฟดและดอกเบี้ยสหรัฐ",
-   "count": 57,
-   "new_24h": 3,
-   "latest": "2026-12-30T00:10:17Z",
-   "latest_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่า รับคาดการณ์เฟดรุกขึ้นดอกเบี้ยปีหน้า"
+   "latest": "2026-12-30T14:13:51Z",
+   "latest_title": "ราคาทองโลกร่วง ดอลล์แข็ง, บอนด์ยีลด์พุ่งฉุดตลาด"
   },
   {
    "id": "baht",
    "name": "ทิศทางเงินบาท",
    "count": 12,
-   "new_24h": 2,
-   "latest": "2026-12-29T10:37:31Z",
-   "latest_title": "ภาวะตลาดเงินบาท : ปิด 33.95 แข็งค่าจากช่วงเช้าสอดคล้องทิศทางภูมิภาค เคลื่อนไหวตาม Flow ช่วงสิ้นเดือน"
+   "new_24h": 1,
+   "latest": "2026-12-30T10:39:49Z",
+   "latest_title": "ภาวะตลาดเงินบาท : ปิดสิ้นปี 34.00 ทรงตัว ตลาดไร้ปัจจัยใหม่ จับตารายงานประชุมเฟดคืนนี้"
   },
   {
    "id": "thai-market",
    "name": "ตลาดหุ้นไทย",
-   "count": 22,
-   "new_24h": 1,
+   "count": 19,
+   "new_24h": 0,
    "latest": "2026-12-29T10:13:42Z",
    "latest_title": "ภาวะตลาดหุ้นไทย: ปิดพุ่ง 16.89 จุดรับแรงซื้อหุ้นใหญ่จากกองทุน-Window dressing ลุ้น THISA-บาทแข็ง-คลายกังวลคิวบา"
   },
@@ -316,7 +277,7 @@
   {
    "id": "bot",
    "name": "แบงก์ชาติและดอกเบี้ยไทย",
-   "count": 10,
+   "count": 8,
    "new_24h": 0,
    "latest": "2026-12-23T02:11:47Z",
    "latest_title": "ภาวะตลาดหุ้นไทย: แนวโน้มดัชนีเช้าอ่อนตัวรับสภาสหรัฐคุมส่งออกชิปกดดัน แต่ได้กลุ่มแบงก์-พลังงานประคอง จับตาสัญญาณดอกเบี้ยกนง."
@@ -331,6 +292,255 @@
   }
  ],
  "items": [
+  {
+   "id": "0d84d54c25ef",
+   "title": "“ทรัมป์” เชื่อ “ปูติน” ต้องการสันติภาพ เตรียมแลกเปลี่ยนเชลยยูเครนก่อนปีใหม่",
+   "link": "https://www.infoquest.co.th/2026/700888",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-30T15:44:55Z",
+   "summary": "ประธานาธิบดีโดนัลด์ ทรัมป์ ผู้นำสหรัฐ โพสต์ข้อความบน Truth Social ในวันนี้ ระบุว่า เขาเพิ่งสนทนาทางโทรศัพท์กับประธานาธิบดีวลาดิเมียร์ ปูติน ผู้นำรัสเซีย เกี่ยวกับสงครามระหว่างรัสเซียและยูเครน The post “ทรัมป์” เชื่อ “ปูติน” ต้องการสันติภาพ…",
+   "image": null,
+   "score": 6,
+   "categories": [
+    "trade_geo"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "61125875392c",
+   "title": "The secret to value stocks’ blowout success in 2026 came from an unlikely source",
+   "link": "https://www.marketwatch.com/story/the-secret-to-value-stocks-blowout-success-in-2026-came-from-an-unlikely-source-4b4ef36a?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-30T15:33:00Z",
+   "summary": "The Russell 1000 Value Index is on track to trounce the Russell Growth Index this year by the widest margin since 2000.",
+   "image": "https://images.mktw.net/im-44727230",
+   "score": 3,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "485cba7cdffd",
+   "title": "ดาวโจนส์ร่วง บอนด์ยีลด์พุ่งกดดันตลาด ก่อนเฟดเผยรายงานประชุม",
+   "link": "https://www.infoquest.co.th/2026/700886",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-30T15:11:27Z",
+   "summary": "ดัชนีดาวโจนส์ร่วงลงกว่า 100 จุดในวันนี้ โดยถูกกดดันจากการดีดตัวขึ้นของอัตราผลตอบแทนพันธบัตรรัฐบาลสหรัฐ ขณะที่นักลงทุนจับตารายงานการประชุมนโยบายการเงินของธนาคารกลางสหรัฐ (เฟด) ซึ่งจะบ่งชี้ทิศทางอัตราดอ The post ดาวโจนส์ร่วง บอนด์ยีลด์พุ่งกด…",
+   "image": null,
+   "score": 8,
+   "categories": [
+    "monetary",
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": [
+    "fed"
+   ]
+  },
+  {
+   "id": "534ce62e0241",
+   "title": "บอนด์ยีลด์ดีดเหนือ 5.08% นลท.จับตารายงานประชุมเฟด",
+   "link": "https://www.infoquest.co.th/2026/700881",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-30T14:24:53Z",
+   "summary": "อัตราผลตอบแทนพันธบัตรรัฐบาลสหรัฐอายุ 10 ปีดีดตัวขึ้นเหนือระดับ 5.08% ในวันนี้ ขณะที่นักลงทุนจับตารายงานการประชุมนโยบายการเงินของธนาคารกลางสหรัฐ (เฟด) ณ เวลา 21.15 น.ตามเวลาไทย อัตราผลตอบแทนพันธบัตรรัฐ The post บอนด์ยีลด์ดีดเหนือ 5.08% นลท.…",
+   "image": null,
+   "score": 7,
+   "categories": [
+    "monetary"
+   ],
+   "signals": [],
+   "stories": [
+    "fed"
+   ]
+  },
+  {
+   "id": "1b8bae2e768e",
+   "title": "ราคาทองโลกร่วง ดอลล์แข็ง, บอนด์ยีลด์พุ่งฉุดตลาด",
+   "link": "https://www.infoquest.co.th/2026/700879",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-30T14:13:51Z",
+   "summary": "ราคาทองคำโลกปรับตัวลงในวันนี้ โดยถูกกดดันจากการแข็งค่าของดอลลาร์ และการดีดตัวขึ้นของอัตราผลตอบแทนพันธบัตรรัฐบาลสหรัฐ นอกจากนี้ นักลงทุนกังวลเกี่ยวกับการเดินหน้าปรับขึ้นอัตราดอกเบี้ยของธนาคารกลางสหรัฐ The post ราคาทองโลกร่วง ดอลล์แข็ง, บอนด…",
+   "image": null,
+   "score": 9,
+   "categories": [
+    "gold",
+    "monetary"
+   ],
+   "signals": [],
+   "stories": [
+    "gold"
+   ]
+  },
+  {
+   "id": "df0359d3b2c4",
+   "title": "ราคาน้ำมันโลกดิ่งกว่า 2% หลังสหรัฐเผยสต็อกน้ำมันดิบเพิ่มขึ้นสัปดาห์ที่แล้ว",
+   "link": "https://www.infoquest.co.th/2026/700877",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-30T13:53:04Z",
+   "summary": "ราคาน้ำมันดิบในตลาดโลกดิ่งลงกว่า 2% ในวันนี้ หลังสหรัฐเปิดเผยสต็อกน้ำมันดิบเพิ่มขึ้นในสัปดาห์ที่แล้ว สวนทางคาดการณ์ของนักวิเคราะห์ ณ เวลา 20.20 น.ตามเวลาไทย ราคาน้ำมันดิบเวสต์เท็กซัส (WTI) [WTI.X] The post ราคาน้ำมันโลกดิ่งกว่า 2% หลังสหรั…",
+   "image": null,
+   "score": 9,
+   "categories": [
+    "oil_energy"
+   ],
+   "signals": [
+    "oil_up",
+    "oil_down"
+   ],
+   "stories": [
+    "oil-mideast"
+   ]
+  },
+  {
+   "id": "f5ff4071f991",
+   "title": "ดาวโจนส์ฟิวเจอร์บวก ก่อนเผยรายงานประชุมเฟดคืนนี้",
+   "link": "https://www.infoquest.co.th/2026/700875",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-30T13:12:48Z",
+   "summary": "ดัชนีดาวโจนส์ฟิวเจอร์ปรับตัวขึ้นในวันนี้ ก่อนการเปิดเผยรายงานการประชุมนโยบายการเงินประจำวันที่ 8-9 ธันวาคมของธนาคารกลางสหรัฐ (เฟด) ซึ่งจะบ่งชี้ทิศทางอัตราดอกเบี้ยของเฟดในปี 2570 ณ เวลา 20.05 The post ดาวโจนส์ฟิวเจอร์บวก ก่อนเผยรายงานประชุม…",
+   "image": null,
+   "score": 7,
+   "categories": [
+    "monetary"
+   ],
+   "signals": [],
+   "stories": [
+    "fed"
+   ]
+  },
+  {
+   "id": "1b69efb2768b",
+   "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+   "link": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-30T12:30:00Z",
+   "summary": "January can be a good time for investors to get healthy discounts on quality stocks",
+   "image": "https://images.mktw.net/im-09217129",
+   "score": 4,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "6497ee21e8c1",
+   "title": "Wall Street faces two ‘death crosses.’ Can Santa Claus still deliver a rally?",
+   "link": "https://www.marketwatch.com/story/wall-street-faces-two-death-crosses-can-santa-claus-still-deliver-a-rally-9c23e60d?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-30T12:01:00Z",
+   "summary": "The S&P 500 and Dow saw their first ‘death crosses’ since April 2025 — but is an end-of-year rally out of reach? Plus, why Wall Street isn’t giving up on Aptiv.",
+   "image": "https://images.mktw.net/im-86382111",
+   "score": 5,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "3f113f5d6c91",
+   "title": "ภาวะตลาดอนุพันธ์:แกว่งแคบไร้ปัจจัยใหม่วอลุ่มบางก่อนหยุดยาวปีใหม่ จับตา FOMC Minutes คืนนี้",
+   "link": "https://www.infoquest.co.th/2026/700807",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-30T10:47:34Z",
+   "summary": "นายชาญชัย พัฒนธรรมสิทธิ์ , IAA นักวิเคราะห์อนุพันธ์ บล.กรุงศรี กล่าวว่า ภาวะการซื้อขาย SET50 Index Futures วันนี้ว่า S50H27 เคลื่อนไหวในกรอบแคบๆ ปริมาณการซื้อขายบาง ยังไม่มีปัจจัยใหม่ The post ภาวะตลาดอนุพันธ์:แกว่งแคบไร้ปัจจัยใหม่วอลุ่มบา…",
+   "image": null,
+   "score": 3,
+   "categories": [
+    "monetary"
+   ],
+   "signals": [],
+   "stories": [
+    "fed"
+   ]
+  },
+  {
+   "id": "6627a850964c",
+   "title": "ภาวะตลาดเงินบาท : ปิดสิ้นปี 34.00 ทรงตัว ตลาดไร้ปัจจัยใหม่ จับตารายงานประชุมเฟดคืนนี้",
+   "link": "https://www.infoquest.co.th/2026/700808",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-30T10:39:49Z",
+   "summary": "เงินบาท [USDTHB.X] ปิดตลาดเย็นนี้ อยู่ที่ระดับ 34.00 บาท/ดอลลาร์ จากช่วงเช้าที่เปิดตลาดที่ระดับ 33.94/95 บาท/ดอลลาร์ นักบริหารเงินจากธนาคารกรุงเทพ เปิดเผยว่า ระหว่างวันเงินบาทเคลื่อนไหวในกรอบ The post ภาวะตลาดเงินบาท : ปิดสิ้นปี 34.00 ทรงต…",
+   "image": null,
+   "score": 8,
+   "categories": [
+    "fx",
+    "monetary"
+   ],
+   "signals": [],
+   "stories": [
+    "fed",
+    "baht"
+   ]
+  },
+  {
+   "id": "0c998e0f19de",
+   "title": "Ample reserves for whom? The role of foreign banks in U.S. Monetary policy implementation",
+   "link": "https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3323~8759502048.en.pdf",
+   "source": "ECB",
+   "feed": "ecb",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": true,
+   "published": "2026-12-30T10:00:00Z",
+   "summary": "This paper shows how foreign banks’ reserve demand constrains the Federal Reserve’s balance-sheet normalization under its ample-reserves framework. Despite their modest share of U.S. banking activity, foreign banks have at times held more…",
+   "image": null,
+   "score": 4,
+   "categories": [
+    "monetary"
+   ],
+   "signals": [],
+   "stories": []
+  },
   {
    "id": "b6c40fda9b0b",
    "title": "ศาลสหรัฐฯ ชี้ บริการเก็บเงินดูโพสต์ทรัมป์ก่อนใครบน Truth Social ส่อขัดรัฐธรรมนูญ",
@@ -13913,307 +14123,6 @@
    "score": 4,
    "categories": [
     "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "4e13772dd714",
-   "title": "เปิดประวัติ “สุชาติ ระมาศ” CEO ปตท.คนที่ 12 ลูกหม้อ 35 ปี สู่แม่ทัพพลังงานไทย",
-   "link": "https://www.prachachat.net/economic/news-2104606",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-30T13:47:53Z",
-   "summary": "เปิดเส้นทาง “สุชาติ ระมาศ” ผู้บริหารวัย 58 ปี จากวิศวกรเครื่องกล สู่ผู้บริหารระดับสูงกลุ่ม ปตท. สั่งสมประสบการณ์กว่า 35 ปี ครอบคลุมธุรกิจน้ำมัน การตลาด ค้าปลีก และสถานีบริการ มีบทบาทสำคัญในการขับเคลื่อน Café Amazon และธุรกิจ OR ก่อนบอร์ด ป…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/1788070.jpg",
-   "score": 5,
-   "categories": [
-    "oil_energy"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "fe6b0a66f405",
-   "title": "ตลท.ไฟเขียว THREH ขึ้นกระดาน 1 ธ.ค. แทน THRE หลังจบดีลแลกหุ้น",
-   "link": "https://www.prachachat.net/finance/news-2104594",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-30T12:48:12Z",
-   "summary": "ตลาดหลักทรัพย์ฯ ประกาศเพิกถอนหุ้น THRE โดยสมัครใจ มีผล 1 ธ.ค. 2569 หลังเสร็จสิ้นกระบวนการปรับโครงสร้างการถือหุ้นผ่านการแลกหุ้นในอัตรา 1 ต่อ 1 พร้อมเปิดทาง THREH เข้าจดทะเบียนแทน เตือนนักลงทุนระมัดระวังซื้อขาย เหตุหุ้นเดิมจะไม่มีตลาดรองรับ…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/11208.jpg",
-   "score": 4,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": [
-    "thai-market"
-   ]
-  },
-  {
-   "id": "53404f5bc94d",
-   "title": "เฟดเข้าสู่ช่วง Blackout ก่อนประชุม FOMC สัปดาห์หน้า",
-   "link": "https://www.infoquest.co.th/2026/687626",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-30T11:23:42Z",
-   "summary": "ธนาคารกลางสหรัฐ (เฟด) เริ่มเข้าสู่ช่วงงดเว้นการแสดงความเห็นเกี่ยวกับนโยบายการเงิน (Blackout Period) ก่อนที่เฟดจะจัดการประชุมกำหนดนโยบายการเงิน (FOMC) ในวันที่ 8-9 ธ.ค. กฎระเบียบของเฟดได้ระบุห้ามเจ้าหน The post เฟดเข้าสู่ช่วง Blackout ก่อนป…",
-   "image": null,
-   "score": 7,
-   "categories": [
-    "monetary"
-   ],
-   "signals": [],
-   "stories": [
-    "fed"
-   ]
-  },
-  {
-   "id": "042071e71f53",
-   "title": "ภาวะตลาดอนุพันธ์: พุ่งรับแรงหนุนหุ้นเทคฯ-เกณฑ์ Uptick จับตาเงินเฟ้อไทย-Fund Flow-จ้างงานสหรัฐฯ",
-   "link": "https://www.infoquest.co.th/2026/687539",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-30T11:08:10Z",
-   "summary": "นายวรุต รุ่งขำ, IAA ผู้อำนวยการฝ่ายวิเคราะห์ บริษัท วายแอลจี บูลเลี่ยน แอนด์ ฟิวเจอร์ส จำกัด กล่าวว่า การซื้อขาย SET50 Index Futures วันนี้ S50Z26 ปรับตัวขึ้นร้อนแรง ได้รับแรงหนุนทั้งจากปัจจัยต่างประเ The post ภาวะตลาดอนุพันธ์: พุ่งรับแรงห…",
-   "image": null,
-   "score": 6,
-   "categories": [
-    "inflation",
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "32cc190c902e",
-   "title": "ภาวะตลาดเงินบาท: ปิด 33.86 แข็งค่าจากช่วงเช้า ตาม Flow ช่วงสิ้นเดือน คาดกรอบพรุ่งนี้ 33.80-34.00",
-   "link": "https://www.infoquest.co.th/2026/687603",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-30T11:01:33Z",
-   "summary": "เงินบาท [USDTHB.X] ปิดตลาดเย็นนี้ อยู่ที่ระดับ 33.86 บาท/ดอลลาร์ แข็งค่าจากช่วงเช้าที่เปิดตลาดที่ระดับ 33.90 บาท/ดอลลาร์ นักบริหารเงินจากธนาคารกรุงศรีอยุธยา ระบุว่า ระหว่างวันเงินบาทเคลื่อนไหวในกรอบ The post ภาวะตลาดเงินบาท: ปิด 33.86 แข็ง…",
-   "image": null,
-   "score": 5,
-   "categories": [
-    "fx"
-   ],
-   "signals": [],
-   "stories": [
-    "baht"
-   ]
-  },
-  {
-   "id": "8c9805252d9f",
-   "title": "หุ้นไทยทะยาน 30 จุด! ต่างชาติ–โบรกฯ ทุ่มซื้อ 1.1 หมื่นล้าน รับวันแรก Uptick Rule",
-   "link": "https://www.prachachat.net/finance/news-2104542",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-30T10:53:52Z",
-   "summary": "หุ้นไทยวันนี้ปิดที่ 1,470.67 จุด เพิ่มขึ้น 30.38 จุด หรือ 2.11% มูลค่าซื้อขายกว่า 9.19 หมื่นล้านบาท รับแรงหนุนตลาดหุ้นต่างประเทศฟื้นตัว ผสานวันแรกของการกลับมาใช้ Uptick Rule ชั่วคราว ขณะที่ต่างชาติควงพอร์ตโบรกฯ ซื้อสุทธิรวมกว่า 1.1 หมื่นล้…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/09/SET-Stock.jpg",
-   "score": 6,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": [
-    "thai-market"
-   ]
-  },
-  {
-   "id": "79d1b6d297d4",
-   "title": "AURA กางแผนรับ High Season โชว์ SSSG พุ่ง 40% อัดพอร์ตขายฝากแตะ 1.2 หมื่นล้านสิ้นปี ปักหมุดกำไรแตะ 2.5 พันล้านปี 71 รุกธุรกิจโรงจำนำ-จิวเวลรี่",
-   "link": "https://www.infoquest.co.th/2026/687444",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-30T10:48:22Z",
-   "summary": "บมจ.ออโรร่า ดีไซน์ [AURA] รับอานิสงส์ราคาทองคำผันผวนแรง หนุนยอดขายสาขาเดิม (SSSG) ปีนี้โตกระโดด 40% เดินหน้าโกยยอดขายโค้งสุดท้ายเข้าสู่ช่วง High Season พร้อมเร่งขยายสาขา “ทองมาเงินไป” The post AURA กางแผนรับ High Season โชว์ SSSG พุ่ง 40%…",
-   "image": null,
-   "score": 5,
-   "categories": [
-    "earnings",
-    "gold"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "dfc0d3459425",
-   "title": "ก.ล.ต.ชงอัยการฟ้อง 3 ผู้กระทำผิดรายร่วมปั่นหุ้น NCL หลังเมินจ่ายค่าปรับ",
-   "link": "https://www.infoquest.co.th/2026/687591",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-30T10:46:40Z",
-   "summary": "สำนักงานคณะกรรมการกำกับหลักทรัพย์และตลาดหลักทรัพย์ (ก.ล.ต.) ขอให้พนักงานอัยการฟ้องผู้กระทำความผิด 3 ราย กรณีร่วมกันสร้างราคาหรือปริมาณการซื้อขายหุ้นบมจ.เอ็นซีแอล อินเตอร์เนชั่นแนล โลจิสติกส์ [NCL] The post ก.ล.ต.ชงอัยการฟ้อง 3 ผู้กระทำผิดร…",
-   "image": null,
-   "score": 4,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": [
-    "thai-market"
-   ]
-  },
-  {
-   "id": "2f98bae11d67",
-   "title": "คปภ. เปิดเกมรุกปี 2570 เร่งจ่ายเคลม-คุมความเสี่ยง AI ยกระดับประกันภัยไทย",
-   "link": "https://www.prachachat.net/finance/news-2104510",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-30T10:37:00Z",
-   "summary": "คปภ. ผนึกผู้บริหารธุรกิจประกันภัย วางทิศทางปี 2570 ชู 4 วาระสำคัญ ขับเคลื่อนระบบประกันภัยพิบัติแห่งชาติ ครอบคลุมที่อยู่อาศัย 30 ล้านหลังคาเรือน ยกระดับมาตรฐานจ่ายสินไหมทดแทน เร่งเปลี่ยนผ่านสู่ระบบดิจิทัล พร้อมวางกรอบกำกับการใช้ AI มุ่งสร้า…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/208825_0.jpg",
-   "score": 4,
-   "categories": [
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "76d6668750c2",
-   "title": "วิทัย ลุยปี’70 แก้ปัญหาเชิงโครงสร้างต่อ-ยกระดับแก้หนี้ คุม BNPL ห้ามคิดดอกเบี้ยเกิน 20% เริ่ม 1 ม.ค.นี้",
-   "link": "https://www.prachachat.net/finance/news-2104505",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-30T10:34:34Z",
-   "summary": "วิทัย ลุยปี’70 แก้ปัญหาเชิงโครงสร้างต่อ-ยกระดับแก้หนี้ คุม BNPL ห้ามคิดดอกเบี้ยเกิน 20% เริ่ม 1 ม.ค.นี้ – มองเงินเฟ้อปีหน้า 1.3% – พร้อมย้ำแบงก์ชาติดูแลเสถียรภาพ นายวิทัย รัตนากร ผู้ว่าการธนาคารแห่งประเทศไทย (ธปท.) เปิดเผยว่า ภารกิจ … อ่าน…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2025/11/Debt-Solve.jpeg",
-   "score": 7,
-   "categories": [
-    "monetary"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "2ad8dd90cb15",
-   "title": "สรุปปริมาณการซื้อขายรายกลุ่ม ต่างชาติซื้อสุทธิ 5,497.81 ลบ.(SET)",
-   "link": "https://www.infoquest.co.th/2026/687595",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-30T10:26:21Z",
-   "summary": "เว็บไซต์ตลาดหลักทรัพย์แห่งประเทศไทย รายงานสรุปการซื้อขายหลักทรัพย์ โดยแบ่งตามประเภทนักลงทุน ประจำวันที่ 30 พฤศจิกายน 2569 ดังนี้ กลุ่ม มูลค่าซื้อ (ลบ.) % มูลค่าขาย (ลบ.) % สุทธิ (ลบ.) สถาบันในประเทศ The post สรุปปริมาณการซื้อขายรายกลุ่ม ต่…",
-   "image": null,
-   "score": 3,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "fd12ffb1a5ec",
-   "title": "บิ๊กศุภาลัย ประเมินอสังหาฯ’69 ขยายตัวไม่หวือหวา ชี้ 2 ปัจจัยหนุนตลาดโตต่อ",
-   "link": "https://www.prachachat.net/real-estate/news-2104469",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-30T09:58:49Z",
-   "summary": "ศุภาลัยประเมินตลาดอสังหาฯ 2569 ขยายตัวในรอบ 3 ปี เหตุยอดขายต่อสต็อกต่ำกว่า 2% สะท้อนตลาดไม่ได้เพิ่มขึ้นอย่างฟุ่มเฟือย ชี้ “คอนโด” คนเข้าถึงได้มากที่สุด คาดปี 2570-2571 ฟื้นตัวรับเศรษฐกิจ-ดีมานด์เพิ่ม ด้วย 2 ปัจจัยหนุน “สัดส่วนหนี้เสียทรงตั…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/%E0%B8%94%E0%B8%A3.%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A8%E0%B8%B2%E0%B8%AA%E0%B8%99%E0%B9%8C-%E0%B8%95%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B8%A1%E0%B8%95%E0%B8%B4%E0%B8%98%E0%B8%A3%E0%B8%A3%E0%B8%A1_01.jpg",
-   "score": 6,
-   "categories": [
-    "bank_property"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "8e69b9d24b74",
-   "title": "แบงก์ชาติชี้เศรษฐกิจเดือน ต.ค. ทรงตัว ขาดดุลบัญชีเดินสะพัดพุ่ง 7.2 พันล้านดอลลาร์",
-   "link": "https://www.prachachat.net/finance/news-2104471",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-30T09:53:44Z",
-   "summary": "แบงก์ชาติ เผยเศรษฐกิจเดือน ต.ค. ทรงตัวจากเดือนก่อน ลงทุนภาคเอกชนขยายตัว 53.7% รับแรงส่งวัฏจักร AI ขณะที่ดุลบัญชีเดินสะพัดขาดดุล 7.2 พันล้านดอลลาร์ มากสุดเป็นประวัติการณ์ จากการนำเข้าสินค้าทุนเพื่อลงทุนจริง จับตาปัจจัยเสี่ยง ความต่อเนื่องขอ…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/08/Cover-photo-36.jpg",
-   "score": 6,
-   "categories": [
-    "economy"
-   ],
-   "signals": [],
-   "stories": [
-    "bot"
-   ]
-  },
-  {
-   "id": "77e2843aeb3b",
-   "title": "เปิดไทม์ไลน์ แบงก์ชาติบังคับใช้เกณฑ์คุม ‘ซื้อก่อน จ่ายทีหลัง’ ชี้มีเวลา 60 วัน ให้รายเก่ายื่นขอไลเซนส์",
-   "link": "https://www.prachachat.net/finance/news-2104427",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-30T09:19:53Z",
-   "summary": "เปิดไทม์ไลน์แบงก์ชาติบังคับใช้เกณฑ์คุม “ซื้อก่อน จ่ายทีหลัง” ชี้มีเวลา 60 วัน ให้รายเก่ายื่นขอไลเซนส์ พร้อมแจงหลักเกณฑ์สำคัญ นายวิทัย รัตนากร ผู้ว่าการธนาคารแห่งประเทศไทย (ธปท.) เปิดเผยว่า มาตรการกำกับธุรกิจ Buy Now Pay Later (BNPL) หรือซ…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/Untitled-Design-2026-11-16T171743.046.jpg",
-   "score": 3,
-   "categories": [
-    "monetary"
-   ],
-   "signals": [],
-   "stories": [
-    "bot"
-   ]
-  },
-  {
-   "id": "3d28b21beed1",
-   "title": "“โรคระบาด น้ำท่วม” ฉุดกุ้งไทยผลผลิตวูบ ตลาดส่งออกวิกฤตหดตัว",
-   "link": "https://www.prachachat.net/economic/news-2104336",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-30T09:12:49Z",
-   "summary": "ผู้เลี้ยงกุ้งไทยอ่วม “โรคระบาด น้ำท่วม” ฉุดผลผลิตปี 69 ร่วง ตลาดส่งออกวิกฤตหดตัว สวนทางกับผลผลิตกุ้งทั่วโลกปี 2569 ที่เพิ่มขึ้น ร้องรัฐเดินหน้า ”วาระแห่งชาติ” ช่วยแก้ปัญหาก่อนล่มสลาย นายเอกพจน์ ยอดพินิจ นายกสมาคมกุ้งไทย พร้อมด้วย นายบรรจง…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/web-2026-11-30T160542.791.jpg",
-   "score": 4,
-   "categories": [
-    "economy"
    ],
    "signals": [],
    "stories": []
