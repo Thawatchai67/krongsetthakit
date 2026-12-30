@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-30T00:29:44Z",
+  "generated_at": "2026-12-30T07:50:52Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -17,7 +17,7 @@
   "feeds_ok": 5,
   "feed_errors": [],
   "total_raw": 85,
-  "total_kept": 682
+  "total_kept": 680
  },
  "signals": [
   {
@@ -80,63 +80,6 @@
      "link": "https://www.infoquest.co.th/2026/699733",
      "source": "อินโฟเควสท์",
      "published": "2026-12-28T16:34:15Z"
-    }
-   ]
-  },
-  {
-   "id": "rate_cut",
-   "name": "ลดดอกเบี้ย",
-   "count": 2,
-   "impacts": [
-    {
-     "effect": "ได้ประโยชน์",
-     "sector": "อสังหาริมทรัพย์",
-     "set": [
-      "LH",
-      "CPN"
-     ],
-     "us": [],
-     "why": "ต้นทุนการเงินและดอกเบี้ยสินเชื่อบ้านลดลง"
-    },
-    {
-     "effect": "ได้ประโยชน์",
-     "sector": "หุ้นเติบโต/เทคโนโลยี",
-     "set": [
-      "DELTA"
-     ],
-     "us": [
-      "NVDA",
-      "MSFT"
-     ],
-     "why": "อัตราคิดลดต่ำลงหนุนมูลค่าหุ้นเติบโต"
-    },
-    {
-     "effect": "ถูกกดดัน",
-     "sector": "ธนาคาร",
-     "set": [
-      "KBANK",
-      "SCB",
-      "BBL"
-     ],
-     "us": [
-      "JPM",
-      "BAC"
-     ],
-     "why": "ส่วนต่างดอกเบี้ย (NIM) อาจแคบลง"
-    }
-   ],
-   "evidence": [
-    {
-     "title": "Two Fed hikes, then a surprise cut? Here’s Goldman Sachs’s new 2027 playbook.",
-     "link": "https://www.marketwatch.com/story/two-fed-hikes-then-a-surprise-cut-heres-goldman-sachss-new-2027-playbook-06ca0f1c?mod=mw_rss_topstories",
-     "source": "MarketWatch",
-     "published": "2026-12-28T15:01:00Z"
-    },
-    {
-     "title": "ทรัมป์โจมตีเฟด ชี้เป็นศัตรูอันตรายที่สุดของสหรัฐฯ จี้เร่งลดดอกเบี้ย",
-     "link": "https://www.infoquest.co.th/2026/699459",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-28T06:21:26Z"
     }
    ]
   },
@@ -260,21 +203,64 @@
      "published": "2026-12-28T17:08:04Z"
     }
    ]
+  },
+  {
+   "id": "rate_cut",
+   "name": "ลดดอกเบี้ย",
+   "count": 1,
+   "impacts": [
+    {
+     "effect": "ได้ประโยชน์",
+     "sector": "อสังหาริมทรัพย์",
+     "set": [
+      "LH",
+      "CPN"
+     ],
+     "us": [],
+     "why": "ต้นทุนการเงินและดอกเบี้ยสินเชื่อบ้านลดลง"
+    },
+    {
+     "effect": "ได้ประโยชน์",
+     "sector": "หุ้นเติบโต/เทคโนโลยี",
+     "set": [
+      "DELTA"
+     ],
+     "us": [
+      "NVDA",
+      "MSFT"
+     ],
+     "why": "อัตราคิดลดต่ำลงหนุนมูลค่าหุ้นเติบโต"
+    },
+    {
+     "effect": "ถูกกดดัน",
+     "sector": "ธนาคาร",
+     "set": [
+      "KBANK",
+      "SCB",
+      "BBL"
+     ],
+     "us": [
+      "JPM",
+      "BAC"
+     ],
+     "why": "ส่วนต่างดอกเบี้ย (NIM) อาจแคบลง"
+    }
+   ],
+   "evidence": [
+    {
+     "title": "Two Fed hikes, then a surprise cut? Here’s Goldman Sachs’s new 2027 playbook.",
+     "link": "https://www.marketwatch.com/story/two-fed-hikes-then-a-surprise-cut-heres-goldman-sachss-new-2027-playbook-06ca0f1c?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published": "2026-12-28T15:01:00Z"
+    }
+   ]
   }
  ],
  "stories": [
   {
-   "id": "fed",
-   "name": "เฟดและดอกเบี้ยสหรัฐ",
-   "count": 57,
-   "new_24h": 4,
-   "latest": "2026-12-30T00:10:17Z",
-   "latest_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่า รับคาดการณ์เฟดรุกขึ้นดอกเบี้ยปีหน้า"
-  },
-  {
    "id": "oil-mideast",
    "name": "น้ำมันและตะวันออกกลาง",
-   "count": 47,
+   "count": 46,
    "new_24h": 4,
    "latest": "2026-12-29T23:48:49Z",
    "latest_title": "ภาวะตลาดหุ้นลอนดอน: FTSE 100 ปิดบวกเล็กน้อย ลุ้นทำสถิติปรับขึ้นรายปีติดต่อกัน 6 ปี"
@@ -288,6 +274,14 @@
    "latest_title": "World Markets: สรุปภาวะตลาดหุ้น น้ำมัน ทองคำ และตลาดเงินต่างประเทศ"
   },
   {
+   "id": "fed",
+   "name": "เฟดและดอกเบี้ยสหรัฐ",
+   "count": 57,
+   "new_24h": 3,
+   "latest": "2026-12-30T00:10:17Z",
+   "latest_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่า รับคาดการณ์เฟดรุกขึ้นดอกเบี้ยปีหน้า"
+  },
+  {
    "id": "baht",
    "name": "ทิศทางเงินบาท",
    "count": 12,
@@ -298,8 +292,8 @@
   {
    "id": "thai-market",
    "name": "ตลาดหุ้นไทย",
-   "count": 23,
-   "new_24h": 2,
+   "count": 22,
+   "new_24h": 1,
    "latest": "2026-12-29T10:13:42Z",
    "latest_title": "ภาวะตลาดหุ้นไทย: ปิดพุ่ง 16.89 จุดรับแรงซื้อหุ้นใหญ่จากกองทุน-Window dressing ลุ้น THISA-บาทแข็ง-คลายกังวลคิวบา"
   },
@@ -307,7 +301,7 @@
    "id": "ai-chips",
    "name": "AI และชิป",
    "count": 65,
-   "new_24h": 2,
+   "new_24h": 0,
    "latest": "2026-12-29T02:00:17Z",
    "latest_title": "ภาวะตลาดหุ้นไทย: แนวโน้มดัชนีเช้าลุ้นแกว่งขึ้นรับ Window dressing ส่งท้ายปี แม้ปมสหรัฐโจมตีคิวบา-คุมส่งออกชิปยังถ่วง"
   },
@@ -337,6 +331,122 @@
   }
  ],
  "items": [
+  {
+   "id": "b6c40fda9b0b",
+   "title": "ศาลสหรัฐฯ ชี้ บริการเก็บเงินดูโพสต์ทรัมป์ก่อนใครบน Truth Social ส่อขัดรัฐธรรมนูญ",
+   "link": "https://www.infoquest.co.th/2026/700695",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-30T07:42:26Z",
+   "summary": "จากคดีที่มูลนิธิเสรีภาพสื่อ (Freedom of the Press Foundation หรือ FPF) และสำนักข่าวออนไลน์ ดิ อินเตอร์เซปต์ (The Intercept) ร่วมกันยื่นฟ้องตั้งแต่เดือนส.ค. กรณีการเก็บค่าบริการสูงสุด 100,000 The post ศาลสหรัฐฯ ชี้ บริการเก็บเงินดูโพสต์ทรัม…",
+   "image": null,
+   "score": 3,
+   "categories": [
+    "trade_geo"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "51646f7fc4a4",
+   "title": "สิงคโปร์ปรับขึ้นค่าไฟฟ้า-ก๊าซ หลังต้นทุนเชื้อเพลิงตลาดโลกพุ่ง",
+   "link": "https://www.infoquest.co.th/2026/700671",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-30T07:34:22Z",
+   "summary": "สำนักงานตลาดพลังงานสิงคโปร์ (EMA) ประกาศขึ้นอัตราค่าไฟฟ้าและก๊าซหุงต้มในเดือนม.ค. – มี.ค. 2570 โดยอ้างถึงสถานการณ์ตึงเครียดในตะวันออกกลางที่ทวีความรุนแรงขึ้น รวมถึงเหตุการณ์โจมตีโครงสร้างพื้นฐาน The post สิงคโปร์ปรับขึ้นค่าไฟฟ้า-ก๊าซ หลังต…",
+   "image": null,
+   "score": 6,
+   "categories": [
+    "oil_energy"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "592d867bb617",
+   "title": "ภาวะตลาดหุ้นเกาหลีใต้: หุ้นโซลปิดลบ 1.16% หุ้นเทคฯ ถ่วงตลาด วิตกแนวโน้ม AI",
+   "link": "https://www.infoquest.co.th/2026/700703",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-30T07:32:26Z",
+   "summary": "ดัชนีคอมโพสิตตลาดหุ้นเกาหลีใต้ปิดลดลงกว่า 1% ในวันนี้ (30 ธ.ค.) ซึ่งเป็นวันซื้อขายวันสุดท้ายของปี โดยได้รับแรงกดดันจากความกังวลเกี่ยวกับมาตรการคุมเข้มการส่งออกชิปของสหรัฐฯ ซึ่งอาจส่งผลต่อการพัฒนาปัญญา The post ภาวะตลาดหุ้นเกาหลีใต้: หุ้นโซ…",
+   "image": null,
+   "score": 11,
+   "categories": [
+    "stock_market",
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "d69db7907f26",
+   "title": "ภาวะตลาดหุ้นออสเตรเลีย: S&P/ASX 200 ปิดลบเล็กน้อย นลท.ขายทำกำไรก่อนวันหยุด",
+   "link": "https://www.infoquest.co.th/2026/700674",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-30T06:58:59Z",
+   "summary": "ดัชนี S&P/ASX 200 ตลาดหุ้นออสเตรเลียปิดลบเล็กน้อยในวันนี้ (30 ธ.ค.) ท่ามกลางการซื้อขายที่ซบเซา เนื่องจากนักลงทุนบางส่วนเทขายทำกำไรหลังจากดัชนีพุ่งขึ้นแตะระดับสูงสุดในรอบกว่า 2 สัปดาห์ The post ภาวะตลาดหุ้นออสเตรเลีย: S&P/ASX 200 ปิดลบเล็กน…",
+   "image": null,
+   "score": 10,
+   "categories": [
+    "stock_market",
+    "earnings"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "84c702f87346",
+   "title": "ทีมสุดซอยพลังงาน เปิดผลงาน 9 เดือน ฟันผู้ทำผิดกม.-ย้ำปี 70 ลุยเข้มกว่าเดิม",
+   "link": "https://www.infoquest.co.th/2026/700678",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-30T06:57:49Z",
+   "summary": "น.ส.ฐิติภัสร์ โชติเดชาชัยนันต์ เลขานุการรัฐมนตรีว่าการกระทรวงพลังงาน โพสต์เฟซบุ๊ก ระบุว่า ได้ประชุมส่งท้ายปีกับทีมสุดซอยพลังงาน ตามนโยบายของนายเอกนัฏ พร้อมพันธุ์ รมว.พลังงาน เพื่อสรุปผลการดำเนินงานในช The post ทีมสุดซอยพลังงาน เปิดผลงาน 9…",
+   "image": null,
+   "score": 4,
+   "categories": [
+    "oil_energy"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "39663d5b101b",
+   "title": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
+   "link": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-30T01:33:00Z",
+   "summary": "The ‘death cross’ is more often than not a lagging indicator. But it is still worth watching, analysts say.",
+   "image": "https://images.mktw.net/im-01060620",
+   "score": 3,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
   {
    "id": "0f3af761a295",
    "title": "World Markets: สรุปภาวะตลาดหุ้น น้ำมัน ทองคำ และตลาดเงินต่างประเทศ",
@@ -487,25 +597,6 @@
    "score": 4,
    "categories": [
     "tech_ai"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "39663d5b101b",
-   "title": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
-   "link": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-12-29T21:12:00Z",
-   "summary": "The ‘death cross’ is more often than not a lagging indicator. But it is still worth watching, analysts say.",
-   "image": "https://images.mktw.net/im-01060620",
-   "score": 3,
-   "categories": [
-    "stock_market"
    ],
    "signals": [],
    "stories": []
@@ -14123,148 +14214,6 @@
    "score": 4,
    "categories": [
     "economy"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "b5a8b9223693",
-   "title": "ภาวะตลาดหุ้นฮ่องกง: ฮั่งเส็งเปิดบวก 113.25 จุด จับตา PMI จีน-จ้างงานสหรัฐฯ",
-   "link": "https://www.infoquest.co.th/2026/686991",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-30T01:53:29Z",
-   "summary": "ดัชนีฮั่งเส็งตลาดหุ้นฮ่องกงเปิดบวกในวันนี้ (30 พ.ย.) โดยปรับตัวตามทิศทางตลาดหุ้นในเอเชียที่เปิดบวกเป็นส่วนใหญ่ ขณะที่นักลงทุนจับตาการเปิดเผยตัวเลขจ้างงานนอกภาคเกษตรของสหรัฐฯ ในวันศุกร์นี้ (4 ธ.ค.) The post ภาวะตลาดหุ้นฮ่องกง: ฮั่งเส็งเปิดบ…",
-   "image": null,
-   "score": 9,
-   "categories": [
-    "stock_market",
-    "economy"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "e0ca23a1e608",
-   "title": "US Economic Calendar รายสัปดาห์ ระหว่างวันที่ 30 พฤศจิกายน-4 ธันวาคม 2569",
-   "link": "https://www.infoquest.co.th/2026/687012",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-30T01:50:21Z",
-   "summary": "ปฏิทินเศรษฐกิจสหรัฐฯ ในรอบสัปดาห์ (ตามเวลาประเทศไทย) วันที่ เวลา ข้อมูล วันจันทร์ที่ 30 พ.ย. 22.30 น. ดัชนีการผลิตเดือนพ.ย.จากธนาคารกลางสหรัฐฯ (เฟด) สาขาดัลลัส วันอังคารที่ 1 ธ.ค. 21.45 น. The post US Economic Calendar รายสัปดาห์ ระหว่างวั…",
-   "image": null,
-   "score": 9,
-   "categories": [
-    "economy",
-    "monetary"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "05d80a3aa8dd",
-   "title": "ภาวะตลาดหุ้นไทย:แนวโน้มดัชนีเช้าฟื้นตามตปท. รับแรงหนุนหุ้นเทครีบาวด์-ตลท.ใช้ Uptick สกัดชอร์ตเซล",
-   "link": "https://www.infoquest.co.th/2026/686995",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-30T01:47:42Z",
-   "summary": "นักวิเคราะห์ฯ คาดหุ้นไทยเช้านี้ฟื้นตัวต่อเนื่อง รับแรงหนุนกลุ่มเทคโนโลยีต่างประเทศรีบาวด์ และการนำเกณฑ์ Uptick กลับมาใช้ชั่วคราวถึงสิ้นปี คาดเกิด Cover Short ในหุ้นที่ถูกชอร์ตหนักก่อนหน้านี้ The post ภาวะตลาดหุ้นไทย:แนวโน้มดัชนีเช้าฟื้นตาม…",
-   "image": null,
-   "score": 6,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": [
-    "thai-market"
-   ]
-  },
-  {
-   "id": "534c12519454",
-   "title": "ภาวะตลาดหุ้นจีน: เซี่ยงไฮ้คอมโพสิตเปิดลบเล็กน้อย ก่อนจีนเผยดัชนี PMI",
-   "link": "https://www.infoquest.co.th/2026/686988",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-30T01:41:48Z",
-   "summary": "ดัชนีเซี่ยงไฮ้คอมโพสิตตลาดหุ้นจีนเปิดลบเล็กน้อยในวันนี้ (30 พ.ย.) ก่อนที่สำนักงานสถิติแห่งชาติจีน (NBS) จะเปิดเผยดัชนีผู้จัดการฝ่ายจัดซื้อ (PMI) ทั้งภาคการผลิตและภาคบริการประจำเดือนพ.ย.ในช่วงเช้าวันนี The post ภาวะตลาดหุ้นจีน: เซี่ยงไฮ้คอม…",
-   "image": null,
-   "score": 10,
-   "categories": [
-    "stock_market",
-    "economy"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "676849b42dba",
-   "title": "World Economic Calendar รายสัปดาห์ ประจำวันที่ 30 พฤศจิกายน 2569",
-   "link": "https://www.infoquest.co.th/2026/687001",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-30T01:40:08Z",
-   "summary": "ปฏิทินเศรษฐกิจรอบโลกในรอบสัปดาห์ (ตามเวลาประเทศไทย) วันจันทร์ที่ 30 พฤศจิกายน 2569 ประเทศ เวลา ข้อมูล เกาหลีใต้ 06.00 น. ยอดค้าปลีกเดือนต.ค. ญี่ปุ่น 06.50 น. ผลผลิตภาคอุตสาหกรรมขั้นต้นเดือนต.ค. The post World Economic Calendar รายสัปดาห์ ป…",
-   "image": null,
-   "score": 5,
-   "categories": [
-    "economy"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "2b247ea558cd",
-   "title": "เอกนิติ ชี้ 6 เดือน ‘ไทยช่วยไทยฯ 60 : 40’ ช่วย ปชช.ลดภาระ ลุยต่อหรือไม่รอดูเศรษฐกิจ",
-   "link": "https://www.prachachat.net/politics/news-2104103",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-30T01:00:00Z",
-   "summary": "รองนายกฯ เอกนิติ มอง ‘ไทยช่วยไทยพลัส 60 : 40’ ครบ 6 เดือน ช่วยลดภาระประชาชนช่วงน้ำมันแพง-ค่าครองชีพสูง ส่วนจะดำเนินการต่อโครงการหรือไม่ รอประเมินเศรษฐกิจและฐานะการคลัง นายเอกนิติ นิติทัณฑ์ประภาศ รองนายกรัฐมนตรี และรัฐมนตรีว่าการกระทรวงการ…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/IMG_2980.jpg",
-   "score": 7,
-   "categories": [
-    "economy"
-   ],
-   "signals": [
-    "oil_up"
-   ],
-   "stories": [
-    "oil-mideast"
-   ]
-  },
-  {
-   "id": "f5ed0476f337",
-   "title": "ภาวะตลาดหุ้นโตเกียว: นิกเกอิเปิดบวก 578.41 จุด ตามทิศทางวอลล์สตรีท",
-   "link": "https://www.infoquest.co.th/2026/686980",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-11-30T00:47:16Z",
-   "summary": "ดัชนีนิกเกอิตลาดหุ้นญี่ปุ่นเปิดบวกในวันนี้ (30 พ.ย.) โดยปรับตัวตามตลาดวอลล์สตรีทที่ดีดตัวขึ้นอย่างแข็งแกร่งในวันศุกร์ (27 พ.ย.) เนื่องจากนักลงทุนเข้าช้อนซื้อหุ้นกลุ่มเทคโนโลยีที่ร่วงลงก่อนหน้านี้ The post ภาวะตลาดหุ้นโตเกียว: นิกเกอิเปิดบว…",
-   "image": null,
-   "score": 6,
-   "categories": [
-    "stock_market"
    ],
    "signals": [],
    "stories": []
