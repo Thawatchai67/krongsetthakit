@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-31T02:34:15Z",
+  "generated_at": "2026-12-31T10:39:45Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -17,13 +17,13 @@
   "feeds_ok": 5,
   "feed_errors": [],
   "total_raw": 85,
-  "total_kept": 681
+  "total_kept": 675
  },
  "signals": [
   {
    "id": "rate_hike",
    "name": "ขึ้นดอกเบี้ย",
-   "count": 4,
+   "count": 5,
    "impacts": [
     {
      "effect": "ได้ประโยชน์",
@@ -64,6 +64,12 @@
    ],
    "evidence": [
     {
+     "title": "ราคาทองโลกบวก 0.94% แต่จ่อดิ่งรายปีหนักสุดรอบ 13 ปี กังวลเฟดขึ้นดอกเบี้ย",
+     "link": "https://www.infoquest.co.th/2026/700974",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-31T10:37:32Z"
+    },
+    {
      "title": "ภาวะตลาดทองคำนิวยอร์ก: ทองปิดลบ 30.6 ดอลลาร์ รับเฟดส่งสัญญาณคุมเข้ม-ดอลล์แข็ง",
      "link": "https://www.infoquest.co.th/2026/700902",
      "source": "อินโฟเควสท์",
@@ -74,12 +80,49 @@
      "link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
      "source": "MarketWatch",
      "published": "2026-12-30T19:42:00Z"
+    }
+   ]
+  },
+  {
+   "id": "tariff",
+   "name": "ภาษีนำเข้า/สงครามการค้า",
+   "count": 3,
+   "impacts": [
+    {
+     "effect": "ต้องจับตา",
+     "sector": "ผู้ส่งออก/ห่วงโซ่อุปทานโลก",
+     "set": [
+      "DELTA",
+      "HANA",
+      "KCE",
+      "CPF",
+      "TU"
+     ],
+     "us": [
+      "AAPL",
+      "TSM"
+     ],
+     "why": "ภาษีและข้อจำกัดการค้ากระทบต้นทุนและความต้องการสินค้า"
+    }
+   ],
+   "evidence": [
+    {
+     "title": "Copper prices are surging. Here are the winners and losers from Trump’s latest tariff action.",
+     "link": "https://www.marketwatch.com/story/copper-prices-are-surging-here-are-the-winners-and-losers-from-trumps-latest-tariff-action-0bbc7af1?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published": "2026-12-31T09:59:00Z"
     },
     {
-     "title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex ดิ่งกว่า 600 จุด กังวลเฟดขึ้นดอกเบี้ย",
-     "link": "https://www.infoquest.co.th/2026/700892",
+     "title": "ทรัมป์ลงนามเก็บภาษีนำเข้าทองแดงบริสุทธิ์ 15% เริ่มพรุ่งนี้ จ่อขยับเป็น 30% ปี 71 อ้างความมั่นคง",
+     "link": "https://www.infoquest.co.th/2026/700959",
      "source": "อินโฟเควสท์",
-     "published": "2026-12-30T16:41:00Z"
+     "published": "2026-12-31T09:06:53Z"
+    },
+    {
+     "title": "ภาวะตลาดหุ้นจีน: เซี่ยงไฮ้คอมโพสิตปิดบวก 27.40 จุด หุ้นทองแดงจีนพุ่งแรงรับสหรัฐฯ เคาะภาษีนำเข้า",
+     "link": "https://www.infoquest.co.th/2026/700941",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-31T07:30:05Z"
     }
    ]
   },
@@ -188,37 +231,29 @@
    ]
   },
   {
-   "id": "baht_strong",
-   "name": "บาทแข็ง",
+   "id": "gold_up",
+   "name": "ทองคำขึ้น",
    "count": 1,
    "impacts": [
     {
-     "effect": "ถูกกดดัน",
-     "sector": "ผู้ส่งออก",
-     "set": [
-      "CPF",
-      "TU",
-      "DELTA"
-     ],
-     "us": [],
-     "why": "รายได้เป็นดอลลาร์แปลงเป็นบาทได้น้อยลง"
-    },
-    {
      "effect": "ได้ประโยชน์",
-     "sector": "สายการบิน/ผู้มีต้นทุนเป็นดอลลาร์",
+     "sector": "ธุรกิจทอง/เหมืองทอง",
      "set": [
-      "AAV"
+      "AURA"
      ],
-     "us": [],
-     "why": "ต้นทุนเป็นดอลลาร์ถูกลงเมื่อแปลงเป็นบาท"
+     "us": [
+      "NEM",
+      "GLD"
+     ],
+     "why": "ราคาทองสูงขึ้นหนุนรายได้และมูลค่าสินทรัพย์ (GLD เป็นกองทุน ETF ทองคำ)"
     }
    ],
    "evidence": [
     {
-     "title": "ภาวะตลาดหุ้นไทย: ปิดพุ่ง 16.89 จุดรับแรงซื้อหุ้นใหญ่จากกองทุน-Window dressing ลุ้น THISA-บาทแข็ง-คลายกังวลคิวบา",
-     "link": "https://www.infoquest.co.th/2026/700203",
+     "title": "ราคาทองโลกบวก 0.94% แต่จ่อดิ่งรายปีหนักสุดรอบ 13 ปี กังวลเฟดขึ้นดอกเบี้ย",
+     "link": "https://www.infoquest.co.th/2026/700974",
      "source": "อินโฟเควสท์",
-     "published": "2026-12-29T10:13:42Z"
+     "published": "2026-12-31T10:37:32Z"
     }
    ]
   }
@@ -227,26 +262,34 @@
   {
    "id": "fed",
    "name": "เฟดและดอกเบี้ยสหรัฐ",
-   "count": 66,
-   "new_24h": 11,
-   "latest": "2026-12-31T01:21:33Z",
-   "latest_title": "ภาวะตลาดทองคำนิวยอร์ก: ทองปิดลบ 30.6 ดอลลาร์ รับเฟดส่งสัญญาณคุมเข้ม-ดอลล์แข็ง"
-  },
-  {
-   "id": "oil-mideast",
-   "name": "น้ำมันและตะวันออกกลาง",
-   "count": 49,
-   "new_24h": 3,
-   "latest": "2026-12-31T02:03:21Z",
-   "latest_title": "ภาวะตลาดหุ้นยุโรป: หุ้นยุโรปบวก 9 วันติด รับน้ำมันร่วง หนุนหุ้นกลุ่มท่องเที่ยวฟื้นตัว"
+   "count": 67,
+   "new_24h": 12,
+   "latest": "2026-12-31T10:37:32Z",
+   "latest_title": "ราคาทองโลกบวก 0.94% แต่จ่อดิ่งรายปีหนักสุดรอบ 13 ปี กังวลเฟดขึ้นดอกเบี้ย"
   },
   {
    "id": "gold",
    "name": "ราคาทองคำ",
    "count": 41,
-   "new_24h": 2,
-   "latest": "2026-12-31T01:21:33Z",
-   "latest_title": "ภาวะตลาดทองคำนิวยอร์ก: ทองปิดลบ 30.6 ดอลลาร์ รับเฟดส่งสัญญาณคุมเข้ม-ดอลล์แข็ง"
+   "new_24h": 3,
+   "latest": "2026-12-31T10:37:32Z",
+   "latest_title": "ราคาทองโลกบวก 0.94% แต่จ่อดิ่งรายปีหนักสุดรอบ 13 ปี กังวลเฟดขึ้นดอกเบี้ย"
+  },
+  {
+   "id": "trade-war",
+   "name": "สงครามการค้า สหรัฐ-จีน",
+   "count": 10,
+   "new_24h": 3,
+   "latest": "2026-12-31T09:59:00Z",
+   "latest_title": "Copper prices are surging. Here are the winners and losers from Trump’s latest tariff action."
+  },
+  {
+   "id": "oil-mideast",
+   "name": "น้ำมันและตะวันออกกลาง",
+   "count": 48,
+   "new_24h": 3,
+   "latest": "2026-12-31T02:03:21Z",
+   "latest_title": "ภาวะตลาดหุ้นยุโรป: หุ้นยุโรปบวก 9 วันติด รับน้ำมันร่วง หนุนหุ้นกลุ่มท่องเที่ยวฟื้นตัว"
   },
   {
    "id": "baht",
@@ -259,7 +302,7 @@
   {
    "id": "thai-market",
    "name": "ตลาดหุ้นไทย",
-   "count": 19,
+   "count": 16,
    "new_24h": 0,
    "latest": "2026-12-29T10:13:42Z",
    "latest_title": "ภาวะตลาดหุ้นไทย: ปิดพุ่ง 16.89 จุดรับแรงซื้อหุ้นใหญ่จากกองทุน-Window dressing ลุ้น THISA-บาทแข็ง-คลายกังวลคิวบา"
@@ -275,7 +318,7 @@
   {
    "id": "thai-economy",
    "name": "เศรษฐกิจไทย",
-   "count": 13,
+   "count": 11,
    "new_24h": 0,
    "latest": "2026-12-25T04:35:38Z",
    "latest_title": "ส่งออกไทยยังพุ่งแรง! พ.ย. เฉียด 30% จากตลาดคาด 26.7-30% อานิสงส์ลงทุน AI ขยายตัวสูง-สินค้าเกษตรสูงสุดรอบ 27 เดือน ดัน 11 เดือนบวก 21.3%"
@@ -283,21 +326,149 @@
   {
    "id": "bot",
    "name": "แบงก์ชาติและดอกเบี้ยไทย",
-   "count": 8,
+   "count": 7,
    "new_24h": 0,
    "latest": "2026-12-23T02:11:47Z",
    "latest_title": "ภาวะตลาดหุ้นไทย: แนวโน้มดัชนีเช้าอ่อนตัวรับสภาสหรัฐคุมส่งออกชิปกดดัน แต่ได้กลุ่มแบงก์-พลังงานประคอง จับตาสัญญาณดอกเบี้ยกนง."
-  },
-  {
-   "id": "trade-war",
-   "name": "สงครามการค้า สหรัฐ-จีน",
-   "count": 8,
-   "new_24h": 0,
-   "latest": "2026-12-19T02:52:34Z",
-   "latest_title": "แคนาดาจ่อปิดดีลสหรัฐฯ ลดภาษีนำเข้า ก่อนทรัมป์ขึ้นภาษีรถยนต์ 50% ม.ค.นี้"
   }
  ],
  "items": [
+  {
+   "id": "31650ce9c5e6",
+   "title": "ราคาทองโลกบวก 0.94% แต่จ่อดิ่งรายปีหนักสุดรอบ 13 ปี กังวลเฟดขึ้นดอกเบี้ย",
+   "link": "https://www.infoquest.co.th/2026/700974",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-31T10:37:32Z",
+   "summary": "ราคาทองคำโลกปรับตัวขึ้น 0.94% ในการซื้อขายวันนี้ (31 ธ.ค.) อย่างไรก็ตาม การฟื้นตัวในวันนี้ยังไม่เพียงพอที่จะพลิกภาพรวมตลาด ส่งผลให้ราคาทองคำยังคงจ่อปิดลบเป็นเดือนที่ 4 ติดต่อกัน และจ่อทำสถิติดิ่งลงราย The post ราคาทองโลกบวก 0.94% แต่จ่อดิ่…",
+   "image": null,
+   "score": 13,
+   "categories": [
+    "gold",
+    "monetary"
+   ],
+   "signals": [
+    "rate_hike",
+    "gold_up"
+   ],
+   "stories": [
+    "fed",
+    "gold"
+   ]
+  },
+  {
+   "id": "de9682ee3cf5",
+   "title": "Copper prices are surging. Here are the winners and losers from Trump’s latest tariff action.",
+   "link": "https://www.marketwatch.com/story/copper-prices-are-surging-here-are-the-winners-and-losers-from-trumps-latest-tariff-action-0bbc7af1?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-31T09:59:00Z",
+   "summary": "Copper miners rallied following the tariff announcement, while industries sensitive to the spike, including homebuilders, edged lower.",
+   "image": "https://images.mktw.net/im-78259967",
+   "score": 7,
+   "categories": [
+    "trade_geo"
+   ],
+   "signals": [
+    "tariff"
+   ],
+   "stories": [
+    "trade-war"
+   ]
+  },
+  {
+   "id": "085a02d437e1",
+   "title": "ทรัมป์ลงนามเก็บภาษีนำเข้าทองแดงบริสุทธิ์ 15% เริ่มพรุ่งนี้ จ่อขยับเป็น 30% ปี 71 อ้างความมั่นคง",
+   "link": "https://www.infoquest.co.th/2026/700959",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-31T09:06:53Z",
+   "summary": "โดนัลด์ ทรัมป์ ประธานาธิบดีสหรัฐฯ ลงนามประกาศเมื่อวันพุธที่ผ่านมา (30 ธ.ค.) ให้เก็บภาษีนำเข้าทองแดงบริสุทธิ์ในอัตรา 15% มีผลวันพรุ่งนี้ (1 ม.ค. 2570) และจะขยับขึ้นเป็น 30% ในอีก 1 ปีให้หลัง The post ทรัมป์ลงนามเก็บภาษีนำเข้าทองแดงบริสุทธิ์…",
+   "image": null,
+   "score": 12,
+   "categories": [
+    "trade_geo",
+    "economy"
+   ],
+   "signals": [
+    "tariff"
+   ],
+   "stories": [
+    "trade-war"
+   ]
+  },
+  {
+   "id": "9b17d6fdc928",
+   "title": "ภาวะตลาดหุ้นฮ่องกง: ฮั่งเส็งปิดบวกเล็กน้อย แต่ทั้งปีร่วงกว่าสองหลัก เซ่นปมจีน-สหรัฐฯ และความเสี่ยงไซเบอร์",
+   "link": "https://www.infoquest.co.th/2026/700957",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-31T08:54:54Z",
+   "summary": "ดัชนีฮั่งเส็งตลาดหุ้นฮ่องกงปิดบวกเล็กน้อยในวันนี้ (31 ธ.ค.) แต่ภาพรวมทั้งปีติดลบกว่า 11.15% หลังถูกกดดันจากความตึงเครียดจีน-สหรัฐฯ ความกังวลด้านภูมิรัฐศาสตร์ รวมถึงกระแสการโจมตีทางไซเบอร์ทั่วโลก The post ภาวะตลาดหุ้นฮ่องกง: ฮั่งเส็งปิดบวกเ…",
+   "image": null,
+   "score": 6,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "d83af6907440",
+   "title": "ภาวะตลาดหุ้นจีน: เซี่ยงไฮ้คอมโพสิตปิดบวก 27.40 จุด หุ้นทองแดงจีนพุ่งแรงรับสหรัฐฯ เคาะภาษีนำเข้า",
+   "link": "https://www.infoquest.co.th/2026/700941",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-31T07:30:05Z",
+   "summary": "ดัชนีเซี่ยงไฮ้คอมโพสิตตลาดหุ้นจีนปิดบวกในวันนี้ (31 ธ.ค.) โดยหุ้นกลุ่มทองแดงของจีนพุ่งแรง หลังประธานาธิบดีโดนัลด์ ทรัมป์ ของสหรัฐฯ เคาะมาตรการเก็บภาษีนำเข้าทองแดงบริสุทธิ์ ส่งผลให้ราคาโลหะในตลาดโลกพุ่ The post ภาวะตลาดหุ้นจีน: เซี่ยงไฮ้คอม…",
+   "image": null,
+   "score": 17,
+   "categories": [
+    "stock_market",
+    "trade_geo",
+    "economy"
+   ],
+   "signals": [
+    "tariff"
+   ],
+   "stories": [
+    "trade-war"
+   ]
+  },
+  {
+   "id": "30a53bd1ad05",
+   "title": "Is the stock market open on New Year’s Eve and New Year’s Day?",
+   "link": "https://www.marketwatch.com/story/is-the-stock-market-open-on-new-years-eve-and-new-years-day-8e83285c?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-31T05:01:00Z",
+   "summary": "Wall Street enjoys another three-day holiday weekend this year as New Year’s Day falls on a Friday.",
+   "image": "https://images.mktw.net/im-59909071",
+   "score": 4,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
   {
    "id": "4d087e2cd449",
    "title": "ภาวะตลาดหุ้นลอนดอน: FTSE 100 เทรดซบเซาแต่บวก 8 วันติด หุ้นผู้บริโภคพยุงตลาด ลุ้นบวกเลขสองหลักปีนี้",
@@ -13978,254 +14149,6 @@
    "score": 4,
    "categories": [
     "tech_ai"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "cc1d8c776c56",
-   "title": "ก.ล.ต. กล่าวโทษ ‘แคทรียา บีเวอร์’ ปมไม่รายงานซื้อ-ขายหุ้น BCP",
-   "link": "https://www.prachachat.net/finance/news-2105409",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-12-01T10:36:07Z",
-   "summary": "ก.ล.ต. กล่าวโทษ “แคทรียา บีเวอร์” ต่อ บก.ปอศ. กรณีไม่รายงานการได้มาและจำหน่ายหุ้น BCP ทั้งส่วนที่ถือครองโดยตรงและส่วนที่เป็นเจ้าของหุ้นที่แท้จริงผ่านบัญชีซื้อขายหลักทรัพย์ 11 บัญชี เมื่อสัดส่วนการถือหุ้นถึงหรือข้ามจุดทุก 5% ของสิทธิออกเสีย…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/05/Cover-photo-Logo-5.jpg",
-   "score": 4,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": [
-    "thai-market"
-   ]
-  },
-  {
-   "id": "4438e92f3890",
-   "title": "KGI สแกนนอนแบงก์รับ Roadmap ธปท. ปี’70 ชี้ BNPL กระทบจำกัด",
-   "link": "https://www.prachachat.net/finance/news-2105398",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-12-01T10:32:47Z",
-   "summary": "บล.เคจีไอ ประเมินผลกระทบกลุ่มนอนแบงก์ หลัง ธปท. เปิด Roadmap ปี 70 เร่งแก้หนี้ครัวเรือน เพิ่มโอกาส SMEs เข้าถึงสินเชื่อ พร้อมยกระดับการกำกับดูแล Non-Bank มองเกณฑ์คุมเข้ม BNPL กระทบหุ้นในกลุ่มจำกัด ขณะที่สินเชื่อจำนำทะเบียนยังไร้มาตรการเพิ่…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2025/07/12-1-Pay-off-debt.jpg",
-   "score": 7,
-   "categories": [
-    "monetary",
-    "bank_property"
-   ],
-   "signals": [],
-   "stories": [
-    "bot"
-   ]
-  },
-  {
-   "id": "a76636551371",
-   "title": "TTB ปิดดีลซื้อหุ้นคืน 3.5 หมื่นล้าน ครบเป้าเร็วกว่าแผน 2 ปี หนุนศักยภาพจ่ายปันผล",
-   "link": "https://www.prachachat.net/finance/news-2105401",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-12-01T10:29:21Z",
-   "summary": "ธนาคารทหารไทยธนชาต (TTB) แจ้งสิ้นสุดโครงการซื้อหุ้นคืนครั้งที่ 5 มูลค่า 14,000 ล้านบาท ดันยอดซื้อหุ้นคืนสะสมแตะ 15.81% ของหุ้นที่จำหน่ายได้แล้วทั้งหมด มูลค่ารวม 35,000 ล้านบาท บรรลุเป้าหมายเร็วกว่าแผน 2 ปี พร้อมประเมินอัตราส่วนเงินกองทุนรว…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/01/cover-2026-01-05T105229.137.jpg",
-   "score": 5,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "a23e9c4b7047",
-   "title": "สิงคโปร์สวนสหรัฐ ขึ้นภาษี 20% ไม่เป็นธรรม ลั่นไม่แลกกับความเป็นอยู่ประชาชน",
-   "link": "https://www.prachachat.net/world/news-2105112",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-12-01T10:26:26Z",
-   "summary": "ตามที่สหรัฐ เตรียมปรับขึ้นภาษีนำเข้าสินค้าจากสิงคโปร์สูงสุด 20% โดยอ้างเหตุผลเรื่องกำลังการผลิตส่วนเกิน ล่าสุดนายกรัฐมนตรีสิงคโปร์ออกมาแสดงความไม่เห็นด้วยกับมาตรการดังกล่าว โดยมองว่าเป็นการดำเนินการที่ไม่เป็นธรรมและไม่มีเหตุผลรองรับ ทั้งที…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/Screenshot-2026-12-01-142107.png",
-   "score": 4,
-   "categories": [],
-   "signals": [
-    "tariff"
-   ],
-   "stories": [
-    "trade-war"
-   ]
-  },
-  {
-   "id": "1e93f849ab1e",
-   "title": "ธอส. จัดสินเชื่อ G H BANK Credit Boost ดอกเบี้ยปีแรกเริ่ม 3.50% ดูแลผู้ประกอบการอสังหาฯ",
-   "link": "https://www.prachachat.net/finance/news-2105393",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-12-01T10:26:04Z",
-   "summary": "ธอส. ดูแลผู้ประกอบการอสังหาฯ จัดทำสินเชื่อ G H BANK Credit Boost ดอกเบี้ยปีแรกเริ่มต้นเพียง 3.50% ต่อปี ช่วยกระตุ้นการลงทุน ขับเคลื่อนเศรษฐกิจไทย ดร.มหัทธนะ อัมพรพิสิฏฐ์ กรรมการผู้จัดการธนาคารอาคารสงเคราะห์ (ธอส.) เปิดเผยว่า ธอส. ในฐานะสถา…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/Cover3-3.jpg",
-   "score": 11,
-   "categories": [
-    "bank_property",
-    "monetary"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "bc739d07d9d1",
-   "title": "ราคาทองวันนี้ (1 ธ.ค. 69) ปรับลง 100 บาท ทองรูปพรรณบาทละ 59,350 บาท",
-   "link": "https://www.prachachat.net/finance/news-2104671",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-12-01T10:25:00Z",
-   "summary": "อัพเดตล่าสุด 1 ธ.ค. 2569 เวลา 17.07 น. ราคาทองคำวันนี้ (1 ธ.ค. 69) ปรับลง 100 บาท เมื่อเทียบกับราคาปิดวานนี้ ทองรูปพรรณขายออกที่บาทละ 59,350 บาท อ้างอิงข้อมูลล่าสุดจากสมาคมค้าทองคำ ที่เผยแพร่ผ่านทางเว็บไซต์ เมื่อเวลา 17.07 น. ที่ผ่านมา ทอง…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/08/12-1gold.jpg",
-   "score": 5,
-   "categories": [
-    "gold"
-   ],
-   "signals": [],
-   "stories": [
-    "gold"
-   ]
-  },
-  {
-   "id": "77273f5ac30f",
-   "title": "ถอดวิสัยทัศน์ ‘CZ’ งาน CZ in Thailand ชี้โอกาสสินทรัพย์ดิจิทัล พลิกโจทย์การเงินไทยสู่เศรษฐกิจโลก",
-   "link": "https://www.prachachat.net/biz-movement/news-2105374",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-12-01T10:23:29Z",
-   "summary": "ท่ามกลางการเปลี่ยนแปลงของเทคโนโลยีทางการเงิน สินทรัพย์ดิจิทัลกำลังขยายบทบาทจากเครื่องมือเพื่อการลงทุน ไปสู่โครงสร้างพื้นฐานที่อาจเปลี่ยนแปลงระบบการชำระเงิน ตลาดทุน รวมถึงการเคลื่อนย้ายเงินทุนระหว่างประเทศ คำถามสำคัญจึงไม่ใช่เพียงประเทศไทยจ…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/1-Cover-5-scaled.jpg",
-   "score": 3,
-   "categories": [
-    "economy"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "a8799c290879",
-   "title": "ไทย–โอมาน ตั้ง TOITA ปั้นฐานผลิตส่งออกตะวันออกกลาง",
-   "link": "https://www.prachachat.net/economic/news-2105359",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-12-01T10:08:19Z",
-   "summary": "TOITA ปักหมุดเป็นสะพานเชื่อมธุรกิจไทย–โอมาน เปิดทางผู้ประกอบการเข้าถึงคู่ค้า นักลงทุน และเครือข่ายภาครัฐ ชี้โอมานมีศักยภาพเป็นฐานผลิตและกระจายสินค้าสู่ตลาด GCC แอฟริกาตะวันออก และอินเดีย รับโอกาสจาก Oman Vision 2040 ขณะที่การค้าสองประเทศปี…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/1AB80066C741C0631BF6B28EFA5D36064B140735-scaled.jpg",
-   "score": 7,
-   "categories": [
-    "trade_geo",
-    "economy"
-   ],
-   "signals": [],
-   "stories": [
-    "oil-mideast"
-   ]
-  },
-  {
-   "id": "a03026eb74df",
-   "title": "ก.ล.ต.คุมเข้มชอร์ตเซลล์-SBL สกัดยืมหุ้นซ้ำซ้อน ดีเดย์ 1 ม.ค. 70",
-   "link": "https://www.prachachat.net/finance/news-2105360",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-12-01T10:03:51Z",
-   "summary": "ก.ล.ต. ปรับเกณฑ์กำกับ Short Sell-Long Sell และธุรกรรมยืมและให้ยืมหลักทรัพย์ (SBL) เพิ่มความเข้มงวดระบบงานโบรกเกอร์ ตรวจสอบความพร้อมของหลักทรัพย์ก่อนส่งคำสั่งขาย ป้องกันการให้ยืมหุ้นเกินจำนวนที่มีอยู่จริงและการให้ยืมซ้ำซ้อน พร้อมติดตามธุรกร…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/11/stock-9.jpg",
-   "score": 4,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": [
-    "thai-market"
-   ]
-  },
-  {
-   "id": "f0dfb2fb0f56",
-   "title": "ตลท. เปิดเกมเชื่อมทุนโลก ปลดล็อกเศรษฐกิจไทย หนุนเป้าลงทุน 6.5 ล้านล้านบาทต่อปี",
-   "link": "https://www.prachachat.net/finance/news-2105347",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-12-01T09:53:24Z",
-   "summary": "ตลาดหลักทรัพย์ฯ กางยุทธศาสตร์ยกระดับตลาดทุนไทยสู่ Trusted Gateway เชื่อมเงินทุนกับธุรกิจศักยภาพ หนุนเป้าหมายเพิ่มสัดส่วนการลงทุนต่อ GDP จาก 23% เป็น 30% ภายในปี 2573 หรือกว่า 6.5 ล้านล้านบาทต่อปี เร่งเปิดทางอุตสาหกรรม New Economy เข้าระดมท…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/Cover-6.jpg",
-   "score": 5,
-   "categories": [
-    "economy"
-   ],
-   "signals": [],
-   "stories": [
-    "thai-market",
-    "thai-economy"
-   ]
-  },
-  {
-   "id": "f6d143b4d60a",
-   "title": "เอกนิติ ปักหมุดเศรษฐกิจไทย ดึงการลงทุน พาไทยไปโลก-พาโลกมาไทย มองผลระยะยาว",
-   "link": "https://www.prachachat.net/finance/news-2105341",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-12-01T09:48:29Z",
-   "summary": "เอกนิติ ปักหมุดเศรษฐกิจไทย ดึงการลงทุน พาไทยไปโลก-พาโลกมาไทย มองผลระยะยาว ชูยุทธศาสตร์ Made with Thailand ดัน Global Capital to Local Capacity ดร.เอกนิติ นิติทัณฑ์ประภาศ รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงการคลัง กล่าวปาฐกถาพิเศษ ‘Driv…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/Cover-5.jpg",
-   "score": 4,
-   "categories": [
-    "economy"
-   ],
-   "signals": [],
-   "stories": [
-    "thai-economy"
-   ]
-  },
-  {
-   "id": "8c5f944b3a69",
-   "title": "‘อังกฤษ’ จ่อปราบ ‘ตั๋วผี’ เก็งกำไรผิดกฎหมาย-ปรับแพลตฟอร์มขายต่อสูงสุด 10%",
-   "link": "https://www.prachachat.net/world/news-2105243",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-12-01T09:19:43Z",
-   "summary": "รัฐบาล ‘อังกฤษ’ เตรียมเร่งผลักดันร่างกฎหมายห้ามขายต่อบัตรคอนเสิร์ต ละครเวที และกีฬาเพื่อเก็งกำไร เข้าสู่การพิจารณาของรัฐสภาก่อนช่วงคริสต์มาสนี้ และคาดว่าจะมีผลบังคับใช้ในปีหน้า พุ่งเป้าเล่นงานแพลตฟอร์มขายตั๋วต่อชื่อดังอย่าง Viagogo, StubHu…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/pexels-ludvighedenborg-18447992-scaled.jpg",
-   "score": 4,
-   "categories": [
-    "earnings"
    ],
    "signals": [],
    "stories": []

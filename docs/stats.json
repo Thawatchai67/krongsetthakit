@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T06:39:16Z",
+ "generated_at": "2026-12-31T10:40:12Z",
  "since": "2017-01-02",
  "by_year": {
   "2017": {
@@ -55,8 +55,8 @@
  },
  "backfill": 45969,
  "overall": {
-  "total": 46926,
-  "news": 5654,
+  "total": 46936,
+  "news": 5656,
   "d1": {
    "evaluated": 34769,
    "hit_rate": 50.9,
@@ -227,8 +227,8 @@
  },
  "signals": [
   {
-   "total": 10913,
-   "news": 1559,
+   "total": 10920,
+   "news": 1560,
    "d1": {
     "evaluated": 0,
     "hit_rate": null,
@@ -332,8 +332,8 @@
    "name": "ลดดอกเบี้ย"
   },
   {
-   "total": 2217,
-   "news": 739,
+   "total": 2220,
+   "news": 740,
    "d1": {
     "evaluated": 1737,
     "hit_rate": 51.7,
