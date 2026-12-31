@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-30T22:00:19Z",
+  "generated_at": "2026-12-31T02:34:15Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -17,13 +17,13 @@
   "feeds_ok": 5,
   "feed_errors": [],
   "total_raw": 85,
-  "total_kept": 683
+  "total_kept": 681
  },
  "signals": [
   {
    "id": "rate_hike",
    "name": "ขึ้นดอกเบี้ย",
-   "count": 3,
+   "count": 4,
    "impacts": [
     {
      "effect": "ได้ประโยชน์",
@@ -64,6 +64,12 @@
    ],
    "evidence": [
     {
+     "title": "ภาวะตลาดทองคำนิวยอร์ก: ทองปิดลบ 30.6 ดอลลาร์ รับเฟดส่งสัญญาณคุมเข้ม-ดอลล์แข็ง",
+     "link": "https://www.infoquest.co.th/2026/700902",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-31T01:21:33Z"
+    },
+    {
      "title": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
      "link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
      "source": "MarketWatch",
@@ -74,19 +80,13 @@
      "link": "https://www.infoquest.co.th/2026/700892",
      "source": "อินโฟเควสท์",
      "published": "2026-12-30T16:41:00Z"
-    },
-    {
-     "title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่า รับคาดการณ์เฟดรุกขึ้นดอกเบี้ยปีหน้า",
-     "link": "https://www.infoquest.co.th/2026/700314",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-30T00:10:17Z"
     }
    ]
   },
   {
    "id": "oil_up",
    "name": "น้ำมันขึ้น",
-   "count": 2,
+   "count": 3,
    "impacts": [
     {
      "effect": "ได้ประโยชน์",
@@ -119,6 +119,12 @@
    ],
    "evidence": [
     {
+     "title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดลบ 2.57 ดอลลาร์ เหตุสต็อกสหรัฐฯ พุ่ง",
+     "link": "https://www.infoquest.co.th/2026/700900",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-31T00:55:25Z"
+    },
+    {
      "title": "ราคาน้ำมันโลกดิ่งกว่า 2% หลังสหรัฐเผยสต็อกน้ำมันดิบเพิ่มขึ้นสัปดาห์ที่แล้ว",
      "link": "https://www.infoquest.co.th/2026/700877",
      "source": "อินโฟเควสท์",
@@ -135,7 +141,7 @@
   {
    "id": "oil_down",
    "name": "น้ำมันลง",
-   "count": 1,
+   "count": 2,
    "impacts": [
     {
      "effect": "ถูกกดดัน",
@@ -167,6 +173,12 @@
     }
    ],
    "evidence": [
+    {
+     "title": "ภาวะตลาดหุ้นยุโรป: หุ้นยุโรปบวก 9 วันติด รับน้ำมันร่วง หนุนหุ้นกลุ่มท่องเที่ยวฟื้นตัว",
+     "link": "https://www.infoquest.co.th/2026/700907",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-31T02:03:21Z"
+    },
     {
      "title": "ราคาน้ำมันโลกดิ่งกว่า 2% หลังสหรัฐเผยสต็อกน้ำมันดิบเพิ่มขึ้นสัปดาห์ที่แล้ว",
      "link": "https://www.infoquest.co.th/2026/700877",
@@ -215,26 +227,26 @@
   {
    "id": "fed",
    "name": "เฟดและดอกเบี้ยสหรัฐ",
-   "count": 65,
-   "new_24h": 10,
-   "latest": "2026-12-30T19:41:00Z",
-   "latest_title": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed."
-  },
-  {
-   "id": "gold",
-   "name": "ราคาทองคำ",
-   "count": 40,
-   "new_24h": 3,
-   "latest": "2026-12-30T14:13:51Z",
-   "latest_title": "ราคาทองโลกร่วง ดอลล์แข็ง, บอนด์ยีลด์พุ่งฉุดตลาด"
+   "count": 66,
+   "new_24h": 11,
+   "latest": "2026-12-31T01:21:33Z",
+   "latest_title": "ภาวะตลาดทองคำนิวยอร์ก: ทองปิดลบ 30.6 ดอลลาร์ รับเฟดส่งสัญญาณคุมเข้ม-ดอลล์แข็ง"
   },
   {
    "id": "oil-mideast",
    "name": "น้ำมันและตะวันออกกลาง",
-   "count": 47,
+   "count": 49,
    "new_24h": 3,
-   "latest": "2026-12-30T13:53:04Z",
-   "latest_title": "ราคาน้ำมันโลกดิ่งกว่า 2% หลังสหรัฐเผยสต็อกน้ำมันดิบเพิ่มขึ้นสัปดาห์ที่แล้ว"
+   "latest": "2026-12-31T02:03:21Z",
+   "latest_title": "ภาวะตลาดหุ้นยุโรป: หุ้นยุโรปบวก 9 วันติด รับน้ำมันร่วง หนุนหุ้นกลุ่มท่องเที่ยวฟื้นตัว"
+  },
+  {
+   "id": "gold",
+   "name": "ราคาทองคำ",
+   "count": 41,
+   "new_24h": 2,
+   "latest": "2026-12-31T01:21:33Z",
+   "latest_title": "ภาวะตลาดทองคำนิวยอร์ก: ทองปิดลบ 30.6 ดอลลาร์ รับเฟดส่งสัญญาณคุมเข้ม-ดอลล์แข็ง"
   },
   {
    "id": "baht",
@@ -263,7 +275,7 @@
   {
    "id": "thai-economy",
    "name": "เศรษฐกิจไทย",
-   "count": 14,
+   "count": 13,
    "new_24h": 0,
    "latest": "2026-12-25T04:35:38Z",
    "latest_title": "ส่งออกไทยยังพุ่งแรง! พ.ย. เฉียด 30% จากตลาดคาด 26.7-30% อานิสงส์ลงทุน AI ขยายตัวสูง-สินค้าเกษตรสูงสุดรอบ 27 เดือน ดัน 11 เดือนบวก 21.3%"
@@ -286,6 +298,140 @@
   }
  ],
  "items": [
+  {
+   "id": "4d087e2cd449",
+   "title": "ภาวะตลาดหุ้นลอนดอน: FTSE 100 เทรดซบเซาแต่บวก 8 วันติด หุ้นผู้บริโภคพยุงตลาด ลุ้นบวกเลขสองหลักปีนี้",
+   "link": "https://www.infoquest.co.th/2026/700911",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-31T02:30:07Z",
+   "summary": "ตลาดหุ้นลอนดอนปิดบวกเล็กน้อยในวันพุธ (30 ธ.ค.) โดยแรงซื้อหุ้นกลุ่มผู้บริโภคช่วยพยุงตลาดในช่วงโค้งสุดท้ายของการซื้อขายปี 2569 ขณะที่การซื้อขายในภาพรวมค่อนข้างเป็นไปอย่างระมัดระวัง อันเป็นผลจากข้อมูลราค The post ภาวะตลาดหุ้นลอนดอน: FTSE 100…",
+   "image": null,
+   "score": 6,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "93a6372c1ab4",
+   "title": "ภาวะตลาดหุ้นยุโรป: หุ้นยุโรปบวก 9 วันติด รับน้ำมันร่วง หนุนหุ้นกลุ่มท่องเที่ยวฟื้นตัว",
+   "link": "https://www.infoquest.co.th/2026/700907",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-31T02:03:21Z",
+   "summary": "ตลาดหุ้นยุโรปปิดบวกเล็กน้อยในวันพุธ (30 ธ.ค.) และมีแนวโน้มทำสถิติบวกรายเดือนแข็งแกร่งที่สุดนับตั้งแต่เดือนเม.ย. หลังราคาน้ำมันที่อ่อนตัวลงหนุนหุ้นกลุ่มท่องเที่ยวบวก 0.7% ดัชนี STOXX 600 The post ภาวะตลาดหุ้นยุโรป: หุ้นยุโรปบวก 9 วันติด รับ…",
+   "image": null,
+   "score": 12,
+   "categories": [
+    "stock_market",
+    "oil_energy"
+   ],
+   "signals": [
+    "oil_down"
+   ],
+   "stories": [
+    "oil-mideast"
+   ]
+  },
+  {
+   "id": "7bb199751426",
+   "title": "ภาวะตลาดทองคำนิวยอร์ก: ทองปิดลบ 30.6 ดอลลาร์ รับเฟดส่งสัญญาณคุมเข้ม-ดอลล์แข็ง",
+   "link": "https://www.infoquest.co.th/2026/700902",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-31T01:21:33Z",
+   "summary": "สัญญาทองคำตลาดนิวยอร์กปิดลบในวันพุธ (30 ธ.ค.) โดยถูกกดดันจากการแข็งค่าของเงินดอลลาร์สหรัฐ รวมถึงคาดการณ์ที่ว่าธนาคารกลางสหรัฐฯ (เฟด) อาจเดินหน้าขึ้นดอกเบี้ยอีก หลังรายงานการประชุมนโยบายการเงินครั้งล่า The post ภาวะตลาดทองคำนิวยอร์ก: ทองปิด…",
+   "image": null,
+   "score": 12,
+   "categories": [
+    "monetary",
+    "gold"
+   ],
+   "signals": [
+    "rate_hike"
+   ],
+   "stories": [
+    "fed",
+    "gold"
+   ]
+  },
+  {
+   "id": "5d4a18f5a132",
+   "title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดลบ 2.57 ดอลลาร์ เหตุสต็อกสหรัฐฯ พุ่ง",
+   "link": "https://www.infoquest.co.th/2026/700900",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-31T00:55:25Z",
+   "summary": "สัญญาน้ำมันดิบเวสต์เท็กซัส (WTI) ตลาดนิวยอร์กปิดลบในวันพุธ (30 ธ.ค.) โดยมีสาเหตุหลักจากสต็อกน้ำมันดิบสหรัฐฯ ที่เพิ่มขึ้นผิดคาด ซึ่งกลบปัจจัยบวกจากการโจมตีระลอกใหม่ของกลุ่มฮูตีในซาอุดีอาระเบีย The post ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดลบ 2.57…",
+   "image": null,
+   "score": 8,
+   "categories": [
+    "oil_energy"
+   ],
+   "signals": [
+    "oil_up"
+   ],
+   "stories": [
+    "oil-mideast"
+   ]
+  },
+  {
+   "id": "2a32190c90fc",
+   "title": "ภาวะตลาดหุ้นนิวยอร์ก: ดาวโจนส์ปิดลบ 493.43 จุด ร่วง 3 วันติด นักลงทุนกังวล AI-รายงานประชุมเฟด",
+   "link": "https://www.infoquest.co.th/2026/700898",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-31T00:31:39Z",
+   "summary": "ดัชนีดาวโจนส์ตลาดหุ้นนิวยอร์กปิดลบในวันพุธ (30 ธ.ค.) โดยถูกกดดันจากความกังวลเกี่ยวกับการลงทุนด้านปัญญาประดิษฐ์ (AI) และแนวโน้มนโยบายการเงินหลังธนาคารกลางสหรัฐ (เฟด) เปิดเผยรายงานการประชุม The post ภาวะตลาดหุ้นนิวยอร์ก: ดาวโจนส์ปิดลบ 493.43…",
+   "image": null,
+   "score": 17,
+   "categories": [
+    "stock_market",
+    "monetary",
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": [
+    "fed"
+   ]
+  },
+  {
+   "id": "a6770e444279",
+   "title": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
+   "link": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-30T22:42:00Z",
+   "summary": "Stocks of Palo Alto and CrowdStrike have seen triple-digit percentage gains in 2026, and Okta shares have nearly tripled, as cyber threats accelerate much faster than expected",
+   "image": "https://images.mktw.net/im-58440195",
+   "score": 7,
+   "categories": [
+    "stock_market",
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
   {
    "id": "4aec915a3e03",
    "title": "Stocks got cheaper in 2026 without falling. But don’t get too excited yet.",
@@ -14080,171 +14226,6 @@
    "score": 4,
    "categories": [
     "earnings"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "d65ca52e9ecf",
-   "title": "ตลาดหุ้นเอเชียเปิดผสมผสาน จับตาเจนเซน หวง ให้ปากคำสภาคองเกรส",
-   "link": "https://www.infoquest.co.th/2026/687705",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-12-01T01:51:17Z",
-   "summary": "ตลาดหุ้นเอเชียเปิดผสมผสานในวันนี้ (1 ธ.ค.) โดยตลาดส่วนหนึ่งได้แรงหนุนจากการที่นักลงทุนยังคงมีมุมมองบวกต่อการซื้อขายหุ้นในกลุ่มปัญญาประดิษฐ์ (AI) ขณะเดียวกันนักลงทุนจับตาตัวเลขจ้างงานนอกภาคเกษตรของสหรั The post ตลาดหุ้นเอเชียเปิดผสมผสาน จับ…",
-   "image": null,
-   "score": 8,
-   "categories": [
-    "stock_market",
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "303bfa2c7f9e",
-   "title": "ภาวะตลาดหุ้นจีน: เซี่ยงไฮ้คอมโพสิตเปิดลบ 30.29 จุด จากแรงขายทำกำไร-กังวลแนวโน้มเศรษฐกิจ",
-   "link": "https://www.infoquest.co.th/2026/687711",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-12-01T01:37:53Z",
-   "summary": "ดัชนีเซี่ยงไฮ้คอมโพสิตตลาดหุ้นจีนเปิดลบในวันนี้ (1 ธ.ค.) จากแรงขายทำกำไรหลังปรับตัวขึ้นต่อเนื่องจากสัปดาห์ที่แล้ว และนักลงทุนยังกังวลเกี่ยวกับแนวโน้มเศรษฐกิจจีนและแรงขายหุ้นเทคโนโลยี The post ภาวะตลาดหุ้นจีน: เซี่ยงไฮ้คอมโพสิตเปิดลบ 30.29…",
-   "image": null,
-   "score": 14,
-   "categories": [
-    "stock_market",
-    "economy",
-    "earnings"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "deeaf6a24fd1",
-   "title": "ภาวะตลาดสินค้าโภคภัณฑ์ CBOT: ธัญพืชปิดลบทั้งกระดาน รับข่าวยูเครนเล็งส่งออกทางรถไฟ-ดอลล์แข็งกดดันตลาด",
-   "link": "https://www.infoquest.co.th/2026/687718",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-12-01T01:37:42Z",
-   "summary": "ภาวะตลาดสินค้าโภคภัณฑ์ CBOT ในวันจันทร์ (30 พ.ย.) สัญญาธัญพืชปิดลบทั้งกระดาน โดยสัญญาข้าวสาลีอ่อนตัวลง หลังมีข่าวว่ายูเครนกำลังพิจารณาขนส่งธัญพืชทางรถไฟผ่านเบลารุสไปยังท่าเรือในแถบทะเลบอลติก The post ภาวะตลาดสินค้าโภคภัณฑ์ CBOT: ธัญพืชปิดล…",
-   "image": null,
-   "score": 7,
-   "categories": [
-    "trade_geo",
-    "economy"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "35f9ab2809e1",
-   "title": "ภาวะตลาดหุ้นฮ่องกง: ฮั่งเส็งเปิดลบ 261.48 จุด จากแรงขายทำกำไร-กังวลเฟดขึ้นดอกเบี้ย",
-   "link": "https://www.infoquest.co.th/2026/687715",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-12-01T01:32:52Z",
-   "summary": "ดัชนีฮั่งเส็งตลาดหุ้นฮ่องกงเปิดลบในวันนี้ (1 ธ.ค.) จากแรงขายทำกำไร หลังจากปรับตัวขึ้นต่อเนื่องในช่วงที่ผ่านมา ขณะที่นักลงทุนยังคงกังวลเกี่ยวกับแนวโน้มการปรับขึ้นอัตราดอกเบี้ยของธนาคารกลางสหรัฐฯ (เฟด) The post ภาวะตลาดหุ้นฮ่องกง: ฮั่งเส็งเป…",
-   "image": null,
-   "score": 19,
-   "categories": [
-    "monetary",
-    "stock_market",
-    "earnings"
-   ],
-   "signals": [
-    "rate_hike"
-   ],
-   "stories": [
-    "fed"
-   ]
-  },
-  {
-   "id": "1f1d13e73ff0",
-   "title": "ปฏิทินหุ้น ประจำวันที่ 1 ธ.ค. 2569",
-   "link": "https://www.infoquest.co.th/2026/687716",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-12-01T01:25:20Z",
-   "summary": "ปฏิทินหลักทรัพย์รวบรวมจากข่าวที่บริษัทจดทะเบียนแจ้งตลาดหลักทรัพย์ฯ จนถึงวันที่ 30 พฤศจิกายน 2569 วันที่ ชื่อหุ้น เครื่องหมาย/กิจกรรม รายละเอียด พฤศจิกายน 2569 26 พ.ย.-06 ม.ค. THG เสนอซื้อ 744,831,195 The post ปฏิทินหุ้น ประจำวันที่ 1 ธ.ค.…",
-   "image": null,
-   "score": 4,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "3d16c5e2db4c",
-   "title": "ภาวะตลาดหุ้นโตเกียว: นิกเกอิเปิดลบจากแรงขายทำกำไร",
-   "link": "https://www.infoquest.co.th/2026/687702",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-12-01T00:40:33Z",
-   "summary": "ดัชนีนิกเกอิตลาดหุ้นญี่ปุ่นเปิดลบในวันนี้ (1 ธ.ค.) จากแรงขายทำกำไร หลังดัชนีนิกเกอิปรับตัวขึ้นติดต่อกัน 3 วันทำการ จนทะลุระดับ 60,000 จุด อย่างไรก็ตาม การปรับตัวขึ้นของตลาดหุ้นวอลล์สตรีทเมื่อคืนนี้จาก The post ภาวะตลาดหุ้นโตเกียว: นิกเกอิเ…",
-   "image": null,
-   "score": 10,
-   "categories": [
-    "stock_market",
-    "earnings"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "4a0e921ff416",
-   "title": "จับตา! ครม.ถกสกัดนำเข้าแร่สกปรก-แผนรับมือฝุ่น PM 2.5",
-   "link": "https://www.prachachat.net/politics/news-2104659",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-12-01T00:11:21Z",
-   "summary": "นายกฯ นำประชุม ครม. ‘ยศชนัน’ เตรียมเสนอสกัดนำเข้าสินค้าแร่ที่ไม่ได้มาตรฐาน – ก.ทรัพย์ฯ เสนอแผนรับมือปัญหาฝุ่น PM 2.5 – สำนักงบฯ ชงยุทธศาสตร์ 6 ด้านทำงบปี 71 นายอนุทิน ชาญวีรกูล นายกรัฐมนตรี และ รมว.มหาดไทย เป็นประธานการประชุมคณะรัฐมนตรี (…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/S__68517890.jpg",
-   "score": 4,
-   "categories": [
-    "economy"
-   ],
-   "signals": [],
-   "stories": [
-    "thai-economy"
-   ]
-  },
-  {
-   "id": "117d937968de",
-   "title": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.",
-   "link": "https://www.marketwatch.com/story/will-stocks-go-up-in-december-what-history-shows-for-the-dow-s-p-500-and-nasdaq-2dd8622a?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-11-30T22:29:00Z",
-   "summary": "December is typically a good month for stocks, but the S&P 500 has declined that last two Decembers — it has never fallen for the month in three straight years.",
-   "image": "https://images.mktw.net/im-451418",
-   "score": 6,
-   "categories": [
-    "stock_market"
    ],
    "signals": [],
    "stories": []

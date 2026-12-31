@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T22:00:46Z",
+ "generated_at": "2026-12-31T02:34:44Z",
  "source": "Yahoo Finance",
  "errors": [],
  "prices": {
@@ -281,31 +281,31 @@
    "price": 24729.82,
    "change_pct": -0.83,
    "currency": "USD",
-   "asof": "2026-12-30T22:00:36Z",
+   "asof": "2026-12-30T22:15:59Z",
    "key": "NDX",
    "name": "Nasdaq"
   },
   {
-   "price": 33.98,
-   "change_pct": -0.12,
+   "price": 34.0,
+   "change_pct": 0.03,
    "currency": "THB",
-   "asof": "2026-12-30T22:00:35Z",
+   "asof": "2026-12-31T02:34:31Z",
    "key": "USDTHB",
    "name": "ดอลลาร์/บาท"
   },
   {
-   "price": 3532.4,
-   "change_pct": -0.89,
+   "price": 3541.7,
+   "change_pct": 0.23,
    "currency": "USD",
-   "asof": "2026-12-30T21:04:58Z",
+   "asof": "2026-12-31T02:04:58Z",
    "key": "GOLD",
    "name": "ทองคำ"
   },
   {
-   "price": 77.07,
-   "change_pct": -2.36,
+   "price": 78.49,
+   "change_pct": 2.79,
    "currency": "USD",
-   "asof": "2026-12-30T21:04:38Z",
+   "asof": "2026-12-31T02:04:56Z",
    "key": "OIL",
    "name": "น้ำมัน WTI"
   },
