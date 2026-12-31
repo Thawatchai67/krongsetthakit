@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-31T10:39:45Z",
+  "generated_at": "2026-12-31T18:39:17Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -17,13 +17,13 @@
   "feeds_ok": 5,
   "feed_errors": [],
   "total_raw": 85,
-  "total_kept": 675
+  "total_kept": 672
  },
  "signals": [
   {
    "id": "rate_hike",
    "name": "ขึ้นดอกเบี้ย",
-   "count": 5,
+   "count": 6,
    "impacts": [
     {
      "effect": "ได้ประโยชน์",
@@ -64,6 +64,12 @@
    ],
    "evidence": [
     {
+     "title": "ดอลลาร์จ่อปิดปีแกร่งสุดนับตั้งแต่ปี 2558 ตลาดจับตาเฟดขึ้นดอกเบี้ยปี 2570",
+     "link": "https://www.infoquest.co.th/2026/701001",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-31T15:26:18Z"
+    },
+    {
      "title": "ราคาทองโลกบวก 0.94% แต่จ่อดิ่งรายปีหนักสุดรอบ 13 ปี กังวลเฟดขึ้นดอกเบี้ย",
      "link": "https://www.infoquest.co.th/2026/700974",
      "source": "อินโฟเควสท์",
@@ -74,12 +80,61 @@
      "link": "https://www.infoquest.co.th/2026/700902",
      "source": "อินโฟเควสท์",
      "published": "2026-12-31T01:21:33Z"
+    }
+   ]
+  },
+  {
+   "id": "oil_up",
+   "name": "น้ำมันขึ้น",
+   "count": 4,
+   "impacts": [
+    {
+     "effect": "ได้ประโยชน์",
+     "sector": "พลังงาน/ปิโตรเลียม",
+     "set": [
+      "PTT",
+      "PTTEP",
+      "TOP",
+      "BCP"
+     ],
+     "us": [
+      "XOM",
+      "CVX",
+      "COP"
+     ],
+     "why": "ราคาน้ำมันสูงขึ้นหนุนรายได้ผู้ผลิต (โรงกลั่นขึ้นกับส่วนต่างราคา ไม่ใช่ราคาน้ำมันอย่างเดียว)"
     },
     {
-     "title": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
-     "link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
-     "source": "MarketWatch",
-     "published": "2026-12-30T19:42:00Z"
+     "effect": "ถูกกดดัน",
+     "sector": "สายการบิน/ขนส่ง",
+     "set": [
+      "AAV"
+     ],
+     "us": [
+      "DAL",
+      "UAL"
+     ],
+     "why": "ต้นทุนน้ำมันเครื่องบินสูงขึ้น"
+    }
+   ],
+   "evidence": [
+    {
+     "title": "ราคาน้ำมันโลกพุ่งกว่า 6% หลังสื่อตีข่าวสหรัฐฯ เล็งโจมตีอิหร่านรอบใหม่",
+     "link": "https://www.infoquest.co.th/2026/700987",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-31T11:24:26Z"
+    },
+    {
+     "title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดลบ 2.57 ดอลลาร์ เหตุสต็อกสหรัฐฯ พุ่ง",
+     "link": "https://www.infoquest.co.th/2026/700900",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-31T00:55:25Z"
+    },
+    {
+     "title": "ราคาน้ำมันโลกดิ่งกว่า 2% หลังสหรัฐเผยสต็อกน้ำมันดิบเพิ่มขึ้นสัปดาห์ที่แล้ว",
+     "link": "https://www.infoquest.co.th/2026/700877",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-30T13:53:04Z"
     }
    ]
   },
@@ -123,61 +178,6 @@
      "link": "https://www.infoquest.co.th/2026/700941",
      "source": "อินโฟเควสท์",
      "published": "2026-12-31T07:30:05Z"
-    }
-   ]
-  },
-  {
-   "id": "oil_up",
-   "name": "น้ำมันขึ้น",
-   "count": 3,
-   "impacts": [
-    {
-     "effect": "ได้ประโยชน์",
-     "sector": "พลังงาน/ปิโตรเลียม",
-     "set": [
-      "PTT",
-      "PTTEP",
-      "TOP",
-      "BCP"
-     ],
-     "us": [
-      "XOM",
-      "CVX",
-      "COP"
-     ],
-     "why": "ราคาน้ำมันสูงขึ้นหนุนรายได้ผู้ผลิต (โรงกลั่นขึ้นกับส่วนต่างราคา ไม่ใช่ราคาน้ำมันอย่างเดียว)"
-    },
-    {
-     "effect": "ถูกกดดัน",
-     "sector": "สายการบิน/ขนส่ง",
-     "set": [
-      "AAV"
-     ],
-     "us": [
-      "DAL",
-      "UAL"
-     ],
-     "why": "ต้นทุนน้ำมันเครื่องบินสูงขึ้น"
-    }
-   ],
-   "evidence": [
-    {
-     "title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดลบ 2.57 ดอลลาร์ เหตุสต็อกสหรัฐฯ พุ่ง",
-     "link": "https://www.infoquest.co.th/2026/700900",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-31T00:55:25Z"
-    },
-    {
-     "title": "ราคาน้ำมันโลกดิ่งกว่า 2% หลังสหรัฐเผยสต็อกน้ำมันดิบเพิ่มขึ้นสัปดาห์ที่แล้ว",
-     "link": "https://www.infoquest.co.th/2026/700877",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-30T13:53:04Z"
-    },
-    {
-     "title": "ภาวะตลาดหุ้นลอนดอน: FTSE 100 ปิดบวกเล็กน้อย ลุ้นทำสถิติปรับขึ้นรายปีติดต่อกัน 6 ปี",
-     "link": "https://www.infoquest.co.th/2026/700365",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-29T23:48:49Z"
     }
    ]
   },
@@ -262,18 +262,18 @@
   {
    "id": "fed",
    "name": "เฟดและดอกเบี้ยสหรัฐ",
-   "count": 67,
-   "new_24h": 12,
-   "latest": "2026-12-31T10:37:32Z",
-   "latest_title": "ราคาทองโลกบวก 0.94% แต่จ่อดิ่งรายปีหนักสุดรอบ 13 ปี กังวลเฟดขึ้นดอกเบี้ย"
+   "count": 68,
+   "new_24h": 6,
+   "latest": "2026-12-31T15:26:18Z",
+   "latest_title": "ดอลลาร์จ่อปิดปีแกร่งสุดนับตั้งแต่ปี 2558 ตลาดจับตาเฟดขึ้นดอกเบี้ยปี 2570"
   },
   {
-   "id": "gold",
-   "name": "ราคาทองคำ",
-   "count": 41,
-   "new_24h": 3,
-   "latest": "2026-12-31T10:37:32Z",
-   "latest_title": "ราคาทองโลกบวก 0.94% แต่จ่อดิ่งรายปีหนักสุดรอบ 13 ปี กังวลเฟดขึ้นดอกเบี้ย"
+   "id": "oil-mideast",
+   "name": "น้ำมันและตะวันออกกลาง",
+   "count": 49,
+   "new_24h": 5,
+   "latest": "2026-12-31T14:59:31Z",
+   "latest_title": "ดาวโจนส์เปิดลบ 118.6 จุด จ่อร่วง 4 วันติด วิตก AI-ดอกเบี้ย-อิหร่าน"
   },
   {
    "id": "trade-war",
@@ -284,18 +284,18 @@
    "latest_title": "Copper prices are surging. Here are the winners and losers from Trump’s latest tariff action."
   },
   {
-   "id": "oil-mideast",
-   "name": "น้ำมันและตะวันออกกลาง",
-   "count": 48,
-   "new_24h": 3,
-   "latest": "2026-12-31T02:03:21Z",
-   "latest_title": "ภาวะตลาดหุ้นยุโรป: หุ้นยุโรปบวก 9 วันติด รับน้ำมันร่วง หนุนหุ้นกลุ่มท่องเที่ยวฟื้นตัว"
+   "id": "gold",
+   "name": "ราคาทองคำ",
+   "count": 40,
+   "new_24h": 2,
+   "latest": "2026-12-31T10:37:32Z",
+   "latest_title": "ราคาทองโลกบวก 0.94% แต่จ่อดิ่งรายปีหนักสุดรอบ 13 ปี กังวลเฟดขึ้นดอกเบี้ย"
   },
   {
    "id": "baht",
    "name": "ทิศทางเงินบาท",
    "count": 12,
-   "new_24h": 1,
+   "new_24h": 0,
    "latest": "2026-12-30T10:39:49Z",
    "latest_title": "ภาวะตลาดเงินบาท : ปิดสิ้นปี 34.00 ทรงตัว ตลาดไร้ปัจจัยใหม่ จับตารายงานประชุมเฟดคืนนี้"
   },
@@ -310,7 +310,7 @@
   {
    "id": "ai-chips",
    "name": "AI และชิป",
-   "count": 65,
+   "count": 63,
    "new_24h": 0,
    "latest": "2026-12-29T02:00:17Z",
    "latest_title": "ภาวะตลาดหุ้นไทย: แนวโน้มดัชนีเช้าลุ้นแกว่งขึ้นรับ Window dressing ส่งท้ายปี แม้ปมสหรัฐโจมตีคิวบา-คุมส่งออกชิปยังถ่วง"
@@ -333,6 +333,193 @@
   }
  ],
  "items": [
+  {
+   "id": "cdb9b4da288c",
+   "title": "How the stock market has been transformed heading into 2027",
+   "link": "https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-31T18:16:00Z",
+   "summary": "Also in Weekend Reads: Areas with vibrant job markets and less expensive housing, and the Moneyist’s advice on how to worry less when you are retired.",
+   "image": "https://images.mktw.net/im-11712378",
+   "score": 4,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "363b7a1b5bbe",
+   "title": "Three big things that will shape the U.S. economy in 2027",
+   "link": "https://www.marketwatch.com/story/three-big-things-that-will-shape-the-u-s-economy-in-2027-3e4d2133?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-31T16:52:00Z",
+   "summary": "Will inflation slow? Is the AI boom over? What about the “low-hire, low-fire” labor market?",
+   "image": "https://images.mktw.net/im-61352490",
+   "score": 5,
+   "categories": [
+    "economy"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "37e97135a6f3",
+   "title": "สหรัฐฯ เผยตัวเลขผู้ขอสวัสดิการว่างงานขยับขึ้น แต่ยังต่ำกว่าคาด",
+   "link": "https://www.infoquest.co.th/2026/701003",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-31T15:55:17Z",
+   "summary": "วันนี้ (31 ธ.ค.) กระทรวงแรงงานสหรัฐฯ เปิดเผยตัวเลขผู้ยื่นขอสวัสดิการว่างงานครั้งแรกเพิ่มขึ้น 6,000 ราย สู่ระดับ 188,000 ราย (หลังปรับตามฤดูกาล) ในสัปดาห์ที่สิ้นสุดวันที่ 26 ธ.ค. จากตัวเลขปรับทบทวนของส The post สหรัฐฯ เผยตัวเลขผู้ขอสวัสดิกา…",
+   "image": null,
+   "score": 4,
+   "categories": [
+    "economy"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "054fd47f4540",
+   "title": "ดอลลาร์จ่อปิดปีแกร่งสุดนับตั้งแต่ปี 2558 ตลาดจับตาเฟดขึ้นดอกเบี้ยปี 2570",
+   "link": "https://www.infoquest.co.th/2026/701001",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-31T15:26:18Z",
+   "summary": "ดอลลาร์แข็งค่าเทียบสกุลเงินหลักในวันนี้ (31 ธ.ค.) และจ่อปิดปีอย่างแข็งแกร่งที่สุดในรอบกว่า 1 ทศวรรษ ขณะที่นักลงทุนกำลังประเมินว่าธนาคารกลางสหรัฐฯ (เฟด) จะเดินหน้าปรับขึ้นอัตราดอกเบี้ยอีกกี่ครั้งในปีหน The post ดอลลาร์จ่อปิดปีแกร่งสุดนับตั้…",
+   "image": null,
+   "score": 10,
+   "categories": [
+    "monetary"
+   ],
+   "signals": [
+    "rate_hike"
+   ],
+   "stories": [
+    "fed"
+   ]
+  },
+  {
+   "id": "b55059a8c795",
+   "title": "ดาวโจนส์เปิดลบ 118.6 จุด จ่อร่วง 4 วันติด วิตก AI-ดอกเบี้ย-อิหร่าน",
+   "link": "https://www.infoquest.co.th/2026/700999",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-31T14:59:31Z",
+   "summary": "ดัชนีดาวโจนส์ตลาดหุ้นนิวยอร์กเปิดลบในวันพฤหัสบดี (31 ธ.ค.) ซึ่งเป็นการซื้อขายวันสุดท้ายของปี และส่อแววปิดปี 2569 ด้วยผลตอบแทนรายปีต่ำที่สุดในรอบ 4 ปี นับตั้งแต่ปี 2565 ท่ามกลางแรงกดดันจากความผันผวนในห The post ดาวโจนส์เปิดลบ 118.6 จุด จ่อร…",
+   "image": null,
+   "score": 8,
+   "categories": [
+    "monetary",
+    "tech_ai",
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": [
+    "oil-mideast"
+   ]
+  },
+  {
+   "id": "8b7a8a78711d",
+   "title": "“สี จิ้นผิง” ส่งสารปีใหม่ 2570 ชวนชาวไต้หวันร่วมภารกิจรวมชาติ-คาด GDP ปี 69 แตะ 148 ล้านล้านหยวน",
+   "link": "https://www.infoquest.co.th/2026/700997",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-31T14:37:16Z",
+   "summary": "สำนักข่าวซินหัวรายงานว่า ประธานาธิบดีสี จิ้นผิง ผู้นำจีน กล่าวสุนทรพจน์เนื่องในโอกาสวันขึ้นปีใหม่ 2570 ในวันนี้ (31 ธ.ค.) โดยชื่นชมการเปิดฉากอย่างสวยงามของแผนพัฒนาเศรษฐกิจและสังคมระยะ 5 ปี ฉบับที่ 15 The post “สี จิ้นผิง” ส่งสารปีใหม่ 2570…",
+   "image": null,
+   "score": 4,
+   "categories": [
+    "economy"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "5927e4f9c06a",
+   "title": "ทรัมป์ลงนามกม.แบนรถยนต์จีนในตลาดสหรัฐฯ ถึงปี 2585 ปักกิ่งจวกกีดกันการค้า",
+   "link": "https://www.infoquest.co.th/2026/700994",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-31T13:59:35Z",
+   "summary": "เจ้าหน้าที่ทำเนียบขาวเปิดเผยกับสำนักข่าวรอยเตอร์ว่า ประธานาธิบดีโดนัลด์ ทรัมป์ ผู้นำสหรัฐฯ ลงนามบังคับใช้กฎหมายเมื่อวันพุธ (30 ธ.ค.) เพื่อแบนรถยนต์จีนในตลาดสหรัฐฯ ยาวไปจนถึงอย่างน้อยปี 2585 The post ทรัมป์ลงนามกม.แบนรถยนต์จีนในตลาดสหรัฐฯ ถ…",
+   "image": null,
+   "score": 5,
+   "categories": [
+    "trade_geo"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "3c885a62af75",
+   "title": "ดาวโจนส์ฟิวเจอร์ลบ 266 จุด ส่อปิดปีอ่อนแอสุดนับตั้งแต่ปี 2565 วิตก AI-ดอกเบี้ย-อิหร่าน",
+   "link": "https://www.infoquest.co.th/2026/700990",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-31T12:43:56Z",
+   "summary": "ในการซื้อขายวันสุดท้ายของปีนี้ (31 ธ.ค.) ดัชนีดาวโจนส์ฟิวเจอร์ปรับตัวลง สะท้อนแนวโน้มที่ดัชนีหลักของตลาดหุ้นสหรัฐฯ จะปิดปี 2569 ด้วยผลตอบแทนรายปีต่ำที่สุดในรอบ 4 ปี นับตั้งแต่ปี 2565 The post ดาวโจนส์ฟิวเจอร์ลบ 266 จุด ส่อปิดปีอ่อนแอสุดนับ…",
+   "image": null,
+   "score": 8,
+   "categories": [
+    "monetary",
+    "tech_ai",
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": [
+    "oil-mideast"
+   ]
+  },
+  {
+   "id": "26884b4de8e5",
+   "title": "ราคาน้ำมันโลกพุ่งกว่า 6% หลังสื่อตีข่าวสหรัฐฯ เล็งโจมตีอิหร่านรอบใหม่",
+   "link": "https://www.infoquest.co.th/2026/700987",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-31T11:24:26Z",
+   "summary": "ราคาน้ำมันดิบในตลาดโลกพุ่งขึ้น 6% ในวันนี้ (31 ธ.ค.) หลังหนังสือพิมพ์นิวยอร์กไทมส์รายงานว่า ประธานาธิบดีโดนัลด์ ทรัมป์ ผู้นำสหรัฐฯ กำลังพิจารณาเปิดฉากโจมตีอิหร่านรอบใหม่ ซึ่งยิ่งเพิ่มแรงหนุนต่อราคาน้ำ The post ราคาน้ำมันโลกพุ่งกว่า 6% หลัง…",
+   "image": null,
+   "score": 7,
+   "categories": [
+    "oil_energy"
+   ],
+   "signals": [
+    "oil_up"
+   ],
+   "stories": [
+    "oil-mideast"
+   ]
+  },
   {
    "id": "31650ce9c5e6",
    "title": "ราคาทองโลกบวก 0.94% แต่จ่อดิ่งรายปีหนักสุดรอบ 13 ปี กังวลเฟดขึ้นดอกเบี้ย",
@@ -13902,253 +14089,6 @@
    "score": 4,
    "categories": [
     "economy"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "f11052c1e630",
-   "title": "AWS เปิดตัว Ergo โมเดล Open Weights AI ตัวแรกของบริษัท",
-   "link": "https://www.prachachat.net/tech/news-2105553",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-12-01T18:22:28Z",
-   "summary": "เปิดตัว Amazon Ergo โมเดล AI Open Weight ตัวแรกของ AWS ปล่อยให้ดาวน์โลหดติดตั้งในเครื่องลูกค้าได้ เปลี่ยนเกมต้นทุนค่า Token ของภาคธุรกิจ นายแมตต์ การ์แมน ประธานเจ้าหน้าที่บริหารของ บริษัท อะเมซอน เว็บ เซอร์วิสเซส หรือ AWS ผู้ให้บริการคลาวด…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/RIV26_D3_GarmanKeynote_3601a-scaled.jpg",
-   "score": 4,
-   "categories": [
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "5696617bde32",
-   "title": "S&P เผยดัชนี PMI ภาคการผลิตสหรัฐขยายตัวในเดือนพ.ย.",
-   "link": "https://www.infoquest.co.th/2026/688379",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-12-01T18:03:58Z",
-   "summary": "เอสแอนด์พี โกลบอลเปิดเผยว่า ดัชนีผู้จัดการฝ่ายจัดซื้อ (PMI) ภาคการผลิตของสหรัฐ ปรับตัวลงสู่ระดับ 53.8 ในเดือนพ.ย. จากระดับ 54.9 ในเดือนต.ค. อย่างไรก็ดี ดัชนี PMI ยังคงปรับตัวสูงกว่าระดับ 50 The post S&P เผยดัชนี PMI ภาคการผลิตสหรัฐขยายตัวใ…",
-   "image": null,
-   "score": 8,
-   "categories": [
-    "economy",
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "c4f737371f22",
-   "title": "ISM เผยดัชนีภาคการผลิตสหรัฐสูงกว่าคาดในเดือนพ.ย.",
-   "link": "https://www.infoquest.co.th/2026/688377",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-12-01T17:19:41Z",
-   "summary": "สถาบันจัดการด้านอุปทานของสหรัฐ (ISM) เปิดเผยว่า ดัชนีผู้จัดการฝ่ายจัดซื้อ (PMI) ภาคการผลิตของสหรัฐปรับตัวลง สู่ระดับ 55.4 ในเดือนพ.ย. จากระดับ 55.5 ในเดือนต.ค. แต่สูงกว่าที่นักวิเคราะห์คาดการณ์ที่ระดั The post ISM เผยดัชนีภาคการผลิตสหรัฐสู…",
-   "image": null,
-   "score": 5,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "1c8fc33debff",
-   "title": "These small-cap stocks are relatively cheap and expected to soar, analysts say",
-   "link": "https://www.marketwatch.com/story/these-small-cap-stocks-are-relatively-cheap-and-expected-to-soar-analysts-say-874e4e02?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-12-01T16:39:00Z",
-   "summary": "These 15 stocks trade at less than half the S&P 500’s forward price-to-sales valuation, and analysts are unanimously bullish.",
-   "image": "https://images.mktw.net/im-26804650",
-   "score": 5,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "06d775b7a973",
-   "title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex ร่วงกว่า 500 จุด กังวลเงินเฟ้อ หลังราคาน้ำมันพุ่ง",
-   "link": "https://www.infoquest.co.th/2026/688373",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-12-01T16:37:13Z",
-   "summary": "ดัชนี Sensex ตลาดหุ้นอินเดีย ร่วงลงกว่า 500 จุด โดยถูกกดดันจากการพุ่งขึ้นของราคาน้ำมัน ทำให้นักลงทุนมีความกังวลเกี่ยวกับเงินเฟ้อ รวมทั้งผลกระทบต่อผลประกอบการของบริษัทจดทะเบียน ดัชนี S&P BSE The post ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex ร่วงกว…",
-   "image": null,
-   "score": 17,
-   "categories": [
-    "stock_market",
-    "inflation",
-    "oil_energy"
-   ],
-   "signals": [
-    "oil_up"
-   ],
-   "stories": [
-    "oil-mideast"
-   ]
-  },
-  {
-   "id": "fdc9a2d35818",
-   "title": "บอนด์ยีลด์พุ่งทะลุ 5% จับตาตัวเลขจ้างงานสหรัฐ",
-   "link": "https://www.infoquest.co.th/2026/688371",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-12-01T16:26:50Z",
-   "summary": "อัตราผลตอบแทนพันธบัตรรัฐบาลสหรัฐอายุ 10 ปีดีดตัวทะลุ 5% ในวันนี้ ขณะที่นักลงทุนจับตาตัวเลขจ้างงานนอกภาคเกษตร ซึ่งจะบ่งชี้ทิศทางอัตราดอกเบี้ยของธนาคารกลางสหรัฐ (เฟด) ณ เวลา 23.18 น.ตามเวลาไทย The post บอนด์ยีลด์พุ่งทะลุ 5% จับตาตัวเลขจ้างงา…",
-   "image": null,
-   "score": 4,
-   "categories": [
-    "monetary"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "90f886aaa941",
-   "title": "หวง เข้าให้การ ยันไม่ทำความลับรั่วไหล-ไม่ส่งชิปให้จีน",
-   "link": "https://www.prachachat.net/tech/news-2105549",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-12-01T16:26:46Z",
-   "summary": "CEO ปฏิเสธ ข้อกล่าวหาเปิดความลับ Nvidia ให้สายลับจีน แจงไม่รู้ Megaspeed ส่งชิปถึงปักกิ่ง เจนเซน หวง ประธานเจ้าหน้าที่บริหาร (ซีอีโอ) Nvidia บริษัทผู้ผลิตชิป AI รายใหญ่ของสหรัฐ เข้าให้ข้อมูลต่อคณะกรรมาธิการสภาครองเกรสสหรัฐฯ เมื่อวันที่ 1 ธ…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/IMG_2576.webp",
-   "score": 5,
-   "categories": [
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": [
-    "ai-chips"
-   ]
-  },
-  {
-   "id": "1d993ade182a",
-   "title": "ราคาทองโลกร่วงต่อเนื่อง ใกล้หลุด $3,600 ดอลล์แข็ง, บอนด์ยีลด์พุ่งทุบตลาด",
-   "link": "https://www.infoquest.co.th/2026/688369",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-12-01T16:16:27Z",
-   "summary": "ราคาทองคำโลกปรับตัวลงอย่างต่อเนื่อง ใกล้หลุดระดับ 3,600 ดอลลาร์ โดยถูกกดดันจากการแข็งค่าของดอลลาร์ และการดีดตัวขึ้นของอัตราผลตอบแทนพันธบัตรรัฐบาลสหรัฐ นอกจากนี้ นักลงทุนกังวลเกี่ยวกับการเดินหน้าปรับขึ The post ราคาทองโลกร่วงต่อเนื่อง ใกล้ห…",
-   "image": null,
-   "score": 6,
-   "categories": [
-    "gold"
-   ],
-   "signals": [],
-   "stories": [
-    "gold"
-   ]
-  },
-  {
-   "id": "652a4103e651",
-   "title": "ราคาน้ำมันโลกพุ่ง กังวลเหตุโจมตีเรือบรรทุกน้ำมันในช่องแคบฮอร์มุซ",
-   "link": "https://www.infoquest.co.th/2026/688364",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-12-01T15:49:29Z",
-   "summary": "ราคาน้ำมันโลกพุ่งขึ้นในวันนี้ โดยได้ปัจจัยหนุนจากการโจมตีเรือบรรทุกน้ำมันในช่องแคบฮอร์มุซที่ยังคงเกิดขึ้นอย่างต่อเนื่อง ทำให้นักลงทุนกังวลเกี่ยวกับการส่งออกน้ำมันจากตะวันออกกลาง ณ เวลา 22.14 The post ราคาน้ำมันโลกพุ่ง กังวลเหตุโจมตีเรือบรร…",
-   "image": null,
-   "score": 12,
-   "categories": [
-    "trade_geo",
-    "oil_energy"
-   ],
-   "signals": [
-    "oil_up"
-   ],
-   "stories": [
-    "oil-mideast"
-   ]
-  },
-  {
-   "id": "14590f1acb71",
-   "title": "Nvidia is coming up on a key financial filing deadline that investors are watching closely",
-   "link": "https://www.marketwatch.com/story/nvidia-is-coming-up-on-a-key-financial-filing-deadline-that-investors-are-watching-closely-48cb3171?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-12-01T15:42:00Z",
-   "summary": "If Nvidia doesn’t submit its 10-Q filing by Dec. 4, it could further fuel uncertainty, experts say",
-   "image": "https://images.mktw.net/im-61305338",
-   "score": 4,
-   "categories": [
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": [
-    "ai-chips"
-   ]
-  },
-  {
-   "id": "529fb4b63f79",
-   "title": "ดาวโจนส์พุ่งกว่า 100 จุด นักลงทุนซื้อหุ้น AI ขณะจับตา “เจนเซน หวง” ให้การสภาคองเกรส",
-   "link": "https://www.infoquest.co.th/2026/688357",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-12-01T15:03:44Z",
-   "summary": "ดัชนีดาวโจนส์พุ่งขึ้นกว่า 100 จุดในวันนี้ ขณะที่นักลงทุนกลับเข้าซื้อหุ้นกลุ่มที่เกี่ยวข้องกับปัญญาประดิษฐ์ (AI) หลังจากที่ตลาดหุ้นปรับตัวผันผวนในเดือนพ.ย. ณ เวลา 21.49 น.ตามเวลาไทย The post ดาวโจนส์พุ่งกว่า 100 จุด นักลงทุนซื้อหุ้น AI ขณะจ…",
-   "image": null,
-   "score": 10,
-   "categories": [
-    "tech_ai",
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "4d39ff80f7ca",
-   "title": "อินแกรม ไมโคร ชู ‘Solution Aggregator’ หนุนสร้างระบบนิเวศ AI ในไทย",
-   "link": "https://www.prachachat.net/tech/news-2105445",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-12-01T11:05:16Z",
-   "summary": "อินแกรม ไมโคร ประกาศวิสัยทัศน์ปี 2570 ชูบทบาท “Solution Aggregator” มุ่งเสริมสร้าง AI Ecosystem ในกลุ่มองค์กรไทย นายศุภกิจ ติยะวัชรพงศ์ กรรมการผู้จัดการ บริษัท อินแกรม ไมโคร (ประเทศไทย) จำกัด กล่าวว่า การที่องค์กรระดับโลกและในระดับภูมิภาคก…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/Ingram-Micro.png",
-   "score": 4,
-   "categories": [
-    "tech_ai"
    ],
    "signals": [],
    "stories": []
