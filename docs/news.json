@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-31T18:39:17Z",
+  "generated_at": "2027-01-01T00:24:00Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -17,7 +17,7 @@
   "feeds_ok": 5,
   "feed_errors": [],
   "total_raw": 85,
-  "total_kept": 672
+  "total_kept": 679
  },
  "signals": [
   {
@@ -64,6 +64,12 @@
    ],
    "evidence": [
     {
+     "title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่า คาดเฟดเดินหน้าขึ้นดอกเบี้ย",
+     "link": "https://www.infoquest.co.th/2027/700823",
+     "source": "อินโฟเควสท์",
+     "published": "2027-01-01T00:00:43Z"
+    },
+    {
      "title": "ดอลลาร์จ่อปิดปีแกร่งสุดนับตั้งแต่ปี 2558 ตลาดจับตาเฟดขึ้นดอกเบี้ยปี 2570",
      "link": "https://www.infoquest.co.th/2026/701001",
      "source": "อินโฟเควสท์",
@@ -74,12 +80,6 @@
      "link": "https://www.infoquest.co.th/2026/700974",
      "source": "อินโฟเควสท์",
      "published": "2026-12-31T10:37:32Z"
-    },
-    {
-     "title": "ภาวะตลาดทองคำนิวยอร์ก: ทองปิดลบ 30.6 ดอลลาร์ รับเฟดส่งสัญญาณคุมเข้ม-ดอลล์แข็ง",
-     "link": "https://www.infoquest.co.th/2026/700902",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-31T01:21:33Z"
     }
    ]
   },
@@ -119,6 +119,12 @@
    ],
    "evidence": [
     {
+     "title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดพุ่ง 5.9% หลังทรัมป์เล็งโจมตีอิหร่านรอบใหม่",
+     "link": "https://www.infoquest.co.th/2027/700817",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-31T23:25:33Z"
+    },
+    {
      "title": "ราคาน้ำมันโลกพุ่งกว่า 6% หลังสื่อตีข่าวสหรัฐฯ เล็งโจมตีอิหร่านรอบใหม่",
      "link": "https://www.infoquest.co.th/2026/700987",
      "source": "อินโฟเควสท์",
@@ -129,12 +135,6 @@
      "link": "https://www.infoquest.co.th/2026/700900",
      "source": "อินโฟเควสท์",
      "published": "2026-12-31T00:55:25Z"
-    },
-    {
-     "title": "ราคาน้ำมันโลกดิ่งกว่า 2% หลังสหรัฐเผยสต็อกน้ำมันดิบเพิ่มขึ้นสัปดาห์ที่แล้ว",
-     "link": "https://www.infoquest.co.th/2026/700877",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-30T13:53:04Z"
     }
    ]
   },
@@ -260,20 +260,20 @@
  ],
  "stories": [
   {
-   "id": "fed",
-   "name": "เฟดและดอกเบี้ยสหรัฐ",
-   "count": 68,
-   "new_24h": 6,
-   "latest": "2026-12-31T15:26:18Z",
-   "latest_title": "ดอลลาร์จ่อปิดปีแกร่งสุดนับตั้งแต่ปี 2558 ตลาดจับตาเฟดขึ้นดอกเบี้ยปี 2570"
-  },
-  {
    "id": "oil-mideast",
    "name": "น้ำมันและตะวันออกกลาง",
-   "count": 49,
-   "new_24h": 5,
-   "latest": "2026-12-31T14:59:31Z",
-   "latest_title": "ดาวโจนส์เปิดลบ 118.6 จุด จ่อร่วง 4 วันติด วิตก AI-ดอกเบี้ย-อิหร่าน"
+   "count": 51,
+   "new_24h": 7,
+   "latest": "2026-12-31T23:25:33Z",
+   "latest_title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดพุ่ง 5.9% หลังทรัมป์เล็งโจมตีอิหร่านรอบใหม่"
+  },
+  {
+   "id": "fed",
+   "name": "เฟดและดอกเบี้ยสหรัฐ",
+   "count": 70,
+   "new_24h": 6,
+   "latest": "2027-01-01T00:00:43Z",
+   "latest_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่า คาดเฟดเดินหน้าขึ้นดอกเบี้ย"
   },
   {
    "id": "trade-war",
@@ -292,6 +292,14 @@
    "latest_title": "ราคาทองโลกบวก 0.94% แต่จ่อดิ่งรายปีหนักสุดรอบ 13 ปี กังวลเฟดขึ้นดอกเบี้ย"
   },
   {
+   "id": "ai-chips",
+   "name": "AI และชิป",
+   "count": 64,
+   "new_24h": 1,
+   "latest": "2026-12-31T20:35:00Z",
+   "latest_title": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback."
+  },
+  {
    "id": "baht",
    "name": "ทิศทางเงินบาท",
    "count": 12,
@@ -306,14 +314,6 @@
    "new_24h": 0,
    "latest": "2026-12-29T10:13:42Z",
    "latest_title": "ภาวะตลาดหุ้นไทย: ปิดพุ่ง 16.89 จุดรับแรงซื้อหุ้นใหญ่จากกองทุน-Window dressing ลุ้น THISA-บาทแข็ง-คลายกังวลคิวบา"
-  },
-  {
-   "id": "ai-chips",
-   "name": "AI และชิป",
-   "count": 63,
-   "new_24h": 0,
-   "latest": "2026-12-29T02:00:17Z",
-   "latest_title": "ภาวะตลาดหุ้นไทย: แนวโน้มดัชนีเช้าลุ้นแกว่งขึ้นรับ Window dressing ส่งท้ายปี แม้ปมสหรัฐโจมตีคิวบา-คุมส่งออกชิปยังถ่วง"
   },
   {
    "id": "thai-economy",
@@ -333,6 +333,156 @@
   }
  ],
  "items": [
+  {
+   "id": "09ae83bb6225",
+   "title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่า คาดเฟดเดินหน้าขึ้นดอกเบี้ย",
+   "link": "https://www.infoquest.co.th/2027/700823",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2027-01-01T00:00:43Z",
+   "summary": "ดอลลาร์สหรัฐแข็งค่าเมื่อเทียบกับสกุลเงินหลัก ๆ ในการซื้อขายที่ตลาดปริวรรตเงินตรานิวยอร์กในวันพฤหัสบดี (31 ธ.ค.) นับเป็นการปิดฉากปี 2569 อย่างแข็งแกร่งที่สุดในรอบกว่า 1 ทศวรรษ ดัชนีดอลลาร์ The post ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่า คาดเฟ…",
+   "image": null,
+   "score": 12,
+   "categories": [
+    "fx",
+    "monetary"
+   ],
+   "signals": [
+    "rate_hike"
+   ],
+   "stories": [
+    "fed"
+   ]
+  },
+  {
+   "id": "8c3bd7d43b89",
+   "title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดพุ่ง 5.9% หลังทรัมป์เล็งโจมตีอิหร่านรอบใหม่",
+   "link": "https://www.infoquest.co.th/2027/700817",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-31T23:25:33Z",
+   "summary": "สัญญาน้ำมันดิบเวสต์เท็กซัส (WTI) ตลาดนิวยอร์กปิดพุ่งขึ้นในวันพฤหัสบดี (31 ธ.ค.) หลังมีรายงานว่าประธานาธิบดีโดนัลด์ ทรัมป์ ผู้นำสหรัฐฯ กำลังพิจารณาโจมตีอิหร่านรอบใหม่ ทั้งนี้ ราคาน้ำมันดิบ WTI และ The post ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดพุ่ง…",
+   "image": null,
+   "score": 12,
+   "categories": [
+    "oil_energy",
+    "trade_geo"
+   ],
+   "signals": [
+    "oil_up"
+   ],
+   "stories": [
+    "oil-mideast"
+   ]
+  },
+  {
+   "id": "44086708021e",
+   "title": "ภาวะตลาดหุ้นนิวยอร์ก: ดาวโจนส์ปิดลบ 441.73 จุด เหตุบอนด์ยีลด์พุ่ง-วิตกสหรัฐฯ เล็งโจมตีอิหร่านรอบใหม่",
+   "link": "https://www.infoquest.co.th/2027/700811",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-31T22:45:25Z",
+   "summary": "ดัชนีดาวโจนส์ตลาดหุ้นนิวยอร์กปิดลบในวันพฤหัสบดี (31 ธ.ค.) ขณะที่ดัชนี S&P500 และ Nasdaq ปิดปรับตัวลงเช่นกัน โดยต่างลดลงเป็นวันที่ 4 ติดต่อกันในวันทำการสุดท้ายของปี 2569 ที่เต็มไปด้วยความผันผวน The post ภาวะตลาดหุ้นนิวยอร์ก: ดาวโจนส์ปิดลบ 4…",
+   "image": null,
+   "score": 6,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": [
+    "oil-mideast"
+   ]
+  },
+  {
+   "id": "02f2f3cc4469",
+   "title": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
+   "link": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-31T20:35:00Z",
+   "summary": "The chip maker has been weighed down by concerns over competition and a national-security scandal — but Nvidia’s recent moves could be enough to turn the tide.",
+   "image": "https://images.mktw.net/im-65317343",
+   "score": 5,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": [
+    "ai-chips"
+   ]
+  },
+  {
+   "id": "b68b44ed08bd",
+   "title": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
+   "link": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-31T19:21:00Z",
+   "summary": "2026 was supposed to be a reset for the housing market. It wasn’t.",
+   "image": "https://images.mktw.net/im-00756195",
+   "score": 4,
+   "categories": [
+    "bank_property"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "b59a42ec2914",
+   "title": "เฟดอัดฉีดเงินสด 2.05 หมื่นล้านดอลล์ผ่านโครงการรีโป รับช่วงสิ้นปี",
+   "link": "https://www.infoquest.co.th/2027/701009",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2026-12-31T18:43:01Z",
+   "summary": "ธนาคารกลางสหรัฐฯ (เฟด) สาขานิวยอร์กเปิดเผยว่า เมื่อวันพฤหัสบดี (31 ธ.ค.) ท่ามกลางช่วงรอยต่อสิ้นปีที่บรรดาธนาคารและนักลงทุนต่างจัดหาเงินทุน เฟดได้อัดฉีดเงินสดเข้าสู่ระบบผ่านโครงการซื้อคืนหลักทรัพย์แบบถ The post เฟดอัดฉีดเงินสด 2.05 หมื่นล้า…",
+   "image": null,
+   "score": 6,
+   "categories": [
+    "monetary"
+   ],
+   "signals": [],
+   "stories": [
+    "fed"
+   ]
+  },
+  {
+   "id": "d4971d3afe8c",
+   "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
+   "link": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2026-12-31T18:43:00Z",
+   "summary": "“At some point, something is going to crack,” says one economist — and that’s when the bond market is going to rally.",
+   "image": "https://images.mktw.net/im-85447883",
+   "score": 6,
+   "categories": [
+    "economy",
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
   {
    "id": "cdb9b4da288c",
    "title": "How the stock market has been transformed heading into 2027",
