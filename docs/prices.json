@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T00:24:26Z",
+ "generated_at": "2027-01-01T07:06:49Z",
  "source": "Yahoo Finance",
  "errors": [],
  "prices": {
@@ -295,7 +295,7 @@
   },
   {
    "price": 3588.9,
-   "change_pct": 1.56,
+   "change_pct": -0.22,
    "currency": "USD",
    "asof": "2026-12-31T21:59:55Z",
    "key": "GOLD",
@@ -303,7 +303,7 @@
   },
   {
    "price": 80.64,
-   "change_pct": 5.61,
+   "change_pct": -0.28,
    "currency": "USD",
    "asof": "2026-12-31T21:59:58Z",
    "key": "OIL",
