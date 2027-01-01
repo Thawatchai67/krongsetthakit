@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2027-01-01T17:18:18Z",
+  "generated_at": "2027-01-01T23:30:43Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -66,7 +66,7 @@
   {
    "id": "rate_hike",
    "name": "ขึ้นดอกเบี้ย",
-   "count": 5,
+   "count": 4,
    "impacts": [
     {
      "effect": "ได้ประโยชน์",
@@ -254,14 +254,6 @@
  ],
  "stories": [
   {
-   "id": "oil-mideast",
-   "name": "น้ำมันและตะวันออกกลาง",
-   "count": 52,
-   "new_24h": 4,
-   "latest": "2027-01-01T12:31:00Z",
-   "latest_title": "อิหร่านเผย เรือน้ำมัน 4 ลำชนทุ่นระเบิดในช่องแคบฮอร์มุซ หลังฝ่าฝืนข้อห้าม"
-  },
-  {
    "id": "trade-war",
    "name": "สงครามการค้า สหรัฐ-จีน",
    "count": 11,
@@ -270,10 +262,18 @@
    "latest_title": "ฟิลิปปินส์ขึ้นภาษีนำเข้าข้าวเป็น 20% หวังปกป้องรายได้เกษตรกรในประเทศ"
   },
   {
+   "id": "oil-mideast",
+   "name": "น้ำมันและตะวันออกกลาง",
+   "count": 52,
+   "new_24h": 2,
+   "latest": "2027-01-01T12:31:00Z",
+   "latest_title": "อิหร่านเผย เรือน้ำมัน 4 ลำชนทุ่นระเบิดในช่องแคบฮอร์มุซ หลังฝ่าฝืนข้อห้าม"
+  },
+  {
    "id": "ai-chips",
    "name": "AI และชิป",
    "count": 64,
-   "new_24h": 2,
+   "new_24h": 1,
    "latest": "2027-01-01T08:05:12Z",
    "latest_title": "เกาหลีใต้ส่งออกเดือนธ.ค.ทำนิวไฮ ดันยอดส่งออกทั้งปี 69 พุ่งสูงสุดเป็นประวัติการณ์ รับอานิสงส์ชิปแกร่ง"
   },
@@ -281,7 +281,7 @@
    "id": "fed",
    "name": "เฟดและดอกเบี้ยสหรัฐ",
    "count": 69,
-   "new_24h": 2,
+   "new_24h": 1,
    "latest": "2027-01-01T00:00:43Z",
    "latest_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่า คาดเฟดเดินหน้าขึ้นดอกเบี้ย"
   },
@@ -327,6 +327,63 @@
   }
  ],
  "items": [
+  {
+   "id": "1b69efb2768b",
+   "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+   "link": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2027-01-01T18:04:00Z",
+   "summary": "January can be a good time for investors to get healthy discounts on quality stocks",
+   "image": "https://images.mktw.net/im-09217129",
+   "score": 4,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "b5613691af47",
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2027-01-01T17:45:00Z",
+   "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+   "image": "https://images.mktw.net/im-88436405",
+   "score": 4,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "3629c79350d7",
+   "title": "‘I don’t want to blow this opportunity’: I inherited an $850,000 IRA. I have a $300,000 mortgage at 5%. Do I pay it off?",
+   "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2027-01-01T17:22:00Z",
+   "summary": "“This is a luxury problem, I know.”",
+   "image": "https://images.mktw.net/im-75736016",
+   "score": 3,
+   "categories": [
+    "bank_property"
+   ],
+   "signals": [],
+   "stories": []
+  },
   {
    "id": "bf07045637e7",
    "title": "EU แบน LNG รัสเซียเต็มรูปแบบ แต่ยังเปิดช่องท่อส่งถึงสิ้นปี 70",
@@ -1187,25 +1244,6 @@
    ]
   },
   {
-   "id": "b5613691af47",
-   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-12-30T19:30:00Z",
-   "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-   "image": "https://images.mktw.net/im-88436405",
-   "score": 4,
-   "categories": [
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
    "id": "a02a4d4db1bb",
    "title": "The VIX is at its lowest level since October — and that could spell trouble for stocks in the new year",
    "link": "https://www.marketwatch.com/story/the-vix-is-at-its-lowest-level-since-october-and-that-could-spell-trouble-for-stocks-in-the-new-year-40d5743f?mod=mw_rss_topstories",
@@ -1456,25 +1494,6 @@
    "stories": [
     "fed"
    ]
-  },
-  {
-   "id": "1b69efb2768b",
-   "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
-   "link": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-12-30T12:30:00Z",
-   "summary": "January can be a good time for investors to get healthy discounts on quality stocks",
-   "image": "https://images.mktw.net/im-09217129",
-   "score": 4,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
   },
   {
    "id": "6497ee21e8c1",
@@ -8547,25 +8566,6 @@
    "stories": [
     "fed"
    ]
-  },
-  {
-   "id": "3629c79350d7",
-   "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-   "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-12-13T17:00:00Z",
-   "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
-   "image": "https://images.mktw.net/im-75736016",
-   "score": 3,
-   "categories": [
-    "bank_property"
-   ],
-   "signals": [],
-   "stories": []
   },
   {
    "id": "afdc87f00c00",
