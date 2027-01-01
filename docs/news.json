@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2027-01-01T00:24:00Z",
+  "generated_at": "2027-01-01T08:08:17Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -17,7 +17,7 @@
   "feeds_ok": 5,
   "feed_errors": [],
   "total_raw": 85,
-  "total_kept": 679
+  "total_kept": 682
  },
  "signals": [
   {
@@ -84,6 +84,49 @@
    ]
   },
   {
+   "id": "tariff",
+   "name": "ภาษีนำเข้า/สงครามการค้า",
+   "count": 4,
+   "impacts": [
+    {
+     "effect": "ต้องจับตา",
+     "sector": "ผู้ส่งออก/ห่วงโซ่อุปทานโลก",
+     "set": [
+      "DELTA",
+      "HANA",
+      "KCE",
+      "CPF",
+      "TU"
+     ],
+     "us": [
+      "AAPL",
+      "TSM"
+     ],
+     "why": "ภาษีและข้อจำกัดการค้ากระทบต้นทุนและความต้องการสินค้า"
+    }
+   ],
+   "evidence": [
+    {
+     "title": "“ทรัมป์” ขึ้นภาษีนำเข้ารถยนต์แคนาดาเป็น 35% “คาร์นีย์” เตือนพร้อมใช้มาตรการตอบโต้",
+     "link": "https://www.infoquest.co.th/2027/701027",
+     "source": "อินโฟเควสท์",
+     "published": "2027-01-01T04:11:51Z"
+    },
+    {
+     "title": "Copper prices are surging. Here are the winners and losers from Trump’s latest tariff action.",
+     "link": "https://www.marketwatch.com/story/copper-prices-are-surging-here-are-the-winners-and-losers-from-trumps-latest-tariff-action-0bbc7af1?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published": "2026-12-31T09:59:00Z"
+    },
+    {
+     "title": "ทรัมป์ลงนามเก็บภาษีนำเข้าทองแดงบริสุทธิ์ 15% เริ่มพรุ่งนี้ จ่อขยับเป็น 30% ปี 71 อ้างความมั่นคง",
+     "link": "https://www.infoquest.co.th/2026/700959",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-31T09:06:53Z"
+    }
+   ]
+  },
+  {
    "id": "oil_up",
    "name": "น้ำมันขึ้น",
    "count": 4,
@@ -135,49 +178,6 @@
      "link": "https://www.infoquest.co.th/2026/700900",
      "source": "อินโฟเควสท์",
      "published": "2026-12-31T00:55:25Z"
-    }
-   ]
-  },
-  {
-   "id": "tariff",
-   "name": "ภาษีนำเข้า/สงครามการค้า",
-   "count": 3,
-   "impacts": [
-    {
-     "effect": "ต้องจับตา",
-     "sector": "ผู้ส่งออก/ห่วงโซ่อุปทานโลก",
-     "set": [
-      "DELTA",
-      "HANA",
-      "KCE",
-      "CPF",
-      "TU"
-     ],
-     "us": [
-      "AAPL",
-      "TSM"
-     ],
-     "why": "ภาษีและข้อจำกัดการค้ากระทบต้นทุนและความต้องการสินค้า"
-    }
-   ],
-   "evidence": [
-    {
-     "title": "Copper prices are surging. Here are the winners and losers from Trump’s latest tariff action.",
-     "link": "https://www.marketwatch.com/story/copper-prices-are-surging-here-are-the-winners-and-losers-from-trumps-latest-tariff-action-0bbc7af1?mod=mw_rss_topstories",
-     "source": "MarketWatch",
-     "published": "2026-12-31T09:59:00Z"
-    },
-    {
-     "title": "ทรัมป์ลงนามเก็บภาษีนำเข้าทองแดงบริสุทธิ์ 15% เริ่มพรุ่งนี้ จ่อขยับเป็น 30% ปี 71 อ้างความมั่นคง",
-     "link": "https://www.infoquest.co.th/2026/700959",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-31T09:06:53Z"
-    },
-    {
-     "title": "ภาวะตลาดหุ้นจีน: เซี่ยงไฮ้คอมโพสิตปิดบวก 27.40 จุด หุ้นทองแดงจีนพุ่งแรงรับสหรัฐฯ เคาะภาษีนำเข้า",
-     "link": "https://www.infoquest.co.th/2026/700941",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-31T07:30:05Z"
     }
    ]
   },
@@ -262,42 +262,42 @@
   {
    "id": "oil-mideast",
    "name": "น้ำมันและตะวันออกกลาง",
-   "count": 51,
-   "new_24h": 7,
-   "latest": "2026-12-31T23:25:33Z",
-   "latest_title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดพุ่ง 5.9% หลังทรัมป์เล็งโจมตีอิหร่านรอบใหม่"
+   "count": 52,
+   "new_24h": 6,
+   "latest": "2027-01-01T06:33:11Z",
+   "latest_title": "ทรัมป์แสดงความไม่พอใจอิหร่าน แต่ยังไม่มีแผนโจมตีเร็ว ๆ นี้"
   },
   {
    "id": "fed",
    "name": "เฟดและดอกเบี้ยสหรัฐ",
    "count": 70,
-   "new_24h": 6,
+   "new_24h": 4,
    "latest": "2027-01-01T00:00:43Z",
    "latest_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่า คาดเฟดเดินหน้าขึ้นดอกเบี้ย"
   },
   {
    "id": "trade-war",
    "name": "สงครามการค้า สหรัฐ-จีน",
-   "count": 10,
+   "count": 11,
    "new_24h": 3,
-   "latest": "2026-12-31T09:59:00Z",
-   "latest_title": "Copper prices are surging. Here are the winners and losers from Trump’s latest tariff action."
+   "latest": "2027-01-01T04:11:51Z",
+   "latest_title": "“ทรัมป์” ขึ้นภาษีนำเข้ารถยนต์แคนาดาเป็น 35% “คาร์นีย์” เตือนพร้อมใช้มาตรการตอบโต้"
+  },
+  {
+   "id": "ai-chips",
+   "name": "AI และชิป",
+   "count": 65,
+   "new_24h": 2,
+   "latest": "2027-01-01T08:05:12Z",
+   "latest_title": "เกาหลีใต้ส่งออกเดือนธ.ค.ทำนิวไฮ ดันยอดส่งออกทั้งปี 69 พุ่งสูงสุดเป็นประวัติการณ์ รับอานิสงส์ชิปแกร่ง"
   },
   {
    "id": "gold",
    "name": "ราคาทองคำ",
    "count": 40,
-   "new_24h": 2,
+   "new_24h": 1,
    "latest": "2026-12-31T10:37:32Z",
    "latest_title": "ราคาทองโลกบวก 0.94% แต่จ่อดิ่งรายปีหนักสุดรอบ 13 ปี กังวลเฟดขึ้นดอกเบี้ย"
-  },
-  {
-   "id": "ai-chips",
-   "name": "AI และชิป",
-   "count": 64,
-   "new_24h": 1,
-   "latest": "2026-12-31T20:35:00Z",
-   "latest_title": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback."
   },
   {
    "id": "baht",
@@ -333,6 +333,73 @@
   }
  ],
  "items": [
+  {
+   "id": "17da772adabd",
+   "title": "เกาหลีใต้ส่งออกเดือนธ.ค.ทำนิวไฮ ดันยอดส่งออกทั้งปี 69 พุ่งสูงสุดเป็นประวัติการณ์ รับอานิสงส์ชิปแกร่ง",
+   "link": "https://www.infoquest.co.th/2027/701063",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2027-01-01T08:05:12Z",
+   "summary": "กระทรวงการค้า อุตสาหกรรม และทรัพยากรของเกาหลีใต้ รายงานในวันนี้ (1 ม.ค.) ว่า ยอดส่งออกของเกาหลีใต้ในเดือนธ.ค. เพิ่มขึ้นมากกว่าเท่าตัวเมื่อเทียบกับช่วงเดียวกันของปีก่อน แตะระดับสูงสุดเป็นประวัติการณ์รา The post เกาหลีใต้ส่งออกเดือนธ.ค.ทำนิว…",
+   "image": null,
+   "score": 8,
+   "categories": [
+    "economy",
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": [
+    "ai-chips"
+   ]
+  },
+  {
+   "id": "46e09ad349c8",
+   "title": "ทรัมป์แสดงความไม่พอใจอิหร่าน แต่ยังไม่มีแผนโจมตีเร็ว ๆ นี้",
+   "link": "https://www.infoquest.co.th/2027/701053",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2027-01-01T06:33:11Z",
+   "summary": "ประธานาธิบดีโดนัลด์ ทรัมป์ ผู้นำสหรัฐฯ เปิดเผยในวันพฤหัสบดี (31 ธ.ค.) ว่า ยังไม่มีแผนดำเนินปฏิบัติการใด ๆ ต่ออิหร่านในเร็ว ๆ นี้ แม้มีรายงานข่าวจากสื่อหลายแห่งว่า เขากำลังพิจารณาความเป็นไปได้ในการใช้ป The post ทรัมป์แสดงความไม่พอใจอิหร่าน…",
+   "image": null,
+   "score": 4,
+   "categories": [
+    "trade_geo"
+   ],
+   "signals": [],
+   "stories": [
+    "oil-mideast"
+   ]
+  },
+  {
+   "id": "52c9cc86535b",
+   "title": "“ทรัมป์” ขึ้นภาษีนำเข้ารถยนต์แคนาดาเป็น 35% “คาร์นีย์” เตือนพร้อมใช้มาตรการตอบโต้",
+   "link": "https://www.infoquest.co.th/2027/701027",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2027-01-01T04:11:51Z",
+   "summary": "ประธานาธิบดีโดนัลด์ ทรัมป์ ผู้นำสหรัฐฯ ลงนามในประกาศเมื่อวันพฤหัสบดี (31 ธ.ค.) ปรับขึ้นอัตราภาษีนำเข้ารถยนต์นั่งส่วนบุคคลจากแคนาดาสู่ระดับ 35% จากเดิม 25% ขณะเดียวกัน ชิ้นส่วนยานยนต์หลักจากแคนาดาก็จะถ The post “ทรัมป์” ขึ้นภาษีนำเข้ารถยนต์…",
+   "image": null,
+   "score": 12,
+   "categories": [
+    "trade_geo",
+    "economy"
+   ],
+   "signals": [
+    "tariff"
+   ],
+   "stories": [
+    "trade-war"
+   ]
+  },
   {
    "id": "09ae83bb6225",
    "title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่า คาดเฟดเดินหน้าขึ้นดอกเบี้ย",

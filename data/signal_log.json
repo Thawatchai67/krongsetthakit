@@ -639130,6 +639130,17 @@
   "r1": -0.95,
   "x1": 0.24
  },
+ "tariff|AAPL|2027-01-01": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "AAPL",
+  "market": "US",
+  "effect": "watch",
+  "date": "2027-01-01",
+  "news_title": "“ทรัมป์” ขึ้นภาษีนำเข้ารถยนต์แคนาดาเป็น 35% “คาร์นีย์” เตือนพร้อมใช้มาตรการตอบโต้",
+  "news_link": "https://www.infoquest.co.th/2027/701027",
+  "base_date": "2026-12-31"
+ },
  "tariff|CPF|2017-01-02": {
   "signal": "tariff",
   "signal_name": "ภาษีนำเข้า/สงครามการค้า",
@@ -667166,6 +667177,17 @@
   "date": "2026-12-31",
   "news_title": "Copper prices are surging. Here are the winners and losers from Trump’s latest tariff action.",
   "news_link": "https://www.marketwatch.com/story/copper-prices-are-surging-here-are-the-winners-and-losers-from-trumps-latest-tariff-action-0bbc7af1?mod=mw_rss_topstories",
+  "base_date": "2026-12-30"
+ },
+ "tariff|CPF|2027-01-01": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "CPF",
+  "market": "SET",
+  "effect": "watch",
+  "date": "2027-01-01",
+  "news_title": "“ทรัมป์” ขึ้นภาษีนำเข้ารถยนต์แคนาดาเป็น 35% “คาร์นีย์” เตือนพร้อมใช้มาตรการตอบโต้",
+  "news_link": "https://www.infoquest.co.th/2027/701027",
   "base_date": "2026-12-30"
  },
  "tariff|DELTA|2017-01-02": {
@@ -695206,6 +695228,17 @@
   "news_link": "https://www.marketwatch.com/story/copper-prices-are-surging-here-are-the-winners-and-losers-from-trumps-latest-tariff-action-0bbc7af1?mod=mw_rss_topstories",
   "base_date": "2026-12-30"
  },
+ "tariff|DELTA|2027-01-01": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "DELTA",
+  "market": "SET",
+  "effect": "watch",
+  "date": "2027-01-01",
+  "news_title": "“ทรัมป์” ขึ้นภาษีนำเข้ารถยนต์แคนาดาเป็น 35% “คาร์นีย์” เตือนพร้อมใช้มาตรการตอบโต้",
+  "news_link": "https://www.infoquest.co.th/2027/701027",
+  "base_date": "2026-12-30"
+ },
  "tariff|HANA|2017-01-02": {
   "signal": "tariff",
   "signal_name": "ภาษีนำเข้า/สงครามการค้า",
@@ -723244,6 +723277,17 @@
   "news_link": "https://www.marketwatch.com/story/copper-prices-are-surging-here-are-the-winners-and-losers-from-trumps-latest-tariff-action-0bbc7af1?mod=mw_rss_topstories",
   "base_date": "2026-12-30"
  },
+ "tariff|HANA|2027-01-01": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "HANA",
+  "market": "SET",
+  "effect": "watch",
+  "date": "2027-01-01",
+  "news_title": "“ทรัมป์” ขึ้นภาษีนำเข้ารถยนต์แคนาดาเป็น 35% “คาร์นีย์” เตือนพร้อมใช้มาตรการตอบโต้",
+  "news_link": "https://www.infoquest.co.th/2027/701027",
+  "base_date": "2026-12-30"
+ },
  "tariff|KCE|2017-01-02": {
   "signal": "tariff",
   "signal_name": "ภาษีนำเข้า/สงครามการค้า",
@@ -751280,6 +751324,17 @@
   "date": "2026-12-31",
   "news_title": "Copper prices are surging. Here are the winners and losers from Trump’s latest tariff action.",
   "news_link": "https://www.marketwatch.com/story/copper-prices-are-surging-here-are-the-winners-and-losers-from-trumps-latest-tariff-action-0bbc7af1?mod=mw_rss_topstories",
+  "base_date": "2026-12-30"
+ },
+ "tariff|KCE|2027-01-01": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "KCE",
+  "market": "SET",
+  "effect": "watch",
+  "date": "2027-01-01",
+  "news_title": "“ทรัมป์” ขึ้นภาษีนำเข้ารถยนต์แคนาดาเป็น 35% “คาร์นีย์” เตือนพร้อมใช้มาตรการตอบโต้",
+  "news_link": "https://www.infoquest.co.th/2027/701027",
   "base_date": "2026-12-30"
  },
  "tariff|TSM|2017-01-02": {
@@ -779327,6 +779382,17 @@
   "r1": -0.95,
   "x1": 0.25
  },
+ "tariff|TSM|2027-01-01": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "TSM",
+  "market": "US",
+  "effect": "watch",
+  "date": "2027-01-01",
+  "news_title": "“ทรัมป์” ขึ้นภาษีนำเข้ารถยนต์แคนาดาเป็น 35% “คาร์นีย์” เตือนพร้อมใช้มาตรการตอบโต้",
+  "news_link": "https://www.infoquest.co.th/2027/701027",
+  "base_date": "2026-12-31"
+ },
  "tariff|TU|2017-01-02": {
   "signal": "tariff",
   "signal_name": "ภาษีนำเข้า/สงครามการค้า",
@@ -807363,6 +807429,17 @@
   "date": "2026-12-31",
   "news_title": "Copper prices are surging. Here are the winners and losers from Trump’s latest tariff action.",
   "news_link": "https://www.marketwatch.com/story/copper-prices-are-surging-here-are-the-winners-and-losers-from-trumps-latest-tariff-action-0bbc7af1?mod=mw_rss_topstories",
+  "base_date": "2026-12-30"
+ },
+ "tariff|TU|2027-01-01": {
+  "signal": "tariff",
+  "signal_name": "ภาษีนำเข้า/สงครามการค้า",
+  "ticker": "TU",
+  "market": "SET",
+  "effect": "watch",
+  "date": "2027-01-01",
+  "news_title": "“ทรัมป์” ขึ้นภาษีนำเข้ารถยนต์แคนาดาเป็น 35% “คาร์นีย์” เตือนพร้อมใช้มาตรการตอบโต้",
+  "news_link": "https://www.infoquest.co.th/2027/701027",
   "base_date": "2026-12-30"
  },
  "tech_rally|AMD|2017-01-10": {
