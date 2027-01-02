@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2027-01-02T05:56:51Z",
+  "generated_at": "2027-01-02T13:31:45Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -17,56 +17,13 @@
   "feeds_ok": 5,
   "feed_errors": [],
   "total_raw": 85,
-  "total_kept": 677
+  "total_kept": 672
  },
  "signals": [
   {
-   "id": "tariff",
-   "name": "ภาษีนำเข้า/สงครามการค้า",
-   "count": 5,
-   "impacts": [
-    {
-     "effect": "ต้องจับตา",
-     "sector": "ผู้ส่งออก/ห่วงโซ่อุปทานโลก",
-     "set": [
-      "DELTA",
-      "HANA",
-      "KCE",
-      "CPF",
-      "TU"
-     ],
-     "us": [
-      "AAPL",
-      "TSM"
-     ],
-     "why": "ภาษีและข้อจำกัดการค้ากระทบต้นทุนและความต้องการสินค้า"
-    }
-   ],
-   "evidence": [
-    {
-     "title": "ฟิลิปปินส์ขึ้นภาษีนำเข้าข้าวเป็น 20% หวังปกป้องรายได้เกษตรกรในประเทศ",
-     "link": "https://www.infoquest.co.th/2027/701093",
-     "source": "อินโฟเควสท์",
-     "published": "2027-01-01T14:53:52Z"
-    },
-    {
-     "title": "“ทรัมป์” ขึ้นภาษีนำเข้ารถยนต์แคนาดาเป็น 35% “คาร์นีย์” เตือนพร้อมใช้มาตรการตอบโต้",
-     "link": "https://www.infoquest.co.th/2027/701027",
-     "source": "อินโฟเควสท์",
-     "published": "2027-01-01T04:11:51Z"
-    },
-    {
-     "title": "Copper prices are surging. Here are the winners and losers from Trump’s latest tariff action.",
-     "link": "https://www.marketwatch.com/story/copper-prices-are-surging-here-are-the-winners-and-losers-from-trumps-latest-tariff-action-0bbc7af1?mod=mw_rss_topstories",
-     "source": "MarketWatch",
-     "published": "2026-12-31T09:59:00Z"
-    }
-   ]
-  },
-  {
    "id": "oil_up",
    "name": "น้ำมันขึ้น",
-   "count": 3,
+   "count": 2,
    "impacts": [
     {
      "effect": "ได้ประโยชน์",
@@ -109,19 +66,50 @@
      "link": "https://www.infoquest.co.th/2027/700817",
      "source": "อินโฟเควสท์",
      "published": "2026-12-31T23:25:33Z"
+    }
+   ]
+  },
+  {
+   "id": "tariff",
+   "name": "ภาษีนำเข้า/สงครามการค้า",
+   "count": 2,
+   "impacts": [
+    {
+     "effect": "ต้องจับตา",
+     "sector": "ผู้ส่งออก/ห่วงโซ่อุปทานโลก",
+     "set": [
+      "DELTA",
+      "HANA",
+      "KCE",
+      "CPF",
+      "TU"
+     ],
+     "us": [
+      "AAPL",
+      "TSM"
+     ],
+     "why": "ภาษีและข้อจำกัดการค้ากระทบต้นทุนและความต้องการสินค้า"
+    }
+   ],
+   "evidence": [
+    {
+     "title": "ฟิลิปปินส์ขึ้นภาษีนำเข้าข้าวเป็น 20% หวังปกป้องรายได้เกษตรกรในประเทศ",
+     "link": "https://www.infoquest.co.th/2027/701093",
+     "source": "อินโฟเควสท์",
+     "published": "2027-01-01T14:53:52Z"
     },
     {
-     "title": "ราคาน้ำมันโลกพุ่งกว่า 6% หลังสื่อตีข่าวสหรัฐฯ เล็งโจมตีอิหร่านรอบใหม่",
-     "link": "https://www.infoquest.co.th/2026/700987",
+     "title": "“ทรัมป์” ขึ้นภาษีนำเข้ารถยนต์แคนาดาเป็น 35% “คาร์นีย์” เตือนพร้อมใช้มาตรการตอบโต้",
+     "link": "https://www.infoquest.co.th/2027/701027",
      "source": "อินโฟเควสท์",
-     "published": "2026-12-31T11:24:26Z"
+     "published": "2027-01-01T04:11:51Z"
     }
    ]
   },
   {
    "id": "rate_hike",
    "name": "ขึ้นดอกเบี้ย",
-   "count": 3,
+   "count": 2,
    "impacts": [
     {
      "effect": "ได้ประโยชน์",
@@ -172,39 +160,6 @@
      "link": "https://www.infoquest.co.th/2026/701001",
      "source": "อินโฟเควสท์",
      "published": "2026-12-31T15:26:18Z"
-    },
-    {
-     "title": "ราคาทองโลกบวก 0.94% แต่จ่อดิ่งรายปีหนักสุดรอบ 13 ปี กังวลเฟดขึ้นดอกเบี้ย",
-     "link": "https://www.infoquest.co.th/2026/700974",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-31T10:37:32Z"
-    }
-   ]
-  },
-  {
-   "id": "gold_up",
-   "name": "ทองคำขึ้น",
-   "count": 1,
-   "impacts": [
-    {
-     "effect": "ได้ประโยชน์",
-     "sector": "ธุรกิจทอง/เหมืองทอง",
-     "set": [
-      "AURA"
-     ],
-     "us": [
-      "NEM",
-      "GLD"
-     ],
-     "why": "ราคาทองสูงขึ้นหนุนรายได้และมูลค่าสินทรัพย์ (GLD เป็นกองทุน ETF ทองคำ)"
-    }
-   ],
-   "evidence": [
-    {
-     "title": "ราคาทองโลกบวก 0.94% แต่จ่อดิ่งรายปีหนักสุดรอบ 13 ปี กังวลเฟดขึ้นดอกเบี้ย",
-     "link": "https://www.infoquest.co.th/2026/700974",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-31T10:37:32Z"
     }
    ]
   }
@@ -214,15 +169,31 @@
    "id": "oil-mideast",
    "name": "น้ำมันและตะวันออกกลาง",
    "count": 56,
-   "new_24h": 6,
+   "new_24h": 4,
    "latest": "2027-01-02T05:49:31Z",
    "latest_title": "ทรัมป์คาดผู้นำสูงสุดของอิหร่านอาจเสียชีวิตจากการโจมตี รอผลยืนยัน 48 ชั่วโมง"
   },
   {
+   "id": "gold",
+   "name": "ราคาทองคำ",
+   "count": 38,
+   "new_24h": 1,
+   "latest": "2027-01-02T12:43:11Z",
+   "latest_title": "KBANK คาดบาทสัปดาห์หน้า 33.70-34.30 จับตาเงินเฟ้อ ธ.ค. ฟันด์โฟลว์ ราคาทองคำ"
+  },
+  {
+   "id": "thai-market",
+   "name": "ตลาดหุ้นไทย",
+   "count": 15,
+   "new_24h": 1,
+   "latest": "2027-01-02T12:08:33Z",
+   "latest_title": "บล.กสิกรฯคาดดัชนีหุ้นไทยสัปดาห์หน้า 1,470-1,515 ติดตามเงินเฟ้อไทย-ความขัดแย้งภูมิรัฐศาสตร์-ทิศทางเงินทุนต่างชาติ"
+  },
+  {
    "id": "ai-chips",
    "name": "AI และชิป",
-   "count": 65,
-   "new_24h": 2,
+   "count": 64,
+   "new_24h": 1,
    "latest": "2027-01-02T05:07:44Z",
    "latest_title": "สนค. ชี้สหรัฐฯ จ่อคุมเข้มส่งออกเทคโนโลยีขั้นสูง-ชิป AI แนะไทยยกระดับมาตรฐาน หนุนบทบาท Trusted Partner"
   },
@@ -243,14 +214,6 @@
    "latest_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่า คาดเฟดเดินหน้าขึ้นดอกเบี้ย"
   },
   {
-   "id": "gold",
-   "name": "ราคาทองคำ",
-   "count": 38,
-   "new_24h": 0,
-   "latest": "2026-12-31T10:37:32Z",
-   "latest_title": "ราคาทองโลกบวก 0.94% แต่จ่อดิ่งรายปีหนักสุดรอบ 13 ปี กังวลเฟดขึ้นดอกเบี้ย"
-  },
-  {
    "id": "baht",
    "name": "ทิศทางเงินบาท",
    "count": 11,
@@ -259,17 +222,9 @@
    "latest_title": "ภาวะตลาดเงินบาท : ปิดสิ้นปี 34.00 ทรงตัว ตลาดไร้ปัจจัยใหม่ จับตารายงานประชุมเฟดคืนนี้"
   },
   {
-   "id": "thai-market",
-   "name": "ตลาดหุ้นไทย",
-   "count": 16,
-   "new_24h": 0,
-   "latest": "2026-12-29T10:13:42Z",
-   "latest_title": "ภาวะตลาดหุ้นไทย: ปิดพุ่ง 16.89 จุดรับแรงซื้อหุ้นใหญ่จากกองทุน-Window dressing ลุ้น THISA-บาทแข็ง-คลายกังวลคิวบา"
-  },
-  {
    "id": "thai-economy",
    "name": "เศรษฐกิจไทย",
-   "count": 11,
+   "count": 10,
    "new_24h": 0,
    "latest": "2026-12-25T04:35:38Z",
    "latest_title": "ส่งออกไทยยังพุ่งแรง! พ.ย. เฉียด 30% จากตลาดคาด 26.7-30% อานิสงส์ลงทุน AI ขยายตัวสูง-สินค้าเกษตรสูงสุดรอบ 27 เดือน ดัน 11 เดือนบวก 21.3%"
@@ -284,6 +239,89 @@
   }
  ],
  "items": [
+  {
+   "id": "e47527fadf8e",
+   "title": "AI-driven layoffs jumped 160% in 2026 — but there’s a bigger worry for job seekers in 2027",
+   "link": "https://www.marketwatch.com/story/ai-driven-layoffs-jumped-160-in-2026-but-theres-a-bigger-worry-for-job-seekers-in-2027-4d6d904e?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2027-01-02T13:00:00Z",
+   "summary": "AI is giving companies reason to hire fewer workers, with Anthropic saying half of all entry-level white-collar jobs could be displaced by 2030.",
+   "image": "https://images.mktw.net/im-31748287",
+   "score": 4,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "21dff7118622",
+   "title": "KBANK คาดบาทสัปดาห์หน้า 33.70-34.30 จับตาเงินเฟ้อ ธ.ค. ฟันด์โฟลว์ ราคาทองคำ",
+   "link": "https://www.infoquest.co.th/2027/701170",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2027-01-02T12:43:11Z",
+   "summary": "ธนาคารกสิกรไทย (KBANK) ประเมินกรอบการเคลื่อนไหวของค่าเงินบาทในสัปดาห์หน้า (4-8 ม.ค. 2570) อยู่ที่ระดับ 33.70-34.30 บาทต่อดอลลาร์ฯ ขณะที่ศูนย์วิจัยกสิกรไทยประเมินปัจจัยสำคัญที่ต้องติดตาม ได้แก่ The post KBANK คาดบาทสัปดาห์หน้า 33.70-34.30 จ…",
+   "image": null,
+   "score": 10,
+   "categories": [
+    "gold",
+    "inflation",
+    "fx"
+   ],
+   "signals": [],
+   "stories": [
+    "gold"
+   ]
+  },
+  {
+   "id": "8db204900129",
+   "title": "บล.กสิกรฯคาดดัชนีหุ้นไทยสัปดาห์หน้า 1,470-1,515 ติดตามเงินเฟ้อไทย-ความขัดแย้งภูมิรัฐศาสตร์-ทิศทางเงินทุนต่างชาติ",
+   "link": "https://www.infoquest.co.th/2027/701168",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2027-01-02T12:08:33Z",
+   "summary": "บริษัทหลักทรัพย์กสิกรไทย จำกัด ประเมินกรอบดัชนีหุ้นไทยสำหรับสัปดาห์ถัดไป (4–8 ม.ค. 2570) แนวรับที่ 1,480 และ 1,470 จุด ขณะที่แนวต้านอยู่ที่ 1,500 และ 1,515 จุด ตามลำดับ โดยศูนย์วิจัยกสิกรไทยประเมินปัจ The post บล.กสิกรฯคาดดัชนีหุ้นไทยสัปดา…",
+   "image": null,
+   "score": 9,
+   "categories": [
+    "stock_market",
+    "inflation"
+   ],
+   "signals": [],
+   "stories": [
+    "thai-market"
+   ]
+  },
+  {
+   "id": "f2c884144af2",
+   "title": "ตร.เปิดช่องทางพิเศษ 3 จุด เร่งระบายรถกลับเข้ากรุง เตือนใช้ M6 เช็กน้ำมัน-แบต EV ให้พร้อม",
+   "link": "https://www.infoquest.co.th/2027/701205",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2027-01-02T11:31:57Z",
+   "summary": "พล.ต.อ.อิทธิพล อัจฉริยะประดิษฐ์ รองผู้บัญชาการตำรวจแห่งชาติ (รอง ผบ.ตร.) ในฐานะผู้อำนวยการศูนย์บริหารงานจราจร สำนักงานตำรวจแห่งชาติ (ผอ.ศจร.ตร.) เปิดเผยว่า ได้กำชับให้ทุกหน่วยเตรียมความพร้อมรองรับการท The post ตร.เปิดช่องทางพิเศษ 3 จุด เร่…",
+   "image": null,
+   "score": 3,
+   "categories": [
+    "oil_energy"
+   ],
+   "signals": [],
+   "stories": []
+  },
   {
    "id": "4231e3e60ec4",
    "title": "ทรัมป์คาดผู้นำสูงสุดของอิหร่านอาจเสียชีวิตจากการโจมตี รอผลยืนยัน 48 ชั่วโมง",
@@ -13977,187 +14015,6 @@
    "score": 5,
    "categories": [
     "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "e3edeedab5e6",
-   "title": "หุ้นไทยปี 70 ไปต่อ FETCO ลุ้นอัพไซด์ 5-10% ชูหุ้นแบงก์เด่น",
-   "link": "https://www.prachachat.net/finance/news-2106621",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-12-03T12:48:53Z",
-   "summary": "FETCO คาด SET สิ้นปี 69 แตะ 1,500-1,550 จุด ปี 70 ยังมีโอกาสปรับขึ้น 5-10% แม้กำไร บจ.โตชะลอ แต่ Valuation ต่ำช่วยจำกัดความเสี่ยงขาลง จับตาเม็ดเงินลงทุนจริงหนุนตลาด พร้อมเผยหุ้นแบงก์ครองใจนักลงทุนทุกกลุ่ม นายไพบูลย์ นลินทรางกูร ประธานกรรมก…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/03/stock-market-3.jpg",
-   "score": 7,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": [
-    "thai-market"
-   ]
-  },
-  {
-   "id": "471a6872aa74",
-   "title": "ก.ล.ต. วางหมากตลาดทุน ปี’70-72 เร่งปฏิรูป IPO เปิดประตูธุรกิจ New Economy",
-   "link": "https://www.prachachat.net/finance/news-2106590",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-12-03T11:07:06Z",
-   "summary": "ก.ล.ต. เปิดแผนยุทธศาสตร์ปี 2570-2572 ภายใต้แนวคิด “G-R-O-W-TH” ขับเคลื่อน 27 โครงการสำคัญ ผ่าน 5 เป้าหมายหลัก เร่งปฏิรูป IPO เปิดทางธุรกิจเศรษฐกิจใหม่เข้าถึงแหล่งทุน ผลักดัน TISA สร้างเงินออมระยะยาว ต่อยอดนวัตกรรมสินทรัพย์ดิจิทัล พร้อมนำ A…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2024/11/Cover-photo-Logo-15.jpg",
-   "score": 4,
-   "categories": [
-    "economy"
-   ],
-   "signals": [],
-   "stories": [
-    "thai-market"
-   ]
-  },
-  {
-   "id": "fc3f51d3ab87",
-   "title": "เอกนิติ ยันคงกรอบเงินเฟ้อปี’70 ที่ 1-3% ชง ครม. ภายใน ธ.ค.นี้",
-   "link": "https://www.prachachat.net/finance/news-2106579",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-12-03T10:53:16Z",
-   "summary": "เอกนิติ ยันคงกรอบเงินเฟ้อปี’70 ที่ 1-3% เท่าเดิม ชง ครม. ภายใน ธ.ค.นี้ ยืนแผน MTFF เพดานขาดดุลงบประมาณที่ 3% รายละเอียดอยู่ระหว่างดำเนินการ ดร.เอกนิติ นิติทัณฑ์ประภาศ รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงการคลัง ในฐานะประธานการประชุมคณะก…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/S__42459185.jpg",
-   "score": 4,
-   "categories": [
-    "inflation"
-   ],
-   "signals": [],
-   "stories": [
-    "thai-economy"
-   ]
-  },
-  {
-   "id": "301494494fce",
-   "title": "ราคาทองวันนี้ (3 ธ.ค. 69) ปิดตลาดพุ่งแรง 1,100 บาท รูปพรรณขายออก 60,350 บาท",
-   "link": "https://www.prachachat.net/finance/news-2106359",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-12-03T10:51:31Z",
-   "summary": "ราคาทองวันนี้ (3 ธ.ค. 69) ปิดตลาดพุ่งแรง 1,100 บาท ทองรูปพรรณขายออก 60,350 บาท ราคาทองคำในประเทศวันนี้ (3 ธ.ค. 2569) ปิดตลาดปรับเพิ่มขึ้น 1,100 บาท เมื่อเทียบกับราคาปิดวานนี้ โดยช่วงเช้าที่ผ่านมา เปิดตลาดพุ่งแรง 550 บาท ก่อนผันผวนตลอดทั้งว…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/03/gold-1.jpg",
-   "score": 5,
-   "categories": [
-    "gold"
-   ],
-   "signals": [],
-   "stories": [
-    "gold"
-   ]
-  },
-  {
-   "id": "d1724f439d62",
-   "title": "กสิกรไทยคาด สินเชื่อแบงก์ไทยปี’70 โตชะลอ 1.8% ห่วงรายย่อยเปราะบาง ไมโครเอสเอ็มอี NPL สูง 14.89%",
-   "link": "https://www.prachachat.net/finance/news-2106573",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-12-03T10:40:44Z",
-   "summary": "ศูนย์วิจัยกสิกรไทย คาดสินเชื่อระบบแบงก์ไทยปี 2570 ขยายตัว 1.8% ชะลอจาก 3.5% ในปีนี้ แรงหนุนธุรกิจรายใหญ่ ส่วนสินเชื่อเอสเอ็มอีหดตัว 4% ห่วงหนี้เสียในธุรกิจขนาดเล็ก รายเล็กพุ่ง 13.60% – ไมโครเอสเอ็มอีหนักสุด 14.89% ส่วนไมโครเอสเอ็มอีค้าส่ง-…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/549900.jpg",
-   "score": 6,
-   "categories": [
-    "bank_property"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "c0a56de6defd",
-   "title": "นิคมอารยะโกยทุนต่างชาติแสนล้าน เสริมแกร่งห่วงโซ่ AI-เซมิคอนดักเตอร์ สู่เป้า Regional AI Hub",
-   "link": "https://www.prachachat.net/real-estate/news-2106555",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-12-03T10:18:29Z",
-   "summary": "ทุนเทคโนโลยี-บริษัทชั้นนำแสนล้านเคลื่อนฐานสู่ “อารยะ ดิ อีสเทิร์น เกตเวย์” เสริมระบบนิเวศการผลิตครบห่วงโซ่ ทยอยก่อสร้าง เริ่มเปิดดำเนินการ ปี 2571 ยอดขายที่ดินทะลุ 700 ไร่ คาดพัฒนาศักยภาพคนไทย สร้างงาน-อาชีพเกือบหมื่นตำแหน่ง นางสาวกมลกาญจ…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/ARAYA-The-Eastern-Gateway-3.jpg",
-   "score": 4,
-   "categories": [
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": [
-    "ai-chips"
-   ]
-  },
-  {
-   "id": "2de20c9c3b7c",
-   "title": "จับสัญญาณ 3 เทรนด์ธุรกิจปี 2027 เปิดโจทย์ใหม่ SME ปรับกลยุทธ์รับโอกาสโตระยะยาว",
-   "link": "https://www.prachachat.net/biz-movement/public-relations/news-2106542",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-12-03T09:54:37Z",
-   "summary": "การแข่งขันทางธุรกิจในปี 2027 อาจไม่ได้ตัดสินกันที่ว่าใครตามเทรนด์ได้เร็วกว่า แต่อยู่ที่ว่าใครเข้าใจความเปลี่ยนแปลงของตลาดได้ลึกกว่า และสามารถแปลงความเข้าใจนั้นเป็นโอกาสทางธุรกิจได้ก่อน finbiz by ttb ชวนผู้ประกอบการ SME ถอดรหัส 3 แรงขับเคลื…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/278278-scaled.jpg",
-   "score": 4,
-   "categories": [
-    "bank_property"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "1ac3c44713ca",
-   "title": "บีวายดี และ เรเว่ ออโตโมทีฟ ลั่นเล็งผลิตกระบะในไทย เผยขนไฮไลต์เต็มยกทัพรถยนต์พลังงานใหม่เต็มเวที Motor Expo 2026",
-   "link": "https://www.prachachat.net/automotive/test-car/news-2106514",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-12-03T09:43:43Z",
-   "summary": "บีวายดี-เรเว่ฯ เปิดตัวไฮไลต์ BYD SEALION 8, BYD Ti7 และ New DENZA D9 Premier ครั้งแรกใน Motor Expo 2026 พร้อมขนทัพรถพลังงานใหม่มากถึง 39 คัน จัดแสดง พร้อมข้อเสนอสุดพิเศษส่งท้ายปีจุใจ นายเบนสัน เคอ ผู้จัดการทั่วไป บริษัท บีวายดี ออโต้ (ประเ…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/12/S__9887752_0.jpg",
-   "score": 4,
-   "categories": [
-    "oil_energy"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "58c4fde54397",
-   "title": "กำลังซื้อแผ่ว สินเชื่อตึง บ้านอีอีซีทรงตัว อสังหาฯอัดส่วนลดกระตุ้นยอดขาย",
-   "link": "https://www.prachachat.net/real-estate/news-2106506",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-12-03T09:22:32Z",
-   "summary": "REIC เผยดัชนีราคาบ้านจัดสรรอีอีซี ไตรมาส 3/69 ขยับแค่ 0.2% กำลังซื้ออ่อน-สินเชื่อตึง ผู้ประกอบการหันอัดของแถมและส่วนลดเงินสดกระตุ้นยอดขาย คาด Q4 ที่ดิน-ก่อสร้าง-ค่าแรงดันราคาบ้านขยับ ศูนย์ข้อมูลอสังหาริมทรัพย์ (REIC) ธนาคารอาคารสงเคราะห์ (…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/10/HOME-scaled.jpg",
-   "score": 7,
-   "categories": [
-    "bank_property"
    ],
    "signals": [],
    "stories": []
