@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2027-01-01T23:30:43Z",
+  "generated_at": "2027-01-02T05:56:51Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -17,7 +17,7 @@
   "feeds_ok": 5,
   "feed_errors": [],
   "total_raw": 85,
-  "total_kept": 672
+  "total_kept": 677
  },
  "signals": [
   {
@@ -64,9 +64,64 @@
    ]
   },
   {
+   "id": "oil_up",
+   "name": "น้ำมันขึ้น",
+   "count": 3,
+   "impacts": [
+    {
+     "effect": "ได้ประโยชน์",
+     "sector": "พลังงาน/ปิโตรเลียม",
+     "set": [
+      "PTT",
+      "PTTEP",
+      "TOP",
+      "BCP"
+     ],
+     "us": [
+      "XOM",
+      "CVX",
+      "COP"
+     ],
+     "why": "ราคาน้ำมันสูงขึ้นหนุนรายได้ผู้ผลิต (โรงกลั่นขึ้นกับส่วนต่างราคา ไม่ใช่ราคาน้ำมันอย่างเดียว)"
+    },
+    {
+     "effect": "ถูกกดดัน",
+     "sector": "สายการบิน/ขนส่ง",
+     "set": [
+      "AAV"
+     ],
+     "us": [
+      "DAL",
+      "UAL"
+     ],
+     "why": "ต้นทุนน้ำมันเครื่องบินสูงขึ้น"
+    }
+   ],
+   "evidence": [
+    {
+     "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+     "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "published": "2027-01-02T02:26:00Z"
+    },
+    {
+     "title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดพุ่ง 5.9% หลังทรัมป์เล็งโจมตีอิหร่านรอบใหม่",
+     "link": "https://www.infoquest.co.th/2027/700817",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-31T23:25:33Z"
+    },
+    {
+     "title": "ราคาน้ำมันโลกพุ่งกว่า 6% หลังสื่อตีข่าวสหรัฐฯ เล็งโจมตีอิหร่านรอบใหม่",
+     "link": "https://www.infoquest.co.th/2026/700987",
+     "source": "อินโฟเควสท์",
+     "published": "2026-12-31T11:24:26Z"
+    }
+   ]
+  },
+  {
    "id": "rate_hike",
    "name": "ขึ้นดอกเบี้ย",
-   "count": 4,
+   "count": 3,
    "impacts": [
     {
      "effect": "ได้ประโยชน์",
@@ -127,61 +182,6 @@
    ]
   },
   {
-   "id": "oil_up",
-   "name": "น้ำมันขึ้น",
-   "count": 3,
-   "impacts": [
-    {
-     "effect": "ได้ประโยชน์",
-     "sector": "พลังงาน/ปิโตรเลียม",
-     "set": [
-      "PTT",
-      "PTTEP",
-      "TOP",
-      "BCP"
-     ],
-     "us": [
-      "XOM",
-      "CVX",
-      "COP"
-     ],
-     "why": "ราคาน้ำมันสูงขึ้นหนุนรายได้ผู้ผลิต (โรงกลั่นขึ้นกับส่วนต่างราคา ไม่ใช่ราคาน้ำมันอย่างเดียว)"
-    },
-    {
-     "effect": "ถูกกดดัน",
-     "sector": "สายการบิน/ขนส่ง",
-     "set": [
-      "AAV"
-     ],
-     "us": [
-      "DAL",
-      "UAL"
-     ],
-     "why": "ต้นทุนน้ำมันเครื่องบินสูงขึ้น"
-    }
-   ],
-   "evidence": [
-    {
-     "title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดพุ่ง 5.9% หลังทรัมป์เล็งโจมตีอิหร่านรอบใหม่",
-     "link": "https://www.infoquest.co.th/2027/700817",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-31T23:25:33Z"
-    },
-    {
-     "title": "ราคาน้ำมันโลกพุ่งกว่า 6% หลังสื่อตีข่าวสหรัฐฯ เล็งโจมตีอิหร่านรอบใหม่",
-     "link": "https://www.infoquest.co.th/2026/700987",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-31T11:24:26Z"
-    },
-    {
-     "title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดลบ 2.57 ดอลลาร์ เหตุสต็อกสหรัฐฯ พุ่ง",
-     "link": "https://www.infoquest.co.th/2026/700900",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-31T00:55:25Z"
-    }
-   ]
-  },
-  {
    "id": "gold_up",
    "name": "ทองคำขึ้น",
    "count": 1,
@@ -207,81 +207,38 @@
      "published": "2026-12-31T10:37:32Z"
     }
    ]
-  },
-  {
-   "id": "oil_down",
-   "name": "น้ำมันลง",
-   "count": 1,
-   "impacts": [
-    {
-     "effect": "ถูกกดดัน",
-     "sector": "พลังงาน/ปิโตรเลียม",
-     "set": [
-      "PTT",
-      "PTTEP",
-      "TOP",
-      "BCP"
-     ],
-     "us": [
-      "XOM",
-      "CVX",
-      "COP"
-     ],
-     "why": "ราคาน้ำมันต่ำลงกดรายได้ผู้ผลิต"
-    },
-    {
-     "effect": "ได้ประโยชน์",
-     "sector": "สายการบิน/ขนส่ง",
-     "set": [
-      "AAV"
-     ],
-     "us": [
-      "DAL",
-      "UAL"
-     ],
-     "why": "ต้นทุนน้ำมันเครื่องบินลดลง"
-    }
-   ],
-   "evidence": [
-    {
-     "title": "ภาวะตลาดหุ้นยุโรป: หุ้นยุโรปบวก 9 วันติด รับน้ำมันร่วง หนุนหุ้นกลุ่มท่องเที่ยวฟื้นตัว",
-     "link": "https://www.infoquest.co.th/2026/700907",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-31T02:03:21Z"
-    }
-   ]
   }
  ],
  "stories": [
   {
-   "id": "trade-war",
-   "name": "สงครามการค้า สหรัฐ-จีน",
-   "count": 11,
-   "new_24h": 2,
-   "latest": "2027-01-01T14:53:52Z",
-   "latest_title": "ฟิลิปปินส์ขึ้นภาษีนำเข้าข้าวเป็น 20% หวังปกป้องรายได้เกษตรกรในประเทศ"
-  },
-  {
    "id": "oil-mideast",
    "name": "น้ำมันและตะวันออกกลาง",
-   "count": 52,
-   "new_24h": 2,
-   "latest": "2027-01-01T12:31:00Z",
-   "latest_title": "อิหร่านเผย เรือน้ำมัน 4 ลำชนทุ่นระเบิดในช่องแคบฮอร์มุซ หลังฝ่าฝืนข้อห้าม"
+   "count": 56,
+   "new_24h": 6,
+   "latest": "2027-01-02T05:49:31Z",
+   "latest_title": "ทรัมป์คาดผู้นำสูงสุดของอิหร่านอาจเสียชีวิตจากการโจมตี รอผลยืนยัน 48 ชั่วโมง"
   },
   {
    "id": "ai-chips",
    "name": "AI และชิป",
-   "count": 64,
+   "count": 65,
+   "new_24h": 2,
+   "latest": "2027-01-02T05:07:44Z",
+   "latest_title": "สนค. ชี้สหรัฐฯ จ่อคุมเข้มส่งออกเทคโนโลยีขั้นสูง-ชิป AI แนะไทยยกระดับมาตรฐาน หนุนบทบาท Trusted Partner"
+  },
+  {
+   "id": "trade-war",
+   "name": "สงครามการค้า สหรัฐ-จีน",
+   "count": 11,
    "new_24h": 1,
-   "latest": "2027-01-01T08:05:12Z",
-   "latest_title": "เกาหลีใต้ส่งออกเดือนธ.ค.ทำนิวไฮ ดันยอดส่งออกทั้งปี 69 พุ่งสูงสุดเป็นประวัติการณ์ รับอานิสงส์ชิปแกร่ง"
+   "latest": "2027-01-01T14:53:52Z",
+   "latest_title": "ฟิลิปปินส์ขึ้นภาษีนำเข้าข้าวเป็น 20% หวังปกป้องรายได้เกษตรกรในประเทศ"
   },
   {
    "id": "fed",
    "name": "เฟดและดอกเบี้ยสหรัฐ",
    "count": 69,
-   "new_24h": 1,
+   "new_24h": 0,
    "latest": "2027-01-01T00:00:43Z",
    "latest_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่า คาดเฟดเดินหน้าขึ้นดอกเบี้ย"
   },
@@ -327,6 +284,114 @@
   }
  ],
  "items": [
+  {
+   "id": "4231e3e60ec4",
+   "title": "ทรัมป์คาดผู้นำสูงสุดของอิหร่านอาจเสียชีวิตจากการโจมตี รอผลยืนยัน 48 ชั่วโมง",
+   "link": "https://www.infoquest.co.th/2027/701162",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2027-01-02T05:49:31Z",
+   "summary": "ประธานาธิบดีโดนัลด์ ทรัมป์ ผู้นำสหรัฐฯ เปิดเผยว่า มีความเป็นไปได้ที่โมจตาบา คาเมเนอี ผู้นำสูงสุดของอิหร่าน และอาหมัด วาฮิดี ผู้บัญชาการกองกำลังพิทักษ์การปฏิวัติอิสลาม (IRGC) เสียชีวิตจากการโจมตีของสหร The post ทรัมป์คาดผู้นำสูงสุดของอิหร่า…",
+   "image": null,
+   "score": 4,
+   "categories": [
+    "trade_geo"
+   ],
+   "signals": [],
+   "stories": [
+    "oil-mideast"
+   ]
+  },
+  {
+   "id": "8c5c548a057f",
+   "title": "สภาคองเกรสเดือด! เดโมแครตจ่อยื่นถอดถอนทรัมป์ 3 ม.ค. นี้ ปมใช้กำลังทหารโจมตีอิหร่าน-คิวบา",
+   "link": "https://www.infoquest.co.th/2027/701159",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2027-01-02T05:35:02Z",
+   "summary": "พรรคเดโมแครตของสหรัฐฯ เตรียมเดินหน้ายื่นญัตติถอดถอนประธานาธิบดีโดนัลด์ ทรัมป์ ในวันที่ 3 ม.ค. จากกรณีที่รัฐบาลสหรัฐฯ ใช้ปฏิบัติการทางทหารต่ออิหร่านและคิวบา โดยความเคลื่อนไหวดังกล่าวเกิดขึ้นก่อนที่พรรค The post สภาคองเกรสเดือด! เดโมแครตจ่อย…",
+   "image": null,
+   "score": 4,
+   "categories": [
+    "trade_geo"
+   ],
+   "signals": [],
+   "stories": [
+    "oil-mideast"
+   ]
+  },
+  {
+   "id": "38189be8c1fb",
+   "title": "สนค. ชี้สหรัฐฯ จ่อคุมเข้มส่งออกเทคโนโลยีขั้นสูง-ชิป AI แนะไทยยกระดับมาตรฐาน หนุนบทบาท Trusted Partner",
+   "link": "https://www.infoquest.co.th/2027/701129",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2027-01-02T05:07:44Z",
+   "summary": "นายนันทพงษ์ จิระเลิศพงษ์ ผู้อำนวยการสำนักงานนโยบายและยุทธศาสตร์การค้า (สนค.) กระทรวงพาณิชย์ เปิดเผยว่า เมื่อวันที่ 21 ธ.ค. 69 สภาผู้แทนราษฎรสหรัฐฯ มีมติเป็นเอกฉันท์ 331 ต่อ 0 เสียง ผ่านร่างกฎหมาย The post สนค. ชี้สหรัฐฯ จ่อคุมเข้มส่งออกเทค…",
+   "image": null,
+   "score": 9,
+   "categories": [
+    "economy",
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": [
+    "ai-chips"
+   ]
+  },
+  {
+   "id": "e9261f4db3d7",
+   "title": "อิสราเอลเชื่อผู้นำสูงสุดอิหร่านเสียชีวิต ทรัมป์ชี้ยังไม่พบความเคลื่อนไหวด้านนิวเคลียร์",
+   "link": "https://www.infoquest.co.th/2027/701136",
+   "source": "อินโฟเควสท์",
+   "feed": "infoquest",
+   "region": "TH",
+   "lang": "th",
+   "central_bank": false,
+   "published": "2027-01-02T03:54:11Z",
+   "summary": "ประธานาธิบดีโดนัลด์ ทรัมป์ ผู้นำสหรัฐฯ เปิดเผยว่า สหรัฐฯ ยังไม่พบหลักฐานว่าอิหร่านพยายามเข้าถึงวัสดุนิวเคลียร์ในคลังสำรองของประเทศ ซึ่งมีปริมาณประมาณ 20,000 ปอนด์ (ราว 9,072 กิโลกรัม) ขณะเดียวกัน The post อิสราเอลเชื่อผู้นำสูงสุดอิหร่านเสี…",
+   "image": null,
+   "score": 4,
+   "categories": [
+    "trade_geo"
+   ],
+   "signals": [],
+   "stories": [
+    "oil-mideast"
+   ]
+  },
+  {
+   "id": "5178acfc957b",
+   "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+   "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2027-01-02T02:26:00Z",
+   "summary": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.",
+   "image": "https://images.mktw.net/im-46905603",
+   "score": 6,
+   "categories": [
+    "oil_energy"
+   ],
+   "signals": [
+    "oil_up"
+   ],
+   "stories": [
+    "oil-mideast"
+   ]
+  },
   {
    "id": "1b69efb2768b",
    "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",

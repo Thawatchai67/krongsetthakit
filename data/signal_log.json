@@ -205035,6 +205035,17 @@
   "news_link": "https://www.infoquest.co.th/2027/700817",
   "base_date": "2026-12-30"
  },
+ "oil_up|AAV|2027-01-02": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "AAV",
+  "market": "SET",
+  "effect": "down",
+  "date": "2027-01-02",
+  "news_title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+  "news_link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+  "base_date": "2026-12-30"
+ },
  "oil_up|BCP|2017-01-03": {
   "signal": "oil_up",
   "signal_name": "น้ำมันขึ้น",
@@ -222829,6 +222840,17 @@
   "date": "2027-01-01",
   "news_title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดพุ่ง 5.9% หลังทรัมป์เล็งโจมตีอิหร่านรอบใหม่",
   "news_link": "https://www.infoquest.co.th/2027/700817",
+  "base_date": "2026-12-30"
+ },
+ "oil_up|BCP|2027-01-02": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "BCP",
+  "market": "SET",
+  "effect": "up",
+  "date": "2027-01-02",
+  "news_title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+  "news_link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
   "base_date": "2026-12-30"
  },
  "oil_up|COP|2017-01-03": {
@@ -240633,6 +240655,17 @@
   "news_link": "https://www.infoquest.co.th/2027/700817",
   "base_date": "2026-12-31"
  },
+ "oil_up|COP|2027-01-02": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "COP",
+  "market": "US",
+  "effect": "up",
+  "date": "2027-01-02",
+  "news_title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+  "news_link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+  "base_date": "2026-12-31"
+ },
  "oil_up|CVX|2017-01-03": {
   "signal": "oil_up",
   "signal_name": "น้ำมันขึ้น",
@@ -258433,6 +258466,17 @@
   "date": "2027-01-01",
   "news_title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดพุ่ง 5.9% หลังทรัมป์เล็งโจมตีอิหร่านรอบใหม่",
   "news_link": "https://www.infoquest.co.th/2027/700817",
+  "base_date": "2026-12-31"
+ },
+ "oil_up|CVX|2027-01-02": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "CVX",
+  "market": "US",
+  "effect": "up",
+  "date": "2027-01-02",
+  "news_title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+  "news_link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
   "base_date": "2026-12-31"
  },
  "oil_up|DAL|2017-01-03": {
@@ -276237,6 +276281,17 @@
   "news_link": "https://www.infoquest.co.th/2027/700817",
   "base_date": "2026-12-31"
  },
+ "oil_up|DAL|2027-01-02": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "DAL",
+  "market": "US",
+  "effect": "down",
+  "date": "2027-01-02",
+  "news_title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+  "news_link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+  "base_date": "2026-12-31"
+ },
  "oil_up|PTTEP|2017-01-03": {
   "signal": "oil_up",
   "signal_name": "น้ำมันขึ้น",
@@ -294031,6 +294086,17 @@
   "date": "2027-01-01",
   "news_title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดพุ่ง 5.9% หลังทรัมป์เล็งโจมตีอิหร่านรอบใหม่",
   "news_link": "https://www.infoquest.co.th/2027/700817",
+  "base_date": "2026-12-30"
+ },
+ "oil_up|PTTEP|2027-01-02": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "PTTEP",
+  "market": "SET",
+  "effect": "up",
+  "date": "2027-01-02",
+  "news_title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+  "news_link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
   "base_date": "2026-12-30"
  },
  "oil_up|PTT|2017-01-03": {
@@ -311829,6 +311895,17 @@
   "news_link": "https://www.infoquest.co.th/2027/700817",
   "base_date": "2026-12-30"
  },
+ "oil_up|PTT|2027-01-02": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "PTT",
+  "market": "SET",
+  "effect": "up",
+  "date": "2027-01-02",
+  "news_title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+  "news_link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+  "base_date": "2026-12-30"
+ },
  "oil_up|TOP|2017-01-03": {
   "signal": "oil_up",
   "signal_name": "น้ำมันขึ้น",
@@ -329623,6 +329700,17 @@
   "date": "2027-01-01",
   "news_title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดพุ่ง 5.9% หลังทรัมป์เล็งโจมตีอิหร่านรอบใหม่",
   "news_link": "https://www.infoquest.co.th/2027/700817",
+  "base_date": "2026-12-30"
+ },
+ "oil_up|TOP|2027-01-02": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "TOP",
+  "market": "SET",
+  "effect": "up",
+  "date": "2027-01-02",
+  "news_title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+  "news_link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
   "base_date": "2026-12-30"
  },
  "oil_up|UAL|2017-01-03": {
@@ -347427,6 +347515,17 @@
   "news_link": "https://www.infoquest.co.th/2027/700817",
   "base_date": "2026-12-31"
  },
+ "oil_up|UAL|2027-01-02": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "UAL",
+  "market": "US",
+  "effect": "down",
+  "date": "2027-01-02",
+  "news_title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+  "news_link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+  "base_date": "2026-12-31"
+ },
  "oil_up|XOM|2017-01-03": {
   "signal": "oil_up",
   "signal_name": "น้ำมันขึ้น",
@@ -365227,6 +365326,17 @@
   "date": "2027-01-01",
   "news_title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดพุ่ง 5.9% หลังทรัมป์เล็งโจมตีอิหร่านรอบใหม่",
   "news_link": "https://www.infoquest.co.th/2027/700817",
+  "base_date": "2026-12-31"
+ },
+ "oil_up|XOM|2027-01-02": {
+  "signal": "oil_up",
+  "signal_name": "น้ำมันขึ้น",
+  "ticker": "XOM",
+  "market": "US",
+  "effect": "up",
+  "date": "2027-01-02",
+  "news_title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+  "news_link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
   "base_date": "2026-12-31"
  },
  "rate_cut|BAC|2017-01-06": {
