@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2027-01-02T13:31:45Z",
+  "generated_at": "2027-01-02T19:22:49Z",
   "categories": {
    "monetary": "ดอกเบี้ย",
    "inflation": "เงินเฟ้อ",
@@ -17,58 +17,9 @@
   "feeds_ok": 5,
   "feed_errors": [],
   "total_raw": 85,
-  "total_kept": 672
+  "total_kept": 660
  },
  "signals": [
-  {
-   "id": "oil_up",
-   "name": "น้ำมันขึ้น",
-   "count": 2,
-   "impacts": [
-    {
-     "effect": "ได้ประโยชน์",
-     "sector": "พลังงาน/ปิโตรเลียม",
-     "set": [
-      "PTT",
-      "PTTEP",
-      "TOP",
-      "BCP"
-     ],
-     "us": [
-      "XOM",
-      "CVX",
-      "COP"
-     ],
-     "why": "ราคาน้ำมันสูงขึ้นหนุนรายได้ผู้ผลิต (โรงกลั่นขึ้นกับส่วนต่างราคา ไม่ใช่ราคาน้ำมันอย่างเดียว)"
-    },
-    {
-     "effect": "ถูกกดดัน",
-     "sector": "สายการบิน/ขนส่ง",
-     "set": [
-      "AAV"
-     ],
-     "us": [
-      "DAL",
-      "UAL"
-     ],
-     "why": "ต้นทุนน้ำมันเครื่องบินสูงขึ้น"
-    }
-   ],
-   "evidence": [
-    {
-     "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
-     "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
-     "source": "MarketWatch",
-     "published": "2027-01-02T02:26:00Z"
-    },
-    {
-     "title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดพุ่ง 5.9% หลังทรัมป์เล็งโจมตีอิหร่านรอบใหม่",
-     "link": "https://www.infoquest.co.th/2027/700817",
-     "source": "อินโฟเควสท์",
-     "published": "2026-12-31T23:25:33Z"
-    }
-   ]
-  },
   {
    "id": "tariff",
    "name": "ภาษีนำเข้า/สงครามการค้า",
@@ -109,7 +60,7 @@
   {
    "id": "rate_hike",
    "name": "ขึ้นดอกเบี้ย",
-   "count": 2,
+   "count": 1,
    "impacts": [
     {
      "effect": "ได้ประโยชน์",
@@ -154,12 +105,49 @@
      "link": "https://www.infoquest.co.th/2027/700823",
      "source": "อินโฟเควสท์",
      "published": "2027-01-01T00:00:43Z"
+    }
+   ]
+  },
+  {
+   "id": "oil_up",
+   "name": "น้ำมันขึ้น",
+   "count": 1,
+   "impacts": [
+    {
+     "effect": "ได้ประโยชน์",
+     "sector": "พลังงาน/ปิโตรเลียม",
+     "set": [
+      "PTT",
+      "PTTEP",
+      "TOP",
+      "BCP"
+     ],
+     "us": [
+      "XOM",
+      "CVX",
+      "COP"
+     ],
+     "why": "ราคาน้ำมันสูงขึ้นหนุนรายได้ผู้ผลิต (โรงกลั่นขึ้นกับส่วนต่างราคา ไม่ใช่ราคาน้ำมันอย่างเดียว)"
     },
     {
-     "title": "ดอลลาร์จ่อปิดปีแกร่งสุดนับตั้งแต่ปี 2558 ตลาดจับตาเฟดขึ้นดอกเบี้ยปี 2570",
-     "link": "https://www.infoquest.co.th/2026/701001",
+     "effect": "ถูกกดดัน",
+     "sector": "สายการบิน/ขนส่ง",
+     "set": [
+      "AAV"
+     ],
+     "us": [
+      "DAL",
+      "UAL"
+     ],
+     "why": "ต้นทุนน้ำมันเครื่องบินสูงขึ้น"
+    }
+   ],
+   "evidence": [
+    {
+     "title": "ภาวะตลาดน้ำมัน: น้ำมัน WTI ปิดพุ่ง 5.9% หลังทรัมป์เล็งโจมตีอิหร่านรอบใหม่",
+     "link": "https://www.infoquest.co.th/2027/700817",
      "source": "อินโฟเควสท์",
-     "published": "2026-12-31T15:26:18Z"
+     "published": "2026-12-31T23:25:33Z"
     }
    ]
   }
@@ -168,15 +156,15 @@
   {
    "id": "oil-mideast",
    "name": "น้ำมันและตะวันออกกลาง",
-   "count": 56,
-   "new_24h": 4,
-   "latest": "2027-01-02T05:49:31Z",
-   "latest_title": "ทรัมป์คาดผู้นำสูงสุดของอิหร่านอาจเสียชีวิตจากการโจมตี รอผลยืนยัน 48 ชั่วโมง"
+   "count": 57,
+   "new_24h": 5,
+   "latest": "2027-01-02T19:01:00Z",
+   "latest_title": "America already had an inflation problem. The new strikes on Iran make it harder for the Fed to solve."
   },
   {
    "id": "gold",
    "name": "ราคาทองคำ",
-   "count": 38,
+   "count": 37,
    "new_24h": 1,
    "latest": "2027-01-02T12:43:11Z",
    "latest_title": "KBANK คาดบาทสัปดาห์หน้า 33.70-34.30 จับตาเงินเฟ้อ ธ.ค. ฟันด์โฟลว์ ราคาทองคำ"
@@ -201,14 +189,14 @@
    "id": "trade-war",
    "name": "สงครามการค้า สหรัฐ-จีน",
    "count": 11,
-   "new_24h": 1,
+   "new_24h": 0,
    "latest": "2027-01-01T14:53:52Z",
    "latest_title": "ฟิลิปปินส์ขึ้นภาษีนำเข้าข้าวเป็น 20% หวังปกป้องรายได้เกษตรกรในประเทศ"
   },
   {
    "id": "fed",
    "name": "เฟดและดอกเบี้ยสหรัฐ",
-   "count": 69,
+   "count": 67,
    "new_24h": 0,
    "latest": "2027-01-01T00:00:43Z",
    "latest_title": "ภาวะตลาดเงินนิวยอร์ก: ดอลลาร์แข็งค่า คาดเฟดเดินหน้าขึ้นดอกเบี้ย"
@@ -232,13 +220,94 @@
   {
    "id": "bot",
    "name": "แบงก์ชาติและดอกเบี้ยไทย",
-   "count": 7,
+   "count": 6,
    "new_24h": 0,
    "latest": "2026-12-23T02:11:47Z",
    "latest_title": "ภาวะตลาดหุ้นไทย: แนวโน้มดัชนีเช้าอ่อนตัวรับสภาสหรัฐคุมส่งออกชิปกดดัน แต่ได้กลุ่มแบงก์-พลังงานประคอง จับตาสัญญาณดอกเบี้ยกนง."
   }
  ],
  "items": [
+  {
+   "id": "550414dbe9f1",
+   "title": "America already had an inflation problem. The new strikes on Iran make it harder for the Fed to solve.",
+   "link": "https://www.marketwatch.com/story/america-already-had-an-inflation-problem-the-new-strikes-on-iran-make-it-harder-for-the-fed-to-solve-ec7c0b78?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2027-01-02T19:01:00Z",
+   "summary": "“Global energy prices will open the first trading day of the year sharply higher,” Evercore analysts said.",
+   "image": "https://images.mktw.net/im-66178656",
+   "score": 6,
+   "categories": [
+    "monetary",
+    "inflation"
+   ],
+   "signals": [],
+   "stories": [
+    "oil-mideast"
+   ]
+  },
+  {
+   "id": "1facc841d558",
+   "title": "Medicare says it’s ‘crushing’ waste, fraud and abuse with AI-backed prior authorizations",
+   "link": "https://www.marketwatch.com/story/medicare-says-its-crushing-waste-fraud-and-abuse-with-ai-backed-prior-authorizations-2d4da186?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2027-01-02T18:59:00Z",
+   "summary": "Critics are raising concerns about denials of care and lack of information about appeals.",
+   "image": "https://images.mktw.net/im-63047451",
+   "score": 3,
+   "categories": [
+    "tech_ai"
+   ],
+   "signals": [],
+   "stories": []
+  },
+  {
+   "id": "5178acfc957b",
+   "title": "Oil briefly touches $100 in weekend trading as Iran threatens Gulf oil terminals",
+   "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2027-01-02T18:50:00Z",
+   "summary": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.",
+   "image": "https://images.mktw.net/im-78784891",
+   "score": 4,
+   "categories": [
+    "oil_energy"
+   ],
+   "signals": [],
+   "stories": [
+    "oil-mideast"
+   ]
+  },
+  {
+   "id": "a02a4d4db1bb",
+   "title": "The VIX is at its lowest level since October — and that could spell trouble for stocks in the new year",
+   "link": "https://www.marketwatch.com/story/the-vix-is-at-its-lowest-level-since-october-and-that-could-spell-trouble-for-stocks-in-the-new-year-40d5743f?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "marketwatch",
+   "region": "GLOBAL",
+   "lang": "en",
+   "central_bank": false,
+   "published": "2027-01-02T17:20:00Z",
+   "summary": "Wall Street’s ‘fear index’ is flashing complacency just as a flood of economic data approaches",
+   "image": "https://images.mktw.net/im-44501139",
+   "score": 5,
+   "categories": [
+    "stock_market"
+   ],
+   "signals": [],
+   "stories": []
+  },
   {
    "id": "e47527fadf8e",
    "title": "AI-driven layoffs jumped 160% in 2026 — but there’s a bigger worry for job seekers in 2027",
@@ -403,29 +472,6 @@
     "trade_geo"
    ],
    "signals": [],
-   "stories": [
-    "oil-mideast"
-   ]
-  },
-  {
-   "id": "5178acfc957b",
-   "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
-   "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2027-01-02T02:26:00Z",
-   "summary": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.",
-   "image": "https://images.mktw.net/im-46905603",
-   "score": 6,
-   "categories": [
-    "oil_energy"
-   ],
-   "signals": [
-    "oil_up"
-   ],
    "stories": [
     "oil-mideast"
    ]
@@ -1345,25 +1391,6 @@
    "stories": [
     "fed"
    ]
-  },
-  {
-   "id": "a02a4d4db1bb",
-   "title": "The VIX is at its lowest level since October — and that could spell trouble for stocks in the new year",
-   "link": "https://www.marketwatch.com/story/the-vix-is-at-its-lowest-level-since-october-and-that-could-spell-trouble-for-stocks-in-the-new-year-40d5743f?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-12-30T19:01:00Z",
-   "summary": "Wall Street’s ‘fear index’ is flashing complacency just as a flood of economic data approaches",
-   "image": "https://images.mktw.net/im-44501139",
-   "score": 5,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
   },
   {
    "id": "8655541140e0",
@@ -2636,25 +2663,6 @@
    "stories": [
     "fed"
    ]
-  },
-  {
-   "id": "893b1fb0591d",
-   "title": "World Today: ประเด็นข่าวต่างประเทศน่าติดตามวันนี้",
-   "link": "https://www.infoquest.co.th/2026/699180",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-12-28T00:54:02Z",
-   "summary": "ทั้งนี้ ดัชนีดาวโจนส์ฟิวเจอร์ปรับตัวลง 0.1% ขณะที่ S&P 500 ฟิวเจอร์ลดลง 0.11% และดัชนี Nasdaq-100 ปรับตัวลง 0.26% ในโพสต์ดังกล่าว ปธน.ทรัมป์เรียกกฎหมายควบคุมการส่งออกฉบับนี้ว่าเป็นมาตรการที่ไม่จำเ The post World Today: ประเด็นข่าวต่างประเท…",
-   "image": null,
-   "score": 4,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
   },
   {
    "id": "f7470a923b31",
@@ -13755,269 +13763,6 @@
    "stories": [
     "ai-chips"
    ]
-  },
-  {
-   "id": "0ac5e3b8b6e6",
-   "title": "Don’t know how to respond to recent stock market swings? Here’s what most investors do.",
-   "link": "https://www.marketwatch.com/story/this-is-the-most-common-move-investors-make-when-the-stock-markets-swing-86bcba00?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-12-03T17:55:00Z",
-   "summary": "Investors have kept a close eye on their portfolios this year, with 24% monitoring their investments daily — double last year’s rate, a Fidelity survey finds.",
-   "image": "https://images.mktw.net/im-61209147",
-   "score": 3,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "2403c01ad2cf",
-   "title": "Claude AI เขย่าคริปโตฯ อีก ผวาเจาะ Bitcoin ได้ ตลาดร่วงกว่า 13%",
-   "link": "https://www.prachachat.net/tech/news-2106674",
-   "source": "ประชาชาติธุรกิจ",
-   "feed": "prachachat",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-12-03T17:52:48Z",
-   "summary": "Anthropic เผยงานวิจัย Claude AI พบช่องโหว่การเข้ารหัสหลังควอนตัม เกิดความกลัวลามตลาดคริปโตฯ ทุบราคา Bitcoin ร่วงแตะ 50,000 เหรียญสหรัฐ ผู้สื่อข่าวรายงานว่า ตลาดคริปโตเคอร์เรนซี เคลื่อนไหวอย่างผันผัน โดยเฉพาะ Bitcoin ที่ร่วงแรงกว่า -13.8% จ…",
-   "image": "https://www.prachachat.net/wp-content/uploads/2026/08/Bitcoin-2.jpg",
-   "score": 4,
-   "categories": [
-    "tech_ai"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "9fb384676523",
-   "title": "The internet has an encryption problem. These cybersecurity stocks could be the biggest winners.",
-   "link": "https://www.marketwatch.com/story/the-internet-has-an-encryption-problem-these-cybersecurity-stocks-could-be-the-biggest-winners-73731ea5?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-12-03T17:52:00Z",
-   "summary": "An urgent warning from the NSA and tech giants could trigger a massive cybersecurity spending boom",
-   "image": "https://images.mktw.net/im-14504368",
-   "score": 3,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "05c3946f4571",
-   "title": "Stocks are bouncing — but bonds are still stressed out about the AI trade",
-   "link": "https://www.marketwatch.com/story/stocks-are-shrugging-off-novembers-ai-scare-but-bonds-are-still-stressed-out-6cd81fb3?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-12-03T17:48:00Z",
-   "summary": "“Credit needs to stay calm,” says one strategist. “Otherwise, the Fed becomes the Grinch as it relates to markets.”",
-   "image": "https://images.mktw.net/im-09500203",
-   "score": 7,
-   "categories": [
-    "tech_ai",
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "c123ebfe6de5",
-   "title": "Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027",
-   "link": "https://www.marketwatch.com/story/why-schwabs-liz-ann-sonders-says-the-pace-of-fed-rate-hikes-could-shape-stock-returns-in-2027-b9fcad6f?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-12-03T17:36:00Z",
-   "summary": "Schwab’s chief investment strategist explains why the economy is vulnerable if AI spending slows, why the S&P 500 hides much deeper losses in the average stock and how to rebalance.",
-   "image": "https://images.mktw.net/im-84567712",
-   "score": 9,
-   "categories": [
-    "monetary"
-   ],
-   "signals": [
-    "rate_hike"
-   ],
-   "stories": []
-  },
-  {
-   "id": "e3bae9c070b6",
-   "title": "ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex ร่วงกว่า 200 จุด ซื้อขายระมัดระวังก่อนการประชุมแบงก์ชาติ",
-   "link": "https://www.infoquest.co.th/2026/689697",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-12-03T17:21:31Z",
-   "summary": "ดัชนี Sensex ตลาดหุ้นอินเดีย ร่วงลงกว่า 200 จุด ขณะที่นักลงทุนซื้อขายอย่างระมัดระวัง ก่อนการประชุมธนาคารกลางอินเดียในวันศุกร์ ซึ่งนักวิเคราะห์คาดการณ์ว่าจะมีการปรับขึ้นอัตราดอกเบี้ย 0.25% สู่ระดับ The post ภาวะตลาดหุ้นอินเดีย: ดัชนี Sensex…",
-   "image": null,
-   "score": 9,
-   "categories": [
-    "stock_market",
-    "monetary"
-   ],
-   "signals": [],
-   "stories": [
-    "bot"
-   ]
-  },
-  {
-   "id": "be759b7a0c48",
-   "title": "ดอลลาร์พุ่งนิวไฮ 21 เดือน ขานรับตัวเลขเศรษฐกิจแกร่ง, เก็งเฟดขึ้นดอกเบี้ย",
-   "link": "https://www.infoquest.co.th/2026/689695",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-12-03T17:07:11Z",
-   "summary": "ดอลลาร์พุ่งขึ้นแตะระดับสูงสุดในรอบ 21 เดือน โดยได้แรงหนุนจากการเปิดเผยตัวเลขเศรษฐกิจที่แข็งแกร่ง และการคาดการณ์ที่ว่าธนาคารกลางสหรัฐ (เฟด) จะดำเนินนโยบายการเงินที่เข้มงวดมากขึ้น ณ เวลา 23.49 The post ดอลลาร์พุ่งนิวไฮ 21 เดือน ขานรับตัวเลขเ…",
-   "image": null,
-   "score": 13,
-   "categories": [
-    "monetary",
-    "economy"
-   ],
-   "signals": [
-    "rate_hike"
-   ],
-   "stories": [
-    "fed"
-   ]
-  },
-  {
-   "id": "06f615dab36a",
-   "title": "The economy is growing rapidly as the year comes to an end, but high inflation is an Achilles heel",
-   "link": "https://www.marketwatch.com/story/the-economy-is-growing-rapidly-as-the-year-comes-to-an-end-but-high-inflation-is-an-achilles-heel-61a173bc?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "marketwatch",
-   "region": "GLOBAL",
-   "lang": "en",
-   "central_bank": false,
-   "published": "2026-12-03T16:54:00Z",
-   "summary": "The largest part of the U.S. economy grew in November at the fastest pace in nine months due to a flush of new orders, but the high cost of supplies and scattered shortages acted as a brake on growth and hiring.",
-   "image": "https://images.mktw.net/im-57609641",
-   "score": 7,
-   "categories": [
-    "economy",
-    "inflation"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "9475fcc43a1d",
-   "title": "บอนด์ยีลด์ยืนเหนือ 5% จับตาตัวเลขจ้างงาน,ประชุมเฟด",
-   "link": "https://www.infoquest.co.th/2026/689693",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-12-03T16:44:53Z",
-   "summary": "อัตราผลตอบแทนพันธบัตรรัฐบาลสหรัฐอายุ 10 ปียังคงปรับตัวขึ้นเหนือระดับ 5% ในวันนี้ ขณะที่นักลงทุนจับตาตัวเลขจ้างงานนอกภาคเกษตร ซึ่งจะบ่งชี้ทิศทางอัตราดอกเบี้ยของธนาคารกลางสหรัฐ (เฟด) ณ เวลา 23.34 The post บอนด์ยีลด์ยืนเหนือ 5% จับตาตัวเลขจ้า…",
-   "image": null,
-   "score": 7,
-   "categories": [
-    "monetary"
-   ],
-   "signals": [],
-   "stories": [
-    "fed"
-   ]
-  },
-  {
-   "id": "4fde2f72652e",
-   "title": "ทองโลกพุ่งกว่า 100 ดอลล์ ทะลุ $3,700 นักลงทุนแห่ขายบิตคอยน์ หันซื้อทองในฐานะสินทรัพย์ปลอดภัย",
-   "link": "https://www.infoquest.co.th/2026/689688",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-12-03T16:00:15Z",
-   "summary": "ราคาทองพุ่งขึ้นกว่า 100 ดอลลาร์ ทะลุ 3,700 ดอลลาร์ในวันนี้ ขณะที่นักลงทุนพากันเทขายบิตคอยน์ และหุ้นกลุ่มเทคโนโลยี โดยหันมาซื้อทองในฐานะสินทรัพย์ปลอดภัย ท่ามกลางความกังวลเกี่ยวกับภัยคุกคามทางไซเบอร์ ณ The post ทองโลกพุ่งกว่า 100 ดอลล์ ทะลุ…",
-   "image": null,
-   "score": 4,
-   "categories": [],
-   "signals": [
-    "gold_up"
-   ],
-   "stories": [
-    "gold"
-   ]
-  },
-  {
-   "id": "939079322ef4",
-   "title": "ดาวโจนส์ดิ่งกว่า 300 จุด สอดคล้อง S&P 500/Nasdaq ร่วง นักลงทุนแห่ขายหุ้นเทคฯ ผวาภัยคุกคามไซเบอร์",
-   "link": "https://www.infoquest.co.th/2026/689686",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-12-03T15:40:06Z",
-   "summary": "ดัชนีดาวโจนส์ดิ่งลงกว่า 300 จุดในวันนี้ สอดคล้องดัชนี S&P 500 และ Nasdaq ที่ปรับตัวลงเช่นกัน ขณะที่นักลงทุนพากันเทขายหุ้นกลุ่มเทคโนโลยี ท่ามกลางความกังวลเกี่ยวกับภัยคุกคามทางไซเบอร์ที่อาจส่งผลกระท The post ดาวโจนส์ดิ่งกว่า 300 จุด สอดคล้อง…",
-   "image": null,
-   "score": 6,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "8255db00f36e",
-   "title": "ดัชนี VIX พุ่งแตะ 20 จุด นักลงทุนแพนิก แห่ขายหุ้นเทคฯ ผวาภัยคุกคามทางไซเบอร์",
-   "link": "https://www.infoquest.co.th/2026/689684",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-12-03T15:20:38Z",
-   "summary": "ดัชนี CBOE Volatility Index (VIX) ซึ่งเป็นมาตรวัดความวิตกของนักลงทุนในตลาดหุ้นสหรัฐ พุ่งขึ้นแตะระดับ 20 จุดในวันนี้ ขณะที่นักลงทุนพากันเทขายหุ้นกลุ่มเทคโนโลยี ท่ามกลางความกังวลเกี่ยวกับภัยคุกคามทางไซเ The post ดัชนี VIX พุ่งแตะ 20 จุด นักล…",
-   "image": null,
-   "score": 6,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
-  },
-  {
-   "id": "8618c8af6c08",
-   "title": "หุ้นคริปโทฯร่วงระนาว สอดคล้องบิตคอยน์ดิ่งหนัก กังวลภัยไซเบอร์",
-   "link": "https://www.infoquest.co.th/2026/689682",
-   "source": "อินโฟเควสท์",
-   "feed": "infoquest",
-   "region": "TH",
-   "lang": "th",
-   "central_bank": false,
-   "published": "2026-12-03T14:43:03Z",
-   "summary": "หุ้นที่เกี่ยวข้องกับตลาดคริปโทเคอร์เรนซีต่างดิ่งลงในการซื้อขายที่ตลาดหุ้นวอลล์สตรีทวันนี้ หลังบิตคอยน์ทรุดตัวลงอย่างหนัก ท่ามกลางความกังวลเกี่ยวกับภัยคุกคามทางไซเบอร์ ทั้งนี้ ราคาหุ้น Coinbase และ The post หุ้นคริปโทฯร่วงระนาว สอดคล้องบิตค…",
-   "image": null,
-   "score": 5,
-   "categories": [
-    "stock_market"
-   ],
-   "signals": [],
-   "stories": []
   }
  ]
 }
